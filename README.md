@@ -32,3 +32,10 @@ Throughput measured about 0.31–0.35 full games/s in earlier fair runs and abou
 - **5952** is the pre-handicap reference. **7424** is the brutal continuation. The resume bundle preserves optimizer state and the four frozen generations needed for the adjustable run.
 
 The [launcher source](free-launcher/Hyper.cs) is included. The bundled Windows Python runtime and original third-party Standard Free weights are needed to reproduce the Desktop launcher setup. The release includes the project checkpoints and Kaggle packages.
+
+GitHub may download the setup archives with periods in place of spaces. Before uploading to Kaggle, rename them to the filenames the notebooks expect:
+
+- G3 Adjustable League Kaggle Setup.zip
+- UC Self-Play Kaggle CPU-Tuned Setup.zip
+
+Kaggle can also mount the extracted setup directory. Attach Moderate League Resume.zip as an additional input for the adjustable run if you want to continue from 7424.
