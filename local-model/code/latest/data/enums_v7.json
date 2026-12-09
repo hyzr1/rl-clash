@@ -1,0 +1,279 @@
+{
+ "created_by": "tool",
+ "enums": {
+  "caster_resolution": {
+   "counts": {
+    "samples": {
+     "outcome_equivalent_native_order": 5,
+     "outcome_equivalent_native_order_under_seed": 1,
+     "outcome_equivalent_source_choice": 14,
+     "outcome_equivalent_source_choice_under_seed": 14,
+     "unique_best_command_fit": 58,
+     "unique_command_constraints": 1861,
+     "unique_source_time_stat_support": 31,
+     "unique_terminal_match": 9,
+     "unique_terminal_match_under_seed": 7
+    },
+    "v6_results": {
+     "outcome_equivalent_native_order": 54,
+     "outcome_equivalent_native_order_under_seed": 31,
+     "outcome_equivalent_source_choice": 323,
+     "outcome_equivalent_source_choice_under_seed": 310,
+     "unique_best_command_fit": 1151,
+     "unique_command_constraints": 44902,
+     "unique_source_stat_support": 8,
+     "unique_source_time_stat_support": 784,
+     "unique_terminal_match": 255,
+     "unique_terminal_match_under_seed": 191
+    }
+   },
+   "entries": [
+    {
+     "code": 0,
+     "name": null
+    },
+    {
+     "code": 1,
+     "name": "unique_command_constraints"
+    },
+    {
+     "code": 2,
+     "name": "unique_best_command_fit"
+    },
+    {
+     "code": 3,
+     "name": "unique_source_time_stat_support"
+    },
+    {
+     "code": 4,
+     "name": "outcome_equivalent_source_choice"
+    },
+    {
+     "code": 5,
+     "name": "outcome_equivalent_source_choice_under_seed"
+    },
+    {
+     "code": 6,
+     "name": "unique_terminal_match"
+    },
+    {
+     "code": 7,
+     "name": "unique_terminal_match_under_seed"
+    },
+    {
+     "code": 8,
+     "name": "outcome_equivalent_native_order"
+    },
+    {
+     "code": 9,
+     "name": "outcome_equivalent_native_order_under_seed"
+    },
+    {
+     "code": 10,
+     "name": "unique_source_stat_support"
+    }
+   ],
+   "meaning": "game record 'caster_resolution' (GAME_V7.caster_resolution u1); null -> 0; import_native_il_v7.CASTER_CODES"
+  },
+  "event_kind": {
+   "aliases": {
+    "activate_ability": "ability",
+    "play_card": "play"
+   },
+   "counts": {
+    "samples": {
+     "ability": 5932,
+     "play": 132522
+    }
+   },
+   "entries": [
+    {
+     "code": 1,
+     "name": "play"
+    },
+    {
+     "code": 2,
+     "name": "ability"
+    }
+   ],
+   "meaning": "events[].kind (EVT_V7.kind); features.EVT_PLAY/EVT_ABILITY; aliases from import_native_il_v7.KIND_CODES"
+  },
+  "event_status": {
+   "counts": {
+    "samples": {
+     "accepted": 137920,
+     "not_reached": 465,
+     "rejected": 69
+    }
+   },
+   "entries": [
+    {
+     "code": 0,
+     "name": "accepted"
+    },
+    {
+     "code": 1,
+     "name": "rejected"
+    },
+    {
+     "code": 2,
+     "name": "not_reached"
+    }
+   ],
+   "meaning": "events[].status (EVT_V7.status, lab_status; -1 = none); features.STATUS_CODES"
+  },
+  "method": {
+   "counts": {
+    "samples": {
+     "branch_by_outcome": 28,
+     "seed_by_outcome": 905,
+     "truth_blind": 1067
+    },
+    "v6_results": {
+     "branch_by_outcome": 632,
+     "seed_by_outcome": 21753,
+     "truth_blind": 25624
+    }
+   },
+   "entries": [
+    {
+     "code": 0,
+     "name": "truth_blind"
+    },
+    {
+     "code": 1,
+     "name": "seed_by_outcome"
+    },
+    {
+     "code": 2,
+     "name": "branch_by_outcome"
+    },
+    {
+     "code": 3,
+     "name": "not_found"
+    },
+    {
+     "code": 4,
+     "name": "native_default_exact"
+    }
+   ],
+   "meaning": "game record 'method' (GAME_V7.method u1); v6 import_native_il.METHOD_CODES"
+  },
+  "row_family": {
+   "entries": [
+    {
+     "code": 0,
+     "name": "wait"
+    },
+    {
+     "code": 1,
+     "name": "play"
+    },
+    {
+     "code": 2,
+     "name": "ability"
+    }
+   ],
+   "meaning": "row action family (ROW_V7.kind); schema_sfnet_v1.FAMILY_*"
+  },
+  "row_stratum": {
+   "entries": [
+    {
+     "code": 0,
+     "name": "action"
+    },
+    {
+     "code": 1,
+     "name": "base"
+    },
+    {
+     "code": 2,
+     "name": "threat"
+    }
+   ],
+   "meaning": "row stratum (0 action rows; wait.stratum base/threat); schema_sfnet_v1.STRATUM_*"
+  }
+ },
+ "revision": "r0",
+ "rule": "integer codes for categorical game-record/event/row fields; entries [{code, name}], name null = JSON null; aliases map an input spelling to an entry name; append-only (new values get max+1); counts: values seen per source kind (null key = JSON null)",
+ "schema": "cr-enums-v7.v1",
+ "sha256": "81bd113c36719e875fdbec783f6d17a4ecfa987d634d285af7148d24352f6b56",
+ "sources": [
+  {
+   "kind": "samples",
+   "n_games": 250,
+   "path": "/opt/sf/work/il-v7/pilot/r0/samples/chunk-r0-00.jsonl.gz",
+   "sha256": "641429dd1d344e26ce0119cd55b37cae8088ebf5c3d4e5550051aa361b40f7a8"
+  },
+  {
+   "kind": "samples",
+   "n_games": 250,
+   "path": "/opt/sf/work/il-v7/pilot/r0/samples/chunk-r0-01.jsonl.gz",
+   "sha256": "e4b209129edb4ddc03580e22280d115ee40fd7c7cc063bf956a012cf8abeb320"
+  },
+  {
+   "kind": "samples",
+   "n_games": 250,
+   "path": "/opt/sf/work/il-v7/pilot/r0/samples/chunk-r0-02.jsonl.gz",
+   "sha256": "9630b215d558a5c3f8440f896528a4ba61c2419152ad66ac049c886c3143f533"
+  },
+  {
+   "kind": "samples",
+   "n_games": 250,
+   "path": "/opt/sf/work/il-v7/pilot/r0/samples/chunk-r0-03.jsonl.gz",
+   "sha256": "6900ce57bb7bd25d25cc43ea25b80b1632b6f7fed60c13c6df0358a7b20c031c"
+  },
+  {
+   "kind": "samples",
+   "n_games": 250,
+   "path": "/opt/sf/work/il-v7/pilot/r0/samples/chunk-r0-04.jsonl.gz",
+   "sha256": "8609b80ea3336cac125fb9e78ffbc276f089e076618b26e18b7d220cbc9379de"
+  },
+  {
+   "kind": "samples",
+   "n_games": 250,
+   "path": "/opt/sf/work/il-v7/pilot/r0/samples/chunk-r0-05.jsonl.gz",
+   "sha256": "bc9acf7f27947143f6dd0d39221a508e0d4ec307c559359c3d61a10308914713"
+  },
+  {
+   "kind": "samples",
+   "n_games": 250,
+   "path": "/opt/sf/work/il-v7/pilot/r0/samples/chunk-r0-06.jsonl.gz",
+   "sha256": "6ed8c086faf0d0630ab63d860b931a6df5a60dd0c9286a312416335ef4fc04a1"
+  },
+  {
+   "kind": "samples",
+   "n_games": 250,
+   "path": "/opt/sf/work/il-v7/pilot/r0/samples/chunk-r0-07.jsonl.gz",
+   "sha256": "a2efc605eab8433051f9ddefc915f4bb12fcda9a710691a19fa886c852c024d7"
+  },
+  {
+   "caster_resolution": {
+    "outcome_equivalent_native_order": 54,
+    "outcome_equivalent_native_order_under_seed": 31,
+    "outcome_equivalent_source_choice": 323,
+    "outcome_equivalent_source_choice_under_seed": 310,
+    "unique_best_command_fit": 1151,
+    "unique_command_constraints": 44902,
+    "unique_source_stat_support": 8,
+    "unique_source_time_stat_support": 784,
+    "unique_terminal_match": 255,
+    "unique_terminal_match_under_seed": 191
+   },
+   "kind": "v6_results",
+   "method": {
+    "branch_by_outcome": 632,
+    "seed_by_outcome": 21753,
+    "truth_blind": 25624
+   },
+   "n_files": 48009,
+   "path": "/opt/sf/work/il-v6/full-export/results",
+   "sha256": "139b89658693adcc7c087c4d40f78f5ccf2d791e58583d20f9e673a171472b02",
+   "status": {
+    "complete": 48009
+   }
+  }
+ ],
+ "sources_digest_rule": "sha256 over the decompressed bytes; a directory: sha256 over its sorted 'relpath\\tsha256' lines",
+ "spec": "SPEC r3, (GAME_V7 method, caster_resolution); NOTES2 (global asset-name table, enums)"
+}

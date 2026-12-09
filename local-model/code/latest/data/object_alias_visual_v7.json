@@ -1,0 +1,395 @@
+{
+ "alias": {
+  "GoblinBarrelSpell_EV1_Decoy": "GoblinBarrelSpell_EV1",
+  "IceWizardHero_FreezeAeo_Dummy": "IceWizardHero_FreezeAeo",
+  "SkeletonBalloonEvoDummyAeO_DEATH": "SkeletonBalloonEvoDummyAeO",
+  "SkeletonBalloonEvoDummyAeO_EXTRA": "SkeletonBalloonEvoDummyAeO",
+  "SpearGoblin_Dummy": "SpearGoblin"
+ },
+ "created_by": "tool",
+ "decisions": [
+  {
+   "evidence": "no section in the game logic",
+   "name": "DummyKingTower",
+   "target": null
+  },
+  {
+   "evidence": "no section in the game logic",
+   "name": "DummyKingTower2",
+   "target": null
+  },
+  {
+   "base": null,
+   "evidence": "no visible twin: its own section (not an EXT of a vocab object) and no object named without the Decoy/Dummy suffix",
+   "file": "events/allrandom_tower.toml",
+   "name": "DummyKingTower3",
+   "section": "BUILDING.DummyKingTower3",
+   "target": null
+  },
+  {
+   "evidence": "no section in the game logic",
+   "name": "DummyKingTowerAnarchy",
+   "target": null
+  },
+  {
+   "base": null,
+   "evidence": "no visible twin: its own section (not an EXT of a vocab object) and no object named without the Decoy/Dummy suffix",
+   "file": "characters/little_prince.toml",
+   "name": "DummySpawnLittlePrinceGuard",
+   "section": "AEO.DummySpawnLittlePrinceGuard",
+   "target": null
+  },
+  {
+   "base": null,
+   "evidence": "no visible twin: its own section (not an EXT of a vocab object) and no object named without the Decoy/Dummy suffix",
+   "file": "characters/zap_ev1.toml",
+   "name": "DummyZap_EV1_Visual",
+   "section": "ACTION.DummyZap_EV1_Visual",
+   "target": null
+  },
+  {
+   "base": null,
+   "compare": "separate sections: keys that differ",
+   "differing_keys": [
+    "Ability",
+    "AttackSequence",
+    "AttackSequenceMode",
+    "AttacksGround",
+    "Base",
+    "BlueExportName",
+    "CollisionRadius",
+    "ContinuousEffect",
+    "DamageExportName",
+    "DeployBaseAnimExportName",
+    "DeployDelay",
+    "DeployTime",
+    "FileName",
+    "GameTagsToSet",
+    "HealthBar",
+    "HitSpeed",
+    "Hitpoints",
+    "IgnoreBuff",
+    "IgnoreResurrect",
+    "IsOccluder",
+    "LoadTime",
+    "Mass",
+    "OnAttackSelfAction",
+    "OnStartingAction",
+    "OnStartingClientActions",
+    "PrefabAsset",
+    "PrestigeExportName2",
+    "PrestigeExportName3",
+    "PrestigeSWF",
+    "Projectile",
+    "ProjectileEffect",
+    "ProjectileStartRadius",
+    "Range",
+    "RedExportName",
+    "Scale",
+    "SightRange",
+    "SpawnEffect",
+    "Speed",
+    "StatsTags.Damage",
+    "StatsTags.HitSpeed",
+    "StatsTags.Hitpoints",
+    "StatsTags.Range",
+    "StatsTags.Speed",
+    "StatsTags.Targets",
+    "TID",
+    "UntargetableWhenSpawned",
+    "UseAnimator"
+   ],
+   "evidence": "visual keys differ, so the client draws it differently",
+   "file": "characters/hero_form/elite_archer_hero.toml",
+   "name": "EliteArcherHero_Dummy",
+   "section": "CHARACTER.EliteArcherHero_Dummy",
+   "target": null,
+   "twin": "EliteArcherHero",
+   "visual_keys_differ": [
+    "BlueExportName",
+    "ContinuousEffect",
+    "DamageExportName",
+    "DeployBaseAnimExportName",
+    "FileName",
+    "HealthBar",
+    "OnStartingClientActions",
+    "PrefabAsset",
+    "PrestigeExportName2",
+    "PrestigeExportName3",
+    "PrestigeSWF",
+    "ProjectileEffect",
+    "RedExportName",
+    "Scale",
+    "SpawnEffect",
+    "UseAnimator"
+   ]
+  },
+  {
+   "base": null,
+   "evidence": "no visible twin: its own section (not an EXT of a vocab object) and no object named without the Decoy/Dummy suffix",
+   "file": "events/event_gift_delivery.toml",
+   "name": "Gift_Delivery_Dummy",
+   "section": "BUILDING.Gift_Delivery_Dummy",
+   "target": null
+  },
+  {
+   "base": "PROJECTILE.GoblinBarrelSpell",
+   "compare": "both EXT of PROJECTILE.GoblinBarrelSpell: keys that differ",
+   "differing_keys": [
+    "ExportName",
+    "SpawnCharacter"
+   ],
+   "evidence": "spec names this alias; same FileName, Scale, ShadowExportName, TrailEffect and HitEffect; ExportName differs only within the same .sc file",
+   "file": "characters/goblinbarrelspell_ev1.toml",
+   "name": "GoblinBarrelSpell_EV1_Decoy",
+   "section": "EXT.GoblinBarrelSpell_EV1_Decoy",
+   "target": "GoblinBarrelSpell_EV1",
+   "twin": "GoblinBarrelSpell_EV1",
+   "visual_keys_differ": [
+    "ExportName"
+   ]
+  },
+  {
+   "base": null,
+   "compare": "separate sections: keys that differ",
+   "differing_keys": [
+    "BlueExportName",
+    "Damage",
+    "FileName",
+    "HealthBar",
+    "HealthBarOffsetY",
+    "Hitpoints",
+    "LoadTime",
+    "Name",
+    "RedExportName",
+    "Scale",
+    "TID"
+   ],
+   "evidence": "visual keys differ, so the client draws it differently",
+   "file": "characters/goblinbarrelspell_ev1.toml",
+   "name": "GoblinDummy",
+   "section": "CHARACTER.GoblinDummy",
+   "target": null,
+   "twin": "Goblin",
+   "visual_keys_differ": [
+    "BlueExportName",
+    "FileName",
+    "HealthBar",
+    "HealthBarOffsetY",
+    "RedExportName",
+    "Scale"
+   ]
+  },
+  {
+   "base": "CHARACTER.Goblin",
+   "compare": "EXT of Goblin: own keys override the twin",
+   "differing_keys": [
+    "DeathEffect",
+    "DeployTime",
+    "HealthBarOffsetYBlue",
+    "HealthBarOffsetYRed",
+    "HideHealthbar",
+    "OnStartingClientActions",
+    "PrefabAsset",
+    "SpawnEffect",
+    "StatsTags.Damage",
+    "StatsTags.DeployTime",
+    "StatsTags.HitSpeed",
+    "StatsTags.Hitpoints",
+    "StatsTags.Range",
+    "StatsTags.Speed",
+    "StatsTags.TID",
+    "StatsTags.Targets",
+    "TID"
+   ],
+   "evidence": "visual keys differ, so the client draws it differently",
+   "file": "characters/hero_form/goblins_hero.toml",
+   "name": "Goblin_dummy",
+   "section": "EXT.Goblin_dummy",
+   "target": null,
+   "twin": "Goblin",
+   "visual_keys_differ": [
+    "DeathEffect",
+    "HealthBarOffsetYBlue",
+    "HealthBarOffsetYRed",
+    "HideHealthbar",
+    "OnStartingClientActions",
+    "PrefabAsset",
+    "SpawnEffect"
+   ]
+  },
+  {
+   "base": "AEO.IceWizardHero_FreezeAeo",
+   "compare": "EXT of IceWizardHero_FreezeAeo: own keys override the twin",
+   "differing_keys": [
+    "Buff",
+    "BuffTime",
+    "Damage",
+    "LifeDuration",
+    "OnLifeTimeEndAction",
+    "StatsTags.Damage"
+   ],
+   "evidence": "every differing key is non-visual (damage, buff, lifetime, actions, stat tags)",
+   "file": "characters/hero_form/ice_wizard_hero.toml",
+   "name": "IceWizardHero_FreezeAeo_Dummy",
+   "section": "EXT.IceWizardHero_FreezeAeo_Dummy",
+   "target": "IceWizardHero_FreezeAeo",
+   "twin": "IceWizardHero_FreezeAeo",
+   "visual_keys_differ": []
+  },
+  {
+   "base": null,
+   "evidence": "no visible twin: its own section (not an EXT of a vocab object) and no object named without the Decoy/Dummy suffix",
+   "file": "characters/hero_form/musketeer_hero.toml",
+   "name": "Musketeer_hero_DummyBuilding",
+   "section": "BUILDING.Musketeer_hero_DummyBuilding",
+   "target": null
+  },
+  {
+   "base": null,
+   "evidence": "no visible twin: its own section (not an EXT of a vocab object) and no object named without the Decoy/Dummy suffix",
+   "file": "characters/rage_barbarian.toml",
+   "name": "RageBarbarianDummyForSpawn",
+   "section": "AEO.RageBarbarianDummyForSpawn",
+   "target": null
+  },
+  {
+   "base": null,
+   "evidence": "no visible twin: its own section (not an EXT of a vocab object) and no object named without the Decoy/Dummy suffix",
+   "file": "characters/rage_barbarian_evo.toml",
+   "name": "RageBarbarianEvoDummyForSpawn",
+   "section": "AEO.RageBarbarianEvoDummyForSpawn",
+   "target": null
+  },
+  {
+   "base": null,
+   "evidence": "no visible twin: its own section (not an EXT of a vocab object) and no object named without the Decoy/Dummy suffix",
+   "file": "characters/skeleton_balloon_ev1.toml",
+   "name": "SkeletonBalloonEvoDummyAeO",
+   "section": "AEO.SkeletonBalloonEvoDummyAeO",
+   "target": null
+  },
+  {
+   "base": "AEO.SkeletonBalloonEvoDummyAeO",
+   "compare": "EXT of SkeletonBalloonEvoDummyAeO: own keys override the twin",
+   "differing_keys": [
+    "OnLifeTimeEndAction",
+    "StatsTags.Damage",
+    "StatsTags.Level"
+   ],
+   "evidence": "every differing key is non-visual (damage, buff, lifetime, actions, stat tags)",
+   "file": "characters/skeleton_balloon_ev1.toml",
+   "name": "SkeletonBalloonEvoDummyAeO_DEATH",
+   "section": "EXT.SkeletonBalloonEvoDummyAeO_DEATH",
+   "target": "SkeletonBalloonEvoDummyAeO",
+   "twin": "SkeletonBalloonEvoDummyAeO",
+   "visual_keys_differ": []
+  },
+  {
+   "base": "AEO.SkeletonBalloonEvoDummyAeO",
+   "compare": "EXT of SkeletonBalloonEvoDummyAeO: own keys override the twin",
+   "differing_keys": [
+    "OnLifeTimeEndAction",
+    "StatsTags.Damage",
+    "StatsTags.Level"
+   ],
+   "evidence": "every differing key is non-visual (damage, buff, lifetime, actions, stat tags)",
+   "file": "characters/skeleton_balloon_ev1.toml",
+   "name": "SkeletonBalloonEvoDummyAeO_EXTRA",
+   "section": "EXT.SkeletonBalloonEvoDummyAeO_EXTRA",
+   "target": "SkeletonBalloonEvoDummyAeO",
+   "twin": "SkeletonBalloonEvoDummyAeO",
+   "visual_keys_differ": []
+  },
+  {
+   "base": "CHARACTER.SpearGoblin",
+   "compare": "EXT of SpearGoblin: own keys override the twin",
+   "differing_keys": [
+    "DeployTime",
+    "StatsTags.Damage",
+    "StatsTags.HitSpeed",
+    "StatsTags.Hitpoints",
+    "StatsTags.Range",
+    "StatsTags.Speed",
+    "StatsTags.TID",
+    "StatsTags.Targets"
+   ],
+   "evidence": "every differing key is non-visual (damage, buff, lifetime, actions, stat tags)",
+   "file": "characters/goblin_hut_rework.toml",
+   "name": "SpearGoblin_Dummy",
+   "section": "EXT.SpearGoblin_Dummy",
+   "target": "SpearGoblin",
+   "twin": "SpearGoblin",
+   "visual_keys_differ": []
+  },
+  {
+   "base": null,
+   "evidence": "no visible twin: its own section (not an EXT of a vocab object) and no object named without the Decoy/Dummy suffix",
+   "file": "characters/suspicious_bush.toml",
+   "name": "SuspiciousBush_DummyAEO",
+   "section": "AEO.SuspiciousBush_DummyAEO",
+   "target": null
+  },
+  {
+   "base": "CHARACTER.TombstoneHero_visual_dummy",
+   "compare": "EXT of TombstoneHero_visual_dummy: own keys override the twin",
+   "differing_keys": [
+    "DisableIndependentShowAsGoodTarget",
+    "OnDeathAction",
+    "PrefabAsset",
+    "VisualLayer"
+   ],
+   "evidence": "visual keys differ, so the client draws it differently",
+   "file": "characters/hero_form/tombstone_hero.toml",
+   "name": "TombstoneHero_broken_visual_dummy",
+   "section": "EXT.TombstoneHero_broken_visual_dummy",
+   "target": null,
+   "twin": "TombstoneHero_visual_dummy",
+   "visual_keys_differ": [
+    "PrefabAsset",
+    "VisualLayer"
+   ]
+  },
+  {
+   "base": null,
+   "evidence": "no visible twin: its own section (not an EXT of a vocab object) and no object named without the Decoy/Dummy suffix",
+   "file": "characters/hero_form/tombstone_hero.toml",
+   "name": "TombstoneHero_visual_dummy",
+   "section": "CHARACTER.TombstoneHero_visual_dummy",
+   "target": null
+  }
+ ],
+ "revision": "r0",
+ "rule": "candidates: object-vocab names matching /decoy|dummy/i; target = the visible twin (the name without the suffix, or the EXT base) when every differing key is non-visual; spec-forced: GoblinBarrelSpell_EV1_Decoy",
+ "schema": "cr-object-alias-visual-v7.v1",
+ "sha256": "7195d776843ba28f49388a76e5bcb78cd926c40ff1836eeda4f1486cfa9fc99c",
+ "sources": {
+  "game_logic": {
+   "files": {
+    "characters/goblin.toml": "5c31c753aa5ee22d05259ce0d5a31542a52b2acaea2e9b131f00f1ea6dd48723",
+    "characters/goblin_hut_rework.toml": "155056bbf69e365337a8cf16aa0fe1dedbe035ab9a69351081e8b341d32e3a77",
+    "characters/goblinbarrelspell_ev1.toml": "3bef33f611cecd799c66a9cad2b637c9573efe8b46f4c2521aaace1abc6b002d",
+    "characters/hero_form/elite_archer_hero.toml": "0fe7c15cbe2a95ba78a0cfbb87ee7a991e2a481d8d142177267a05aa7da05455",
+    "characters/hero_form/goblins_hero.toml": "8f399c46626ea93bd614e6a487cb48c6e1fbdd773c15a591074c6d58fcae399e",
+    "characters/hero_form/ice_wizard_hero.toml": "da7ac3e8c43a602518db6d5101652c1c40e8a8a28775e15b7e14479c9c5e1545",
+    "characters/hero_form/musketeer_hero.toml": "3ab7caccf7877caf9c9b7edee029c231a6ba87a736f55cb62bff73f88502556e",
+    "characters/hero_form/tombstone_hero.toml": "fcfa6591807c9946a2f8e22790d49839e229c86900c026335064239d5aac3f0f",
+    "characters/little_prince.toml": "4ca2f833d3fc1152e361b433b83c428b60330b3de8ebc3e8e53319a2a5898e8f",
+    "characters/rage_barbarian.toml": "8ee45c0807c12cce725dc1ad7a60d9f0d62f67652fe287a2cbe223c5e01f962b",
+    "characters/rage_barbarian_evo.toml": "70b459855e02159d359946d344dd81b94a735cd9a7c19211664be00984637d5c",
+    "characters/skeleton_balloon_ev1.toml": "03cf13f45f4726c1e824bfb9d2b03d454372ac2b8d5c0d4af348c69b8bef2522",
+    "characters/speargoblin.toml": "b445fbe10070dc41ff54c20ef149ffdb6a88e3f29b1619c5c084ceb0e74c657d",
+    "characters/suspicious_bush.toml": "dd742aced1b2a94ad76701b180f05ebd0c39b78352c5706f74a98dcd7da70cdc",
+    "characters/zap_ev1.toml": "b2d03dd480563fa0a0e9a976f608c26bc9e16bc8ab7eb68f676d6f60ca693630",
+    "events/allrandom_tower.toml": "91d310e42db6ff176af28c853be77f830d614a4ded0a14cc57283b77197f31bd",
+    "events/event_gift_delivery.toml": "216905076c3f1a38b5751efd0e4a7ce50aadf890064c16986f56c7b3401fc0d5"
+   },
+   "root": "/opt/sf/work/il-v7/full-export/reference/v6-baseline/runtime/files/logic"
+  },
+  "object_vocab": {
+   "revision": "r0",
+   "sha256": "4a2f0c4258956a21e7f202d67f402149335da4b0f8c0c2583ae63aa0942dc967"
+  }
+ },
+ "spec": "SPEC r3 (used only by the visual input profile)"
+}

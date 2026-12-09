@@ -1,0 +1,67 @@
+{
+ "local": [
+  {
+   "model": "Standard Free Version",
+   "version": "517176ed",
+   "sha256": "517176ed7949297c798b8bb8fd4b786d5758f0609899f2a92ce978139b77b500",
+   "size": 104083071,
+   "url": "https://clashais.com/free/standard-free-517176ed.bin",
+   "runtime": {
+    "win": {
+     "url": "https://clashais.com/free/model-runtime-win-9282ea9b32bf.zip",
+     "sha256": "9282ea9b32bfc621987d62ccbf2cc66a8b302d8e49a594cf1c87d7280636510d",
+     "size": 163461871,
+     "tree": "e96552e2f6772d8d3d057e42269a6fb4275437397e24bf7b39e1668c61c8691c"
+    },
+    "mac": {
+     "url": "https://clashais.com/free/model-runtime-mac-8a7293e94202.zip",
+     "sha256": "8a7293e94202d1a13eb36aa89e9df988dd0a7b6ac1221cdeb8fd3f7de09219a0",
+     "size": 175488494,
+     "tree": "e6871f6644f64315de5385ae32d313a22a726fc81aacb31e91cbdfd7a1c92fa7"
+    }
+   },
+   "code": {
+    "url": "https://clashais.com/free/code-4fa1ef85830b8ba9.zip",
+    "sha256": "4fa1ef85830b8ba92f501e881820a10c83b1e4e0dee8f528f9f877eee72599bb",
+    "size": 573527,
+    "tree": "a38a744ca46f62d9dd8adb0e30b869415247cfc5d4e2966f6c5d571f051d55ed"
+   },
+   "enforce": false,
+   "info": {
+    "target_delay": 22,
+    "first_decision_tick": 0,
+    "decision_ticks": 1
+   }
+  }
+ ],
+ "tools": {
+  "arm64": {
+   "url": "https://clashais.com/free/tools-arm64-s1cbd78af8df2.zip",
+   "sha256": "1cbd78af8df252286ae768d8d1743aadcb0d6171fc3e307453eade1da832c460",
+   "size": 1360313,
+   "programs": {
+    "deck_vector_scan": "fa0862c1615d9f373c1576481ad87e78878896579e0b3c5cd15aa3036218c7be",
+    "live_sampler_tbi": "78de0ad85e72c1efbc30df70453d13d6d6f2d9140bff8404b31e5ac49bcadf55",
+    "player_id": "1df02ffe831b010cb176111bf256f934471378b86854919c638ae940f29cd8d0",
+    "popup_probe": "642dad5bc83af799e0ff8564d4035ec4ca80d14b2662a17aecdbe665c9493ba9",
+    "queue_probe": "7f60a8f88673dc9c919f8679a5ec94a68ba106d28ccffc59bcbfcb73c6cd69fc",
+    "turn_clock": "ab3a6842882055b4baed3d8b0b45b4019d4a65d483250065bd5a42653b1f16a6",
+    "ui_dump": "53ba2c437c2f36cf08f40f9d85cd5490e6508ca14751c490b107463086765682"
+   }
+  },
+  "x86_64": {
+   "url": "https://clashais.com/free/tools-x86_64-s0e7e436149ba.zip",
+   "sha256": "0e7e436149ba3e47199c1082571996ec4f25298ec89f66d4cdb8c65eacdc49f2",
+   "size": 1352159,
+   "programs": {
+    "deck_vector_scan": "a2ee041d0754810f08e24579db10aa7d6c21550f50a29ba933e52ec34f227baf",
+    "live_sampler_tbi": "b6efe17f0f7f38387130a45e7e2a9bdc0f2550d78c6047881b93323b01363888",
+    "player_id": "622cbc47c20f5e298c70537c5ee30c08c514c9d4b18bdd25d4b6b1a9dcd15710",
+    "popup_probe": "233a839d532c86c3e9a42df4a6698f56e0c15cdadcd61e429dfb8998f491cf08",
+    "queue_probe": "a96ecc5da470a565fed8bd0c98ad2a8441540510f02ba09ff98fc24cb78c77b3",
+    "turn_clock": "c6d2650d352f9409fcf7eff49e75d202f0e53f01da7a74b9ce2666b9484047a7",
+    "ui_dump": "4e80f9fbaeabb9a045c7ec4e6efd6ed13835a326b764cef8b1ebff9873ff5f7a"
+   }
+  }
+ }
+}

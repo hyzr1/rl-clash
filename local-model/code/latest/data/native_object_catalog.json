@@ -1,0 +1,4205 @@
+{
+ "objects": {
+  "AOE_goblinstein_ability": {
+   "kind": "area",
+   "radius": null,
+   "source": "characters/goblinstein.toml",
+   "visual_only": false
+  },
+  "AirBowProjectile": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "projectiles.toml",
+   "visual_only": false
+  },
+  "AngryBarbarian": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/angrybarbarian.toml",
+   "visual_only": false
+  },
+  "AngryBarbarian_EV1": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/angry_barbarian_evo.toml",
+   "visual_only": false
+  },
+  "AngryBarbarian_EV1_2": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/angry_barbarian_evo.toml",
+   "visual_only": false
+  },
+  "AngryBarbarian_EV1_RageAEO": {
+   "kind": "area",
+   "radius": 1000,
+   "source": "characters/angry_barbarian_evo.toml",
+   "visual_only": false
+  },
+  "AngryBarbarian_EV1_RangedProjectile": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "characters/angry_barbarian_evo.toml",
+   "visual_only": false
+  },
+  "Archer": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/archer.toml",
+   "visual_only": false
+  },
+  "ArcherArrow": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "characters/archer.toml",
+   "visual_only": false
+  },
+  "ArcherQueen": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/archer_queen.toml",
+   "visual_only": false
+  },
+  "ArcherQueenArrow": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "characters/archer_queen.toml",
+   "visual_only": false
+  },
+  "ArcherQueenArrow_Chess": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "projectiles.toml",
+   "visual_only": false
+  },
+  "Archer_EV1": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/archer_ev1.toml",
+   "visual_only": false
+  },
+  "Archer_EV1_Arrow": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "characters/archer_ev1.toml",
+   "visual_only": false
+  },
+  "Archer_EV1_ArrowDoubleDamage": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "characters/archer_ev1.toml",
+   "visual_only": false
+  },
+  "ArrowsSpell": {
+   "kind": "projectile",
+   "radius": 1400,
+   "source": "characters/arrows.toml",
+   "visual_only": false
+  },
+  "ArrowsSpellDeco": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "projectiles.toml",
+   "visual_only": false
+  },
+  "Assassin": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/assassin.toml",
+   "visual_only": false
+  },
+  "AxeMan": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/axeman.toml",
+   "visual_only": false
+  },
+  "AxeManProjectile": {
+   "kind": "projectile",
+   "radius": 1000,
+   "source": "characters/axeman.toml",
+   "visual_only": false
+  },
+  "AxeManProjectile_SpookyChess": {
+   "kind": "projectile",
+   "radius": 1000,
+   "source": "events/202410_event_spooky_chess.toml",
+   "visual_only": false
+  },
+  "AxeManTower_SpookyChess": {
+   "kind": "building",
+   "radius": null,
+   "source": "events/202410_event_spooky_chess.toml",
+   "visual_only": false
+  },
+  "AxeMan_EV1": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/axeman_ev1.toml",
+   "visual_only": false
+  },
+  "AxeMan_EV1_Projectile_Normal": {
+   "kind": "projectile",
+   "radius": 1000,
+   "source": "characters/axeman_ev1.toml",
+   "visual_only": false
+  },
+  "AxeMan_EV1_Projectile_Strong1": {
+   "kind": "projectile",
+   "radius": 1000,
+   "source": "characters/axeman_ev1.toml",
+   "visual_only": false
+  },
+  "AxeMan_EV1_Projectile_Strong2": {
+   "kind": "projectile",
+   "radius": 1000,
+   "source": "characters/axeman_ev1.toml",
+   "visual_only": false
+  },
+  "AxeMan_Small": {
+   "kind": "troop",
+   "radius": null,
+   "source": "events/202410_event_spooky_chess.toml",
+   "visual_only": false
+  },
+  "BabyDragon": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/babydragon.toml",
+   "visual_only": false
+  },
+  "BabyDragonProjectile": {
+   "kind": "projectile",
+   "radius": 1500,
+   "source": "characters/babydragon.toml",
+   "visual_only": false
+  },
+  "BabyDragon_EV1": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/baby_dragon_ev1.toml",
+   "visual_only": false
+  },
+  "BabyDragon_EV1_wind_aeo": {
+   "kind": "area",
+   "radius": null,
+   "source": "characters/baby_dragon_ev1.toml",
+   "visual_only": false
+  },
+  "BabyDragon_evo_projectile": {
+   "kind": "projectile",
+   "radius": 1500,
+   "source": "characters/baby_dragon_ev1.toml",
+   "visual_only": false
+  },
+  "BabyGoblin": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/goblin_queen.toml",
+   "visual_only": false
+  },
+  "BabyGoblin_Projectile": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "characters/goblin_queen.toml",
+   "visual_only": false
+  },
+  "Balloon": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/balloon.toml",
+   "visual_only": false
+  },
+  "BalloonBomb": {
+   "kind": "building",
+   "radius": null,
+   "source": "characters/balloon.toml",
+   "visual_only": false
+  },
+  "BalloonBombExplosion": {
+   "kind": "area",
+   "radius": 3000,
+   "source": "characters/balloon.toml",
+   "visual_only": false
+  },
+  "BalloonHero": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/hero_form/balloon_hero.toml",
+   "visual_only": false
+  },
+  "BalloonHeroBombExplosion": {
+   "kind": "area",
+   "radius": 3000,
+   "source": "characters/hero_form/balloon_hero.toml",
+   "visual_only": false
+  },
+  "BalloonHero_Bomb": {
+   "kind": "building",
+   "radius": null,
+   "source": "characters/hero_form/balloon_hero.toml",
+   "visual_only": false
+  },
+  "BalloonHero_Skeletrooper_Projectile": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "characters/hero_form/balloon_hero.toml",
+   "visual_only": false
+  },
+  "BalloonProjectile": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "projectiles.toml",
+   "visual_only": false
+  },
+  "BarbLogBarbarianHero": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/hero_form/barb_log_hero.toml",
+   "visual_only": false
+  },
+  "BarbLogBarbarianHeroNaked": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/hero_form/barb_log_hero.toml",
+   "visual_only": false
+  },
+  "BarbLogHeroProjectile": {
+   "kind": "projectile",
+   "radius": 1300,
+   "source": "characters/hero_form/barb_log_hero.toml",
+   "visual_only": false
+  },
+  "BarbLogHeroProjectileReRolling": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "characters/hero_form/barb_log_hero.toml",
+   "visual_only": false
+  },
+  "BarbLogHeroProjectileRolling": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "characters/hero_form/barb_log_hero.toml",
+   "visual_only": false
+  },
+  "BarbLogProjectile": {
+   "kind": "projectile",
+   "radius": 1300,
+   "source": "characters/barblogprojectile.toml",
+   "visual_only": false
+  },
+  "BarbLogProjectileRolling": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "characters/barblogprojectile.toml",
+   "visual_only": false
+  },
+  "Barbarian": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/barbarian.toml",
+   "visual_only": false
+  },
+  "BarbarianHut": {
+   "kind": "building",
+   "radius": null,
+   "source": "characters/barbarianhut.toml",
+   "visual_only": false
+  },
+  "BarbarianLauncher": {
+   "kind": "building",
+   "radius": null,
+   "source": "characters/barbarianlauncher.toml",
+   "visual_only": false
+  },
+  "BarbarianLauncherProjectile": {
+   "kind": "projectile",
+   "radius": 2000,
+   "source": "characters/barbarianlauncher.toml",
+   "visual_only": false
+  },
+  "BarbarianRage": {
+   "kind": "area",
+   "radius": 3000,
+   "source": "characters/rage_barbarian.toml",
+   "visual_only": false
+  },
+  "BarbarianRageDamage": {
+   "kind": "area",
+   "radius": 3000,
+   "source": "characters/rage_barbarian.toml",
+   "visual_only": false
+  },
+  "BarbarianRageEvoAeO": {
+   "kind": "area",
+   "radius": 3000,
+   "source": "characters/rage_barbarian_evo.toml",
+   "visual_only": false
+  },
+  "Barbarian_EV1": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/barbarian_ev1.toml",
+   "visual_only": false
+  },
+  "BarrelGoblin": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/goblinbarrelspell.toml",
+   "visual_only": false
+  },
+  "Bat": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/bat.toml",
+   "visual_only": false
+  },
+  "BatProjectile": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "projectiles.toml",
+   "visual_only": false
+  },
+  "Bat_EV1": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/bat_ev1.toml",
+   "visual_only": false
+  },
+  "BattleGround_Spawnblocker": {
+   "kind": "building",
+   "radius": null,
+   "source": "buildings.toml",
+   "visual_only": false
+  },
+  "BattleHealer": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/battlehealer.toml",
+   "visual_only": false
+  },
+  "BattleHealerHeal": {
+   "kind": "area",
+   "radius": 3000,
+   "source": "characters/battlehealer.toml",
+   "visual_only": false
+  },
+  "BattleHealerSpawnHealArea": {
+   "kind": "area",
+   "radius": 3000,
+   "source": "characters/battlehealer.toml",
+   "visual_only": false
+  },
+  "BattleRam": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/battleram.toml",
+   "visual_only": false
+  },
+  "BattleRam_EV1": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/battleram_ev1.toml",
+   "visual_only": false
+  },
+  "Berserker": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/berserker.toml",
+   "visual_only": false
+  },
+  "BerserkerHero": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/hero_form/berserker_hero.toml",
+   "visual_only": false
+  },
+  "BerserkerHero_BearForm": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/hero_form/berserker_hero.toml",
+   "visual_only": false
+  },
+  "BlowDartPoisonAeO_baseDamage": {
+   "kind": "area",
+   "radius": 1500,
+   "source": "characters/blowdart_goblin_evo.toml",
+   "visual_only": false
+  },
+  "BlowDartPoisonAeO_fullDamage": {
+   "kind": "area",
+   "radius": 1500,
+   "source": "characters/blowdart_goblin_evo.toml",
+   "visual_only": false
+  },
+  "BlowDartPoisonAeO_midDamage": {
+   "kind": "area",
+   "radius": 1500,
+   "source": "characters/blowdart_goblin_evo.toml",
+   "visual_only": false
+  },
+  "BlowdartGoblin": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/blowdartgoblin.toml",
+   "visual_only": false
+  },
+  "BlowdartGoblinEvoProjectile": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "characters/blowdart_goblin_evo.toml",
+   "visual_only": false
+  },
+  "BlowdartGoblinEvoProjectile_Special": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "characters/blowdart_goblin_evo.toml",
+   "visual_only": false
+  },
+  "BlowdartGoblinProjectile": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "characters/blowdartgoblin.toml",
+   "visual_only": false
+  },
+  "BlowdartGoblinProjectileParty": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "characters/goblinpartyhut.toml",
+   "visual_only": false
+  },
+  "BlowdartGoblin_EV1": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/blowdart_goblin_evo.toml",
+   "visual_only": false
+  },
+  "BombSkeletonProjectile": {
+   "kind": "projectile",
+   "radius": 1500,
+   "source": "characters/bomber.toml",
+   "visual_only": false
+  },
+  "BombSkeletonProjectile_2_EV1": {
+   "kind": "projectile",
+   "radius": 1500,
+   "source": "characters/bomber_ev1.toml",
+   "visual_only": false
+  },
+  "BombSkeletonProjectile_EV1": {
+   "kind": "projectile",
+   "radius": 1500,
+   "source": "characters/bomber_ev1.toml",
+   "visual_only": false
+  },
+  "BombTower": {
+   "kind": "building",
+   "radius": null,
+   "source": "characters/bombtower.toml",
+   "visual_only": false
+  },
+  "BombTowerBomb": {
+   "kind": "building",
+   "radius": null,
+   "source": "characters/bombtower.toml",
+   "visual_only": false
+  },
+  "BombTowerExplosion": {
+   "kind": "area",
+   "radius": 3000,
+   "source": "characters/bombtower.toml",
+   "visual_only": false
+  },
+  "BombTowerProjectile": {
+   "kind": "projectile",
+   "radius": 1500,
+   "source": "characters/bombtower.toml",
+   "visual_only": false
+  },
+  "BombTowerProjectile_Chess": {
+   "kind": "projectile",
+   "radius": 1500,
+   "source": "projectiles.toml",
+   "visual_only": false
+  },
+  "BombTower_chess": {
+   "kind": "building",
+   "radius": null,
+   "source": "buildings.toml",
+   "visual_only": false
+  },
+  "Bomber": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/bomber.toml",
+   "visual_only": false
+  },
+  "Bomber_EV1": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/bomber_ev1.toml",
+   "visual_only": false
+  },
+  "BoostAOE_Event_LoveBuff": {
+   "kind": "area",
+   "radius": 1000,
+   "source": "boosts.toml",
+   "visual_only": false
+  },
+  "BoostAOE_TrickOrTreat_Bomb": {
+   "kind": "area",
+   "radius": 1000,
+   "source": "boosts.toml",
+   "visual_only": false
+  },
+  "BoostAOE_TrickOrTreat_Clone": {
+   "kind": "area",
+   "radius": 1000,
+   "source": "boosts.toml",
+   "visual_only": false
+  },
+  "BoostAOE_TrickOrTreat_Elixir": {
+   "kind": "area",
+   "radius": 1000,
+   "source": "boosts.toml",
+   "visual_only": false
+  },
+  "BoostAOE_TrickOrTreat_Pekka": {
+   "kind": "area",
+   "radius": 1000,
+   "source": "boosts.toml",
+   "visual_only": false
+  },
+  "BoostAOE_TrickOrTreat_Skeletons": {
+   "kind": "area",
+   "radius": 1000,
+   "source": "boosts.toml",
+   "visual_only": false
+  },
+  "BoostAOE_TrickOrTreat_SuperRage": {
+   "kind": "area",
+   "radius": 1000,
+   "source": "boosts.toml",
+   "visual_only": false
+  },
+  "BoostCloneBottle": {
+   "kind": "area",
+   "radius": 1000,
+   "source": "boosts.toml",
+   "visual_only": false
+  },
+  "BoostCloneBottle_Battleground": {
+   "kind": "area",
+   "radius": 1000,
+   "source": "boosts.toml",
+   "visual_only": false
+  },
+  "BoostHealBottle": {
+   "kind": "area",
+   "radius": 1000,
+   "source": "boosts.toml",
+   "visual_only": false
+  },
+  "BoostHealBottle_Battleground": {
+   "kind": "area",
+   "radius": 1000,
+   "source": "boosts.toml",
+   "visual_only": false
+  },
+  "BoostInvisibilityBottle": {
+   "kind": "area",
+   "radius": 1000,
+   "source": "characters/superhogrider.toml",
+   "visual_only": false
+  },
+  "BoostInvisibilityBottle_Battleground": {
+   "kind": "area",
+   "radius": 1000,
+   "source": "boosts.toml",
+   "visual_only": false
+  },
+  "BoostLevelUp": {
+   "kind": "area",
+   "radius": 1000,
+   "source": "boosts.toml",
+   "visual_only": false
+  },
+  "BoostRageBottle": {
+   "kind": "area",
+   "radius": 1000,
+   "source": "boosts.toml",
+   "visual_only": false
+  },
+  "BoostRageBottle_Battleground": {
+   "kind": "area",
+   "radius": 1000,
+   "source": "boosts.toml",
+   "visual_only": false
+  },
+  "BoostShieldBottle": {
+   "kind": "area",
+   "radius": 1000,
+   "source": "boosts.toml",
+   "visual_only": false
+  },
+  "BossBandit": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/boss_bandit.toml",
+   "visual_only": false
+  },
+  "Bowler": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/bowler.toml",
+   "visual_only": false
+  },
+  "BowlerHero": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/hero_form/bowler_hero.toml",
+   "visual_only": false
+  },
+  "BowlerHeroProjectile": {
+   "kind": "projectile",
+   "radius": 1800,
+   "source": "characters/hero_form/bowler_hero.toml",
+   "visual_only": false
+  },
+  "BowlerHero_SiegeProjectile": {
+   "kind": "projectile",
+   "radius": 2000,
+   "source": "characters/hero_form/bowler_hero.toml",
+   "visual_only": false
+  },
+  "BowlerHero_SiegeProjectile_CloseRange": {
+   "kind": "projectile",
+   "radius": 2000,
+   "source": "characters/hero_form/bowler_hero.toml",
+   "visual_only": false
+  },
+  "BowlerProjectile": {
+   "kind": "projectile",
+   "radius": 1800,
+   "source": "characters/bowler.toml",
+   "visual_only": false
+  },
+  "BrokenCannon": {
+   "kind": "building",
+   "radius": null,
+   "source": "characters/cannon_cart.toml",
+   "visual_only": false
+  },
+  "BushGoblin": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/suspicious_bush.toml",
+   "visual_only": false
+  },
+  "BushSpawner": {
+   "kind": "building",
+   "radius": null,
+   "source": "events/event_goblin_bush.toml",
+   "visual_only": false
+  },
+  "BushStatic": {
+   "kind": "area",
+   "radius": 1000,
+   "source": "events/event_goblin_bush.toml",
+   "visual_only": false
+  },
+  "BushStatic_Middle": {
+   "kind": "area",
+   "radius": 1000,
+   "source": "events/event_goblin_bush.toml",
+   "visual_only": false
+  },
+  "BushStatic_Randomiser": {
+   "kind": "building",
+   "radius": null,
+   "source": "events/event_goblin_bush.toml",
+   "visual_only": false
+  },
+  "CWTXbowProjectile": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "projectiles.toml",
+   "visual_only": false
+  },
+  "CancelTauntAEO": {
+   "kind": "area",
+   "radius": 1,
+   "source": "characters/goblin_demolisher.toml",
+   "visual_only": false
+  },
+  "Cannon": {
+   "kind": "building",
+   "radius": null,
+   "source": "characters/cannon.toml",
+   "visual_only": false
+  },
+  "Cannon_EV1": {
+   "kind": "building",
+   "radius": null,
+   "source": "characters/cannon_ev1.toml",
+   "visual_only": false
+  },
+  "Cannon_EV1_barrage_aeo_JULIO": {
+   "kind": "area",
+   "radius": 1000,
+   "source": "characters/cannon_ev1.toml",
+   "visual_only": false
+  },
+  "Cannon_EV1_barrage_aeo_fast": {
+   "kind": "area",
+   "radius": 1000,
+   "source": "characters/cannon_ev1.toml",
+   "visual_only": false
+  },
+  "Cannon_EV1_barrage_aeo_slow": {
+   "kind": "area",
+   "radius": 1000,
+   "source": "characters/cannon_ev1.toml",
+   "visual_only": false
+  },
+  "Cannon_EV1_barrage_projectile": {
+   "kind": "projectile",
+   "radius": 2000,
+   "source": "characters/cannon_ev1.toml",
+   "visual_only": false
+  },
+  "Cannon_EV1_barrage_visualizer_JULIO": {
+   "kind": "area",
+   "radius": 1000,
+   "source": "characters/cannon_ev1.toml",
+   "visual_only": false
+  },
+  "Cannon_EV1_barrage_visualizer_fast": {
+   "kind": "area",
+   "radius": 1000,
+   "source": "characters/cannon_ev1.toml",
+   "visual_only": false
+  },
+  "Cannon_EV1_barrage_visualizer_slow": {
+   "kind": "area",
+   "radius": 1000,
+   "source": "characters/cannon_ev1.toml",
+   "visual_only": false
+  },
+  "Cannoneer": {
+   "kind": "building",
+   "radius": null,
+   "source": "characters/cannoneer.toml",
+   "visual_only": false
+  },
+  "CannoneerProjectile": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "characters/cannoneer.toml",
+   "visual_only": false
+  },
+  "CannoneerProjectile_AoE": {
+   "kind": "projectile",
+   "radius": 500,
+   "source": "projectiles.toml",
+   "visual_only": false
+  },
+  "CapturableArcherQueen": {
+   "kind": "building",
+   "radius": null,
+   "source": "buildings.toml",
+   "visual_only": false
+  },
+  "CapturableSparky": {
+   "kind": "building",
+   "radius": null,
+   "source": "buildings.toml",
+   "visual_only": false
+  },
+  "CaptureTower": {
+   "kind": "building",
+   "radius": null,
+   "source": "buildings.toml",
+   "visual_only": false
+  },
+  "CaptureTowerProjectile": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "projectiles.toml",
+   "visual_only": false
+  },
+  "CaptureTowerTop": {
+   "kind": "building",
+   "radius": null,
+   "source": "buildings.toml",
+   "visual_only": false
+  },
+  "ChampionGuard": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/little_prince.toml",
+   "visual_only": false
+  },
+  "ChampionGuardCleave": {
+   "kind": "area",
+   "radius": 2500,
+   "source": "characters/little_prince.toml",
+   "visual_only": false
+  },
+  "Chef": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/chef_tower.toml",
+   "visual_only": false
+  },
+  "ChefTower": {
+   "kind": "building",
+   "radius": null,
+   "source": "characters/chef_tower.toml",
+   "visual_only": false
+  },
+  "ChefTowerKing": {
+   "kind": "building",
+   "radius": null,
+   "source": "characters/chef_tower.toml",
+   "visual_only": false
+  },
+  "ChefTower_pancake_projectile": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "characters/chef_tower.toml",
+   "visual_only": false
+  },
+  "ChefTower_spatula_projectile": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "characters/chef_tower.toml",
+   "visual_only": false
+  },
+  "ClanWarsSpawnFlareProjectile": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "projectiles.toml",
+   "visual_only": false
+  },
+  "ClanWarsTowerBomb": {
+   "kind": "building",
+   "radius": null,
+   "source": "buildings.toml",
+   "visual_only": false
+  },
+  "ClanWarsTowerBombArea": {
+   "kind": "area",
+   "radius": 10000,
+   "source": "buildings.toml",
+   "visual_only": false
+  },
+  "ClanWarsTowerXbow": {
+   "kind": "building",
+   "radius": null,
+   "source": "buildings.toml",
+   "visual_only": false
+  },
+  "ClanWarsTowerXbowDestroyedAtStart": {
+   "kind": "building",
+   "radius": null,
+   "source": "buildings.toml",
+   "visual_only": false
+  },
+  "ClanWarsTowerXbowDestroyedSpawn": {
+   "kind": "building",
+   "radius": null,
+   "source": "buildings.toml",
+   "visual_only": false
+  },
+  "Clone": {
+   "kind": "area",
+   "radius": 3000,
+   "source": "characters/clone.toml",
+   "visual_only": false
+  },
+  "CloneBottle": {
+   "kind": "building",
+   "radius": null,
+   "source": "characters/superhogrider.toml",
+   "visual_only": false
+  },
+  "CommonBomb": {
+   "kind": "building",
+   "radius": null,
+   "source": "buildings.toml",
+   "visual_only": false
+  },
+  "CommonBombExplosion": {
+   "kind": "area",
+   "radius": 3000,
+   "source": "buildings.toml",
+   "visual_only": false
+  },
+  "DaggerDuchess": {
+   "kind": "building",
+   "radius": null,
+   "source": "characters/dagger_duchess.toml",
+   "visual_only": false
+  },
+  "DarkElixirAOE": {
+   "kind": "area",
+   "radius": 3500,
+   "source": "characters/darkelixir_bottle.toml",
+   "visual_only": false
+  },
+  "DarkElixirCollector": {
+   "kind": "building",
+   "radius": null,
+   "source": "buildings.toml",
+   "visual_only": false
+  },
+  "DarkElixir_Bottle": {
+   "kind": "building",
+   "radius": null,
+   "source": "characters/darkelixir_bottle.toml",
+   "visual_only": false
+  },
+  "DarkMagicAOE": {
+   "kind": "area",
+   "radius": 2500,
+   "source": "characters/dark_magic.toml",
+   "visual_only": false
+  },
+  "DarkPrince": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/dark_prince.toml",
+   "visual_only": false
+  },
+  "DarkPrinceHero": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/hero_form/dark_prince_hero.toml",
+   "visual_only": false
+  },
+  "DarkPrinceHero_Mount": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/hero_form/dark_prince_hero.toml",
+   "visual_only": false
+  },
+  "DarkPrinceHero_Mount_Spawn_Damage": {
+   "kind": "projectile",
+   "radius": 3000,
+   "source": "characters/hero_form/dark_prince_hero.toml",
+   "visual_only": false
+  },
+  "DarkPrinceHero_Walking": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/hero_form/dark_prince_hero.toml",
+   "visual_only": false
+  },
+  "DarkPrinceTower_SpookyChess": {
+   "kind": "building",
+   "radius": null,
+   "source": "events/202410_event_spooky_chess.toml",
+   "visual_only": false
+  },
+  "DarkPrince_Small": {
+   "kind": "troop",
+   "radius": null,
+   "source": "events/202410_event_spooky_chess.toml",
+   "visual_only": false
+  },
+  "DarkWitch": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/darkwitch.toml",
+   "visual_only": false
+  },
+  "DartBarrell": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/dartbarrell.toml",
+   "visual_only": false
+  },
+  "DartBarrellProjectile": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "characters/dartbarrell.toml",
+   "visual_only": false
+  },
+  "Deflect": {
+   "kind": "area",
+   "radius": 1500,
+   "source": "characters/monk.toml",
+   "visual_only": false
+  },
+  "DeliveryRecruit": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/royaldeliveryarea.toml",
+   "visual_only": false
+  },
+  "DragonEgg": {
+   "kind": "building",
+   "radius": null,
+   "source": "buildings.toml",
+   "visual_only": false
+  },
+  "DummyKingTower": {
+   "kind": "building",
+   "radius": null,
+   "source": "buildings.toml",
+   "visual_only": false
+  },
+  "DummyKingTower2": {
+   "kind": "building",
+   "radius": null,
+   "source": "buildings.toml",
+   "visual_only": false
+  },
+  "DummyKingTower3": {
+   "kind": "building",
+   "radius": null,
+   "source": "events/allrandom_tower.toml",
+   "visual_only": false
+  },
+  "DummyKingTowerAnarchy": {
+   "kind": "building",
+   "radius": null,
+   "source": "buildings.toml",
+   "visual_only": false
+  },
+  "DummySpawnLittlePrinceGuard": {
+   "kind": "area",
+   "radius": null,
+   "source": "characters/little_prince.toml",
+   "visual_only": false
+  },
+  "DummyZap_EV1_Visual": {
+   "kind": "area",
+   "radius": null,
+   "source": "characters/zap_ev1.toml",
+   "visual_only": false
+  },
+  "EV1_Witch_Projectile": {
+   "kind": "projectile",
+   "radius": 1500,
+   "source": "characters/witch_ev1.toml",
+   "visual_only": false
+  },
+  "Earthquake": {
+   "kind": "area",
+   "radius": 3500,
+   "source": "characters/earthquake.toml",
+   "visual_only": false
+  },
+  "EarthquakeHiddenDamage": {
+   "kind": "area",
+   "radius": 3500,
+   "source": "characters/earthquake.toml",
+   "visual_only": false
+  },
+  "ElectroDragon": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/electrodragon.toml",
+   "visual_only": false
+  },
+  "ElectroDragonProjectile": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "characters/electrodragon.toml",
+   "visual_only": false
+  },
+  "ElectroGiant": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/electrogiant.toml",
+   "visual_only": false
+  },
+  "ElectroGiant_EV1": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/electro_giant_ev1.toml",
+   "visual_only": false
+  },
+  "ElectroGiant_EV1_Pulse_AEO": {
+   "kind": "area",
+   "radius": 1,
+   "source": "characters/electro_giant_ev1.toml",
+   "visual_only": false
+  },
+  "ElectroSpirit": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/electrospirit.toml",
+   "visual_only": false
+  },
+  "ElectroSpiritProjectile": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "characters/electrospirit.toml",
+   "visual_only": false
+  },
+  "ElectroWizard": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/electro_wizard.toml",
+   "visual_only": false
+  },
+  "ElectroWizardHero": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/hero_form/electro_wizard_hero.toml",
+   "visual_only": false
+  },
+  "ElectroWizardHeroZap": {
+   "kind": "area",
+   "radius": 3000,
+   "source": "characters/hero_form/electro_wizard_hero.toml",
+   "visual_only": false
+  },
+  "ElectroWizardZap": {
+   "kind": "area",
+   "radius": 3000,
+   "source": "characters/electro_wizard.toml",
+   "visual_only": false
+  },
+  "EliteArcher": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/elitearcher.toml",
+   "visual_only": false
+  },
+  "EliteArcherArrow": {
+   "kind": "projectile",
+   "radius": 250,
+   "source": "characters/elitearcher.toml",
+   "visual_only": false
+  },
+  "EliteArcherArrow_Chess": {
+   "kind": "projectile",
+   "radius": 250,
+   "source": "projectiles.toml",
+   "visual_only": false
+  },
+  "EliteArcherHero": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/hero_form/elite_archer_hero.toml",
+   "visual_only": false
+  },
+  "EliteArcherHero_Ability_Power_Shot_Projectile_Middle": {
+   "kind": "projectile",
+   "radius": 1000,
+   "source": "characters/hero_form/elite_archer_hero.toml",
+   "visual_only": false
+  },
+  "EliteArcherHero_Ability_Triple_Shot_Projectile": {
+   "kind": "projectile",
+   "radius": 1000,
+   "source": "characters/hero_form/elite_archer_hero.toml",
+   "visual_only": false
+  },
+  "EliteArcherHero_Dummy": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/hero_form/elite_archer_hero.toml",
+   "visual_only": false
+  },
+  "EliteArcherHero_arrow_projectile": {
+   "kind": "projectile",
+   "radius": 250,
+   "source": "characters/hero_form/elite_archer_hero.toml",
+   "visual_only": false
+  },
+  "EliteArcherTower_chess": {
+   "kind": "building",
+   "radius": null,
+   "source": "buildings.toml",
+   "visual_only": false
+  },
+  "ElixirBarrel": {
+   "kind": "building",
+   "radius": null,
+   "source": "characters/elixirbarrel.toml",
+   "visual_only": false
+  },
+  "ElixirCollector": {
+   "kind": "building",
+   "radius": null,
+   "source": "characters/elixircollector.toml",
+   "visual_only": false
+  },
+  "ElixirCollectorNeutral": {
+   "kind": "building",
+   "radius": null,
+   "source": "buildings.toml",
+   "visual_only": false
+  },
+  "ElixirDrop": {
+   "kind": "area",
+   "radius": 1000,
+   "source": "elixir_drop.toml",
+   "visual_only": false
+  },
+  "ElixirGolem1": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/elixirgolem1.toml",
+   "visual_only": false
+  },
+  "ElixirGolem2": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/elixirgolem1.toml",
+   "visual_only": false
+  },
+  "ElixirGolem4": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/elixirgolem1.toml",
+   "visual_only": false
+  },
+  "Event_Blackout_Spawner": {
+   "kind": "building",
+   "radius": null,
+   "source": "events/202410_event_blackout.toml",
+   "visual_only": false
+  },
+  "Event_BushSpawner": {
+   "kind": "building",
+   "radius": null,
+   "source": "events/event_goblin_bush.toml",
+   "visual_only": false
+  },
+  "Event_Global_Clone_Setup": {
+   "kind": "area",
+   "radius": null,
+   "source": "area_effect_objects.toml",
+   "visual_only": false
+  },
+  "Event_Global_Freeze": {
+   "kind": "area",
+   "radius": 40000,
+   "source": "area_effect_objects.toml",
+   "visual_only": false
+  },
+  "Event_Global_Freeze_Setup": {
+   "kind": "area",
+   "radius": null,
+   "source": "area_effect_objects.toml",
+   "visual_only": false
+  },
+  "Event_Global_Heal": {
+   "kind": "area",
+   "radius": 40000,
+   "source": "area_effect_objects.toml",
+   "visual_only": false
+  },
+  "Event_Global_Heal_Setup": {
+   "kind": "area",
+   "radius": null,
+   "source": "area_effect_objects.toml",
+   "visual_only": false
+  },
+  "Event_Global_Invisibility": {
+   "kind": "area",
+   "radius": 40000,
+   "source": "area_effect_objects.toml",
+   "visual_only": false
+  },
+  "Event_Global_Invisibility_Setup": {
+   "kind": "area",
+   "radius": null,
+   "source": "area_effect_objects.toml",
+   "visual_only": false
+  },
+  "Event_Global_Lightning": {
+   "kind": "area",
+   "radius": 40000,
+   "source": "characters/global_lightning.toml",
+   "visual_only": false
+  },
+  "Event_Global_Lightning_Charge1": {
+   "kind": "area",
+   "radius": null,
+   "source": "characters/global_lightning.toml",
+   "visual_only": false
+  },
+  "Event_Global_Lightning_Projectile": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "characters/global_lightning.toml",
+   "visual_only": false
+  },
+  "Event_Global_Lightning_Setup": {
+   "kind": "area",
+   "radius": null,
+   "source": "area_effect_objects.toml",
+   "visual_only": false
+  },
+  "Event_Global_Lightning_Strike": {
+   "kind": "area",
+   "radius": 40000,
+   "source": "characters/global_lightning.toml",
+   "visual_only": false
+  },
+  "Event_Global_Rage": {
+   "kind": "area",
+   "radius": 40000,
+   "source": "area_effect_objects.toml",
+   "visual_only": false
+  },
+  "Event_Global_Rage_Setup": {
+   "kind": "area",
+   "radius": null,
+   "source": "area_effect_objects.toml",
+   "visual_only": false
+  },
+  "Event_Heal": {
+   "kind": "area",
+   "radius": 3000,
+   "source": "events/event_goblin_bush.toml",
+   "visual_only": false
+  },
+  "Event_HolidayFeast_AEO": {
+   "kind": "area",
+   "radius": 40000,
+   "source": "events/event_holiday_feast.toml",
+   "visual_only": false
+  },
+  "Event_HolidayFeast_Pancake": {
+   "kind": "building",
+   "radius": null,
+   "source": "events/event_holiday_feast.toml",
+   "visual_only": false
+  },
+  "Event_HolidayFeast_Pancake_Object": {
+   "kind": "building",
+   "radius": null,
+   "source": "events/event_holiday_feast.toml",
+   "visual_only": false
+  },
+  "Event_Invisibility": {
+   "kind": "area",
+   "radius": 3000,
+   "source": "events/event_goblin_bush.toml",
+   "visual_only": false
+  },
+  "Event_Rage": {
+   "kind": "area",
+   "radius": 3000,
+   "source": "events/event_goblin_bush.toml",
+   "visual_only": false
+  },
+  "Event_VoodooHog": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/event_voodoohog.toml",
+   "visual_only": false
+  },
+  "EvoRoyalGiantPush_EV1": {
+   "kind": "area",
+   "radius": 3000,
+   "source": "characters/royalgiant_ev1.toml",
+   "visual_only": false
+  },
+  "FireSpirits": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/firespirits.toml",
+   "visual_only": false
+  },
+  "FireSpiritsProjectile": {
+   "kind": "projectile",
+   "radius": 2300,
+   "source": "characters/firespirits.toml",
+   "visual_only": false
+  },
+  "FireWallMovingProjectile": {
+   "kind": "projectile",
+   "radius": 2500,
+   "source": "characters/superlavahound.toml",
+   "visual_only": false
+  },
+  "FireWallProjectile": {
+   "kind": "projectile",
+   "radius": 2500,
+   "source": "characters/superlavahound.toml",
+   "visual_only": false
+  },
+  "FireballSpell": {
+   "kind": "projectile",
+   "radius": 2500,
+   "source": "characters/fireballspell.toml",
+   "visual_only": false
+  },
+  "FireballSpellRocketMan": {
+   "kind": "projectile",
+   "radius": 2500,
+   "source": "projectiles.toml",
+   "visual_only": false
+  },
+  "Firecracker": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/firecracker.toml",
+   "visual_only": false
+  },
+  "FirecrackerExplosion": {
+   "kind": "projectile",
+   "radius": 400,
+   "source": "characters/firecracker.toml",
+   "visual_only": false
+  },
+  "FirecrackerExplosion_EV1": {
+   "kind": "projectile",
+   "radius": 400,
+   "source": "characters/firecracker_ev1.toml",
+   "visual_only": false
+  },
+  "FirecrackerFireworksBig_EV1": {
+   "kind": "area",
+   "radius": 2500,
+   "source": "characters/firecracker_ev1.toml",
+   "visual_only": false
+  },
+  "FirecrackerFireworksSmall_EV1": {
+   "kind": "area",
+   "radius": 1200,
+   "source": "characters/firecracker_ev1.toml",
+   "visual_only": false
+  },
+  "FirecrackerProjectile": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "characters/firecracker.toml",
+   "visual_only": false
+  },
+  "FirecrackerProjectile_EV1": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "characters/firecracker_ev1.toml",
+   "visual_only": false
+  },
+  "Firecracker_EV1": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/firecracker_ev1.toml",
+   "visual_only": false
+  },
+  "FirespiritHut": {
+   "kind": "building",
+   "radius": null,
+   "source": "buildings.toml",
+   "visual_only": false
+  },
+  "FishBoat": {
+   "kind": "building",
+   "radius": null,
+   "source": "buildings.toml",
+   "visual_only": false
+  },
+  "Fisherbarrel": {
+   "kind": "building",
+   "radius": null,
+   "source": "buildings.toml",
+   "visual_only": false
+  },
+  "Fisherman": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/fisherman.toml",
+   "visual_only": false
+  },
+  "FishermanProjectile": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "characters/fisherman.toml",
+   "visual_only": false
+  },
+  "Freeze": {
+   "kind": "area",
+   "radius": 3000,
+   "source": "characters/freeze.toml",
+   "visual_only": false
+  },
+  "FreezeIceGolemite": {
+   "kind": "area",
+   "radius": 2000,
+   "source": "characters/icegolemite.toml",
+   "visual_only": false
+  },
+  "Furnace_EV1": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/furnace_ev1.toml",
+   "visual_only": false
+  },
+  "Furnace_EV1_Spawn_Spirit_Projectile": {
+   "kind": "projectile",
+   "radius": 2300,
+   "source": "characters/furnace_ev1.toml",
+   "visual_only": false
+  },
+  "Furnace_Evolution_Projectile": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "characters/furnace_ev1.toml",
+   "visual_only": false
+  },
+  "Furnace_Rework_Projectile": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "characters/furnace_rework.toml",
+   "visual_only": false
+  },
+  "Furnace_rework": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/furnace_rework.toml",
+   "visual_only": false
+  },
+  "Ghost": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/ghost.toml",
+   "visual_only": false
+  },
+  "GhostOverlay": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/ghost.toml",
+   "visual_only": false
+  },
+  "Ghost_EV1": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/ghost_ev1.toml",
+   "visual_only": false
+  },
+  "Ghost_EV1_Clone": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/ghost_ev1.toml",
+   "visual_only": false
+  },
+  "Ghost_EV1_Summon_Base": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/ghost_ev1.toml",
+   "visual_only": false
+  },
+  "Ghost_EV1_Summon_Damage_Area": {
+   "kind": "area",
+   "radius": 1000,
+   "source": "characters/ghost_ev1.toml",
+   "visual_only": false
+  },
+  "Ghost_EV1_Summon_Left": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/ghost_ev1.toml",
+   "visual_only": false
+  },
+  "Ghost_EV1_Summon_Right": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/ghost_ev1.toml",
+   "visual_only": false
+  },
+  "Ghost_EV1_Summon_Spawn_Area": {
+   "kind": "area",
+   "radius": 500,
+   "source": "characters/ghost_ev1.toml",
+   "visual_only": false
+  },
+  "Giant": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/giant.toml",
+   "visual_only": false
+  },
+  "GiantBuffProjectile": {
+   "kind": "projectile",
+   "radius": 1,
+   "source": "characters/giant_buffer_v2.toml",
+   "visual_only": false
+  },
+  "GiantBuffer": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/giant_buffer_v2.toml",
+   "visual_only": false
+  },
+  "GiantEvoRage1": {
+   "kind": "area",
+   "radius": 2000,
+   "source": "characters/giant_ev1.toml",
+   "visual_only": false
+  },
+  "GiantEvoRage2": {
+   "kind": "area",
+   "radius": 2500,
+   "source": "characters/giant_ev1.toml",
+   "visual_only": false
+  },
+  "GiantEvoRage3": {
+   "kind": "area",
+   "radius": 3000,
+   "source": "characters/giant_ev1.toml",
+   "visual_only": false
+  },
+  "GiantEvoRage4": {
+   "kind": "area",
+   "radius": 3500,
+   "source": "characters/giant_ev1.toml",
+   "visual_only": false
+  },
+  "GiantEvoRageBase": {
+   "kind": "area",
+   "radius": 3000,
+   "source": "characters/giant_ev1.toml",
+   "visual_only": false
+  },
+  "GiantHero": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/hero_form/giant_hero.toml",
+   "visual_only": false
+  },
+  "GiantHero_LandingAEO": {
+   "kind": "area",
+   "radius": null,
+   "source": "characters/hero_form/giant_hero.toml",
+   "visual_only": false
+  },
+  "GiantSkeleton": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/giantskeleton.toml",
+   "visual_only": false
+  },
+  "GiantSkeletonBomb": {
+   "kind": "building",
+   "radius": null,
+   "source": "characters/giantskeleton.toml",
+   "visual_only": false
+  },
+  "GiantSkeletonExplosion": {
+   "kind": "area",
+   "radius": 3000,
+   "source": "characters/giantskeleton.toml",
+   "visual_only": false
+  },
+  "Giant_EV1": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/giant_ev1.toml",
+   "visual_only": false
+  },
+  "Gift_Delivery_AEO": {
+   "kind": "area",
+   "radius": 3000,
+   "source": "events/event_gift_delivery.toml",
+   "visual_only": false
+  },
+  "Gift_Delivery_Dummy": {
+   "kind": "building",
+   "radius": null,
+   "source": "events/event_gift_delivery.toml",
+   "visual_only": false
+  },
+  "Gift_Delivery_Projectile": {
+   "kind": "projectile",
+   "radius": 3000,
+   "source": "events/event_gift_delivery.toml",
+   "visual_only": false
+  },
+  "GlobalClone": {
+   "kind": "area",
+   "radius": 30000,
+   "source": "characters/globalclone.toml",
+   "visual_only": false
+  },
+  "Goblin": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/goblin.toml",
+   "visual_only": false
+  },
+  "GoblinBarrel": {
+   "kind": "projectile",
+   "radius": 1500,
+   "source": "projectiles.toml",
+   "visual_only": false
+  },
+  "GoblinBarrelSpell": {
+   "kind": "projectile",
+   "radius": 1500,
+   "source": "characters/goblinbarrelspell.toml",
+   "visual_only": false
+  },
+  "GoblinBarrelSpell_EV1": {
+   "kind": "projectile",
+   "radius": 1500,
+   "source": "characters/goblinbarrelspell_ev1.toml",
+   "visual_only": false
+  },
+  "GoblinBarrelSpell_EV1_Decoy": {
+   "kind": "projectile",
+   "radius": 1500,
+   "source": "characters/goblinbarrelspell_ev1.toml",
+   "visual_only": false
+  },
+  "GoblinBrawler": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/goblincage.toml",
+   "visual_only": false
+  },
+  "GoblinCage": {
+   "kind": "building",
+   "radius": null,
+   "source": "characters/goblincage.toml",
+   "visual_only": false
+  },
+  "GoblinCage_EV1_GoblinBrawler": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/goblin_cage_ev1.toml",
+   "visual_only": false
+  },
+  "GoblinCage_EV1_TEMPNAME": {
+   "kind": "building",
+   "radius": null,
+   "source": "characters/goblin_cage_ev1.toml",
+   "visual_only": false
+  },
+  "GoblinCannon": {
+   "kind": "building",
+   "radius": null,
+   "source": "buildings.toml",
+   "visual_only": false
+  },
+  "GoblinCurse": {
+   "kind": "area",
+   "radius": 3000,
+   "source": "characters/goblin_curse.toml",
+   "visual_only": false
+  },
+  "GoblinCurseBase": {
+   "kind": "area",
+   "radius": 3000,
+   "source": "characters/goblin_curse.toml",
+   "visual_only": false
+  },
+  "GoblinCurseGoblin": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/goblin_curse.toml",
+   "visual_only": false
+  },
+  "GoblinDemolisher": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/goblin_demolisher.toml",
+   "visual_only": false
+  },
+  "GoblinDemolisherDeathProjectile": {
+   "kind": "projectile",
+   "radius": 2500,
+   "source": "characters/goblin_demolisher.toml",
+   "visual_only": false
+  },
+  "GoblinDemolisherProjectile": {
+   "kind": "projectile",
+   "radius": 1500,
+   "source": "characters/goblin_demolisher.toml",
+   "visual_only": false
+  },
+  "GoblinDemolisher_kamikaze_form": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/goblin_demolisher.toml",
+   "visual_only": false
+  },
+  "GoblinDrill": {
+   "kind": "building",
+   "radius": null,
+   "source": "characters/goblindrilldig.toml",
+   "visual_only": false
+  },
+  "GoblinDrillDamageArea": {
+   "kind": "area",
+   "radius": 2000,
+   "source": "characters/goblindrilldig.toml",
+   "visual_only": false
+  },
+  "GoblinDrillDig": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/goblindrilldig.toml",
+   "visual_only": false
+  },
+  "GoblinDrill_EV1": {
+   "kind": "building",
+   "radius": null,
+   "source": "characters/goblin_drill_ev1.toml",
+   "visual_only": false
+  },
+  "GoblinDrill_EV1_Dig": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/goblin_drill_ev1.toml",
+   "visual_only": false
+  },
+  "GoblinDummy": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/goblinbarrelspell_ev1.toml",
+   "visual_only": false
+  },
+  "GoblinGiant": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/goblingiant.toml",
+   "visual_only": false
+  },
+  "GoblinGiant_EV1": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/goblin_giant_ev1.toml",
+   "visual_only": false
+  },
+  "GoblinHero": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/hero_form/goblins_hero.toml",
+   "visual_only": false
+  },
+  "GoblinHero_Base": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/hero_form/goblins_hero.toml",
+   "visual_only": false
+  },
+  "GoblinHero_Flag_Building": {
+   "kind": "building",
+   "radius": null,
+   "source": "characters/hero_form/goblins_hero.toml",
+   "visual_only": false
+  },
+  "GoblinHut": {
+   "kind": "building",
+   "radius": null,
+   "source": "buildings.toml",
+   "visual_only": false
+  },
+  "GoblinHut_Rework": {
+   "kind": "building",
+   "radius": null,
+   "source": "characters/goblin_hut_rework.toml",
+   "visual_only": false
+  },
+  "GoblinHut_Rework_SpearGoblin": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/goblin_hut_rework.toml",
+   "visual_only": false
+  },
+  "GoblinMachine": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/goblin_machine.toml",
+   "visual_only": false
+  },
+  "GoblinMachineRocketProjectile": {
+   "kind": "projectile",
+   "radius": 1500,
+   "source": "characters/goblin_machine.toml",
+   "visual_only": false
+  },
+  "GoblinMorphAOEDamage": {
+   "kind": "area",
+   "radius": 4000,
+   "source": "characters/goblinmorphprojectile.toml",
+   "visual_only": false
+  },
+  "GoblinMorphAOEFoe": {
+   "kind": "area",
+   "radius": 4000,
+   "source": "characters/goblinmorphprojectile.toml",
+   "visual_only": false
+  },
+  "GoblinMorphAOEFriend": {
+   "kind": "area",
+   "radius": 4000,
+   "source": "characters/goblinmorphprojectile.toml",
+   "visual_only": false
+  },
+  "GoblinMorphProjectile": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "characters/goblinmorphprojectile.toml",
+   "visual_only": false
+  },
+  "GoblinParty": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/goblinmorphprojectile.toml",
+   "visual_only": false
+  },
+  "GoblinPartyHut": {
+   "kind": "building",
+   "radius": null,
+   "source": "characters/goblinpartyhut.toml",
+   "visual_only": false
+  },
+  "GoblinProjectile": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "characters/goblinpartyhut.toml",
+   "visual_only": false
+  },
+  "GoblinQueenProjectile": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "characters/goblin_queen.toml",
+   "visual_only": false
+  },
+  "GoblinQueenSecondaryTower": {
+   "kind": "building",
+   "radius": null,
+   "source": "characters/goblin_queen.toml",
+   "visual_only": false
+  },
+  "GoblinQueenSecondaryTowerProjectile": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "characters/goblin_queen.toml",
+   "visual_only": false
+  },
+  "GoblinQueenTower": {
+   "kind": "building",
+   "radius": null,
+   "source": "characters/goblin_queen.toml",
+   "visual_only": false
+  },
+  "GoblinQueenTowerTopCharacter": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/goblin_queen.toml",
+   "visual_only": false
+  },
+  "GoblinRocketSilo": {
+   "kind": "building",
+   "radius": null,
+   "source": "events/event_goblin_rocket_silo.toml",
+   "visual_only": false
+  },
+  "GoblinRocketSilo1": {
+   "kind": "building",
+   "radius": null,
+   "source": "events/event_goblin_rocket_silo.toml",
+   "visual_only": false
+  },
+  "GoblinRocketSilo2": {
+   "kind": "building",
+   "radius": null,
+   "source": "events/event_goblin_rocket_silo.toml",
+   "visual_only": false
+  },
+  "GoblinRocketSpell": {
+   "kind": "projectile",
+   "radius": 2000,
+   "source": "events/event_goblin_rocket_silo.toml",
+   "visual_only": false
+  },
+  "Goblin_Stab": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/goblin_stab.toml",
+   "visual_only": false
+  },
+  "Goblin_dummy": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/hero_form/goblins_hero.toml",
+   "visual_only": false
+  },
+  "GoldenKnight": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/golden_knight.toml",
+   "visual_only": false
+  },
+  "GoldenKnightShield": {
+   "kind": "area",
+   "radius": 4000,
+   "source": "area_effect_objects.toml",
+   "visual_only": false
+  },
+  "Golem": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/golem.toml",
+   "visual_only": false
+  },
+  "GolemDeathExplosion": {
+   "kind": "area",
+   "radius": 2000,
+   "source": "characters/golem.toml",
+   "visual_only": false
+  },
+  "Golemite": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/golem.toml",
+   "visual_only": false
+  },
+  "GolemiteDeathExplosion": {
+   "kind": "area",
+   "radius": 2000,
+   "source": "characters/golem.toml",
+   "visual_only": false
+  },
+  "Graveyard": {
+   "kind": "area",
+   "radius": 4000,
+   "source": "area_effect_objects.toml",
+   "visual_only": false
+  },
+  "GraveyardOrb": {
+   "kind": "area",
+   "radius": 4000,
+   "source": "area_effect_objects.toml",
+   "visual_only": false
+  },
+  "Graveyard_rework": {
+   "kind": "area",
+   "radius": 4000,
+   "source": "characters/graveyard_rework.toml",
+   "visual_only": false
+  },
+  "Graveyard_rework_Skeleton": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/graveyard_rework.toml",
+   "visual_only": false
+  },
+  "GunnerProjectile": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "projectiles.toml",
+   "visual_only": false
+  },
+  "Heal": {
+   "kind": "area",
+   "radius": 4000,
+   "source": "characters/superhogrider.toml",
+   "visual_only": false
+  },
+  "HealBottle": {
+   "kind": "building",
+   "radius": null,
+   "source": "characters/superhogrider.toml",
+   "visual_only": false
+  },
+  "HealSpirit": {
+   "kind": "area",
+   "radius": 2500,
+   "source": "characters/healspirit.toml",
+   "visual_only": false
+  },
+  "HealSpiritProjectile": {
+   "kind": "projectile",
+   "radius": 1500,
+   "source": "characters/healspirit.toml",
+   "visual_only": false
+  },
+  "HeistStorage": {
+   "kind": "building",
+   "radius": null,
+   "source": "buildings.toml",
+   "visual_only": false
+  },
+  "HeistStorage3": {
+   "kind": "building",
+   "radius": null,
+   "source": "buildings.toml",
+   "visual_only": false
+  },
+  "HogRider": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/hogrider.toml",
+   "visual_only": false
+  },
+  "Hunter": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/hunter.toml",
+   "visual_only": false
+  },
+  "HunterProjectile": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "characters/hunter.toml",
+   "visual_only": false
+  },
+  "Hunter_EV1": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/hunter_ev1.toml",
+   "visual_only": false
+  },
+  "Hunter_EV1_bear_trap_projectile": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "characters/hunter_ev1.toml",
+   "visual_only": false
+  },
+  "Hunter_EV1_shotgun_projectile": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "characters/hunter_ev1.toml",
+   "visual_only": false
+  },
+  "IceGolemite": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/icegolemite.toml",
+   "visual_only": false
+  },
+  "IceGolemiteDeathArea": {
+   "kind": "area",
+   "radius": 2000,
+   "source": "characters/icegolemite.toml",
+   "visual_only": false
+  },
+  "IceGolemiteHero": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/hero_form/ice_golemite_hero.toml",
+   "visual_only": false
+  },
+  "IceGolemiteHero_Damage_AEO": {
+   "kind": "area",
+   "radius": 4000,
+   "source": "characters/hero_form/ice_golemite_hero.toml",
+   "visual_only": false
+  },
+  "IceGolemiteHero_Death_Aeo": {
+   "kind": "area",
+   "radius": 2000,
+   "source": "characters/hero_form/ice_golemite_hero.toml",
+   "visual_only": false
+  },
+  "IceGolemiteHero_Slow_AEO": {
+   "kind": "area",
+   "radius": null,
+   "source": "characters/hero_form/ice_golemite_hero.toml",
+   "visual_only": false
+  },
+  "IceSpirits": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/icespirits.toml",
+   "visual_only": false
+  },
+  "IceSpiritsAOE_EV1": {
+   "kind": "area",
+   "radius": 2000,
+   "source": "characters/icespirits_ev1.toml",
+   "visual_only": false
+  },
+  "IceSpiritsProjectile": {
+   "kind": "projectile",
+   "radius": 1500,
+   "source": "characters/icespirits.toml",
+   "visual_only": false
+  },
+  "IceSpiritsProjectile_EV1": {
+   "kind": "projectile",
+   "radius": 2000,
+   "source": "characters/icespirits_ev1.toml",
+   "visual_only": false
+  },
+  "IceSpirits_EV1": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/icespirits_ev1.toml",
+   "visual_only": false
+  },
+  "IceWizard": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/ice_wizard.toml",
+   "visual_only": false
+  },
+  "IceWizardCold": {
+   "kind": "area",
+   "radius": 3000,
+   "source": "characters/ice_wizard.toml",
+   "visual_only": false
+  },
+  "IceWizardColdHero": {
+   "kind": "area",
+   "radius": 3000,
+   "source": "characters/hero_form/ice_wizard_hero.toml",
+   "visual_only": false
+  },
+  "IceWizardHero": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/hero_form/ice_wizard_hero.toml",
+   "visual_only": false
+  },
+  "IceWizardHeroFloatingCube": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/hero_form/ice_wizard_hero.toml",
+   "visual_only": false
+  },
+  "IceWizardHeroProjectile": {
+   "kind": "projectile",
+   "radius": 1500,
+   "source": "characters/hero_form/ice_wizard_hero.toml",
+   "visual_only": false
+  },
+  "IceWizardHero_FreezeAeo": {
+   "kind": "area",
+   "radius": 2500,
+   "source": "characters/hero_form/ice_wizard_hero.toml",
+   "visual_only": false
+  },
+  "IceWizardHero_FreezeAeo_Dummy": {
+   "kind": "area",
+   "radius": 2500,
+   "source": "characters/hero_form/ice_wizard_hero.toml",
+   "visual_only": false
+  },
+  "IceWizardHero_IceCube": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/hero_form/ice_wizard_hero.toml",
+   "visual_only": false
+  },
+  "InfernoDragon": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/infernodragon.toml",
+   "visual_only": false
+  },
+  "InfernoDragon_EV1": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/inferno_dragon_ev1.toml",
+   "visual_only": false
+  },
+  "InfernoTower": {
+   "kind": "building",
+   "radius": null,
+   "source": "characters/infernotower.toml",
+   "visual_only": false
+  },
+  "InvisibilityArea": {
+   "kind": "area",
+   "radius": 3000,
+   "source": "characters/superhogrider.toml",
+   "visual_only": false
+  },
+  "InvisibilityBottle": {
+   "kind": "building",
+   "radius": null,
+   "source": "characters/superhogrider.toml",
+   "visual_only": false
+  },
+  "KingProjectile": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "characters/king_tower.toml",
+   "visual_only": false
+  },
+  "KingTower": {
+   "kind": "building",
+   "radius": null,
+   "source": "characters/king_tower.toml",
+   "visual_only": false
+  },
+  "KingTower3": {
+   "kind": "building",
+   "radius": null,
+   "source": "buildings.toml",
+   "visual_only": false
+  },
+  "KingTowerClanBoatAttacker": {
+   "kind": "building",
+   "radius": null,
+   "source": "buildings.toml",
+   "visual_only": false
+  },
+  "KingTowerClanBoatDefender": {
+   "kind": "building",
+   "radius": null,
+   "source": "buildings.toml",
+   "visual_only": false
+  },
+  "KingTowerMiddle": {
+   "kind": "building",
+   "radius": null,
+   "source": "buildings.toml",
+   "visual_only": false
+  },
+  "KingTower_AllRandom": {
+   "kind": "building",
+   "radius": null,
+   "source": "events/allrandom_tower.toml",
+   "visual_only": false
+  },
+  "KingTower_Battleground": {
+   "kind": "building",
+   "radius": null,
+   "source": "buildings.toml",
+   "visual_only": false
+  },
+  "KingTower_Gift_Delivery": {
+   "kind": "building",
+   "radius": null,
+   "source": "events/event_gift_delivery.toml",
+   "visual_only": false
+  },
+  "KingTower_IgnoreBarrel": {
+   "kind": "building",
+   "radius": null,
+   "source": "buildings.toml",
+   "visual_only": false
+  },
+  "KingTower_LowHP": {
+   "kind": "building",
+   "radius": null,
+   "source": "buildings.toml",
+   "visual_only": false
+  },
+  "KingTower_SpawnMelee": {
+   "kind": "building",
+   "radius": null,
+   "source": "events/event_spawn_melee.toml",
+   "visual_only": false
+  },
+  "KingTower_SpookyChess": {
+   "kind": "building",
+   "radius": null,
+   "source": "events/202410_event_spooky_chess.toml",
+   "visual_only": false
+  },
+  "KingTower_chess": {
+   "kind": "building",
+   "radius": null,
+   "source": "buildings.toml",
+   "visual_only": false
+  },
+  "Knight": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/knight.toml",
+   "visual_only": false
+  },
+  "KnightHero": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/hero_form/knight_hero.toml",
+   "visual_only": false
+  },
+  "Knight_EV1": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/knight_ev1.toml",
+   "visual_only": false
+  },
+  "Knight_hero_TauntAEO": {
+   "kind": "area",
+   "radius": 6500,
+   "source": "characters/hero_form/knight_hero.toml",
+   "visual_only": false
+  },
+  "LavaHound": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/lavahound.toml",
+   "visual_only": false
+  },
+  "LavaHoundProjectile": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "characters/lavahound.toml",
+   "visual_only": false
+  },
+  "LavaPupProjectile": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "characters/lavahound.toml",
+   "visual_only": false
+  },
+  "LavaPups": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/lavahound.toml",
+   "visual_only": false
+  },
+  "LighningSpell": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "characters/lightning.toml",
+   "visual_only": false
+  },
+  "Lightning": {
+   "kind": "area",
+   "radius": 3500,
+   "source": "characters/lightning.toml",
+   "visual_only": false
+  },
+  "LittlePrince": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/little_prince.toml",
+   "visual_only": false
+  },
+  "LittlePrinceProjectile": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "characters/little_prince.toml",
+   "visual_only": false
+  },
+  "LogProjectile": {
+   "kind": "projectile",
+   "radius": 1950,
+   "source": "characters/logprojectile.toml",
+   "visual_only": false
+  },
+  "LogProjectileRolling": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "characters/logprojectile.toml",
+   "visual_only": false
+  },
+  "LoveBuffAOE": {
+   "kind": "area",
+   "radius": 3000,
+   "source": "area_effect_objects.toml",
+   "visual_only": false
+  },
+  "MagicBomb": {
+   "kind": "building",
+   "radius": null,
+   "source": "buildings.toml",
+   "visual_only": false
+  },
+  "MagicBombExplosion": {
+   "kind": "area",
+   "radius": 1500,
+   "source": "buildings.toml",
+   "visual_only": false
+  },
+  "MegaCannonProjectile": {
+   "kind": "projectile",
+   "radius": 1000,
+   "source": "projectiles.toml",
+   "visual_only": false
+  },
+  "MegaDeflect": {
+   "kind": "area",
+   "radius": 4000,
+   "source": "characters/megamonk.toml",
+   "visual_only": false
+  },
+  "MegaDeflectBuff": {
+   "kind": "area",
+   "radius": 4000,
+   "source": "characters/megamonk.toml",
+   "visual_only": false
+  },
+  "MegaKnight": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/megaknight.toml",
+   "visual_only": false
+  },
+  "MegaKnightAppear": {
+   "kind": "projectile",
+   "radius": 2200,
+   "source": "characters/megaknight.toml",
+   "visual_only": false
+  },
+  "MegaKnight_EV1": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/mega_knight_ev1.toml",
+   "visual_only": false
+  },
+  "MegaKnight_EV1_appear": {
+   "kind": "projectile",
+   "radius": 2200,
+   "source": "characters/mega_knight_ev1.toml",
+   "visual_only": false
+  },
+  "MegaMinion": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/megaminion.toml",
+   "visual_only": false
+  },
+  "MegaMinionHero": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/hero_form/mega_minion_hero.toml",
+   "visual_only": false
+  },
+  "MegaMinionHeroProjectile": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "characters/hero_form/mega_minion_hero.toml",
+   "visual_only": false
+  },
+  "MegaMinionSpit": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "characters/megaminion.toml",
+   "visual_only": false
+  },
+  "MegaMinionSpit_DoubleDamage": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "characters/hero_form/mega_minion_hero.toml",
+   "visual_only": false
+  },
+  "MegaMonk": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/megamonk.toml",
+   "visual_only": false
+  },
+  "MergeMaidenProjectile_Mounted": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "characters/merge_maiden.toml",
+   "visual_only": false
+  },
+  "MergeMaiden_Mounted": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/merge_maiden.toml",
+   "visual_only": false
+  },
+  "MergeMaiden_Normal": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/merge_maiden.toml",
+   "visual_only": false
+  },
+  "MightyMiner": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/mighty_miner.toml",
+   "visual_only": false
+  },
+  "MightyMinerBomb": {
+   "kind": "building",
+   "radius": null,
+   "source": "characters/mighty_miner.toml",
+   "visual_only": false
+  },
+  "MightyMinerExplosion": {
+   "kind": "area",
+   "radius": 3000,
+   "source": "characters/mighty_miner.toml",
+   "visual_only": false
+  },
+  "Miner": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/miner.toml",
+   "visual_only": false
+  },
+  "MiniPekka": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/minipekka.toml",
+   "visual_only": false
+  },
+  "MiniPekkaHero": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/hero_form/mini_pekka_hero.toml",
+   "visual_only": false
+  },
+  "MiniZapMachine": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/minizapmachine.toml",
+   "visual_only": false
+  },
+  "Minion": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/minion.toml",
+   "visual_only": false
+  },
+  "MinionGiant": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/minion_giant.toml",
+   "visual_only": false
+  },
+  "MinionGiant_Projectile": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "characters/minion_giant.toml",
+   "visual_only": false
+  },
+  "MinionHorde_EV1": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/minion_horde_ev1.toml",
+   "visual_only": false
+  },
+  "MinionHorde_EV1_spit": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "characters/minion_horde_ev1.toml",
+   "visual_only": false
+  },
+  "MinionSpit": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "characters/minion.toml",
+   "visual_only": false
+  },
+  "Monk": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/monk.toml",
+   "visual_only": false
+  },
+  "MonkPushback": {
+   "kind": "projectile",
+   "radius": 1000,
+   "source": "projectiles.toml",
+   "visual_only": false
+  },
+  "Morph_SkeletonsDamage_AOE": {
+   "kind": "area",
+   "radius": 3000,
+   "source": "area_effect_objects.toml",
+   "visual_only": false
+  },
+  "Morph_SkeletonsFoe_AOE": {
+   "kind": "area",
+   "radius": 3000,
+   "source": "area_effect_objects.toml",
+   "visual_only": false
+  },
+  "Morph_SkeletonsFriend_AOE": {
+   "kind": "area",
+   "radius": 3000,
+   "source": "area_effect_objects.toml",
+   "visual_only": false
+  },
+  "Mortar": {
+   "kind": "building",
+   "radius": null,
+   "source": "characters/mortar.toml",
+   "visual_only": false
+  },
+  "MortarMultiProjectile": {
+   "kind": "projectile",
+   "radius": 2000,
+   "source": "projectiles.toml",
+   "visual_only": false
+  },
+  "MortarProjectile": {
+   "kind": "projectile",
+   "radius": 2000,
+   "source": "characters/mortar.toml",
+   "visual_only": false
+  },
+  "MortarProjectile_EV1": {
+   "kind": "projectile",
+   "radius": 2000,
+   "source": "characters/mortar_ev1.toml",
+   "visual_only": false
+  },
+  "Mortar_EV1": {
+   "kind": "building",
+   "radius": null,
+   "source": "characters/mortar_ev1.toml",
+   "visual_only": false
+  },
+  "Mortar_Owned": {
+   "kind": "building",
+   "radius": null,
+   "source": "buildings.toml",
+   "visual_only": false
+  },
+  "Mortar_Unowned": {
+   "kind": "building",
+   "radius": null,
+   "source": "buildings.toml",
+   "visual_only": false
+  },
+  "MovingCannon": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/cannon_cart.toml",
+   "visual_only": false
+  },
+  "MovingCannonProjectile": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "characters/cannon_cart.toml",
+   "visual_only": false
+  },
+  "Musketeer": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/musketeer.toml",
+   "visual_only": false
+  },
+  "MusketeerHero": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/hero_form/musketeer_hero.toml",
+   "visual_only": false
+  },
+  "MusketeerProjectile": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "characters/musketeer.toml",
+   "visual_only": false
+  },
+  "MusketeerTurret": {
+   "kind": "building",
+   "radius": null,
+   "source": "characters/hero_form/musketeer_hero.toml",
+   "visual_only": false
+  },
+  "MusketeerTurret_KnockBack": {
+   "kind": "projectile",
+   "radius": 2000,
+   "source": "characters/hero_form/musketeer_hero.toml",
+   "visual_only": false
+  },
+  "MusketeerTurret_Projectile": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "characters/hero_form/musketeer_hero.toml",
+   "visual_only": false
+  },
+  "Musketeer_EV1": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/musketeer_ev1.toml",
+   "visual_only": false
+  },
+  "Musketeer_EV1_normal_projectile": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "characters/musketeer_ev1.toml",
+   "visual_only": false
+  },
+  "Musketeer_EV1_snipe_projectile": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "characters/musketeer_ev1.toml",
+   "visual_only": false
+  },
+  "Musketeer_hero_DummyBuilding": {
+   "kind": "building",
+   "radius": null,
+   "source": "characters/hero_form/musketeer_hero.toml",
+   "visual_only": false
+  },
+  "MysteryBuff_AxeManProjectile": {
+   "kind": "projectile",
+   "radius": 1000,
+   "source": "projectiles.toml",
+   "visual_only": false
+  },
+  "MysteryBuff_BlowdartGoblinProjectile": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "projectiles.toml",
+   "visual_only": false
+  },
+  "MysteryBuff_BombSkeletonProjectile": {
+   "kind": "projectile",
+   "radius": 1500,
+   "source": "projectiles.toml",
+   "visual_only": false
+  },
+  "MysteryBuff_BombTowerProjectile": {
+   "kind": "projectile",
+   "radius": 1500,
+   "source": "projectiles.toml",
+   "visual_only": false
+  },
+  "MysteryBuff_SkeletonDragonProjectile": {
+   "kind": "projectile",
+   "radius": 800,
+   "source": "projectiles.toml",
+   "visual_only": false
+  },
+  "MysteryBuff_SpearGoblinProjectile": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "projectiles.toml",
+   "visual_only": false
+  },
+  "MysteryBuff_WitchProjectile": {
+   "kind": "projectile",
+   "radius": 1000,
+   "source": "projectiles.toml",
+   "visual_only": false
+  },
+  "Neutral_RageBarbarians": {
+   "kind": "building",
+   "radius": null,
+   "source": "buildings.toml",
+   "visual_only": false
+  },
+  "ObstacleBush": {
+   "kind": "building",
+   "radius": null,
+   "source": "buildings.toml",
+   "visual_only": false
+  },
+  "Pekka": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/pekka.toml",
+   "visual_only": false
+  },
+  "Pekka_EV1": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/pekka_ev1.toml",
+   "visual_only": false
+  },
+  "Phoenix": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/phoenix.toml",
+   "visual_only": false
+  },
+  "PhoenixEgg": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/phoenix.toml",
+   "visual_only": false
+  },
+  "PhoenixFireball": {
+   "kind": "projectile",
+   "radius": 2500,
+   "source": "characters/phoenix.toml",
+   "visual_only": false
+  },
+  "PhoenixNoRespawn": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/phoenix.toml",
+   "visual_only": false
+  },
+  "Poison": {
+   "kind": "area",
+   "radius": 3500,
+   "source": "characters/poison.toml",
+   "visual_only": false
+  },
+  "Prince": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/prince.toml",
+   "visual_only": false
+  },
+  "PrinceBuff": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/princebuff.toml",
+   "visual_only": false
+  },
+  "PrinceTower_chess": {
+   "kind": "building",
+   "radius": null,
+   "source": "buildings.toml",
+   "visual_only": false
+  },
+  "Princess": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/princess.toml",
+   "visual_only": false
+  },
+  "PrincessProjectile": {
+   "kind": "projectile",
+   "radius": 2000,
+   "source": "characters/princess.toml",
+   "visual_only": false
+  },
+  "PrincessProjectileDeco": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "characters/princess.toml",
+   "visual_only": false
+  },
+  "PrincessTower": {
+   "kind": "building",
+   "radius": null,
+   "source": "characters/princesstower.toml",
+   "visual_only": false
+  },
+  "PrincessTowerClanBoatDefender": {
+   "kind": "building",
+   "radius": null,
+   "source": "buildings.toml",
+   "visual_only": false
+  },
+  "PrincessTowerSwapping": {
+   "kind": "building",
+   "radius": null,
+   "source": "buildings.toml",
+   "visual_only": false
+  },
+  "PrincessTower_AllRandom": {
+   "kind": "building",
+   "radius": null,
+   "source": "events/allrandom_tower.toml",
+   "visual_only": false
+  },
+  "PrincessTower_Battleground": {
+   "kind": "building",
+   "radius": null,
+   "source": "buildings.toml",
+   "visual_only": false
+  },
+  "PrincessTower_IgnoreBarrel": {
+   "kind": "building",
+   "radius": null,
+   "source": "buildings.toml",
+   "visual_only": false
+  },
+  "PrincessTower_LowHP": {
+   "kind": "building",
+   "radius": null,
+   "source": "buildings.toml",
+   "visual_only": false
+  },
+  "PrincessTower_SpookyChess": {
+   "kind": "building",
+   "radius": null,
+   "source": "events/202410_event_spooky_chess.toml",
+   "visual_only": false
+  },
+  "PrincessTower_chess": {
+   "kind": "building",
+   "radius": null,
+   "source": "buildings.toml",
+   "visual_only": false
+  },
+  "Princess_EV1": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/princess_ev1.toml",
+   "visual_only": false
+  },
+  "Princess_EV1_DeathFreeze": {
+   "kind": "area",
+   "radius": 3000,
+   "source": "characters/princess_ev1.toml",
+   "visual_only": false
+  },
+  "Princess_EV1_DeathFreeze_Damage": {
+   "kind": "area",
+   "radius": 3000,
+   "source": "characters/princess_ev1.toml",
+   "visual_only": false
+  },
+  "Princess_EV1_FreezeProjectile": {
+   "kind": "projectile",
+   "radius": 3000,
+   "source": "characters/princess_ev1.toml",
+   "visual_only": false
+  },
+  "Princess_EV1_FreezeProjectileDeco": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "characters/princess_ev1.toml",
+   "visual_only": false
+  },
+  "Princess_EV1_Projectile": {
+   "kind": "projectile",
+   "radius": 2000,
+   "source": "characters/princess_ev1.toml",
+   "visual_only": false
+  },
+  "Princess_EV1_ProjectileDeco": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "characters/princess_ev1.toml",
+   "visual_only": false
+  },
+  "Princess_EV1_projectile_aeo": {
+   "kind": "area",
+   "radius": 3000,
+   "source": "characters/princess_ev1.toml",
+   "visual_only": false
+  },
+  "Rage": {
+   "kind": "area",
+   "radius": 3000,
+   "source": "characters/ragebottle.toml",
+   "visual_only": false
+  },
+  "RageBarbarian": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/rage_barbarian.toml",
+   "visual_only": false
+  },
+  "RageBarbarianBottle": {
+   "kind": "building",
+   "radius": null,
+   "source": "characters/rage_barbarian.toml",
+   "visual_only": false
+  },
+  "RageBarbarianBottleEvo": {
+   "kind": "building",
+   "radius": null,
+   "source": "characters/rage_barbarian_evo.toml",
+   "visual_only": false
+  },
+  "RageBarbarianDummyForSpawn": {
+   "kind": "area",
+   "radius": null,
+   "source": "characters/rage_barbarian.toml",
+   "visual_only": false
+  },
+  "RageBarbarianEvoDummyForSpawn": {
+   "kind": "area",
+   "radius": null,
+   "source": "characters/rage_barbarian_evo.toml",
+   "visual_only": false
+  },
+  "RageBarbarianEvoGhost": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/rage_barbarian_evo.toml",
+   "visual_only": false
+  },
+  "RageBarbarian_EV1": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/rage_barbarian_evo.toml",
+   "visual_only": false
+  },
+  "RageBottle": {
+   "kind": "building",
+   "radius": null,
+   "source": "characters/ragebottle.toml",
+   "visual_only": false
+  },
+  "RageDamage": {
+   "kind": "area",
+   "radius": 3000,
+   "source": "characters/ragebottle.toml",
+   "visual_only": false
+  },
+  "Ram": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/ram_rider.toml",
+   "visual_only": false
+  },
+  "RamRider": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/ram_rider.toml",
+   "visual_only": false
+  },
+  "RamRiderBola": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "characters/ram_rider.toml",
+   "visual_only": false
+  },
+  "RascalBoy": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/rascals.toml",
+   "visual_only": false
+  },
+  "RascalGirl": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/rascals.toml",
+   "visual_only": false
+  },
+  "RascalGirlProjectile": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "characters/rascals.toml",
+   "visual_only": false
+  },
+  "Recruit": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/recruit.toml",
+   "visual_only": false
+  },
+  "Recruit_Chess": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/recruit_chess.toml",
+   "visual_only": false
+  },
+  "Recruit_EV1": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/recruit_ev1.toml",
+   "visual_only": false
+  },
+  "RocketSpell": {
+   "kind": "projectile",
+   "radius": 2000,
+   "source": "characters/rocketspell.toml",
+   "visual_only": false
+  },
+  "Ronin": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/ronin.toml",
+   "visual_only": false
+  },
+  "RoyalDelivery": {
+   "kind": "area",
+   "radius": 3000,
+   "source": "buildings.toml",
+   "visual_only": false
+  },
+  "RoyalDeliveryArea": {
+   "kind": "area",
+   "radius": 3000,
+   "source": "characters/royaldeliveryarea.toml",
+   "visual_only": false
+  },
+  "RoyalDeliveryProjectile": {
+   "kind": "projectile",
+   "radius": 3000,
+   "source": "characters/royaldeliveryarea.toml",
+   "visual_only": false
+  },
+  "RoyalGiant": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/royalgiant.toml",
+   "visual_only": false
+  },
+  "RoyalGiantProjectile": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "characters/royalgiant.toml",
+   "visual_only": false
+  },
+  "RoyalGiantProjectile_EV1": {
+   "kind": "projectile",
+   "radius": 250,
+   "source": "characters/royalgiant_ev1.toml",
+   "visual_only": false
+  },
+  "RoyalGiant_EV1": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/royalgiant_ev1.toml",
+   "visual_only": false
+  },
+  "RoyalHog": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/royalhog.toml",
+   "visual_only": false
+  },
+  "RoyalHog_EV1": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/royal_hog_ev1.toml",
+   "visual_only": false
+  },
+  "RoyalHog_EV1_Grounded": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/royal_hog_ev1.toml",
+   "visual_only": false
+  },
+  "RoyalHog_EV1_Landing_Damage_Area": {
+   "kind": "area",
+   "radius": 2000,
+   "source": "characters/royal_hog_ev1.toml",
+   "visual_only": false
+  },
+  "SantaPresent": {
+   "kind": "building",
+   "radius": null,
+   "source": "characters/superhogrider.toml",
+   "visual_only": false
+  },
+  "SantaPresentBoostClone": {
+   "kind": "area",
+   "radius": 1000,
+   "source": "characters/superhogrider.toml",
+   "visual_only": false
+  },
+  "SantaPresentBoostHeal": {
+   "kind": "area",
+   "radius": 1000,
+   "source": "characters/superhogrider.toml",
+   "visual_only": false
+  },
+  "SantaPresentBoostInvisibility": {
+   "kind": "area",
+   "radius": 1000,
+   "source": "characters/superhogrider.toml",
+   "visual_only": false
+  },
+  "SantaPresentBoostRage": {
+   "kind": "area",
+   "radius": 1000,
+   "source": "characters/superhogrider.toml",
+   "visual_only": false
+  },
+  "ShieldArea": {
+   "kind": "area",
+   "radius": 3000,
+   "source": "area_effect_objects.toml",
+   "visual_only": false
+  },
+  "Skeleton": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/skeleton.toml",
+   "visual_only": false
+  },
+  "SkeletonArmy_EV1_General": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/skeleton_army_ev1.toml",
+   "visual_only": false
+  },
+  "SkeletonArmy_EV1_General_Base": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/skeleton_army_ev1.toml",
+   "visual_only": false
+  },
+  "SkeletonArmy_EV1_Soldier": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/skeleton_army_ev1.toml",
+   "visual_only": false
+  },
+  "SkeletonArmy_EV1_Spectral": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/skeleton_army_ev1.toml",
+   "visual_only": false
+  },
+  "SkeletonBalloon": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/skeleton_balloon.toml",
+   "visual_only": false
+  },
+  "SkeletonBalloonEvoDummyAeO": {
+   "kind": "area",
+   "radius": 2000,
+   "source": "characters/skeleton_balloon_ev1.toml",
+   "visual_only": false
+  },
+  "SkeletonBalloonEvoDummyAeO_DEATH": {
+   "kind": "area",
+   "radius": 2000,
+   "source": "characters/skeleton_balloon_ev1.toml",
+   "visual_only": false
+  },
+  "SkeletonBalloonEvoDummyAeO_EXTRA": {
+   "kind": "area",
+   "radius": 2000,
+   "source": "characters/skeleton_balloon_ev1.toml",
+   "visual_only": false
+  },
+  "SkeletonBalloonExplosion": {
+   "kind": "area",
+   "radius": 2000,
+   "source": "characters/skeleton_balloon.toml",
+   "visual_only": false
+  },
+  "SkeletonBalloon_EV1": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/skeleton_balloon_ev1.toml",
+   "visual_only": false
+  },
+  "SkeletonContainer": {
+   "kind": "building",
+   "radius": null,
+   "source": "characters/skeleton_balloon.toml",
+   "visual_only": false
+  },
+  "SkeletonContainerNew": {
+   "kind": "building",
+   "radius": null,
+   "source": "characters/skeleton_balloon.toml",
+   "visual_only": false
+  },
+  "SkeletonDragon": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/skeletondragon.toml",
+   "visual_only": false
+  },
+  "SkeletonDragonProjectile": {
+   "kind": "projectile",
+   "radius": 1500,
+   "source": "characters/skeletondragon.toml",
+   "visual_only": false
+  },
+  "SkeletonKing": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/skeleton_king.toml",
+   "visual_only": false
+  },
+  "SkeletonKingGraveyard": {
+   "kind": "area",
+   "radius": 3500,
+   "source": "characters/skeleton_king.toml",
+   "visual_only": false
+  },
+  "SkeletonKingSkeleton": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/skeleton_king.toml",
+   "visual_only": false
+  },
+  "SkeletonTrooper": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/hero_form/balloon_hero.toml",
+   "visual_only": false
+  },
+  "SkeletonTrooper_Landing_AEO": {
+   "kind": "area",
+   "radius": 2000,
+   "source": "characters/hero_form/balloon_hero.toml",
+   "visual_only": false
+  },
+  "SkeletonWarrior": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/skeleton_warrior.toml",
+   "visual_only": false
+  },
+  "SkeletonWarrior_SpookyChess": {
+   "kind": "troop",
+   "radius": null,
+   "source": "events/202410_event_spooky_chess.toml",
+   "visual_only": false
+  },
+  "Skeleton_EV1": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/skeleton_ev1.toml",
+   "visual_only": false
+  },
+  "SneakyArcherArrow": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "projectiles.toml",
+   "visual_only": false
+  },
+  "SnowballSpell": {
+   "kind": "projectile",
+   "radius": 2500,
+   "source": "characters/snowballspell.toml",
+   "visual_only": false
+  },
+  "SnowballSpell_EV1": {
+   "kind": "projectile",
+   "radius": 2500,
+   "source": "characters/snowball_ev1.toml",
+   "visual_only": false
+  },
+  "SnowballSpell_EV1_Rolling": {
+   "kind": "projectile",
+   "radius": 2500,
+   "source": "characters/snowball_ev1.toml",
+   "visual_only": false
+  },
+  "SnowballSpell_EV1_Rolling_after_first_capture": {
+   "kind": "projectile",
+   "radius": 2500,
+   "source": "characters/snowball_ev1.toml",
+   "visual_only": false
+  },
+  "SpearGoblin": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/speargoblin.toml",
+   "visual_only": false
+  },
+  "SpearGoblinGiant": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/goblingiant.toml",
+   "visual_only": false
+  },
+  "SpearGoblinGiantProjectile": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "characters/goblingiant.toml",
+   "visual_only": false
+  },
+  "SpearGoblinGiant_EV1": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/goblin_giant_ev1.toml",
+   "visual_only": false
+  },
+  "SpearGoblinPartyProjectile": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "projectiles.toml",
+   "visual_only": false
+  },
+  "SpearGoblinProjectile": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "characters/speargoblin.toml",
+   "visual_only": false
+  },
+  "SpearGoblin_Dummy": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/goblin_hut_rework.toml",
+   "visual_only": false
+  },
+  "SpellCauldron": {
+   "kind": "building",
+   "radius": null,
+   "source": "buildings.toml",
+   "visual_only": false
+  },
+  "SpellCauldron_effect": {
+   "kind": "building",
+   "radius": null,
+   "source": "buildings.toml",
+   "visual_only": false
+  },
+  "SuperArcher": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/superarcher.toml",
+   "visual_only": false
+  },
+  "SuperArcherChargeArrow": {
+   "kind": "projectile",
+   "radius": 250,
+   "source": "characters/superarcher.toml",
+   "visual_only": false
+  },
+  "SuperArcherChargePull": {
+   "kind": "area",
+   "radius": 3000,
+   "source": "characters/superarcher.toml",
+   "visual_only": false
+  },
+  "SuperEliteArcher": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/superelitearcher.toml",
+   "visual_only": false
+  },
+  "SuperEliteArcherArrow": {
+   "kind": "projectile",
+   "radius": 250,
+   "source": "characters/superelitearcher.toml",
+   "visual_only": false
+  },
+  "SuperFreezeIceGolemite": {
+   "kind": "area",
+   "radius": 40000,
+   "source": "characters/supericegolemite.toml",
+   "visual_only": false
+  },
+  "SuperHogRider": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/superhogrider.toml",
+   "visual_only": false
+  },
+  "SuperHogRider_Terry": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/superhogrider_terry.toml",
+   "visual_only": false
+  },
+  "SuperIceGolemite": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/supericegolemite.toml",
+   "visual_only": false
+  },
+  "SuperIceGolemiteDeathArea": {
+   "kind": "area",
+   "radius": 2000,
+   "source": "characters/supericegolemite.toml",
+   "visual_only": false
+  },
+  "SuperKnight": {
+   "kind": "troop",
+   "radius": null,
+   "source": "events/event_super_knight.toml",
+   "visual_only": false
+  },
+  "SuperKnight_ShieldAEO": {
+   "kind": "area",
+   "radius": 8000,
+   "source": "events/event_super_knight.toml",
+   "visual_only": false
+  },
+  "SuperLavaHound": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/superlavahound.toml",
+   "visual_only": false
+  },
+  "SuperLavaHound2": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/superlavahound.toml",
+   "visual_only": false
+  },
+  "SuperMiniPekka": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/superminipekka.toml",
+   "visual_only": false
+  },
+  "SuperMiniPekkaHit": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "characters/superminipekka.toml",
+   "visual_only": false
+  },
+  "SuperMiniPekkaPancakes": {
+   "kind": "building",
+   "radius": null,
+   "source": "characters/superminipekka.toml",
+   "visual_only": false
+  },
+  "SuperMiniPekkaPancakesHeal": {
+   "kind": "area",
+   "radius": 2500,
+   "source": "characters/superminipekka.toml",
+   "visual_only": false
+  },
+  "SuperRage_AOE": {
+   "kind": "area",
+   "radius": 3000,
+   "source": "area_effect_objects.toml",
+   "visual_only": false
+  },
+  "SuperWitch": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/superwitch.toml",
+   "visual_only": false
+  },
+  "SuperWitchCurse": {
+   "kind": "area",
+   "radius": 2500,
+   "source": "area_effect_objects.toml",
+   "visual_only": false
+  },
+  "SuperWitchProjectile": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "projectiles.toml",
+   "visual_only": false
+  },
+  "SuspiciousBush": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/suspicious_bush.toml",
+   "visual_only": false
+  },
+  "SuspiciousBush_DummyAEO": {
+   "kind": "area",
+   "radius": null,
+   "source": "characters/suspicious_bush.toml",
+   "visual_only": false
+  },
+  "Tesla": {
+   "kind": "building",
+   "radius": null,
+   "source": "characters/tesla.toml",
+   "visual_only": false
+  },
+  "Tesla_EV1": {
+   "kind": "building",
+   "radius": null,
+   "source": "characters/tesla_ev1.toml",
+   "visual_only": false
+  },
+  "Tesla_EV1_AppearStun": {
+   "kind": "area",
+   "radius": 1,
+   "source": "characters/tesla_ev1.toml",
+   "visual_only": false
+  },
+  "ThreeMusketeer_Rework": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/three_musketeer_rework.toml",
+   "visual_only": false
+  },
+  "ThreeMusketeer_Rework_Character_1": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/three_musketeer_rework.toml",
+   "visual_only": false
+  },
+  "ThreeMusketeer_Rework_Character_2": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/three_musketeer_rework.toml",
+   "visual_only": false
+  },
+  "ThreeMusketeer_Rework_Character_3": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/three_musketeer_rework.toml",
+   "visual_only": false
+  },
+  "ThreeMusketeer_Rework_Projectile": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "characters/three_musketeer_rework.toml",
+   "visual_only": false
+  },
+  "ThrowBombProjectile": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "projectiles.toml",
+   "visual_only": false
+  },
+  "ThrowBombProjectile2": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "projectiles.toml",
+   "visual_only": false
+  },
+  "ThrownBomb": {
+   "kind": "building",
+   "radius": null,
+   "source": "buildings.toml",
+   "visual_only": false
+  },
+  "ThrownBombExplosion": {
+   "kind": "area",
+   "radius": 2500,
+   "source": "buildings.toml",
+   "visual_only": false
+  },
+  "Tombstone": {
+   "kind": "building",
+   "radius": null,
+   "source": "characters/tombstone.toml",
+   "visual_only": false
+  },
+  "TombstoneHero": {
+   "kind": "building",
+   "radius": null,
+   "source": "characters/hero_form/tombstone_hero.toml",
+   "visual_only": false
+  },
+  "TombstoneHeroSkeleton": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/hero_form/tombstone_hero.toml",
+   "visual_only": false
+  },
+  "TombstoneHero_Monster_Active": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/hero_form/tombstone_hero.toml",
+   "visual_only": false
+  },
+  "TombstoneHero_Monster_Death_AEO": {
+   "kind": "area",
+   "radius": null,
+   "source": "characters/hero_form/tombstone_hero.toml",
+   "visual_only": false
+  },
+  "TombstoneHero_Monster_Passive": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/hero_form/tombstone_hero.toml",
+   "visual_only": true
+  },
+  "TombstoneHero_broken_visual_dummy": {
+   "kind": "building",
+   "radius": null,
+   "source": "characters/hero_form/tombstone_hero.toml",
+   "visual_only": true
+  },
+  "TombstoneHero_visual_dummy": {
+   "kind": "building",
+   "radius": null,
+   "source": "characters/hero_form/tombstone_hero.toml",
+   "visual_only": true
+  },
+  "Tombstone_Skeleton": {
+   "kind": "building",
+   "radius": null,
+   "source": "buildings.toml",
+   "visual_only": false
+  },
+  "Tombstone_Skeleton_SK": {
+   "kind": "building",
+   "radius": null,
+   "source": "buildings.toml",
+   "visual_only": false
+  },
+  "Tornado": {
+   "kind": "area",
+   "radius": 5500,
+   "source": "characters/tornado.toml",
+   "visual_only": false
+  },
+  "TowerCannonball": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "characters/cannon.toml",
+   "visual_only": false
+  },
+  "TowerCannoneer": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/cannoneer.toml",
+   "visual_only": false
+  },
+  "TowerKnifeThrower": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/dagger_duchess.toml",
+   "visual_only": false
+  },
+  "TowerKnifeThrowerProjectile": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "characters/dagger_duchess.toml",
+   "visual_only": false
+  },
+  "TowerPrincess": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/princesstower.toml",
+   "visual_only": false
+  },
+  "TowerPrincessProjectile": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "characters/princesstower.toml",
+   "visual_only": false
+  },
+  "TriWizard": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/triwizardspawn.toml",
+   "visual_only": false
+  },
+  "TriWizardSpawn": {
+   "kind": "area",
+   "radius": 1000,
+   "source": "characters/triwizardspawn.toml",
+   "visual_only": false
+  },
+  "TrickOrTreat_Bomb_AOE": {
+   "kind": "area",
+   "radius": 3000,
+   "source": "boosts.toml",
+   "visual_only": false
+  },
+  "TrickOrTreat_Elixir": {
+   "kind": "building",
+   "radius": null,
+   "source": "boosts.toml",
+   "visual_only": false
+  },
+  "Valkyrie": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/valkyrie.toml",
+   "visual_only": false
+  },
+  "ValkyrieHero": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/hero_form/valkyrie_hero.toml",
+   "visual_only": false
+  },
+  "ValkyrieHero_AEO": {
+   "kind": "area",
+   "radius": 2500,
+   "source": "characters/hero_form/valkyrie_hero.toml",
+   "visual_only": false
+  },
+  "Valkyrie_EV1": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/valkyrie_ev1.toml",
+   "visual_only": false
+  },
+  "Valkyrie_MiniTornado_EV1": {
+   "kind": "area",
+   "radius": 5000,
+   "source": "characters/valkyrie_ev1.toml",
+   "visual_only": false
+  },
+  "VineSpellBottle": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "projectiles.toml",
+   "visual_only": false
+  },
+  "VinesBottle": {
+   "kind": "building",
+   "radius": null,
+   "source": "buildings.toml",
+   "visual_only": false
+  },
+  "Vines_AeO": {
+   "kind": "area",
+   "radius": 2500,
+   "source": "characters/vines.toml",
+   "visual_only": false
+  },
+  "VoodooHog": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/witchmother.toml",
+   "visual_only": false
+  },
+  "VoodooProjectile": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "characters/witchmother.toml",
+   "visual_only": false
+  },
+  "VoodooProjectile_SpookyChess": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "events/202410_event_spooky_chess.toml",
+   "visual_only": false
+  },
+  "Wallbreaker": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/wallbreaker.toml",
+   "visual_only": false
+  },
+  "WallbreakerBarrelExplosion_EV1": {
+   "kind": "projectile",
+   "radius": 2000,
+   "source": "characters/wallbreaker_ev1.toml",
+   "visual_only": false
+  },
+  "WallbreakerMiniProjectile": {
+   "kind": "projectile",
+   "radius": 1500,
+   "source": "characters/wallbreaker_ev1.toml",
+   "visual_only": false
+  },
+  "WallbreakerProjectile": {
+   "kind": "projectile",
+   "radius": 1500,
+   "source": "characters/wallbreaker.toml",
+   "visual_only": false
+  },
+  "WallbreakerProjectile_EV1": {
+   "kind": "projectile",
+   "radius": 1500,
+   "source": "characters/wallbreaker_ev1.toml",
+   "visual_only": false
+  },
+  "Wallbreaker_EV1": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/wallbreaker_ev1.toml",
+   "visual_only": false
+  },
+  "Wallbreaker_mini": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/wallbreaker_ev1.toml",
+   "visual_only": false
+  },
+  "WarmAOE": {
+   "kind": "area",
+   "radius": 4000,
+   "source": "characters/warmaoe.toml",
+   "visual_only": false
+  },
+  "Witch": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/witch.toml",
+   "visual_only": false
+  },
+  "WitchMother": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/witchmother.toml",
+   "visual_only": false
+  },
+  "WitchProjectile": {
+   "kind": "projectile",
+   "radius": 1500,
+   "source": "characters/witch.toml",
+   "visual_only": false
+  },
+  "Witch_EV1": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/witch_ev1.toml",
+   "visual_only": false
+  },
+  "Witch_EV1_Healing_Skeleton": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/witch_ev1.toml",
+   "visual_only": false
+  },
+  "Witch_EV1_Skeleton_Interval": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/witch_ev1.toml",
+   "visual_only": false
+  },
+  "Wizard": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/wizard.toml",
+   "visual_only": false
+  },
+  "WizardHero": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/hero_form/wizard_hero.toml",
+   "visual_only": false
+  },
+  "WizardHeroAbilityProjectile": {
+   "kind": "projectile",
+   "radius": 1500,
+   "source": "characters/hero_form/wizard_hero.toml",
+   "visual_only": false
+  },
+  "WizardHero_DamageAEO": {
+   "kind": "area",
+   "radius": 4000,
+   "source": "characters/hero_form/wizard_hero.toml",
+   "visual_only": false
+  },
+  "WizardHero_MiniTornadoAEO": {
+   "kind": "area",
+   "radius": 4000,
+   "source": "characters/hero_form/wizard_hero.toml",
+   "visual_only": false
+  },
+  "WizardHero_air": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/hero_form/wizard_hero.toml",
+   "visual_only": false
+  },
+  "Wizard_EV1": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/wizard_ev1.toml",
+   "visual_only": false
+  },
+  "Wizard_EV1_Projectile": {
+   "kind": "projectile",
+   "radius": 1500,
+   "source": "characters/wizard_ev1.toml",
+   "visual_only": false
+  },
+  "Wizard_EV1_ShieldLostExplosion": {
+   "kind": "area",
+   "radius": 3000,
+   "source": "characters/wizard_ev1.toml",
+   "visual_only": false
+  },
+  "Wizard_hero_ground_projectile": {
+   "kind": "projectile",
+   "radius": 1500,
+   "source": "characters/hero_form/wizard_hero.toml",
+   "visual_only": false
+  },
+  "Xbow": {
+   "kind": "building",
+   "radius": null,
+   "source": "characters/xbow.toml",
+   "visual_only": false
+  },
+  "YetAnotherBat": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/yetanotherbat.toml",
+   "visual_only": false
+  },
+  "YetAnotherSkeleton": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/yetanotherskeleton.toml",
+   "visual_only": false
+  },
+  "Zap": {
+   "kind": "area",
+   "radius": 2500,
+   "source": "characters/zap.toml",
+   "visual_only": false
+  },
+  "ZapMachine": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/zapmachine.toml",
+   "visual_only": false
+  },
+  "ZapMachineProjectile": {
+   "kind": "projectile",
+   "radius": 1800,
+   "source": "characters/zapmachine.toml",
+   "visual_only": false
+  },
+  "ZapMachine_Owned": {
+   "kind": "building",
+   "radius": null,
+   "source": "buildings.toml",
+   "visual_only": false
+  },
+  "ZapMachine_Unowned": {
+   "kind": "building",
+   "radius": null,
+   "source": "buildings.toml",
+   "visual_only": false
+  },
+  "ZapSpiritProjectile": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "projectiles.toml",
+   "visual_only": false
+  },
+  "Zap_EV1": {
+   "kind": "area",
+   "radius": 2500,
+   "source": "characters/zap_ev1.toml",
+   "visual_only": false
+  },
+  "Zap_EV1_SpawnAOE_medium": {
+   "kind": "area",
+   "radius": 3000,
+   "source": "characters/zap_ev1.toml",
+   "visual_only": false
+  },
+  "buildings": {
+   "kind": "building",
+   "radius": null,
+   "source": "schemas.toml",
+   "visual_only": false
+  },
+  "chr_wizardProjectile": {
+   "kind": "projectile",
+   "radius": 1500,
+   "source": "characters/wizard.toml",
+   "visual_only": false
+  },
+  "dead_goblinstein": {
+   "kind": "area",
+   "radius": null,
+   "source": "characters/goblinstein.toml",
+   "visual_only": false
+  },
+  "electro_dragon_ev1": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/electro_dragon_ev1.toml",
+   "visual_only": false
+  },
+  "electro_dragon_ev1_lightning_1": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "characters/electro_dragon_ev1.toml",
+   "visual_only": false
+  },
+  "electro_dragon_ev1_lightning_1_continued": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "characters/electro_dragon_ev1.toml",
+   "visual_only": false
+  },
+  "electro_dragon_ev1_lightning_2": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "characters/electro_dragon_ev1.toml",
+   "visual_only": false
+  },
+  "goblin_machine_rocket_target_signal": {
+   "kind": "area",
+   "radius": null,
+   "source": "characters/goblin_machine.toml",
+   "visual_only": false
+  },
+  "goblinstein": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/goblinstein.toml",
+   "visual_only": false
+  },
+  "goblinstein_doctor": {
+   "kind": "troop",
+   "radius": null,
+   "source": "characters/goblinstein.toml",
+   "visual_only": false
+  },
+  "ice_wizardProjectile": {
+   "kind": "projectile",
+   "radius": 1500,
+   "source": "characters/ice_wizard.toml",
+   "visual_only": false
+  },
+  "prj_goblinstein_doctor": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "characters/goblinstein.toml",
+   "visual_only": false
+  },
+  "xbow_projectile": {
+   "kind": "projectile",
+   "radius": null,
+   "source": "characters/xbow.toml",
+   "visual_only": false
+  }
+ },
+ "schema": "cr-native-object-catalog.v1"
+}

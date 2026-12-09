@@ -1,0 +1,2360 @@
+{
+  "battles": 119539,
+  "total_deck_appearances": 239078,
+  "covered_appearances": 119625,
+  "coverage": 0.500359715239378,
+  "decks": [
+    {
+      "rank": 1,
+      "uses": 6236,
+      "share": 0.026083537590242515,
+      "cumulative_share": 0.026083537590242515,
+      "cards": [
+        "arrows",
+        "bandit",
+        "battle-ram-ev1",
+        "electro-wizard-hero",
+        "furnace",
+        "giant-skeleton",
+        "heal-spirit",
+        "lumberjack-ev1"
+      ]
+    },
+    {
+      "rank": 2,
+      "uses": 4859,
+      "share": 0.020323911024853814,
+      "cumulative_share": 0.046407448615096325,
+      "cards": [
+        "arrows",
+        "bomber",
+        "elite-barbarians-ev1",
+        "golem",
+        "mini-pekka-hero",
+        "night-witch",
+        "phoenix",
+        "zap-ev1"
+      ]
+    },
+    {
+      "rank": 3,
+      "uses": 4046,
+      "share": 0.016923347192129765,
+      "cumulative_share": 0.06333079580722609,
+      "cards": [
+        "cannon-ev1",
+        "fireball",
+        "hog-rider",
+        "ice-golem",
+        "ice-spirit",
+        "musketeer-hero",
+        "skeletons-ev1",
+        "the-log"
+      ]
+    },
+    {
+      "rank": 4,
+      "uses": 3668,
+      "share": 0.015342273233003455,
+      "cumulative_share": 0.07867306904022955,
+      "cards": [
+        "cannon",
+        "dart-goblin",
+        "goblin-barrel-ev1",
+        "ice-spirit",
+        "princess",
+        "skeleton-army-ev1",
+        "valkyrie-hero",
+        "wall-breakers"
+      ]
+    },
+    {
+      "rank": 5,
+      "uses": 3181,
+      "share": 0.01330528112164231,
+      "cumulative_share": 0.09197835016187186,
+      "cards": [
+        "barbarian-barrel",
+        "bats-ev1",
+        "cannon-ev1",
+        "fireball",
+        "ice-wizard-hero",
+        "knight",
+        "minion-giant",
+        "skeletons"
+      ]
+    },
+    {
+      "rank": 6,
+      "uses": 3133,
+      "share": 0.013104509825245317,
+      "cumulative_share": 0.10508285998711718,
+      "cards": [
+        "arrows",
+        "bowler-hero",
+        "giant",
+        "giant-snowball-ev1",
+        "graveyard",
+        "guards",
+        "witch-ev1",
+        "zappies"
+      ]
+    },
+    {
+      "rank": 7,
+      "uses": 3080,
+      "share": 0.012882824852140306,
+      "cumulative_share": 0.11796568483925748,
+      "cards": [
+        "baby-dragon-ev1",
+        "balloon",
+        "barbarians",
+        "fireball",
+        "lava-hound",
+        "mega-minion-hero",
+        "tombstone",
+        "zap-ev1"
+      ]
+    },
+    {
+      "rank": 8,
+      "uses": 2775,
+      "share": 0.011607090572951086,
+      "cumulative_share": 0.12957277541220857,
+      "cards": [
+        "barbarian-barrel",
+        "bats-ev1",
+        "cannon-ev1",
+        "ice-wizard-hero",
+        "knight",
+        "lightning",
+        "minion-giant",
+        "skeletons"
+      ]
+    },
+    {
+      "rank": 9,
+      "uses": 2511,
+      "share": 0.010502848442767632,
+      "cumulative_share": 0.1400756238549762,
+      "cards": [
+        "archer-queen",
+        "cannon-ev1",
+        "earthquake",
+        "ice-spirit",
+        "royal-delivery",
+        "royal-hogs-ev1",
+        "skeletons",
+        "the-log"
+      ]
+    },
+    {
+      "rank": 10,
+      "uses": 2401,
+      "share": 0.010042747555191193,
+      "cumulative_share": 0.1501183714101674,
+      "cards": [
+        "barbarian-barrel",
+        "furnace-ev1",
+        "goblin-hut",
+        "graveyard",
+        "ice-wizard-hero",
+        "knight-ev1",
+        "poison",
+        "skeletons"
+      ]
+    },
+    {
+      "rank": 11,
+      "uses": 2339,
+      "share": 0.009783417964011745,
+      "cumulative_share": 0.15990178937417915,
+      "cards": [
+        "barbarian-barrel",
+        "cannon-cart",
+        "fireball",
+        "goblin-gang",
+        "ice-wizard-hero",
+        "mortar-ev1",
+        "rascals",
+        "skeleton-barrel-ev1"
+      ]
+    },
+    {
+      "rank": 12,
+      "uses": 2197,
+      "share": 0.009189469545503978,
+      "cumulative_share": 0.16909125891968313,
+      "cards": [
+        "archers-ev1",
+        "electro-spirit",
+        "fireball",
+        "knight-hero",
+        "skeletons",
+        "tesla-ev1",
+        "the-log",
+        "x-bow"
+      ]
+    },
+    {
+      "rank": 13,
+      "uses": 2118,
+      "share": 0.008859033453517262,
+      "cumulative_share": 0.17795029237320037,
+      "cards": [
+        "barbarian-barrel",
+        "cannon-ev1",
+        "earthquake",
+        "electro-spirit",
+        "firecracker-ev1",
+        "hog-rider",
+        "mighty-miner",
+        "skeletons"
+      ]
+    },
+    {
+      "rank": 14,
+      "uses": 1993,
+      "share": 0.008336191535816762,
+      "cumulative_share": 0.18628648390901714,
+      "cards": [
+        "fire-spirit",
+        "giant-snowball-ev1",
+        "goblin-demolisher",
+        "goblin-drill-ev1",
+        "knight-hero",
+        "poison",
+        "skeletons",
+        "tesla"
+      ]
+    },
+    {
+      "rank": 15,
+      "uses": 1980,
+      "share": 0.00828181597637591,
+      "cumulative_share": 0.19456829988539306,
+      "cards": [
+        "barbarian-barrel-hero",
+        "electro-spirit",
+        "fireball",
+        "fisherman",
+        "hunter",
+        "royal-ghost-ev1",
+        "royal-giant-ev1",
+        "skeletons"
+      ]
+    },
+    {
+      "rank": 16,
+      "uses": 1925,
+      "share": 0.008051765532587692,
+      "cumulative_share": 0.20262006541798075,
+      "cards": [
+        "barbarian-barrel",
+        "berserker-hero",
+        "electro-dragon-ev1",
+        "elite-barbarians-ev1",
+        "elixir-collector",
+        "golem",
+        "skeleton-dragons",
+        "tornado"
+      ]
+    },
+    {
+      "rank": 17,
+      "uses": 1894,
+      "share": 0.007922100736997967,
+      "cumulative_share": 0.2105421661549787,
+      "cards": [
+        "barbarian-barrel",
+        "earthquake",
+        "electro-spirit",
+        "firecracker-ev1",
+        "hog-rider",
+        "mighty-miner",
+        "skeletons",
+        "tesla-ev1"
+      ]
+    },
+    {
+      "rank": 18,
+      "uses": 1854,
+      "share": 0.007754791323333807,
+      "cumulative_share": 0.21829695747831251,
+      "cards": [
+        "archers-ev1",
+        "barbarian-barrel",
+        "electro-spirit",
+        "goblin-hut",
+        "ice-wizard-hero",
+        "knight",
+        "lightning",
+        "royal-hogs-ev1"
+      ]
+    },
+    {
+      "rank": 19,
+      "uses": 1839,
+      "share": 0.007692050293209747,
+      "cumulative_share": 0.22598900777152225,
+      "cards": [
+        "dart-goblin",
+        "goblin-barrel-ev1",
+        "ice-spirit",
+        "inferno-tower",
+        "knight-hero",
+        "princess",
+        "skeleton-army-ev1",
+        "the-log"
+      ]
+    },
+    {
+      "rank": 20,
+      "uses": 1735,
+      "share": 0.007257045817682932,
+      "cumulative_share": 0.2332460535892052,
+      "cards": [
+        "giant-ev1",
+        "heal-spirit",
+        "mini-pekka-hero",
+        "sparky",
+        "tornado",
+        "vines",
+        "wizard-ev1",
+        "zap"
+      ]
+    },
+    {
+      "rank": 21,
+      "uses": 1681,
+      "share": 0.007031178109236316,
+      "cumulative_share": 0.2402772316984415,
+      "cards": [
+        "baby-dragon-ev1",
+        "barbarian-barrel",
+        "bowler-hero",
+        "electro-giant-ev1",
+        "electro-wizard",
+        "goblin-hut",
+        "lightning",
+        "tornado"
+      ]
+    },
+    {
+      "rank": 22,
+      "uses": 1506,
+      "share": 0.006299199424455617,
+      "cumulative_share": 0.24657643112289712,
+      "cards": [
+        "barbarian-barrel",
+        "elite-barbarians-ev1",
+        "elixir-collector",
+        "golem",
+        "mini-pekka-hero",
+        "skeleton-dragons",
+        "vines",
+        "witch-ev1"
+      ]
+    },
+    {
+      "rank": 23,
+      "uses": 1499,
+      "share": 0.006269920277064389,
+      "cumulative_share": 0.25284635139996153,
+      "cards": [
+        "dart-goblin-ev1",
+        "goblins-hero",
+        "rascals",
+        "rocket",
+        "royal-ghost",
+        "skeleton-barrel-ev1",
+        "suspicious-bush",
+        "the-log"
+      ]
+    },
+    {
+      "rank": 24,
+      "uses": 1460,
+      "share": 0.006106793598741833,
+      "cumulative_share": 0.25895314499870337,
+      "cards": [
+        "barbarian-barrel",
+        "cannon-cart",
+        "fireball",
+        "goblin-gang",
+        "goblinstein",
+        "minion-horde-ev1",
+        "mortar-ev1",
+        "mother-witch"
+      ]
+    },
+    {
+      "rank": 25,
+      "uses": 1257,
+      "share": 0.0052576983243962224,
+      "cumulative_share": 0.2642108433230996,
+      "cards": [
+        "barbarian-barrel",
+        "bats-ev1",
+        "cannon-ev1",
+        "graveyard",
+        "ice-wizard-hero",
+        "knight",
+        "poison",
+        "skeletons"
+      ]
+    },
+    {
+      "rank": 26,
+      "uses": 1095,
+      "share": 0.004580095199056375,
+      "cumulative_share": 0.26879093852215596,
+      "cards": [
+        "bandit",
+        "battle-ram-ev1",
+        "electro-wizard-hero",
+        "fireball",
+        "furnace",
+        "pekka",
+        "royal-ghost-ev1",
+        "zap"
+      ]
+    },
+    {
+      "rank": 27,
+      "uses": 1055,
+      "share": 0.0044127857853922155,
+      "cumulative_share": 0.2732037243075482,
+      "cards": [
+        "bandit",
+        "battle-ram-ev1",
+        "electro-wizard-hero",
+        "fireball",
+        "magic-archer",
+        "pekka",
+        "royal-ghost-ev1",
+        "zap"
+      ]
+    },
+    {
+      "rank": 28,
+      "uses": 1050,
+      "share": 0.004391872108684195,
+      "cumulative_share": 0.2775955964162324,
+      "cards": [
+        "barbarian-barrel",
+        "battle-ram-ev1",
+        "giant-skeleton",
+        "mother-witch",
+        "royal-ghost-ev1",
+        "vines",
+        "wizard-hero",
+        "zappies"
+      ]
+    },
+    {
+      "rank": 29,
+      "uses": 1024,
+      "share": 0.004283120989802491,
+      "cumulative_share": 0.2818787174060349,
+      "cards": [
+        "baby-dragon-ev1",
+        "barbarian-barrel",
+        "graveyard",
+        "ice-wizard-hero",
+        "knight",
+        "poison",
+        "tombstone-hero",
+        "tornado"
+      ]
+    },
+    {
+      "rank": 30,
+      "uses": 972,
+      "share": 0.004065618752039084,
+      "cumulative_share": 0.2859443361580739,
+      "cards": [
+        "archer-queen",
+        "arrows",
+        "bandit",
+        "goblin-gang",
+        "mega-knight-ev1",
+        "prince",
+        "wall-breakers-ev1",
+        "zap"
+      ]
+    },
+    {
+      "rank": 31,
+      "uses": 903,
+      "share": 0.0037770100134684077,
+      "cumulative_share": 0.2897213461715423,
+      "cards": [
+        "arrows",
+        "elite-barbarians-ev1",
+        "elixir-collector",
+        "giant-hero",
+        "heal-spirit",
+        "mini-pekka",
+        "rage",
+        "witch-ev1"
+      ]
+    },
+    {
+      "rank": 32,
+      "uses": 888,
+      "share": 0.003714268983344348,
+      "cumulative_share": 0.2934356151548867,
+      "cards": [
+        "electro-wizard",
+        "elite-barbarians-ev1",
+        "giant-hero",
+        "heal-spirit",
+        "mini-pekka",
+        "rage",
+        "sparky",
+        "zap-ev1"
+      ]
+    },
+    {
+      "rank": 33,
+      "uses": 879,
+      "share": 0.003676624365269912,
+      "cumulative_share": 0.2971122395201566,
+      "cards": [
+        "executioner-ev1",
+        "goblins-hero",
+        "hog-rider",
+        "ice-spirit",
+        "rocket",
+        "the-log",
+        "tornado",
+        "valkyrie-ev1"
+      ]
+    },
+    {
+      "rank": 34,
+      "uses": 867,
+      "share": 0.003626431541170664,
+      "cumulative_share": 0.3007386710613273,
+      "cards": [
+        "bandit",
+        "elite-barbarians-ev1",
+        "elixir-collector",
+        "heal-spirit",
+        "ice-golem-hero",
+        "royal-ghost-ev1",
+        "three-musketeers",
+        "zap"
+      ]
+    },
+    {
+      "rank": 35,
+      "uses": 865,
+      "share": 0.003618066070487456,
+      "cumulative_share": 0.3043567371318147,
+      "cards": [
+        "arrows",
+        "barbarian-barrel-hero",
+        "electro-spirit",
+        "flying-machine",
+        "goblin-cage-ev1",
+        "royal-hogs",
+        "royal-recruits-ev1",
+        "zappies"
+      ]
+    },
+    {
+      "rank": 36,
+      "uses": 865,
+      "share": 0.003618066070487456,
+      "cumulative_share": 0.3079748032023022,
+      "cards": [
+        "dark-prince",
+        "electro-wizard",
+        "goblin-giant-ev1",
+        "heal-spirit",
+        "mini-pekka-hero",
+        "rage",
+        "sparky",
+        "zap-ev1"
+      ]
+    },
+    {
+      "rank": 37,
+      "uses": 857,
+      "share": 0.003584604187754624,
+      "cumulative_share": 0.3115594073900568,
+      "cards": [
+        "goblin-curse",
+        "golem",
+        "inferno-dragon-ev1",
+        "miner",
+        "night-witch",
+        "skeleton-army-ev1",
+        "skeleton-king",
+        "zap"
+      ]
+    },
+    {
+      "rank": 38,
+      "uses": 838,
+      "share": 0.0035051322162641483,
+      "cumulative_share": 0.31506453960632097,
+      "cards": [
+        "baby-dragon-ev1",
+        "balloon",
+        "barbarian-barrel",
+        "bowler",
+        "freeze",
+        "inferno-dragon-ev1",
+        "knight-hero",
+        "tornado"
+      ]
+    },
+    {
+      "rank": 39,
+      "uses": 815,
+      "share": 0.003408929303407256,
+      "cumulative_share": 0.3184734689097282,
+      "cards": [
+        "goblin-barrel-ev1",
+        "goblin-gang",
+        "ice-spirit",
+        "inferno-tower",
+        "knight-hero",
+        "princess-ev1",
+        "rocket",
+        "the-log"
+      ]
+    },
+    {
+      "rank": 40,
+      "uses": 806,
+      "share": 0.0033712846853328204,
+      "cumulative_share": 0.32184475359506104,
+      "cards": [
+        "barbarian-barrel",
+        "berserker-hero",
+        "electro-spirit",
+        "fireball",
+        "furnace",
+        "goblin-hut",
+        "royal-ghost-ev1",
+        "royal-hogs-ev1"
+      ]
+    },
+    {
+      "rank": 41,
+      "uses": 796,
+      "share": 0.00332945733191678,
+      "cumulative_share": 0.3251742109269778,
+      "cards": [
+        "balloon-hero",
+        "barbarian-barrel",
+        "bomb-tower",
+        "giant-snowball",
+        "ice-golem",
+        "miner",
+        "musketeer-ev1",
+        "skeletons-ev1"
+      ]
+    },
+    {
+      "rank": 42,
+      "uses": 790,
+      "share": 0.0033043609198671565,
+      "cumulative_share": 0.328478571846845,
+      "cards": [
+        "arrows",
+        "elixir-golem",
+        "golem",
+        "inferno-dragon-ev1",
+        "mini-pekka-hero",
+        "night-witch",
+        "rage",
+        "witch-ev1"
+      ]
+    },
+    {
+      "rank": 43,
+      "uses": 780,
+      "share": 0.0032625335664511162,
+      "cumulative_share": 0.3317411054132961,
+      "cards": [
+        "barbarian-barrel",
+        "furnace-ev1",
+        "goblin-hut",
+        "graveyard",
+        "ice-wizard-hero",
+        "knight",
+        "poison",
+        "skeletons-ev1"
+      ]
+    },
+    {
+      "rank": 44,
+      "uses": 778,
+      "share": 0.0032541680957679084,
+      "cumulative_share": 0.334995273509064,
+      "cards": [
+        "bomber",
+        "elite-barbarians-ev1",
+        "fireball",
+        "golem",
+        "mini-pekka-hero",
+        "night-witch",
+        "phoenix",
+        "zap-ev1"
+      ]
+    },
+    {
+      "rank": 45,
+      "uses": 757,
+      "share": 0.0031663306535942245,
+      "cumulative_share": 0.3381616041626582,
+      "cards": [
+        "giant",
+        "heal-spirit",
+        "mini-pekka-hero",
+        "sparky",
+        "tornado",
+        "vines",
+        "wizard-ev1",
+        "zap-ev1"
+      ]
+    },
+    {
+      "rank": 46,
+      "uses": 734,
+      "share": 0.0030701277407373328,
+      "cumulative_share": 0.34123173190339556,
+      "cards": [
+        "giant-hero",
+        "heal-spirit",
+        "mini-pekka-hero",
+        "sparky",
+        "tornado",
+        "vines",
+        "wizard-ev1",
+        "zap"
+      ]
+    },
+    {
+      "rank": 47,
+      "uses": 733,
+      "share": 0.0030659450053957286,
+      "cumulative_share": 0.34429767690879126,
+      "cards": [
+        "balloon-hero",
+        "barbarian-barrel",
+        "bomb-tower",
+        "giant-snowball-ev1",
+        "ice-golem",
+        "miner",
+        "musketeer-ev1",
+        "skeletons"
+      ]
+    },
+    {
+      "rank": 48,
+      "uses": 725,
+      "share": 0.0030324831226628966,
+      "cumulative_share": 0.34733016003145417,
+      "cards": [
+        "baby-dragon-ev1",
+        "barbarian-barrel",
+        "bowler-hero",
+        "electro-giant-ev1",
+        "goblin-hut",
+        "hunter",
+        "lightning",
+        "tornado"
+      ]
+    },
+    {
+      "rank": 49,
+      "uses": 715,
+      "share": 0.002990655769246857,
+      "cumulative_share": 0.350320815800701,
+      "cards": [
+        "dark-prince-hero",
+        "fire-spirit",
+        "furnace",
+        "giant-snowball-ev1",
+        "goblin-drill-ev1",
+        "goblin-hut",
+        "poison",
+        "skeletons"
+      ]
+    },
+    {
+      "rank": 50,
+      "uses": 709,
+      "share": 0.0029655593571972327,
+      "cumulative_share": 0.35328637515789824,
+      "cards": [
+        "archers",
+        "elite-barbarians-ev1",
+        "elixir-collector",
+        "heal-spirit",
+        "knight-ev1",
+        "monk",
+        "rage",
+        "three-musketeers"
+      ]
+    },
+    {
+      "rank": 51,
+      "uses": 698,
+      "share": 0.0029195492684395887,
+      "cumulative_share": 0.35620592442633786,
+      "cards": [
+        "bandit",
+        "ice-wizard-hero",
+        "mega-knight-ev1",
+        "poison",
+        "ram-rider",
+        "royal-ghost-ev1",
+        "spirit-empress",
+        "zap"
+      ]
+    },
+    {
+      "rank": 52,
+      "uses": 698,
+      "share": 0.0029195492684395887,
+      "cumulative_share": 0.35912547369477743,
+      "cards": [
+        "ice-wizard-hero",
+        "knight-ev1",
+        "rocket",
+        "skeletons",
+        "tesla-ev1",
+        "the-log",
+        "tornado",
+        "x-bow"
+      ]
+    },
+    {
+      "rank": 53,
+      "uses": 666,
+      "share": 0.002785701737508261,
+      "cumulative_share": 0.3619111754322857,
+      "cards": [
+        "cannon-ev1",
+        "electro-spirit",
+        "furnace-ev1",
+        "lightning",
+        "mighty-miner",
+        "minion-giant",
+        "skeletons",
+        "the-log"
+      ]
+    },
+    {
+      "rank": 54,
+      "uses": 646,
+      "share": 0.002702047030676181,
+      "cumulative_share": 0.3646132224629619,
+      "cards": [
+        "barbarian-barrel",
+        "dark-prince-hero",
+        "fireball",
+        "goblin-cage-ev1",
+        "lava-hound",
+        "skeleton-dragons",
+        "spirit-empress",
+        "zap-ev1"
+      ]
+    },
+    {
+      "rank": 55,
+      "uses": 616,
+      "share": 0.002576564970428061,
+      "cumulative_share": 0.3671897874333899,
+      "cards": [
+        "dark-prince",
+        "giant-hero",
+        "mini-pekka",
+        "minion-horde-ev1",
+        "mother-witch",
+        "rage",
+        "sparky",
+        "zap-ev1"
+      ]
+    },
+    {
+      "rank": 56,
+      "uses": 613,
+      "share": 0.002564016764403249,
+      "cumulative_share": 0.3697538041977932,
+      "cards": [
+        "arrows",
+        "elixir-golem",
+        "goblin-curse",
+        "golem",
+        "inferno-dragon-ev1",
+        "mini-pekka-hero",
+        "witch-ev1",
+        "zap"
+      ]
+    },
+    {
+      "rank": 57,
+      "uses": 603,
+      "share": 0.0025221894109872093,
+      "cumulative_share": 0.3722759936087804,
+      "cards": [
+        "barbarian-barrel",
+        "cannon-cart",
+        "fireball",
+        "ice-wizard-hero",
+        "minions",
+        "mortar-ev1",
+        "rascals",
+        "skeleton-barrel-ev1"
+      ]
+    },
+    {
+      "rank": 58,
+      "uses": 583,
+      "share": 0.002438534704155129,
+      "cumulative_share": 0.3747145283129355,
+      "cards": [
+        "archer-queen",
+        "arrows",
+        "bandit",
+        "barbarians-ev1",
+        "battle-ram-ev1",
+        "elixir-collector",
+        "heal-spirit",
+        "royal-ghost"
+      ]
+    },
+    {
+      "rank": 59,
+      "uses": 577,
+      "share": 0.002413438292105505,
+      "cumulative_share": 0.37712796660504105,
+      "cards": [
+        "bomb-tower",
+        "goblin-demolisher",
+        "goblin-drill-ev1",
+        "knight-hero",
+        "magic-archer",
+        "skeletons-ev1",
+        "the-log",
+        "tornado"
+      ]
+    },
+    {
+      "rank": 60,
+      "uses": 567,
+      "share": 0.0023716109386894653,
+      "cumulative_share": 0.3794995775437305,
+      "cards": [
+        "arrows",
+        "elixir-golem",
+        "goblin-curse",
+        "lightning",
+        "night-witch",
+        "skeleton-army-ev1",
+        "skeleton-king",
+        "witch-ev1"
+      ]
+    },
+    {
+      "rank": 61,
+      "uses": 537,
+      "share": 0.0022461288784413453,
+      "cumulative_share": 0.38174570642217187,
+      "cards": [
+        "bandit",
+        "battle-ram-ev1",
+        "electro-wizard-hero",
+        "fireball",
+        "magic-archer",
+        "pekka-ev1",
+        "royal-ghost",
+        "zap"
+      ]
+    },
+    {
+      "rank": 62,
+      "uses": 535,
+      "share": 0.0022377634077581374,
+      "cumulative_share": 0.38398346982993,
+      "cards": [
+        "bomber",
+        "cannon",
+        "fire-spirit",
+        "giant-snowball-ev1",
+        "goblin-drill-ev1",
+        "knight-hero",
+        "poison",
+        "skeletons"
+      ]
+    },
+    {
+      "rank": 63,
+      "uses": 533,
+      "share": 0.0022293979370749295,
+      "cumulative_share": 0.3862128677670049,
+      "cards": [
+        "arrows",
+        "bandit",
+        "battle-ram-ev1",
+        "electro-wizard-hero",
+        "furnace",
+        "giant-skeleton",
+        "lumberjack-ev1",
+        "mother-witch"
+      ]
+    },
+    {
+      "rank": 64,
+      "uses": 516,
+      "share": 0.0021582914362676614,
+      "cumulative_share": 0.3883711592032726,
+      "cards": [
+        "barbarians-ev1",
+        "flying-machine",
+        "goblin-curse",
+        "lava-hound",
+        "miner",
+        "phoenix",
+        "tombstone-hero",
+        "zap-ev1"
+      ]
+    },
+    {
+      "rank": 65,
+      "uses": 512,
+      "share": 0.0021415604949012457,
+      "cumulative_share": 0.3905127196981738,
+      "cards": [
+        "arrows",
+        "bandit",
+        "battle-ram-ev1",
+        "electro-wizard-hero",
+        "giant-skeleton",
+        "heal-spirit",
+        "lumberjack-ev1",
+        "mother-witch"
+      ]
+    },
+    {
+      "rank": 66,
+      "uses": 511,
+      "share": 0.0021373777595596415,
+      "cumulative_share": 0.39265009745773344,
+      "cards": [
+        "arrows",
+        "bowler-hero",
+        "giant",
+        "giant-snowball-ev1",
+        "graveyard",
+        "guards",
+        "musketeer-ev1",
+        "night-witch"
+      ]
+    },
+    {
+      "rank": 67,
+      "uses": 508,
+      "share": 0.0021248295535348295,
+      "cumulative_share": 0.39477492701126826,
+      "cards": [
+        "arrows",
+        "bats",
+        "giant-hero",
+        "mini-pekka",
+        "minion-horde-ev1",
+        "skeleton-army",
+        "sparky",
+        "zap-ev1"
+      ]
+    },
+    {
+      "rank": 68,
+      "uses": 503,
+      "share": 0.0021039158768268095,
+      "cumulative_share": 0.3968788428880951,
+      "cards": [
+        "archer-queen",
+        "arrows",
+        "bandit",
+        "bats",
+        "mega-knight-ev1",
+        "prince",
+        "wall-breakers-ev1",
+        "zap"
+      ]
+    },
+    {
+      "rank": 69,
+      "uses": 501,
+      "share": 0.0020955504061436017,
+      "cumulative_share": 0.3989743932942387,
+      "cards": [
+        "bandit",
+        "cannon-cart",
+        "dark-prince-hero",
+        "giant-snowball-ev1",
+        "goblin-barrel-ev1",
+        "princess",
+        "rascals",
+        "rocket"
+      ]
+    },
+    {
+      "rank": 70,
+      "uses": 494,
+      "share": 0.002066271258752374,
+      "cumulative_share": 0.4010406645529911,
+      "cards": [
+        "bats-ev1",
+        "cannon-ev1",
+        "ice-wizard-hero",
+        "knight",
+        "lightning",
+        "minion-giant",
+        "skeletons",
+        "the-log"
+      ]
+    },
+    {
+      "rank": 71,
+      "uses": 480,
+      "share": 0.002007712963969918,
+      "cumulative_share": 0.403048377516961,
+      "cards": [
+        "goblin-barrel-ev1",
+        "goblin-gang",
+        "ice-wizard-hero",
+        "prince",
+        "princess-ev1",
+        "rascals",
+        "royal-ghost",
+        "the-log"
+      ]
+    },
+    {
+      "rank": 72,
+      "uses": 478,
+      "share": 0.00199934749328671,
+      "cumulative_share": 0.4050477250102477,
+      "cards": [
+        "earthquake",
+        "electro-spirit",
+        "firecracker-ev1",
+        "hog-rider",
+        "mighty-miner",
+        "skeletons",
+        "tesla-ev1",
+        "the-log"
+      ]
+    },
+    {
+      "rank": 73,
+      "uses": 460,
+      "share": 0.001924058257137838,
+      "cumulative_share": 0.40697178326738553,
+      "cards": [
+        "arrows",
+        "barbarian-barrel-hero",
+        "fireball",
+        "flying-machine",
+        "goblin-cage-ev1",
+        "royal-hogs",
+        "royal-recruits-ev1",
+        "zappies"
+      ]
+    },
+    {
+      "rank": 74,
+      "uses": 451,
+      "share": 0.001886413639063402,
+      "cumulative_share": 0.4088581969064489,
+      "cards": [
+        "barbarian-barrel",
+        "cannon-cart",
+        "fireball",
+        "goblinstein",
+        "minion-horde-ev1",
+        "mortar-ev1",
+        "mother-witch",
+        "skeletons"
+      ]
+    },
+    {
+      "rank": 75,
+      "uses": 445,
+      "share": 0.001861317227013778,
+      "cumulative_share": 0.4107195141334627,
+      "cards": [
+        "dart-goblin",
+        "goblins-hero",
+        "rascals",
+        "rocket",
+        "royal-ghost-ev1",
+        "skeleton-barrel-ev1",
+        "suspicious-bush",
+        "the-log"
+      ]
+    },
+    {
+      "rank": 76,
+      "uses": 438,
+      "share": 0.00183203807962255,
+      "cumulative_share": 0.41255155221308526,
+      "cards": [
+        "barbarian-barrel",
+        "electro-wizard-hero",
+        "fireball",
+        "goblin-cage",
+        "heal-spirit",
+        "lumberjack-ev1",
+        "phoenix",
+        "royal-giant-ev1"
+      ]
+    },
+    {
+      "rank": 77,
+      "uses": 428,
+      "share": 0.00179021072620651,
+      "cumulative_share": 0.41434176293929176,
+      "cards": [
+        "arrows",
+        "bowler-hero",
+        "giant",
+        "giant-snowball-ev1",
+        "graveyard",
+        "mini-pekka",
+        "witch-ev1",
+        "zappies"
+      ]
+    },
+    {
+      "rank": 78,
+      "uses": 427,
+      "share": 0.0017860279908649061,
+      "cumulative_share": 0.41612779093015667,
+      "cards": [
+        "bomber",
+        "fire-spirit",
+        "giant-snowball-ev1",
+        "goblin-drill-ev1",
+        "knight-hero",
+        "poison",
+        "skeletons",
+        "tesla"
+      ]
+    },
+    {
+      "rank": 79,
+      "uses": 422,
+      "share": 0.001765114314156886,
+      "cumulative_share": 0.41789290524431355,
+      "cards": [
+        "baby-dragon-ev1",
+        "barbarian-barrel",
+        "bowler-hero",
+        "electro-giant-ev1",
+        "goblin-cage",
+        "knight",
+        "lightning",
+        "tornado"
+      ]
+    },
+    {
+      "rank": 80,
+      "uses": 419,
+      "share": 0.0017525661081320741,
+      "cumulative_share": 0.4196454713524456,
+      "cards": [
+        "barbarians",
+        "firecracker-ev1",
+        "giant-skeleton",
+        "guards",
+        "hog-rider",
+        "lightning",
+        "minion-horde-ev1",
+        "the-log"
+      ]
+    },
+    {
+      "rank": 81,
+      "uses": 408,
+      "share": 0.0017065560193744301,
+      "cumulative_share": 0.4213520273718201,
+      "cards": [
+        "baby-dragon-ev1",
+        "barbarian-barrel",
+        "bowler-hero",
+        "electro-giant-ev1",
+        "goblin-hut",
+        "lightning",
+        "mother-witch",
+        "tornado"
+      ]
+    },
+    {
+      "rank": 82,
+      "uses": 407,
+      "share": 0.0017023732840328262,
+      "cumulative_share": 0.4230544006558529,
+      "cards": [
+        "dark-prince",
+        "electro-wizard-hero",
+        "elite-barbarians-ev1",
+        "giant",
+        "heal-spirit",
+        "rage",
+        "sparky",
+        "zap-ev1"
+      ]
+    },
+    {
+      "rank": 83,
+      "uses": 402,
+      "share": 0.001681459607324806,
+      "cumulative_share": 0.4247358602631777,
+      "cards": [
+        "goblin-cage",
+        "goblin-demolisher",
+        "inferno-dragon-ev1",
+        "little-prince",
+        "miner",
+        "poison",
+        "rune-giant",
+        "zap-ev1"
+      ]
+    },
+    {
+      "rank": 84,
+      "uses": 390,
+      "share": 0.0016312667832255581,
+      "cumulative_share": 0.4263671270464033,
+      "cards": [
+        "bandit",
+        "battle-ram-ev1",
+        "electro-wizard-hero",
+        "fireball",
+        "furnace",
+        "pekka-ev1",
+        "royal-ghost",
+        "zap"
+      ]
+    },
+    {
+      "rank": 85,
+      "uses": 388,
+      "share": 0.0016229013125423502,
+      "cumulative_share": 0.4279900283589456,
+      "cards": [
+        "baby-dragon-ev1",
+        "barbarian-barrel",
+        "bowler-hero",
+        "electro-giant-ev1",
+        "goblin-hut",
+        "knight",
+        "lightning",
+        "tornado"
+      ]
+    },
+    {
+      "rank": 86,
+      "uses": 386,
+      "share": 0.0016145358418591421,
+      "cumulative_share": 0.4296045642008048,
+      "cards": [
+        "barbarian-barrel",
+        "dark-prince-hero",
+        "electro-dragon-ev1",
+        "elixir-collector",
+        "golem",
+        "lumberjack-ev1",
+        "skeleton-dragons",
+        "tornado"
+      ]
+    },
+    {
+      "rank": 87,
+      "uses": 362,
+      "share": 0.0015141501936606462,
+      "cumulative_share": 0.4311187143944654,
+      "cards": [
+        "archers-ev1",
+        "electro-spirit",
+        "knight-hero",
+        "rocket",
+        "skeletons",
+        "tesla-ev1",
+        "the-log",
+        "x-bow"
+      ]
+    },
+    {
+      "rank": 88,
+      "uses": 362,
+      "share": 0.0015141501936606462,
+      "cumulative_share": 0.43263286458812605,
+      "cards": [
+        "baby-dragon-ev1",
+        "barbarian-barrel",
+        "furnace-ev1",
+        "goblin-hut",
+        "golem",
+        "lightning",
+        "tornado",
+        "valkyrie-hero"
+      ]
+    },
+    {
+      "rank": 89,
+      "uses": 360,
+      "share": 0.0015057847229774384,
+      "cumulative_share": 0.43413864931110346,
+      "cards": [
+        "arrows",
+        "bandit",
+        "battle-ram-ev1",
+        "electro-wizard-hero",
+        "furnace",
+        "giant-skeleton",
+        "heal-spirit",
+        "royal-ghost-ev1"
+      ]
+    },
+    {
+      "rank": 90,
+      "uses": 359,
+      "share": 0.0015016019876358344,
+      "cumulative_share": 0.43564025129873934,
+      "cards": [
+        "baby-dragon-ev1",
+        "bandit",
+        "barbarian-barrel",
+        "electro-wizard-hero",
+        "giant-snowball-ev1",
+        "lightning",
+        "pekka",
+        "ram-rider"
+      ]
+    },
+    {
+      "rank": 91,
+      "uses": 357,
+      "share": 0.0014932365169526263,
+      "cumulative_share": 0.43713348781569195,
+      "cards": [
+        "arrows",
+        "bowler-hero",
+        "goblin-gang",
+        "miner",
+        "minion-horde-ev1",
+        "mortar-ev1",
+        "mother-witch",
+        "rascals"
+      ]
+    },
+    {
+      "rank": 92,
+      "uses": 355,
+      "share": 0.0014848710462694184,
+      "cumulative_share": 0.4386183588619614,
+      "cards": [
+        "arrows",
+        "elixir-golem",
+        "goblin-curse",
+        "night-witch",
+        "skeleton-army-ev1",
+        "skeleton-king",
+        "void",
+        "witch-ev1"
+      ]
+    },
+    {
+      "rank": 93,
+      "uses": 354,
+      "share": 0.0014806883109278143,
+      "cumulative_share": 0.44009904717288917,
+      "cards": [
+        "baby-dragon-ev1",
+        "balloon-hero",
+        "barbarian-barrel",
+        "bowler",
+        "freeze",
+        "inferno-dragon-ev1",
+        "lumberjack",
+        "tornado"
+      ]
+    },
+    {
+      "rank": 94,
+      "uses": 352,
+      "share": 0.0014723228402446064,
+      "cumulative_share": 0.4415713700131338,
+      "cards": [
+        "giant-hero",
+        "heal-spirit",
+        "mini-pekka",
+        "skeletons",
+        "sparky",
+        "tornado",
+        "wizard-ev1",
+        "zap-ev1"
+      ]
+    },
+    {
+      "rank": 95,
+      "uses": 347,
+      "share": 0.0014514091635365865,
+      "cumulative_share": 0.4430227791766704,
+      "cards": [
+        "boss-bandit",
+        "elite-barbarians-ev1",
+        "executioner",
+        "freeze",
+        "hog-rider",
+        "minion-horde-ev1",
+        "ronin",
+        "zap"
+      ]
+    },
+    {
+      "rank": 96,
+      "uses": 342,
+      "share": 0.0014304954868285663,
+      "cumulative_share": 0.44445327466349893,
+      "cards": [
+        "baby-dragon",
+        "barbarian-barrel",
+        "graveyard",
+        "ice-wizard-hero",
+        "knight-ev1",
+        "poison",
+        "tombstone-hero",
+        "tornado"
+      ]
+    },
+    {
+      "rank": 97,
+      "uses": 338,
+      "share": 0.0014137645454621504,
+      "cumulative_share": 0.4458670392089611,
+      "cards": [
+        "barbarian-barrel",
+        "cannon-cart",
+        "fireball",
+        "goblinstein",
+        "guards",
+        "minion-horde-ev1",
+        "mortar-ev1",
+        "mother-witch"
+      ]
+    },
+    {
+      "rank": 98,
+      "uses": 337,
+      "share": 0.0014095818101205464,
+      "cumulative_share": 0.44727662101908167,
+      "cards": [
+        "barbarian-barrel",
+        "berserker",
+        "cannon-cart",
+        "electro-wizard-hero",
+        "elite-barbarians-ev1",
+        "furnace",
+        "golem",
+        "zap-ev1"
+      ]
+    },
+    {
+      "rank": 99,
+      "uses": 335,
+      "share": 0.0014012163394373385,
+      "cumulative_share": 0.44867783735851896,
+      "cards": [
+        "baby-dragon-ev1",
+        "barbarian-barrel",
+        "battle-healer",
+        "electro-dragon-ev1",
+        "elixir-collector",
+        "golem",
+        "mini-pekka-hero",
+        "tornado"
+      ]
+    },
+    {
+      "rank": 100,
+      "uses": 332,
+      "share": 0.0013886681334125265,
+      "cumulative_share": 0.4500665054919315,
+      "cards": [
+        "balloon",
+        "barbarians-ev1",
+        "fireball",
+        "lava-hound",
+        "mega-minion-hero",
+        "skeleton-dragons",
+        "tombstone",
+        "zap-ev1"
+      ]
+    },
+    {
+      "rank": 101,
+      "uses": 330,
+      "share": 0.0013803026627293184,
+      "cumulative_share": 0.4514468081546608,
+      "cards": [
+        "arrows",
+        "bowler-hero",
+        "giant",
+        "giant-snowball-ev1",
+        "graveyard",
+        "minions",
+        "witch-ev1",
+        "zappies"
+      ]
+    },
+    {
+      "rank": 102,
+      "uses": 321,
+      "share": 0.0013426580446548825,
+      "cumulative_share": 0.4527894661993157,
+      "cards": [
+        "dark-prince",
+        "electro-wizard",
+        "elite-barbarians-ev1",
+        "fireball",
+        "giant-hero",
+        "mega-minion",
+        "rage",
+        "zap-ev1"
+      ]
+    },
+    {
+      "rank": 103,
+      "uses": 320,
+      "share": 0.0013384753093132785,
+      "cumulative_share": 0.454127941508629,
+      "cards": [
+        "archer-queen",
+        "arrows",
+        "bandit",
+        "mega-knight-ev1",
+        "minions",
+        "prince",
+        "wall-breakers-ev1",
+        "zap"
+      ]
+    },
+    {
+      "rank": 104,
+      "uses": 318,
+      "share": 0.0013301098386300704,
+      "cumulative_share": 0.45545805134725903,
+      "cards": [
+        "giant-hero",
+        "heal-spirit",
+        "mini-pekka",
+        "sparky",
+        "tornado",
+        "vines",
+        "wizard-ev1",
+        "zap-ev1"
+      ]
+    },
+    {
+      "rank": 105,
+      "uses": 311,
+      "share": 0.0013008306912388426,
+      "cumulative_share": 0.4567588820384979,
+      "cards": [
+        "barbarians-ev1",
+        "fireball",
+        "lava-hound",
+        "mega-minion-hero",
+        "minion-giant",
+        "skeleton-dragons",
+        "tombstone",
+        "zap-ev1"
+      ]
+    },
+    {
+      "rank": 106,
+      "uses": 298,
+      "share": 0.0012464551317979905,
+      "cumulative_share": 0.4580053371702959,
+      "cards": [
+        "baby-dragon",
+        "barbarian-barrel",
+        "dark-prince-hero",
+        "electro-wizard",
+        "elite-barbarians-ev1",
+        "furnace",
+        "golem",
+        "zap-ev1"
+      ]
+    },
+    {
+      "rank": 107,
+      "uses": 297,
+      "share": 0.0012422723964563866,
+      "cumulative_share": 0.45924760956675226,
+      "cards": [
+        "baby-dragon-ev1",
+        "barbarian-barrel",
+        "bowler-hero",
+        "freeze",
+        "goblin-cage-ev1",
+        "graveyard",
+        "knight",
+        "tornado"
+      ]
+    },
+    {
+      "rank": 108,
+      "uses": 294,
+      "share": 0.0012297241904315746,
+      "cumulative_share": 0.46047733375718386,
+      "cards": [
+        "bandit",
+        "battle-ram-ev1",
+        "electro-wizard-hero",
+        "fireball",
+        "furnace",
+        "pekka",
+        "royal-ghost",
+        "zap-ev1"
+      ]
+    },
+    {
+      "rank": 109,
+      "uses": 294,
+      "share": 0.0012297241904315746,
+      "cumulative_share": 0.4617070579476154,
+      "cards": [
+        "giant-hero",
+        "heal-spirit",
+        "mini-pekka-hero",
+        "skeletons",
+        "sparky",
+        "tornado",
+        "wizard-ev1",
+        "zap"
+      ]
+    },
+    {
+      "rank": 110,
+      "uses": 292,
+      "share": 0.0012213587197483667,
+      "cumulative_share": 0.4629284166673638,
+      "cards": [
+        "dart-goblin",
+        "electro-giant-ev1",
+        "fireball",
+        "goblin-gang",
+        "mighty-miner",
+        "minions",
+        "skeleton-barrel-ev1",
+        "suspicious-bush"
+      ]
+    },
+    {
+      "rank": 111,
+      "uses": 291,
+      "share": 0.0012171759844067627,
+      "cumulative_share": 0.4641455926517706,
+      "cards": [
+        "cannon-ev1",
+        "electro-spirit",
+        "furnace-ev1",
+        "hog-rider",
+        "lightning",
+        "mighty-miner",
+        "skeletons",
+        "the-log"
+      ]
+    },
+    {
+      "rank": 112,
+      "uses": 286,
+      "share": 0.0011962623076987426,
+      "cumulative_share": 0.4653418549594693,
+      "cards": [
+        "baby-dragon-ev1",
+        "balloon",
+        "barbarian-barrel",
+        "freeze",
+        "ice-wizard-hero",
+        "lumberjack",
+        "pekka-ev1",
+        "tornado"
+      ]
+    },
+    {
+      "rank": 113,
+      "uses": 285,
+      "share": 0.0011920795723571386,
+      "cumulative_share": 0.46653393453182646,
+      "cards": [
+        "electro-spirit",
+        "goblin-barrel",
+        "knight-hero",
+        "princess-ev1",
+        "rocket",
+        "skeletons",
+        "tesla-ev1",
+        "the-log"
+      ]
+    },
+    {
+      "rank": 114,
+      "uses": 280,
+      "share": 0.0011711658956491187,
+      "cumulative_share": 0.46770510042747554,
+      "cards": [
+        "baby-dragon-ev1",
+        "barbarians",
+        "fireball",
+        "flying-machine",
+        "lava-hound",
+        "mega-minion-hero",
+        "tombstone",
+        "zap-ev1"
+      ]
+    },
+    {
+      "rank": 115,
+      "uses": 278,
+      "share": 0.0011628004249659106,
+      "cumulative_share": 0.46886790085244145,
+      "cards": [
+        "dark-prince",
+        "elixir-collector",
+        "giant-hero",
+        "mini-pekka",
+        "minion-horde-ev1",
+        "rage",
+        "sparky",
+        "wizard-ev1"
+      ]
+    },
+    {
+      "rank": 116,
+      "uses": 273,
+      "share": 0.0011418867482578907,
+      "cumulative_share": 0.47000978760069934,
+      "cards": [
+        "arrows",
+        "elixir-golem",
+        "lightning",
+        "night-witch",
+        "rage",
+        "skeleton-army-ev1",
+        "skeleton-king",
+        "witch-ev1"
+      ]
+    },
+    {
+      "rank": 117,
+      "uses": 271,
+      "share": 0.0011335212775746828,
+      "cumulative_share": 0.47114330887827405,
+      "cards": [
+        "archer-queen",
+        "cannon-ev1",
+        "earthquake",
+        "electro-spirit",
+        "royal-delivery",
+        "royal-hogs-ev1",
+        "skeletons",
+        "the-log"
+      ]
+    },
+    {
+      "rank": 118,
+      "uses": 268,
+      "share": 0.0011209730715498708,
+      "cumulative_share": 0.4722642819498239,
+      "cards": [
+        "bomber",
+        "cannon-ev1",
+        "fire-spirit",
+        "giant-snowball-ev1",
+        "goblin-drill",
+        "knight-hero",
+        "rocket",
+        "skeletons"
+      ]
+    },
+    {
+      "rank": 119,
+      "uses": 266,
+      "share": 0.0011126076008666627,
+      "cumulative_share": 0.47337688955069057,
+      "cards": [
+        "barbarian-barrel-hero",
+        "electro-spirit",
+        "fireball",
+        "flying-machine",
+        "goblin-cage-ev1",
+        "royal-hogs",
+        "royal-recruits-ev1",
+        "zappies"
+      ]
+    },
+    {
+      "rank": 120,
+      "uses": 265,
+      "share": 0.0011084248655250587,
+      "cumulative_share": 0.4744853144162156,
+      "cards": [
+        "barbarian-barrel",
+        "bats-ev1",
+        "graveyard",
+        "ice-wizard-hero",
+        "knight",
+        "poison",
+        "skeletons",
+        "tesla-ev1"
+      ]
+    },
+    {
+      "rank": 121,
+      "uses": 265,
+      "share": 0.0011084248655250587,
+      "cumulative_share": 0.4755937392817407,
+      "cards": [
+        "cannon",
+        "dart-goblin",
+        "electro-spirit",
+        "princess",
+        "skeleton-army-ev1",
+        "skeleton-barrel-ev1",
+        "suspicious-bush",
+        "valkyrie-hero"
+      ]
+    },
+    {
+      "rank": 122,
+      "uses": 263,
+      "share": 0.0011000593948418509,
+      "cumulative_share": 0.4766937986765825,
+      "cards": [
+        "balloon-hero",
+        "barbarians",
+        "fireball",
+        "lava-hound",
+        "mega-minion-hero",
+        "skeleton-dragons",
+        "tombstone",
+        "zap-ev1"
+      ]
+    },
+    {
+      "rank": 123,
+      "uses": 262,
+      "share": 0.0010958766595002467,
+      "cumulative_share": 0.4777896753360828,
+      "cards": [
+        "bomber-ev1",
+        "elite-barbarians-ev1",
+        "freeze",
+        "hog-rider",
+        "ice-golem-hero",
+        "minions",
+        "tesla",
+        "zap"
+      ]
+    },
+    {
+      "rank": 124,
+      "uses": 257,
+      "share": 0.0010749629827922268,
+      "cumulative_share": 0.478864638318875,
+      "cards": [
+        "cannon-ev1",
+        "goblin-barrel",
+        "goblins",
+        "ice-spirit",
+        "mighty-miner",
+        "princess-ev1",
+        "rocket",
+        "the-log"
+      ]
+    },
+    {
+      "rank": 125,
+      "uses": 255,
+      "share": 0.001066597512109019,
+      "cumulative_share": 0.479931235830984,
+      "cards": [
+        "barbarian-barrel",
+        "fireball",
+        "knight",
+        "mortar-ev1",
+        "musketeer-hero",
+        "skeleton-barrel-ev1",
+        "skeleton-dragons",
+        "skeletons"
+      ]
+    },
+    {
+      "rank": 126,
+      "uses": 254,
+      "share": 0.0010624147767674147,
+      "cumulative_share": 0.48099365060775146,
+      "cards": [
+        "arrows",
+        "bats",
+        "giant-hero",
+        "mini-pekka-hero",
+        "minion-horde-ev1",
+        "skeleton-army",
+        "sparky",
+        "zap"
+      ]
+    },
+    {
+      "rank": 127,
+      "uses": 250,
+      "share": 0.0010456838354009988,
+      "cumulative_share": 0.48203933444315245,
+      "cards": [
+        "arrows",
+        "bomber",
+        "elite-barbarians-ev1",
+        "golem",
+        "lumberjack",
+        "mega-minion-hero",
+        "night-witch",
+        "zap-ev1"
+      ]
+    },
+    {
+      "rank": 128,
+      "uses": 248,
+      "share": 0.0010373183647177909,
+      "cumulative_share": 0.4830766528078702,
+      "cards": [
+        "fire-spirit",
+        "giant-snowball-ev1",
+        "goblin-drill-ev1",
+        "ice-wizard-hero",
+        "knight",
+        "poison",
+        "skeletons",
+        "tesla"
+      ]
+    },
+    {
+      "rank": 129,
+      "uses": 246,
+      "share": 0.0010289528940345828,
+      "cumulative_share": 0.4841056057019048,
+      "cards": [
+        "baby-dragon",
+        "electro-giant-ev1",
+        "fireball",
+        "golden-knight",
+        "inferno-dragon-ev1",
+        "lightning",
+        "tombstone",
+        "tornado"
+      ]
+    },
+    {
+      "rank": 130,
+      "uses": 244,
+      "share": 0.0010205874233513749,
+      "cumulative_share": 0.4851261931252562,
+      "cards": [
+        "arrows",
+        "bandit",
+        "electro-wizard-hero",
+        "elite-barbarians-ev1",
+        "furnace",
+        "golem",
+        "heal-spirit",
+        "lumberjack-ev1"
+      ]
+    },
+    {
+      "rank": 131,
+      "uses": 242,
+      "share": 0.0010122219526681668,
+      "cumulative_share": 0.4861384150779244,
+      "cards": [
+        "arrows",
+        "bandit",
+        "battle-ram-ev1",
+        "electro-wizard-hero",
+        "furnace",
+        "lumberjack-ev1",
+        "pekka",
+        "royal-ghost"
+      ]
+    },
+    {
+      "rank": 132,
+      "uses": 240,
+      "share": 0.001003856481984959,
+      "cumulative_share": 0.4871422715599093,
+      "cards": [
+        "barbarian-barrel",
+        "fireball",
+        "heal-spirit",
+        "hunter",
+        "ice-golem-hero",
+        "royal-ghost-ev1",
+        "royal-hogs-ev1",
+        "three-musketeers"
+      ]
+    },
+    {
+      "rank": 133,
+      "uses": 234,
+      "share": 0.0009787600699353348,
+      "cumulative_share": 0.48812103162984466,
+      "cards": [
+        "elite-barbarians-ev1",
+        "elixir-collector",
+        "fisherman",
+        "heal-spirit",
+        "knight-ev1",
+        "rage",
+        "royal-ghost",
+        "three-musketeers"
+      ]
+    },
+    {
+      "rank": 134,
+      "uses": 223,
+      "share": 0.0009327499811776909,
+      "cumulative_share": 0.48905378161102236,
+      "cards": [
+        "cannon-cart",
+        "clone",
+        "furnace-ev1",
+        "giant-skeleton",
+        "goblin-hut",
+        "skeleton-barrel-ev1",
+        "skeleton-dragons",
+        "tornado"
+      ]
+    },
+    {
+      "rank": 135,
+      "uses": 220,
+      "share": 0.000920201775152879,
+      "cumulative_share": 0.4899739833861752,
+      "cards": [
+        "arrows",
+        "dark-prince",
+        "electro-dragon-ev1",
+        "elite-barbarians-ev1",
+        "golem",
+        "lightning",
+        "mega-minion-hero",
+        "night-witch"
+      ]
+    },
+    {
+      "rank": 136,
+      "uses": 216,
+      "share": 0.000903470833786463,
+      "cumulative_share": 0.4908774542199617,
+      "cards": [
+        "arrows",
+        "battle-ram-ev1",
+        "electro-wizard-hero",
+        "giant-skeleton",
+        "heal-spirit",
+        "lumberjack-ev1",
+        "mother-witch",
+        "royal-ghost"
+      ]
+    },
+    {
+      "rank": 137,
+      "uses": 214,
+      "share": 0.000895105363103255,
+      "cumulative_share": 0.4917725595830649,
+      "cards": [
+        "cannon-ev1",
+        "fireball",
+        "hog-rider",
+        "ice-golem-hero",
+        "ice-spirit",
+        "musketeer-ev1",
+        "skeletons",
+        "the-log"
+      ]
+    },
+    {
+      "rank": 138,
+      "uses": 212,
+      "share": 0.000886739892420047,
+      "cumulative_share": 0.492659299475485,
+      "cards": [
+        "balloon",
+        "fireball",
+        "inferno-dragon-ev1",
+        "lava-hound",
+        "skeleton-dragons",
+        "tombstone",
+        "valkyrie-hero",
+        "zap-ev1"
+      ]
+    },
+    {
+      "rank": 139,
+      "uses": 210,
+      "share": 0.000878374421736839,
+      "cumulative_share": 0.4935376738972218,
+      "cards": [
+        "barbarian-barrel",
+        "battle-ram-ev1",
+        "elite-barbarians-ev1",
+        "giant-skeleton",
+        "mother-witch",
+        "vines",
+        "wizard-hero",
+        "zappies"
+      ]
+    },
+    {
+      "rank": 140,
+      "uses": 208,
+      "share": 0.000870008951053631,
+      "cumulative_share": 0.49440768284827546,
+      "cards": [
+        "dart-goblin",
+        "fireball",
+        "giant-snowball-ev1",
+        "goblin-drill",
+        "inferno-tower",
+        "skeleton-army-ev1",
+        "skeleton-king",
+        "wall-breakers"
+      ]
+    },
+    {
+      "rank": 141,
+      "uses": 207,
+      "share": 0.000865826215712027,
+      "cumulative_share": 0.4952735090639875,
+      "cards": [
+        "arrows",
+        "balloon-hero",
+        "barbarians",
+        "inferno-dragon-ev1",
+        "lava-hound",
+        "miner",
+        "skeleton-dragons",
+        "zap-ev1"
+      ]
+    },
+    {
+      "rank": 142,
+      "uses": 206,
+      "share": 0.0008616434803704231,
+      "cumulative_share": 0.4961351525443579,
+      "cards": [
+        "dark-prince",
+        "electro-wizard",
+        "elite-barbarians-ev1",
+        "giant-hero",
+        "heal-spirit",
+        "rage",
+        "sparky",
+        "zap-ev1"
+      ]
+    },
+    {
+      "rank": 143,
+      "uses": 205,
+      "share": 0.000857460745028819,
+      "cumulative_share": 0.4969926132893867,
+      "cards": [
+        "boss-bandit",
+        "dart-goblin-ev1",
+        "goblin-curse",
+        "goblin-gang",
+        "ice-spirit",
+        "rage",
+        "skeleton-barrel-ev1",
+        "suspicious-bush"
+      ]
+    },
+    {
+      "rank": 144,
+      "uses": 203,
+      "share": 0.000849095274345611,
+      "cumulative_share": 0.49784170856373233,
+      "cards": [
+        "arrows",
+        "bandit",
+        "battle-ram-ev1",
+        "electro-wizard",
+        "furnace",
+        "golden-knight",
+        "pekka",
+        "royal-ghost-ev1"
+      ]
+    },
+    {
+      "rank": 145,
+      "uses": 202,
+      "share": 0.0008449125390040071,
+      "cumulative_share": 0.49868662110273637,
+      "cards": [
+        "archers-ev1",
+        "fireball",
+        "ice-spirit",
+        "knight-hero",
+        "skeletons",
+        "tesla-ev1",
+        "the-log",
+        "x-bow"
+      ]
+    },
+    {
+      "rank": 146,
+      "uses": 200,
+      "share": 0.0008365470683207991,
+      "cumulative_share": 0.49952316817105713,
+      "cards": [
+        "balloon",
+        "barbarian-barrel",
+        "bomb-tower",
+        "giant-snowball",
+        "ice-golem-hero",
+        "miner",
+        "musketeer-ev1",
+        "skeletons-ev1"
+      ]
+    },
+    {
+      "rank": 147,
+      "uses": 200,
+      "share": 0.0008365470683207991,
+      "cumulative_share": 0.500359715239378,
+      "cards": [
+        "balloon-hero",
+        "bomber",
+        "fireball",
+        "giant-snowball",
+        "inferno-dragon-ev1",
+        "lava-hound",
+        "minions",
+        "skeleton-army-ev1"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+ "schema": "cr-native-ability-costs.v0",
+ "source": "files/logic",
+ "source_sha256": "1ee718c31c0d098e9b2dc188b556c9642c4e3e2bce771ccefc38b855d4ebe720",
+ "source_toml_files": 302,
+ "units": {
+  "ArcherQueen": {
+   "ability": "ArcherQueenRapid",
+   "elixir": 1
+  },
+  "ArcherQueen_Chess": {
+   "ability": "ArcherQueenRapid",
+   "elixir": 1
+  },
+  "BalloonHero": {
+   "ability": "BalloonHero_Ability",
+   "elixir": 2
+  },
+  "BarbLogBarbarianHero": {
+   "ability": "BarbLogHeroAbility",
+   "elixir": 1
+  },
+  "BerserkerHero": {
+   "ability": "BerserkerHeroAbility",
+   "elixir": 3
+  },
+  "BossBandit": {
+   "ability": "BossBandit_ability",
+   "elixir": 1
+  },
+  "BowlerHero": {
+   "ability": "BowlerHeroAbility",
+   "elixir": 2
+  },
+  "DarkPrinceHero": {
+   "ability": "DarkPrinceHero_Ability",
+   "elixir": 3
+  },
+  "DarkPrinceHero_Walking": {
+   "ability": "DarkPrinceHero_Ability",
+   "elixir": 3
+  },
+  "ElectroWizardHero": {
+   "ability": "ElectroWizardHero_Ability",
+   "elixir": 2
+  },
+  "EliteArcherHero": {
+   "ability": "EliteArcherHero_Ability",
+   "elixir": 2
+  },
+  "GiantBuffer": {
+   "ability": "giantbuffer_ability",
+   "elixir": 0
+  },
+  "GiantHero": {
+   "ability": "GiantHero_Ability",
+   "elixir": 2
+  },
+  "GoblinHero_Flag_Building": {
+   "ability": "GoblinHero_Ability",
+   "elixir": 1
+  },
+  "GoldenKnight": {
+   "ability": "GoldenKnightChain",
+   "elixir": 1
+  },
+  "IceGolemiteHero": {
+   "ability": "IceGolemiteHero_Ability",
+   "elixir": 2
+  },
+  "IceWizardHero": {
+   "ability": "IceWizardHero_ability",
+   "elixir": 2
+  },
+  "KnightHero": {
+   "ability": "Knight_hero_Ability",
+   "elixir": 2
+  },
+  "LittlePrince": {
+   "ability": "ChampGuardianAbility",
+   "elixir": 3
+  },
+  "MegaMinionHero": {
+   "ability": "MegaMinion_Teleport_Ability",
+   "elixir": 2
+  },
+  "MegaMonk": {
+   "ability": "MegaDeflect",
+   "elixir": 2
+  },
+  "MightyMiner": {
+   "ability": "MightyMinerLaneSwitch",
+   "elixir": 1
+  },
+  "MiniPekkaHero": {
+   "ability": "MiniPekkHeroAbility",
+   "elixir": 1
+  },
+  "Monk": {
+   "ability": "Deflect",
+   "elixir": 1
+  },
+  "MusketeerHero": {
+   "ability": "Musketeer_hero_Ability",
+   "elixir": 3
+  },
+  "SkeletonKing": {
+   "ability": "SkeletonKing",
+   "elixir": 2
+  },
+  "SuperHogRider_Terry": {
+   "ability": "SuperHogJump",
+   "elixir": 1
+  },
+  "TombstoneHero_Monster_Passive": {
+   "ability": "Tombstone_hero_Ability",
+   "elixir": 5
+  },
+  "ValkyrieHero": {
+   "ability": "ValkyrieHero_Ability",
+   "elixir": 3
+  },
+  "WizardHero": {
+   "ability": "WizardHeroAbility",
+   "elixir": 1
+  },
+  "goblinstein_doctor": {
+   "ability": "goblinstein_ability",
+   "elixir": 2
+  }
+ }
+}

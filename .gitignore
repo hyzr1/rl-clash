@@ -1,0 +1,15 @@
+/appdata/
+/core/build/
+**/build/
+**/.gradle/
+**/__pycache__/
+*.pyc
+*.pt
+*.bin
+*.zip
+*.exe
+*.dll
+*.jar
+!/training/free-finetune/crforge/gradle/wrapper/gradle-wrapper.jar
+.env
+.env.*

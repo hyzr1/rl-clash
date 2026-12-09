@@ -1,0 +1,6074 @@
+{
+ "abilities": {
+  "archerqueen": {
+   "classes": {
+    "0": {
+     "modal_count": 0,
+     "modal_share": null,
+     "n_events": 520,
+     "names": [],
+     "names_by_review": [],
+     "names_by_share": [],
+     "review_5_50": [],
+     "share": {
+      "RoyalDeliveryProjectile": 0.001923,
+      "WallbreakerProjectile_EV1": 0.001923
+     }
+    }
+   },
+   "names": []
+  },
+  "balloon": {
+   "classes": {
+    "0": {
+     "modal_count": 0,
+     "modal_share": null,
+     "n_events": 1,
+     "names": [],
+     "names_by_review": [],
+     "names_by_share": [],
+     "review_5_50": [],
+     "share": {}
+    },
+    "2": {
+     "modal_count": 0,
+     "modal_share": null,
+     "n_events": 170,
+     "names": [],
+     "names_by_review": [],
+     "names_by_share": [],
+     "review_5_50": [],
+     "share": {
+      "BarbarianRageDamage": 0.005882
+     }
+    }
+   },
+   "names": []
+  },
+  "barblog": {
+   "classes": {
+    "2": {
+     "modal_count": 0,
+     "modal_share": null,
+     "n_events": 145,
+     "names": [],
+     "names_by_review": [],
+     "names_by_share": [],
+     "review_5_50": [],
+     "share": {
+      "ElectroSpiritProjectile": 0.006897,
+      "GoblinDrill_EV1": 0.006897
+     }
+    }
+   },
+   "names": []
+  },
+  "berserker": {
+   "classes": {
+    "2": {
+     "modal_count": 0,
+     "modal_share": null,
+     "n_events": 106,
+     "names": [],
+     "names_by_review": [],
+     "names_by_share": [],
+     "review_5_50": [],
+     "share": {
+      "FireSpirits": 0.009434,
+      "FireSpiritsProjectile": 0.009434,
+      "Goblin": 0.009434,
+      "SpearGoblin": 0.009434
+     }
+    }
+   },
+   "names": []
+  },
+  "bossbandit": {
+   "classes": {
+    "0": {
+     "modal_count": 0,
+     "modal_share": null,
+     "n_events": 162,
+     "names": [],
+     "names_by_review": [],
+     "names_by_share": [],
+     "review_5_50": [],
+     "share": {}
+    }
+   },
+   "names": []
+  },
+  "bowler": {
+   "classes": {
+    "0": {
+     "modal_count": 0,
+     "modal_share": null,
+     "n_events": 1,
+     "names": [],
+     "names_by_review": [],
+     "names_by_share": [],
+     "review_5_50": [],
+     "share": {}
+    },
+    "2": {
+     "modal_count": 0,
+     "modal_share": null,
+     "n_events": 453,
+     "names": [],
+     "names_by_review": [],
+     "names_by_share": [],
+     "review_5_50": [],
+     "share": {
+      "Graveyard_rework_Skeleton": 0.002208
+     }
+    }
+   },
+   "names": []
+  },
+  "darkprince": {
+   "classes": {
+    "2": {
+     "modal_count": 1,
+     "modal_share": 0.979381,
+     "n_events": 97,
+     "names": [
+      "DarkPrinceHero_Mount"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "DarkPrinceHero_Mount"
+     ],
+     "review_5_50": [],
+     "share": {
+      "DarkPrinceHero_Mount": 0.979381,
+      "Graveyard_rework_Skeleton": 0.010309,
+      "SkeletonBalloonEvoDummyAeO_DEATH": 0.010309
+     }
+    }
+   },
+   "names": [
+    "DarkPrinceHero_Mount"
+   ]
+  },
+  "electrowizard": {
+   "classes": {
+    "2": {
+     "modal_count": 0,
+     "modal_share": null,
+     "n_events": 506,
+     "names": [],
+     "names_by_review": [],
+     "names_by_share": [],
+     "review_5_50": [],
+     "share": {
+      "BarbarianRageDamage": 0.001976,
+      "FireSpirits": 0.003953,
+      "Ghost_EV1_Summon_Left": 0.001976,
+      "Ghost_EV1_Summon_Right": 0.001976,
+      "Graveyard_rework_Skeleton": 0.001976,
+      "HealSpirit": 0.003953,
+      "HealSpiritProjectile": 0.003953
+     }
+    }
+   },
+   "names": []
+  },
+  "elitearcher": {
+   "classes": {
+    "2": {
+     "modal_count": 0,
+     "modal_share": null,
+     "n_events": 24,
+     "names": [],
+     "names_by_review": [],
+     "names_by_share": [],
+     "review_5_50": [],
+     "share": {}
+    }
+   },
+   "names": []
+  },
+  "giant": {
+   "classes": {
+    "2": {
+     "modal_count": 0,
+     "modal_share": null,
+     "n_events": 102,
+     "names": [],
+     "names_by_review": [],
+     "names_by_share": [],
+     "review_5_50": [],
+     "share": {
+      "HealSpirit": 0.009804
+     }
+    }
+   },
+   "names": []
+  },
+  "goblins": {
+   "classes": {
+    "2": {
+     "modal_count": 0,
+     "modal_share": null,
+     "n_events": 94,
+     "names": [],
+     "names_by_review": [],
+     "names_by_share": [],
+     "review_5_50": [],
+     "share": {
+      "Barbarian": 0.010638,
+      "BarrelGoblin": 0.010638,
+      "Bat": 0.010638
+     }
+    }
+   },
+   "names": []
+  },
+  "goblinstein": {
+   "classes": {
+    "0": {
+     "modal_count": 0,
+     "modal_share": null,
+     "n_events": 78,
+     "names": [],
+     "names_by_review": [],
+     "names_by_share": [],
+     "review_5_50": [],
+     "share": {
+      "Barbarian": 0.012821,
+      "dead_goblinstein": 0.012821
+     }
+    }
+   },
+   "names": []
+  },
+  "goldenknight": {
+   "classes": {
+    "0": {
+     "modal_count": 0,
+     "modal_share": null,
+     "n_events": 298,
+     "names": [],
+     "names_by_review": [],
+     "names_by_share": [],
+     "review_5_50": [],
+     "share": {
+      "AngryBarbarian_EV1_RageAEO": 0.003356,
+      "FireSpiritsProjectile": 0.003356,
+      "Graveyard_rework_Skeleton": 0.003356
+     }
+    }
+   },
+   "names": []
+  },
+  "icegolemite": {
+   "classes": {
+    "2": {
+     "modal_count": 2,
+     "modal_share": 1.0,
+     "n_events": 27,
+     "names": [
+      "IceGolemiteHero_Damage_AEO",
+      "IceGolemiteHero_Slow_AEO"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "IceGolemiteHero_Damage_AEO",
+      "IceGolemiteHero_Slow_AEO"
+     ],
+     "review_5_50": [],
+     "share": {
+      "IceGolemiteHero_Damage_AEO": 1.0,
+      "IceGolemiteHero_Slow_AEO": 1.0
+     }
+    }
+   },
+   "names": [
+    "IceGolemiteHero_Damage_AEO",
+    "IceGolemiteHero_Slow_AEO"
+   ]
+  },
+  "icewizard": {
+   "classes": {
+    "2": {
+     "modal_count": 0,
+     "modal_share": null,
+     "n_events": 793,
+     "names": [],
+     "names_by_review": [],
+     "names_by_share": [],
+     "review_5_50": [
+      "IceWizardHeroProjectile"
+     ],
+     "share": {
+      "Barbarian": 0.001261,
+      "FireSpirits": 0.001261,
+      "Graveyard_rework_Skeleton": 0.002522,
+      "IceWizardHeroProjectile": 0.055485,
+      "IceWizardHero_FreezeAeo_Dummy": 0.002522,
+      "IceWizardHero_IceCube": 0.005044,
+      "Skeleton": 0.001261,
+      "SkeletonBalloonEvoDummyAeO_DEATH": 0.001261,
+      "SkeletonBalloonEvoDummyAeO_EXTRA": 0.001261,
+      "SpearGoblin_Dummy": 0.001261
+     }
+    }
+   },
+   "names": []
+  },
+  "knight": {
+   "classes": {
+    "2": {
+     "modal_count": 0,
+     "modal_share": null,
+     "n_events": 177,
+     "names": [],
+     "names_by_review": [],
+     "names_by_share": [],
+     "review_5_50": [],
+     "share": {
+      "Skeleton": 0.00565
+     }
+    }
+   },
+   "names": []
+  },
+  "littleprince": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 52,
+     "names": [
+      "DummySpawnLittlePrinceGuard"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "DummySpawnLittlePrinceGuard"
+     ],
+     "review_5_50": [],
+     "share": {
+      "DummySpawnLittlePrinceGuard": 1.0
+     }
+    }
+   },
+   "names": [
+    "DummySpawnLittlePrinceGuard"
+   ]
+  },
+  "megaminion": {
+   "classes": {
+    "2": {
+     "modal_count": 0,
+     "modal_share": null,
+     "n_events": 212,
+     "names": [],
+     "names_by_review": [],
+     "names_by_share": [],
+     "review_5_50": [],
+     "share": {}
+    }
+   },
+   "names": []
+  },
+  "mightyminer": {
+   "classes": {
+    "0": {
+     "modal_count": 0,
+     "modal_share": null,
+     "n_events": 384,
+     "names": [],
+     "names_by_review": [],
+     "names_by_share": [],
+     "review_5_50": [],
+     "share": {
+      "BarbLogProjectileRolling": 0.002604,
+      "FireSpiritsProjectile": 0.002604,
+      "FirecrackerFireworksSmall_EV1": 0.002604,
+      "Skeleton": 0.002604,
+      "SuspiciousBush_DummyAEO": 0.002604
+     }
+    }
+   },
+   "names": []
+  },
+  "minipekka": {
+   "classes": {
+    "2": {
+     "modal_count": 0,
+     "modal_share": null,
+     "n_events": 378,
+     "names": [],
+     "names_by_review": [],
+     "names_by_share": [],
+     "review_5_50": [],
+     "share": {
+      "AngryBarbarian_EV1_RageAEO": 0.002646
+     }
+    }
+   },
+   "names": []
+  },
+  "monk": {
+   "classes": {
+    "0": {
+     "modal_count": 0,
+     "modal_share": null,
+     "n_events": 158,
+     "names": [],
+     "names_by_review": [],
+     "names_by_share": [],
+     "review_5_50": [],
+     "share": {}
+    }
+   },
+   "names": []
+  },
+  "musketeer": {
+   "classes": {
+    "2": {
+     "modal_count": 0,
+     "modal_share": null,
+     "n_events": 149,
+     "names": [],
+     "names_by_review": [],
+     "names_by_share": [],
+     "review_5_50": [],
+     "share": {}
+    }
+   },
+   "names": []
+  },
+  "skeletonking": {
+   "classes": {
+    "0": {
+     "modal_count": 0,
+     "modal_share": null,
+     "n_events": 270,
+     "names": [],
+     "names_by_review": [],
+     "names_by_share": [],
+     "review_5_50": [],
+     "share": {
+      "ElixirGolem4": 0.003704,
+      "Skeleton": 0.003704,
+      "SkeletonArmy_EV1_Spectral": 0.003704
+     }
+    }
+   },
+   "names": []
+  },
+  "tombstone": {
+   "classes": {
+    "2": {
+     "modal_count": 0,
+     "modal_share": null,
+     "n_events": 74,
+     "names": [],
+     "names_by_review": [],
+     "names_by_share": [],
+     "review_5_50": [],
+     "share": {}
+    }
+   },
+   "names": []
+  },
+  "valkyrie": {
+   "classes": {
+    "2": {
+     "modal_count": 0,
+     "modal_share": null,
+     "n_events": 401,
+     "names": [],
+     "names_by_review": [],
+     "names_by_share": [],
+     "review_5_50": [],
+     "share": {
+      "BarrelGoblin": 0.007481,
+      "BlowDartPoisonAeO_baseDamage": 0.002494,
+      "BushGoblin": 0.002494,
+      "GoblinDummy": 0.002494,
+      "HogRider": 0.002494,
+      "SkeletonArmy_EV1_Spectral": 0.002494
+     }
+    }
+   },
+   "names": []
+  },
+  "wizard": {
+   "classes": {
+    "0": {
+     "modal_count": 0,
+     "modal_share": null,
+     "n_events": 1,
+     "names": [],
+     "names_by_review": [],
+     "names_by_share": [],
+     "review_5_50": [],
+     "share": {}
+    },
+    "2": {
+     "modal_count": 0,
+     "modal_share": null,
+     "n_events": 76,
+     "names": [],
+     "names_by_review": [],
+     "names_by_share": [],
+     "review_5_50": [],
+     "share": {}
+    }
+   },
+   "names": []
+  }
+ },
+ "asset_names": 450,
+ "class_rules": {
+  "plays/clone": {
+   "decision": "exclude",
+   "own": [
+    "Clone"
+   ],
+   "reason": "exclude: a copy made by Clone. Clone duplicates the owner's troops inside its radius at D; each copy is a new object of the original's name with play_birth = the Clone play and src_birth -1, so the names depend on the board at D, not on the card (evidence: in_root_group and src_birth_minus1 equal objects; copy_of_own_alive_same_asset_at_D counts copies whose original of the same asset is still alive at D). The card's own spawn is the Clone object (every play, modal count 1)",
+   "requires": "every object of the name in the class's events is in the play's root group (in_root_group == objects) with src_birth -1 (src_birth_minus1 == objects)",
+   "rule": "clone_copies"
+  }
+ },
+ "counts": {
+  "abilities_used": 5909,
+  "accepted_abilities": 5909,
+  "accepted_card_plays": 132011,
+  "games": 2000,
+  "mirror_plays_used": 128,
+  "plays_used": 132011,
+  "unnamed_assets": 0,
+  "unnamed_candidates": 0
+ },
+ "created_by": "tool",
+ "diagnostics_g7_preview": {
+  "link_miss_examples": [
+   [
+    "008YQY9UCUGR",
+    0,
+    23,
+    "electrospirit",
+    0,
+    3062,
+    4599,
+    []
+   ],
+   [
+    "008YQYYJR8VQ",
+    1,
+    12,
+    "bowler",
+    0,
+    2882,
+    3873,
+    [
+     "BowlerHero"
+    ]
+   ],
+   [
+    "00JYYLPC0R9U",
+    0,
+    74,
+    "skeletons",
+    0,
+    5815,
+    6217,
+    []
+   ],
+   [
+    "00JYYLQLC2Y9",
+    0,
+    7,
+    "bowler",
+    0,
+    2334,
+    5302,
+    [
+     "BowlerHero"
+    ]
+   ],
+   [
+    "00PYQY98LRRP",
+    0,
+    60,
+    "skeletons",
+    0,
+    5418,
+    6205,
+    []
+   ],
+   [
+    "00PYQYY02RY8",
+    0,
+    55,
+    "skeletons",
+    0,
+    5747,
+    6232,
+    []
+   ],
+   [
+    "00PYQYY02RY8",
+    1,
+    29,
+    "skeletons",
+    0,
+    3107,
+    6232,
+    []
+   ],
+   [
+    "00UYYYJ2J92P",
+    0,
+    32,
+    "firespirits",
+    0,
+    3565,
+    5056,
+    []
+   ],
+   [
+    "020YYPULJC9C",
+    1,
+    24,
+    "electrospirit",
+    0,
+    3005,
+    3848,
+    []
+   ],
+   [
+    "029YYJLVVPPG",
+    1,
+    45,
+    "electrospirit",
+    0,
+    4998,
+    5504,
+    []
+   ],
+   [
+    "02CY9PLYRGPV",
+    1,
+    16,
+    "bowler",
+    0,
+    3341,
+    3881,
+    [
+     "BowlerHero"
+    ]
+   ],
+   [
+    "02GYPQ9UGU9Y",
+    0,
+    25,
+    "skeletons",
+    0,
+    3094,
+    4980,
+    []
+   ]
+  ],
+  "link_misses_by_class": {
+   "balloon/0": 1,
+   "barblog/0": 1,
+   "bowler/0": 5,
+   "electrospirit/0": 6,
+   "firespirits/0": 2,
+   "heal/0": 2,
+   "icespirits/0": 1,
+   "musketeer/0": 1,
+   "skeletons/0": 10,
+   "wizard/0": 1
+  },
+  "link_share": 0.999768,
+  "link_share_union": 0.979471,
+  "plays_empty_class_names": 2689,
+  "plays_linking_root": 129292,
+  "plays_linking_union": 129301,
+  "plays_root_count_equal_modal": 129193,
+  "plays_with_names": 129322,
+  "plays_with_union_names": 132011,
+  "root_count_modal_share": 0.999234
+ },
+ "filters": {
+  "source": "drop src_birth = an HP object (family 5) other than the owner's King tower (the caster is allowed for abilities)",
+  "tower_shot": "drop a projectile whose src_birth is a tower entity and whose name is a tower-shot name (from a tower with play_birth -1 in >= 50% of its objects)",
+  "tower_shot_names": [
+   "CannoneerProjectile",
+   "ChefTower_pancake_projectile",
+   "ChefTower_spatula_projectile",
+   "KingProjectile",
+   "TowerKnifeThrowerProjectile",
+   "TowerPrincessProjectile"
+  ]
+ },
+ "g7_basis": {
+  "names": "per_class",
+  "reason": "measured on pilot r0 (NOTES2): per-class names give 0.9993 link share, the per-key union 0.979 (an unevolved Zap spawns nothing while the union holds Zap_EV1); the union is kept only as the spec's stored form",
+  "rule": "G7 spawn-link checks use the names of the play's own (key, el) class (classes[el].names), never the per-key union `names`"
+ },
+ "key_vocab": {
+  "path": "data/card_vocab_v7.json",
+  "revision": "r1",
+  "sha256": "ebb46a98de0c570b77fb3c9038dea7362150462530c99a0d6136a3e777112a8d"
+ },
+ "plays": {
+  "angrybarbarians": {
+   "classes": {
+    "0": {
+     "modal_count": 2,
+     "modal_share": 1.0,
+     "n_events": 669,
+     "names": [
+      "AngryBarbarian"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "AngryBarbarian"
+     ],
+     "review_5_50": [],
+     "share": {
+      "AngryBarbarian": 1.0,
+      "Bat": 0.001495,
+      "FireSpirits": 0.00299,
+      "HealSpiritProjectile": 0.001495,
+      "VoodooHog": 0.001495
+     }
+    },
+    "1": {
+     "modal_count": 2,
+     "modal_share": 1.0,
+     "n_events": 457,
+     "names": [
+      "AngryBarbarian_EV1",
+      "AngryBarbarian_EV1_2"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "AngryBarbarian_EV1",
+      "AngryBarbarian_EV1_2"
+     ],
+     "review_5_50": [],
+     "share": {
+      "AngryBarbarian_EV1": 1.0,
+      "AngryBarbarian_EV1_2": 1.0,
+      "Witch_EV1_Skeleton_Interval": 0.002188
+     }
+    }
+   },
+   "names": [
+    "AngryBarbarian",
+    "AngryBarbarian_EV1",
+    "AngryBarbarian_EV1_2"
+   ]
+  },
+  "archer": {
+   "classes": {
+    "0": {
+     "modal_count": 2,
+     "modal_share": 1.0,
+     "n_events": 571,
+     "names": [
+      "Archer"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "Archer"
+     ],
+     "review_5_50": [],
+     "share": {
+      "Archer": 1.0,
+      "Graveyard_rework_Skeleton": 0.001751,
+      "IceWizardHero_IceCube": 0.001751
+     }
+    },
+    "1": {
+     "modal_count": 2,
+     "modal_share": 1.0,
+     "n_events": 194,
+     "names": [
+      "Archer_EV1"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "Archer_EV1"
+     ],
+     "review_5_50": [],
+     "share": {
+      "Archer_EV1": 1.0,
+      "SpearGoblin_Dummy": 0.005155
+     }
+    }
+   },
+   "names": [
+    "Archer",
+    "Archer_EV1"
+   ]
+  },
+  "archerqueen": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 618,
+     "names": [
+      "ArcherQueen"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "ArcherQueen"
+     ],
+     "review_5_50": [],
+     "share": {
+      "ArcherQueen": 1.0,
+      "IceSpiritsProjectile": 0.001618,
+      "RoyalHog": 0.001618
+     }
+    }
+   },
+   "names": [
+    "ArcherQueen"
+   ]
+  },
+  "arrows": {
+   "classes": {
+    "0": {
+     "modal_count": 30,
+     "modal_share": 0.997566,
+     "n_events": 2054,
+     "names": [
+      "ArrowsSpell"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "ArrowsSpell"
+     ],
+     "review_5_50": [],
+     "share": {
+      "AngryBarbarian_EV1_RageAEO": 0.000974,
+      "ArrowsSpell": 1.0,
+      "Barbarian": 0.000487,
+      "ElixirGolem4": 0.000487,
+      "FireSpirits": 0.002434,
+      "FireSpiritsProjectile": 0.000974,
+      "Goblin": 0.000487,
+      "GoblinCurseGoblin": 0.000487,
+      "Graveyard_rework_Skeleton": 0.007303,
+      "RageBarbarianDummyForSpawn": 0.000487,
+      "Skeleton": 0.001461,
+      "SkeletonArmy_EV1_Spectral": 0.000487,
+      "SkeletonKingSkeleton": 0.000487,
+      "Witch_EV1_Healing_Skeleton": 0.000487
+     }
+    }
+   },
+   "names": [
+    "ArrowsSpell"
+   ]
+  },
+  "assassin": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 1960,
+     "names": [
+      "Assassin"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "Assassin"
+     ],
+     "review_5_50": [],
+     "share": {
+      "AngryBarbarian_EV1_RageAEO": 0.00051,
+      "Assassin": 1.0,
+      "BattleRam": 0.00051,
+      "FireSpirits": 0.002041,
+      "FireSpiritsProjectile": 0.00102,
+      "Furnace_rework": 0.00051,
+      "Ghost_EV1_Summon_Left": 0.00051,
+      "Ghost_EV1_Summon_Right": 0.00051,
+      "GiantSkeletonBomb": 0.00102,
+      "Goblin": 0.00051,
+      "HealSpirit": 0.00051,
+      "IceGolemiteDeathArea": 0.00051,
+      "IceGolemiteHero_Death_Aeo": 0.00051,
+      "RageBarbarianBottle": 0.00051,
+      "RageBarbarianBottleEvo": 0.00102,
+      "VoodooHog": 0.00051
+     }
+    }
+   },
+   "names": [
+    "Assassin"
+   ]
+  },
+  "axeman": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 336,
+     "names": [
+      "AxeMan"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "AxeMan"
+     ],
+     "review_5_50": [],
+     "share": {
+      "AxeMan": 1.0,
+      "GoblinHero_Flag_Building": 0.002976,
+      "RageBarbarianBottle": 0.002976
+     }
+    },
+    "1": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 159,
+     "names": [
+      "AxeMan_EV1"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "AxeMan_EV1"
+     ],
+     "review_5_50": [],
+     "share": {
+      "AxeMan_EV1": 1.0
+     }
+    }
+   },
+   "names": [
+    "AxeMan",
+    "AxeMan_EV1"
+   ]
+  },
+  "babydragon": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 1189,
+     "names": [
+      "BabyDragon"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "BabyDragon"
+     ],
+     "review_5_50": [],
+     "share": {
+      "BabyDragon": 1.0,
+      "GoblinBrawler": 0.000841,
+      "Graveyard_rework_Skeleton": 0.000841,
+      "Skeleton": 0.000841
+     }
+    },
+    "1": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 332,
+     "names": [
+      "BabyDragon_EV1"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "BabyDragon_EV1"
+     ],
+     "review_5_50": [],
+     "share": {
+      "BabyDragon_EV1": 1.0,
+      "Balloon": 0.003012,
+      "Skeleton": 0.003012
+     }
+    }
+   },
+   "names": [
+    "BabyDragon",
+    "BabyDragon_EV1"
+   ]
+  },
+  "balloon": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 0.995536,
+     "n_events": 224,
+     "names": [
+      "Balloon"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "Balloon"
+     ],
+     "review_5_50": [],
+     "share": {
+      "BabyDragon_EV1": 0.004464,
+      "Balloon": 0.995536,
+      "BalloonHero": 0.004464,
+      "LavaPups": 0.004464,
+      "SkeletonBalloon_EV1": 0.004464
+     }
+    },
+    "2": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 429,
+     "names": [
+      "BalloonHero"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "BalloonHero"
+     ],
+     "review_5_50": [],
+     "share": {
+      "BalloonHero": 1.0,
+      "GolemiteDeathExplosion": 0.002331,
+      "IceGolemite": 0.002331,
+      "Skeleton_EV1": 0.002331
+     }
+    }
+   },
+   "names": [
+    "Balloon",
+    "BalloonHero"
+   ]
+  },
+  "barbarianhut": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 3,
+     "names": [
+      "BarbarianHut"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "BarbarianHut"
+     ],
+     "review_5_50": [],
+     "share": {
+      "BarbarianHut": 1.0
+     }
+    }
+   },
+   "names": [
+    "BarbarianHut"
+   ]
+  },
+  "barbarians": {
+   "classes": {
+    "0": {
+     "modal_count": 5,
+     "modal_share": 1.0,
+     "n_events": 336,
+     "names": [
+      "Barbarian"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "Barbarian"
+     ],
+     "review_5_50": [],
+     "share": {
+      "Barbarian": 1.0,
+      "DartBarrellProjectile": 0.002976,
+      "Skeleton": 0.005952
+     }
+    },
+    "1": {
+     "modal_count": 5,
+     "modal_share": 0.990196,
+     "n_events": 102,
+     "names": [
+      "Barbarian_EV1"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "Barbarian_EV1"
+     ],
+     "review_5_50": [],
+     "share": {
+      "Barbarian_EV1": 1.0,
+      "LavaPups": 0.009804
+     }
+    }
+   },
+   "names": [
+    "Barbarian",
+    "Barbarian_EV1"
+   ]
+  },
+  "barblog": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 0.999797,
+     "n_events": 4934,
+     "names": [
+      "BarbLogProjectile"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "BarbLogProjectile"
+     ],
+     "review_5_50": [],
+     "share": {
+      "BarbLogHeroProjectile": 0.000203,
+      "BarbLogProjectile": 0.999797,
+      "Bat": 0.000203,
+      "Bomber_EV1": 0.000203,
+      "ElectroSpiritProjectile": 0.000203,
+      "FireSpirits": 0.000608,
+      "FireSpiritsProjectile": 0.000811,
+      "FirecrackerExplosion": 0.000405,
+      "FirecrackerFireworksSmall_EV1": 0.000608,
+      "FreezeIceGolemite": 0.000203,
+      "Goblin": 0.000203,
+      "GoblinBrawler": 0.000203,
+      "GolemDeathExplosion": 0.000405,
+      "Golemite": 0.000405,
+      "Graveyard_rework": 0.000203,
+      "Graveyard_rework_Skeleton": 0.001419,
+      "IceGolemiteDeathArea": 0.000203,
+      "IceWizardHero_IceCube": 0.000203,
+      "LighningSpell": 0.000203,
+      "Skeleton": 0.000405,
+      "SkeletonContainerNew": 0.000203,
+      "SkeletonKingSkeleton": 0.000203,
+      "SpearGoblin": 0.000203,
+      "SpearGoblinProjectile": 0.000203,
+      "SpearGoblin_Dummy": 0.001013,
+      "TombstoneHeroSkeleton": 0.000203,
+      "VoodooHog": 0.000405
+     }
+    },
+    "2": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 656,
+     "names": [
+      "BarbLogHeroProjectile"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "BarbLogHeroProjectile"
+     ],
+     "review_5_50": [],
+     "share": {
+      "BarbLogHeroProjectile": 1.0,
+      "BombTowerBomb": 0.001524,
+      "FireSpiritsProjectile": 0.001524,
+      "Ghost_EV1_Summon_Left": 0.001524,
+      "Ghost_EV1_Summon_Right": 0.001524,
+      "GoblinBrawler": 0.003049,
+      "SpearGoblin_Dummy": 0.001524
+     }
+    }
+   },
+   "names": [
+    "BarbLogHeroProjectile",
+    "BarbLogProjectile"
+   ]
+  },
+  "bats": {
+   "classes": {
+    "0": {
+     "modal_count": 5,
+     "modal_share": 0.999356,
+     "n_events": 1553,
+     "names": [
+      "Bat"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "Bat"
+     ],
+     "review_5_50": [],
+     "share": {
+      "Barbarian": 0.000644,
+      "Bat": 1.0,
+      "BombSkeletonProjectile_2_EV1": 0.000644,
+      "ChampionGuard": 0.000644,
+      "FireSpiritsProjectile": 0.000644,
+      "Graveyard_rework_Skeleton": 0.000644,
+      "IceWizardHero_IceCube": 0.000644,
+      "RageBarbarianBottle": 0.000644,
+      "Witch_EV1_Skeleton_Interval": 0.000644
+     }
+    },
+    "1": {
+     "modal_count": 5,
+     "modal_share": 1.0,
+     "n_events": 436,
+     "names": [
+      "Bat_EV1"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "Bat_EV1"
+     ],
+     "review_5_50": [],
+     "share": {
+      "Barbarian": 0.002294,
+      "Bat_EV1": 1.0,
+      "Skeleton": 0.002294
+     }
+    }
+   },
+   "names": [
+    "Bat",
+    "Bat_EV1"
+   ]
+  },
+  "battlehealer": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 173,
+     "names": [
+      "BattleHealer"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "BattleHealer"
+     ],
+     "review_5_50": [],
+     "share": {
+      "BattleHealer": 1.0
+     }
+    }
+   },
+   "names": [
+    "BattleHealer"
+   ]
+  },
+  "battleram": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 1067,
+     "names": [
+      "BattleRam"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "BattleRam"
+     ],
+     "review_5_50": [],
+     "share": {
+      "Assassin": 0.000937,
+      "BattleRam": 1.0,
+      "FireSpirits": 0.000937,
+      "Ghost_EV1_Summon_Left": 0.000937,
+      "Ghost_EV1_Summon_Right": 0.000937,
+      "VoodooHog": 0.001874
+     }
+    },
+    "1": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 346,
+     "names": [
+      "BattleRam_EV1"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "BattleRam_EV1"
+     ],
+     "review_5_50": [],
+     "share": {
+      "BattleRam_EV1": 1.0,
+      "FireSpirits": 0.00289
+     }
+    }
+   },
+   "names": [
+    "BattleRam",
+    "BattleRam_EV1"
+   ]
+  },
+  "berserker": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 242,
+     "names": [
+      "Berserker"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "Berserker"
+     ],
+     "review_5_50": [],
+     "share": {
+      "Barbarian": 0.004132,
+      "Berserker": 1.0,
+      "FireSpirits": 0.004132,
+      "FireSpiritsProjectile": 0.004132
+     }
+    },
+    "2": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 616,
+     "names": [
+      "BerserkerHero"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "BerserkerHero"
+     ],
+     "review_5_50": [],
+     "share": {
+      "AngryBarbarian_EV1_RageAEO": 0.001623,
+      "Barbarian": 0.001623,
+      "BerserkerHero": 1.0,
+      "FireSpirits": 0.001623,
+      "Skeleton": 0.001623
+     }
+    }
+   },
+   "names": [
+    "Berserker",
+    "BerserkerHero"
+   ]
+  },
+  "blowdartgoblin": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 1704,
+     "names": [
+      "BlowdartGoblin"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "BlowdartGoblin"
+     ],
+     "review_5_50": [],
+     "share": {
+      "BarrelGoblin": 0.000587,
+      "Bat": 0.000587,
+      "BlowDartPoisonAeO_baseDamage": 0.000587,
+      "BlowdartGoblin": 1.0,
+      "BushGoblin": 0.000587,
+      "ElectroSpiritProjectile": 0.001174,
+      "IceSpiritsProjectile": 0.000587,
+      "LogProjectileRolling": 0.000587,
+      "Skeleton": 0.001174,
+      "SkeletonArmy_EV1_Spectral": 0.001174,
+      "SkeletonContainerNew": 0.000587,
+      "SkeletonKingSkeleton": 0.000587,
+      "SuspiciousBush_DummyAEO": 0.001174,
+      "WallbreakerBarrelExplosion_EV1": 0.000587,
+      "WallbreakerProjectile": 0.000587,
+      "Wallbreaker_mini": 0.000587
+     }
+    },
+    "1": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 116,
+     "names": [
+      "BlowdartGoblin_EV1"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "BlowdartGoblin_EV1"
+     ],
+     "review_5_50": [],
+     "share": {
+      "BlowdartGoblin_EV1": 1.0,
+      "BushGoblin": 0.008621,
+      "Skeleton": 0.008621
+     }
+    }
+   },
+   "names": [
+    "BlowdartGoblin",
+    "BlowdartGoblin_EV1"
+   ]
+  },
+  "bomber": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 791,
+     "names": [
+      "Bomber"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "Bomber"
+     ],
+     "review_5_50": [],
+     "share": {
+      "AngryBarbarian_EV1_RageAEO": 0.001264,
+      "Bomber": 1.0,
+      "GoblinDrill_EV1": 0.001264,
+      "RoyalDeliveryArea": 0.001264
+     }
+    },
+    "1": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 38,
+     "names": [
+      "Bomber_EV1"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "Bomber_EV1"
+     ],
+     "review_5_50": [],
+     "share": {
+      "BarbLogProjectile": 0.026316,
+      "Bomber_EV1": 1.0,
+      "Tornado": 0.026316
+     }
+    }
+   },
+   "names": [
+    "Bomber",
+    "Bomber_EV1"
+   ]
+  },
+  "bombtower": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 332,
+     "names": [
+      "BombTower"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "BombTower"
+     ],
+     "review_5_50": [],
+     "share": {
+      "BombTower": 1.0
+     }
+    }
+   },
+   "names": [
+    "BombTower"
+   ]
+  },
+  "bossbandit": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 181,
+     "names": [
+      "BossBandit"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "BossBandit"
+     ],
+     "review_5_50": [],
+     "share": {
+      "BossBandit": 1.0,
+      "FireSpirits": 0.005525
+     }
+    }
+   },
+   "names": [
+    "BossBandit"
+   ]
+  },
+  "bowler": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 0.981481,
+     "n_events": 270,
+     "names": [
+      "Bowler"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "Bowler"
+     ],
+     "review_5_50": [],
+     "share": {
+      "Bowler": 0.981481,
+      "BowlerHero": 0.018519
+     }
+    },
+    "2": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 1210,
+     "names": [
+      "BowlerHero"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "BowlerHero"
+     ],
+     "review_5_50": [],
+     "share": {
+      "BowlerHero": 1.0,
+      "FireSpirits": 0.000826,
+      "FireSpiritsProjectile": 0.000826,
+      "Skeleton": 0.000826
+     }
+    }
+   },
+   "names": [
+    "Bowler",
+    "BowlerHero"
+   ]
+  },
+  "cannon": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 2304,
+     "names": [
+      "Cannon"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "Cannon"
+     ],
+     "review_5_50": [],
+     "share": {
+      "Barbarian": 0.000868,
+      "BarrelGoblin": 0.000868,
+      "Cannon": 1.0,
+      "FreezeIceGolemite": 0.000434,
+      "Graveyard_rework_Skeleton": 0.000434,
+      "IceGolemiteDeathArea": 0.000434,
+      "IceSpirits": 0.000434,
+      "IceSpiritsProjectile": 0.001302,
+      "RoyalDeliveryProjectile": 0.001736,
+      "Skeleton": 0.000868,
+      "SkeletonArmy_EV1_Spectral": 0.000434,
+      "Skeleton_EV1": 0.000868
+     }
+    },
+    "1": {
+     "modal_count": 10,
+     "modal_share": 1.0,
+     "n_events": 651,
+     "names": [
+      "Cannon_EV1",
+      "Cannon_EV1_barrage_aeo_JULIO",
+      "Cannon_EV1_barrage_aeo_fast",
+      "Cannon_EV1_barrage_aeo_slow"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "Cannon_EV1",
+      "Cannon_EV1_barrage_aeo_JULIO",
+      "Cannon_EV1_barrage_aeo_fast",
+      "Cannon_EV1_barrage_aeo_slow"
+     ],
+     "review_5_50": [],
+     "share": {
+      "Barbarian": 0.003072,
+      "Cannon_EV1": 1.0,
+      "Cannon_EV1_barrage_aeo_JULIO": 1.0,
+      "Cannon_EV1_barrage_aeo_fast": 1.0,
+      "Cannon_EV1_barrage_aeo_slow": 1.0,
+      "DeliveryRecruit": 0.001536,
+      "FreezeIceGolemite": 0.003072,
+      "Graveyard_rework_Skeleton": 0.001536,
+      "IceGolemiteDeathArea": 0.003072,
+      "IceSpiritsProjectile": 0.003072,
+      "RoyalDeliveryProjectile": 0.001536
+     }
+    }
+   },
+   "names": [
+    "Cannon",
+    "Cannon_EV1",
+    "Cannon_EV1_barrage_aeo_JULIO",
+    "Cannon_EV1_barrage_aeo_fast",
+    "Cannon_EV1_barrage_aeo_slow"
+   ]
+  },
+  "clone": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 72,
+     "names": [
+      "Clone"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "Clone"
+     ],
+     "review_5_50": [
+      "Bat",
+      "DarkWitch",
+      "DartBarrell",
+      "FireSpirits",
+      "Furnace_rework",
+      "GiantSkeleton",
+      "LavaHound",
+      "MegaMinionHero",
+      "MovingCannon",
+      "RageBarbarian",
+      "Skeleton",
+      "SkeletonBalloon",
+      "SkeletonDragon",
+      "Witch",
+      "Witch_EV1_Skeleton_Interval",
+      "ZapMachine"
+     ],
+     "share": {
+      "BabyDragon": 0.027778,
+      "Barbarian": 0.027778,
+      "BarrelGoblin": 0.013889,
+      "Bat": 0.069444,
+      "Clone": 1.0,
+      "DarkWitch": 0.055556,
+      "DartBarrell": 0.097222,
+      "ElectroWizardHero": 0.041667,
+      "FireSpirits": 0.055556,
+      "Furnace_rework": 0.055556,
+      "GiantSkeleton": 0.430556,
+      "GiantSkeletonBomb": 0.013889,
+      "Golem": 0.027778,
+      "Golemite": 0.013889,
+      "Knight": 0.041667,
+      "LavaHound": 0.097222,
+      "MegaMinionHero": 0.069444,
+      "MiniZapMachine": 0.041667,
+      "Minion": 0.027778,
+      "MovingCannon": 0.083333,
+      "RageBarbarian": 0.097222,
+      "Skeleton": 0.125,
+      "SkeletonBalloon": 0.430556,
+      "SkeletonDragon": 0.055556,
+      "ThreeMusketeer_Rework_Character_3": 0.013889,
+      "TombstoneHeroSkeleton": 0.013889,
+      "Witch": 0.125,
+      "WitchMother": 0.013889,
+      "Witch_EV1_Skeleton_Interval": 0.055556,
+      "Wizard": 0.013889,
+      "WizardHero": 0.013889,
+      "ZapMachine": 0.055556
+     }
+    }
+   },
+   "names": [
+    "Clone"
+   ]
+  },
+  "darkmagic": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 64,
+     "names": [
+      "DarkMagicAOE"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "DarkMagicAOE"
+     ],
+     "review_5_50": [],
+     "share": {
+      "DarkMagicAOE": 1.0
+     }
+    }
+   },
+   "names": [
+    "DarkMagicAOE"
+   ]
+  },
+  "darkprince": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 662,
+     "names": [
+      "DarkPrince"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "DarkPrince"
+     ],
+     "review_5_50": [],
+     "share": {
+      "AngryBarbarian_EV1_RageAEO": 0.001511,
+      "DarkPrince": 1.0,
+      "FireSpirits": 0.001511,
+      "VoodooHog": 0.001511
+     }
+    },
+    "2": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 532,
+     "names": [
+      "DarkPrinceHero"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "DarkPrinceHero"
+     ],
+     "review_5_50": [],
+     "share": {
+      "DarkPrinceHero": 1.0,
+      "Graveyard_rework_Skeleton": 0.003759,
+      "SpearGoblinProjectile": 0.00188,
+      "SpearGoblin_Dummy": 0.00188
+     }
+    }
+   },
+   "names": [
+    "DarkPrince",
+    "DarkPrinceHero"
+   ]
+  },
+  "darkwitch": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 659,
+     "names": [
+      "DarkWitch"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "DarkWitch"
+     ],
+     "review_5_50": [],
+     "share": {
+      "AngryBarbarian_EV1_RageAEO": 0.001517,
+      "DarkWitch": 1.0
+     }
+    }
+   },
+   "names": [
+    "DarkWitch"
+   ]
+  },
+  "dartbarrell": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 433,
+     "names": [
+      "DartBarrell"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "DartBarrell"
+     ],
+     "review_5_50": [],
+     "share": {
+      "DartBarrell": 1.0,
+      "GoblinCurseGoblin": 0.002309,
+      "Skeleton": 0.002309,
+      "TombstoneHeroSkeleton": 0.002309
+     }
+    }
+   },
+   "names": [
+    "DartBarrell"
+   ]
+  },
+  "earthquake": {
+   "classes": {
+    "0": {
+     "modal_count": 2,
+     "modal_share": 1.0,
+     "n_events": 647,
+     "names": [
+      "Earthquake",
+      "EarthquakeHiddenDamage"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "Earthquake",
+      "EarthquakeHiddenDamage"
+     ],
+     "review_5_50": [],
+     "share": {
+      "Earthquake": 1.0,
+      "EarthquakeHiddenDamage": 1.0,
+      "FirecrackerExplosion": 0.001546,
+      "FirecrackerExplosion_EV1": 0.003091,
+      "FirecrackerFireworksBig_EV1": 0.003091,
+      "IceSpiritsProjectile": 0.001546
+     }
+    }
+   },
+   "names": [
+    "Earthquake",
+    "EarthquakeHiddenDamage"
+   ]
+  },
+  "electrodragon": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 263,
+     "names": [
+      "ElectroDragon"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "ElectroDragon"
+     ],
+     "review_5_50": [],
+     "share": {
+      "ElectroDragon": 1.0,
+      "ElixirGolem4": 0.003802
+     }
+    },
+    "1": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 182,
+     "names": [
+      "electro_dragon_ev1"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "electro_dragon_ev1"
+     ],
+     "review_5_50": [],
+     "share": {
+      "PhoenixFireball": 0.005495,
+      "electro_dragon_ev1": 1.0
+     }
+    }
+   },
+   "names": [
+    "ElectroDragon",
+    "electro_dragon_ev1"
+   ]
+  },
+  "electrogiant": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 340,
+     "names": [
+      "ElectroGiant"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "ElectroGiant"
+     ],
+     "review_5_50": [],
+     "share": {
+      "ElectroGiant": 1.0,
+      "SpearGoblinProjectile": 0.002941
+     }
+    },
+    "1": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 210,
+     "names": [
+      "ElectroGiant_EV1"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "ElectroGiant_EV1"
+     ],
+     "review_5_50": [],
+     "share": {
+      "ElectroGiant_EV1": 1.0
+     }
+    }
+   },
+   "names": [
+    "ElectroGiant",
+    "ElectroGiant_EV1"
+   ]
+  },
+  "electrospirit": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 0.997709,
+     "n_events": 2619,
+     "names": [
+      "ElectroSpirit"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "ElectroSpirit"
+     ],
+     "review_5_50": [],
+     "share": {
+      "Barbarian": 0.001527,
+      "ElectroSpirit": 0.997709,
+      "FireSpirits": 0.000382,
+      "FireSpiritsProjectile": 0.000382,
+      "FirecrackerExplosion": 0.001527,
+      "FirecrackerExplosion_EV1": 0.000382,
+      "FirecrackerFireworksBig_EV1": 0.000382,
+      "LighningSpell": 0.000382,
+      "LogProjectileRolling": 0.000382,
+      "MightyMinerBomb": 0.000382,
+      "SkeletonArmy_EV1_Spectral": 0.000382,
+      "SpearGoblin_Dummy": 0.000764,
+      "TombstoneHeroSkeleton": 0.000382
+     }
+    }
+   },
+   "names": [
+    "ElectroSpirit"
+   ]
+  },
+  "electrowizard": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 661,
+     "names": [
+      "ElectroWizard"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "ElectroWizard"
+     ],
+     "review_5_50": [],
+     "share": {
+      "ElectroWizard": 1.0
+     }
+    },
+    "2": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 1261,
+     "names": [
+      "ElectroWizardHero"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "ElectroWizardHero"
+     ],
+     "review_5_50": [],
+     "share": {
+      "AngryBarbarian_EV1_RageAEO": 0.000793,
+      "ElectroWizardHero": 1.0,
+      "FireSpirits": 0.003965,
+      "FireSpiritsProjectile": 0.001586,
+      "GoblinCurseGoblin": 0.000793,
+      "RageBarbarianBottle": 0.000793,
+      "VoodooHog": 0.003172
+     }
+    }
+   },
+   "names": [
+    "ElectroWizard",
+    "ElectroWizardHero"
+   ]
+  },
+  "elitearcher": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 269,
+     "names": [
+      "EliteArcher"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "EliteArcher"
+     ],
+     "review_5_50": [],
+     "share": {
+      "EliteArcher": 1.0
+     }
+    },
+    "2": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 166,
+     "names": [
+      "EliteArcherHero"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "EliteArcherHero"
+     ],
+     "review_5_50": [],
+     "share": {
+      "EliteArcherHero": 1.0,
+      "FireSpiritsProjectile": 0.006024
+     }
+    }
+   },
+   "names": [
+    "EliteArcher",
+    "EliteArcherHero"
+   ]
+  },
+  "elixircollector": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 342,
+     "names": [
+      "ElixirCollector"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "ElixirCollector"
+     ],
+     "review_5_50": [],
+     "share": {
+      "Bat": 0.002924,
+      "ElixirCollector": 1.0
+     }
+    }
+   },
+   "names": [
+    "ElixirCollector"
+   ]
+  },
+  "elixirgolem": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 394,
+     "names": [
+      "ElixirGolem1"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "ElixirGolem1"
+     ],
+     "review_5_50": [],
+     "share": {
+      "Bat": 0.002538,
+      "ElixirGolem1": 1.0,
+      "ElixirGolem2": 0.002538,
+      "ElixirGolem4": 0.002538,
+      "GoblinCurseGoblin": 0.002538,
+      "Skeleton": 0.002538
+     }
+    }
+   },
+   "names": [
+    "ElixirGolem1"
+   ]
+  },
+  "fireball": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 2489,
+     "names": [
+      "FireballSpell"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "FireballSpell"
+     ],
+     "review_5_50": [],
+     "share": {
+      "Barbarian": 0.000804,
+      "Bat": 0.000402,
+      "ElectroSpiritProjectile": 0.000804,
+      "FireSpirits": 0.000402,
+      "FireSpiritsProjectile": 0.000402,
+      "FireballSpell": 1.0,
+      "Ghost_EV1_Summon_Left": 0.000402,
+      "Ghost_EV1_Summon_Right": 0.000402,
+      "Goblin": 0.001205,
+      "Graveyard_rework_Skeleton": 0.000804,
+      "IceSpiritsProjectile": 0.000402,
+      "MusketeerProjectile": 0.000402,
+      "Skeleton": 0.001205,
+      "SkeletonArmy_EV1_Spectral": 0.000402,
+      "SkeletonContainerNew": 0.000402,
+      "SpearGoblin_Dummy": 0.000402,
+      "TowerCannonball": 0.000402,
+      "VoodooHog": 0.000402
+     }
+    }
+   },
+   "names": [
+    "FireballSpell"
+   ]
+  },
+  "firecracker": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 802,
+     "names": [
+      "Firecracker"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "Firecracker"
+     ],
+     "review_5_50": [],
+     "share": {
+      "Barbarian": 0.001247,
+      "Firecracker": 1.0,
+      "HogRider": 0.001247,
+      "IceSpirits": 0.001247,
+      "IceSpiritsProjectile": 0.001247
+     }
+    },
+    "1": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 240,
+     "names": [
+      "Firecracker_EV1"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "Firecracker_EV1"
+     ],
+     "review_5_50": [],
+     "share": {
+      "Barbarian": 0.004167,
+      "FirecrackerExplosion": 0.004167,
+      "Firecracker_EV1": 1.0,
+      "MightyMinerBomb": 0.004167
+     }
+    }
+   },
+   "names": [
+    "Firecracker",
+    "Firecracker_EV1"
+   ]
+  },
+  "firespirithut": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 1914,
+     "names": [
+      "Furnace_rework"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "Furnace_rework"
+     ],
+     "review_5_50": [],
+     "share": {
+      "Assassin": 0.000522,
+      "ElectroSpiritProjectile": 0.000522,
+      "FireSpirits": 0.001045,
+      "FireSpiritsProjectile": 0.001045,
+      "Furnace_rework": 1.0,
+      "Graveyard_rework_Skeleton": 0.000522,
+      "HealSpirit": 0.001045,
+      "SpearGoblin_Dummy": 0.000522
+     }
+    },
+    "1": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 261,
+     "names": [
+      "Furnace_EV1"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "Furnace_EV1"
+     ],
+     "review_5_50": [],
+     "share": {
+      "BarbarianRageDamage": 0.003831,
+      "Furnace_EV1": 1.0,
+      "SpearGoblin_Dummy": 0.003831
+     }
+    }
+   },
+   "names": [
+    "Furnace_EV1",
+    "Furnace_rework"
+   ]
+  },
+  "firespirits": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 0.997674,
+     "n_events": 860,
+     "names": [
+      "FireSpirits"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "FireSpirits"
+     ],
+     "review_5_50": [],
+     "share": {
+      "BarrelGoblin": 0.001163,
+      "BlowdartGoblinProjectile": 0.001163,
+      "BushGoblin": 0.001163,
+      "ElectroSpiritProjectile": 0.001163,
+      "FireSpirits": 0.997674,
+      "GoblinDemolisherDeathProjectile": 0.001163,
+      "GoblinDummy": 0.001163,
+      "SkeletonKingSkeleton": 0.001163
+     }
+    }
+   },
+   "names": [
+    "FireSpirits"
+   ]
+  },
+  "fisherman": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 340,
+     "names": [
+      "Fisherman"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "Fisherman"
+     ],
+     "review_5_50": [],
+     "share": {
+      "BarbLogBarbarianHero": 0.002941,
+      "Fisherman": 1.0,
+      "SkeletonKingSkeleton": 0.002941
+     }
+    }
+   },
+   "names": [
+    "Fisherman"
+   ]
+  },
+  "freeze": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 399,
+     "names": [
+      "Freeze"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "Freeze"
+     ],
+     "review_5_50": [],
+     "share": {
+      "Freeze": 1.0,
+      "Graveyard_rework_Skeleton": 0.007519,
+      "IceGolemiteDeathArea": 0.002506,
+      "IceGolemiteHero_Death_Aeo": 0.002506,
+      "SkeletonArmy_EV1_Spectral": 0.002506,
+      "Skeleton_EV1": 0.002506,
+      "VoodooHog": 0.002506
+     }
+    }
+   },
+   "names": [
+    "Freeze"
+   ]
+  },
+  "ghost": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 1752,
+     "names": [
+      "Ghost"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "Ghost"
+     ],
+     "review_5_50": [],
+     "share": {
+      "Barbarian": 0.000571,
+      "ElectroSpiritProjectile": 0.000571,
+      "FireSpirits": 0.001142,
+      "FireSpiritsProjectile": 0.001712,
+      "FreezeIceGolemite": 0.000571,
+      "Ghost": 1.0,
+      "GoblinHero_Flag_Building": 0.000571,
+      "HealSpiritProjectile": 0.001142,
+      "IceGolemiteDeathArea": 0.001142,
+      "IceGolemiteHero_Death_Aeo": 0.000571,
+      "SpearGoblin": 0.000571,
+      "SpearGoblin_Dummy": 0.001142,
+      "SuspiciousBush_DummyAEO": 0.000571
+     }
+    },
+    "1": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 356,
+     "names": [
+      "Ghost_EV1"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "Ghost_EV1"
+     ],
+     "review_5_50": [],
+     "share": {
+      "ElectroSpiritProjectile": 0.002809,
+      "FireSpiritsProjectile": 0.005618,
+      "Ghost_EV1": 1.0,
+      "SpearGoblin_Dummy": 0.002809,
+      "WizardHero_DamageAEO": 0.002809,
+      "WizardHero_MiniTornadoAEO": 0.002809
+     }
+    }
+   },
+   "names": [
+    "Ghost",
+    "Ghost_EV1"
+   ]
+  },
+  "giant": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 755,
+     "names": [
+      "Giant"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "Giant"
+     ],
+     "review_5_50": [],
+     "share": {
+      "Giant": 1.0,
+      "Graveyard_rework_Skeleton": 0.001325,
+      "HealSpirit": 0.001325,
+      "Skeleton": 0.001325,
+      "Witch_EV1_Skeleton_Interval": 0.002649
+     }
+    },
+    "1": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 234,
+     "names": [
+      "Giant_EV1"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "Giant_EV1"
+     ],
+     "review_5_50": [],
+     "share": {
+      "Giant_EV1": 1.0,
+      "HealSpirit": 0.004274
+     }
+    },
+    "2": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 488,
+     "names": [
+      "GiantHero"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "GiantHero"
+     ],
+     "review_5_50": [],
+     "share": {
+      "AngryBarbarian_EV1_RageAEO": 0.004098,
+      "GiantHero": 1.0,
+      "PhoenixEgg": 0.002049
+     }
+    }
+   },
+   "names": [
+    "Giant",
+    "GiantHero",
+    "Giant_EV1"
+   ]
+  },
+  "giantbuffer": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 38,
+     "names": [
+      "GiantBuffer"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "GiantBuffer"
+     ],
+     "review_5_50": [],
+     "share": {
+      "GiantBuffer": 1.0
+     }
+    }
+   },
+   "names": [
+    "GiantBuffer"
+   ]
+  },
+  "giantskeleton": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 914,
+     "names": [
+      "GiantSkeleton"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "GiantSkeleton"
+     ],
+     "review_5_50": [],
+     "share": {
+      "Barbarian": 0.001094,
+      "FireSpirits": 0.003282,
+      "FireSpiritsProjectile": 0.002188,
+      "GiantSkeleton": 1.0,
+      "HealSpiritProjectile": 0.003282,
+      "SpearGoblin_Dummy": 0.001094
+     }
+    }
+   },
+   "names": [
+    "GiantSkeleton"
+   ]
+  },
+  "goblinbarrel": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 1538,
+     "names": [
+      "GoblinBarrelSpell"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "GoblinBarrelSpell"
+     ],
+     "review_5_50": [],
+     "share": {
+      "FireSpirits": 0.00065,
+      "FireSpiritsProjectile": 0.00065,
+      "GoblinBarrelSpell": 1.0,
+      "GoblinHero_Flag_Building": 0.00065,
+      "HogRider": 0.0013,
+      "IceSpiritsProjectile": 0.00065,
+      "Princess_EV1_projectile_aeo": 0.00065,
+      "SkeletonArmy_EV1_Spectral": 0.0013
+     }
+    },
+    "1": {
+     "modal_count": 2,
+     "modal_share": 1.0,
+     "n_events": 382,
+     "names": [
+      "GoblinBarrelSpell_EV1",
+      "GoblinBarrelSpell_EV1_Decoy"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "GoblinBarrelSpell_EV1",
+      "GoblinBarrelSpell_EV1_Decoy"
+     ],
+     "review_5_50": [],
+     "share": {
+      "GoblinBarrelSpell_EV1": 1.0,
+      "GoblinBarrelSpell_EV1_Decoy": 1.0,
+      "SkeletonArmy_EV1_Spectral": 0.005236
+     }
+    }
+   },
+   "names": [
+    "GoblinBarrelSpell",
+    "GoblinBarrelSpell_EV1",
+    "GoblinBarrelSpell_EV1_Decoy"
+   ]
+  },
+  "goblincage": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 472,
+     "names": [
+      "GoblinCage"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "GoblinCage"
+     ],
+     "review_5_50": [],
+     "share": {
+      "GoblinCage": 1.0
+     }
+    },
+    "1": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 91,
+     "names": [
+      "GoblinCage_EV1_TEMPNAME"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "GoblinCage_EV1_TEMPNAME"
+     ],
+     "review_5_50": [],
+     "share": {
+      "GoblinCage_EV1_TEMPNAME": 1.0
+     }
+    }
+   },
+   "names": [
+    "GoblinCage",
+    "GoblinCage_EV1_TEMPNAME"
+   ]
+  },
+  "goblincurse": {
+   "classes": {
+    "0": {
+     "modal_count": 2,
+     "modal_share": 1.0,
+     "n_events": 280,
+     "names": [
+      "GoblinCurse",
+      "GoblinCurseBase"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "GoblinCurse",
+      "GoblinCurseBase"
+     ],
+     "review_5_50": [],
+     "share": {
+      "ElectroSpiritProjectile": 0.003571,
+      "GoblinCurse": 1.0,
+      "GoblinCurseBase": 1.0,
+      "Graveyard_rework_Skeleton": 0.007143,
+      "SkeletonArmy_EV1_Spectral": 0.003571,
+      "SkeletonKingSkeleton": 0.007143,
+      "TombstoneHeroSkeleton": 0.003571
+     }
+    }
+   },
+   "names": [
+    "GoblinCurse",
+    "GoblinCurseBase"
+   ]
+  },
+  "goblindemolisher": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 375,
+     "names": [
+      "GoblinDemolisher"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "GoblinDemolisher"
+     ],
+     "review_5_50": [],
+     "share": {
+      "GoblinDemolisher": 1.0,
+      "GoblinDemolisherDeathProjectile": 0.002667,
+      "SkeletonKingSkeleton": 0.002667
+     }
+    }
+   },
+   "names": [
+    "GoblinDemolisher"
+   ]
+  },
+  "goblindrill": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 651,
+     "names": [
+      "GoblinDrillDig"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "GoblinDrillDig"
+     ],
+     "review_5_50": [],
+     "share": {
+      "FireSpirits": 0.003072,
+      "FireSpiritsProjectile": 0.001536,
+      "GoblinDrillDig": 1.0,
+      "KnightHero": 0.001536
+     }
+    },
+    "1": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 150,
+     "names": [
+      "GoblinDrill_EV1_Dig"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "GoblinDrill_EV1_Dig"
+     ],
+     "review_5_50": [],
+     "share": {
+      "FireSpirits": 0.006667,
+      "GoblinDrill_EV1_Dig": 1.0,
+      "Skeleton_EV1": 0.006667
+     }
+    }
+   },
+   "names": [
+    "GoblinDrillDig",
+    "GoblinDrill_EV1_Dig"
+   ]
+  },
+  "goblingang": {
+   "classes": {
+    "0": {
+     "modal_count": 6,
+     "modal_share": 0.99726,
+     "n_events": 1460,
+     "names": [
+      "Goblin_Stab",
+      "SpearGoblin"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "Goblin_Stab",
+      "SpearGoblin"
+     ],
+     "review_5_50": [],
+     "share": {
+      "BarrelGoblin": 0.00137,
+      "BlowDartPoisonAeO_midDamage": 0.000685,
+      "BushGoblin": 0.000685,
+      "Goblin_Stab": 1.0,
+      "IceSpiritsProjectile": 0.00137,
+      "Skeleton": 0.000685,
+      "SkeletonBalloonEvoDummyAeO_DEATH": 0.000685,
+      "SpearGoblin": 1.0,
+      "WallbreakerProjectile": 0.000685
+     }
+    }
+   },
+   "names": [
+    "Goblin_Stab",
+    "SpearGoblin"
+   ]
+  },
+  "goblingiant": {
+   "classes": {
+    "0": {
+     "modal_count": 3,
+     "modal_share": 1.0,
+     "n_events": 83,
+     "names": [
+      "GoblinGiant",
+      "SpearGoblinGiant"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "GoblinGiant",
+      "SpearGoblinGiant"
+     ],
+     "review_5_50": [],
+     "share": {
+      "GoblinGiant": 1.0,
+      "Skeleton": 0.012048,
+      "SpearGoblinGiant": 1.0
+     }
+    },
+    "1": {
+     "modal_count": 3,
+     "modal_share": 1.0,
+     "n_events": 52,
+     "names": [
+      "GoblinGiant_EV1",
+      "SpearGoblinGiant_EV1"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "GoblinGiant_EV1",
+      "SpearGoblinGiant_EV1"
+     ],
+     "review_5_50": [],
+     "share": {
+      "GoblinGiant_EV1": 1.0,
+      "SpearGoblinGiant_EV1": 1.0
+     }
+    }
+   },
+   "names": [
+    "GoblinGiant",
+    "GoblinGiant_EV1",
+    "SpearGoblinGiant",
+    "SpearGoblinGiant_EV1"
+   ]
+  },
+  "goblinhut": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 905,
+     "names": [
+      "GoblinHut_Rework"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "GoblinHut_Rework"
+     ],
+     "review_5_50": [],
+     "share": {
+      "Barbarian": 0.001105,
+      "FireSpirits": 0.003315,
+      "FireSpiritsProjectile": 0.00221,
+      "FreezeIceGolemite": 0.001105,
+      "GoblinHut_Rework": 1.0,
+      "Graveyard_rework_Skeleton": 0.00221,
+      "IceGolemiteDeathArea": 0.001105,
+      "Skeleton_EV1": 0.001105,
+      "SpearGoblin": 0.001105,
+      "SpearGoblin_Dummy": 0.001105
+     }
+    }
+   },
+   "names": [
+    "GoblinHut_Rework"
+   ]
+  },
+  "goblinmachine": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 16,
+     "names": [
+      "GoblinMachine"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "GoblinMachine"
+     ],
+     "review_5_50": [],
+     "share": {
+      "GoblinMachine": 1.0
+     }
+    }
+   },
+   "names": [
+    "GoblinMachine"
+   ]
+  },
+  "goblins": {
+   "classes": {
+    "0": {
+     "modal_count": 4,
+     "modal_share": 0.995708,
+     "n_events": 233,
+     "names": [
+      "Goblin_Stab"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "Goblin_Stab"
+     ],
+     "review_5_50": [],
+     "share": {
+      "Goblin_Stab": 1.0,
+      "IceSpiritsProjectile": 0.004292
+     }
+    },
+    "2": {
+     "modal_count": 4,
+     "modal_share": 0.992519,
+     "n_events": 401,
+     "names": [
+      "GoblinHero"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "GoblinHero"
+     ],
+     "review_5_50": [],
+     "share": {
+      "BlowDartPoisonAeO_baseDamage": 0.002494,
+      "GoblinHero": 1.0,
+      "HogRider": 0.002494,
+      "SkeletonContainerNew": 0.002494,
+      "SuspiciousBush_DummyAEO": 0.002494
+     }
+    }
+   },
+   "names": [
+    "GoblinHero",
+    "Goblin_Stab"
+   ]
+  },
+  "goblinstein": {
+   "classes": {
+    "0": {
+     "modal_count": 2,
+     "modal_share": 1.0,
+     "n_events": 271,
+     "names": [
+      "goblinstein",
+      "goblinstein_doctor"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "goblinstein",
+      "goblinstein_doctor"
+     ],
+     "review_5_50": [],
+     "share": {
+      "goblinstein": 1.0,
+      "goblinstein_doctor": 1.0
+     }
+    }
+   },
+   "names": [
+    "goblinstein",
+    "goblinstein_doctor"
+   ]
+  },
+  "goldenknight": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 416,
+     "names": [
+      "GoldenKnight"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "GoldenKnight"
+     ],
+     "review_5_50": [],
+     "share": {
+      "FireSpiritsProjectile": 0.002404,
+      "GoldenKnight": 1.0
+     }
+    }
+   },
+   "names": [
+    "GoldenKnight"
+   ]
+  },
+  "golem": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 591,
+     "names": [
+      "Golem"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "Golem"
+     ],
+     "review_5_50": [],
+     "share": {
+      "AngryBarbarian_EV1_RageAEO": 0.001692,
+      "Bat": 0.001692,
+      "Golem": 1.0,
+      "TombstoneHeroSkeleton": 0.001692
+     }
+    }
+   },
+   "names": [
+    "Golem"
+   ]
+  },
+  "graveyard": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 954,
+     "names": [
+      "Graveyard_rework"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "Graveyard_rework"
+     ],
+     "review_5_50": [],
+     "share": {
+      "BarbLogProjectile": 0.001048,
+      "Barbarian": 0.001048,
+      "FireSpirits": 0.001048,
+      "Graveyard_rework": 1.0,
+      "Skeleton": 0.001048,
+      "TombstoneHeroSkeleton": 0.001048
+     }
+    }
+   },
+   "names": [
+    "Graveyard_rework"
+   ]
+  },
+  "heal": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 0.998963,
+     "n_events": 1929,
+     "names": [
+      "HealSpirit"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "HealSpirit"
+     ],
+     "review_5_50": [],
+     "share": {
+      "AngryBarbarian_EV1_RageAEO": 0.001555,
+      "FireSpirits": 0.001037,
+      "FireSpiritsProjectile": 0.001037,
+      "GiantSkeletonBomb": 0.000518,
+      "HealSpirit": 0.998963,
+      "RageBarbarianDummyForSpawn": 0.000518,
+      "RageBarbarianEvoDummyForSpawn": 0.000518,
+      "RageDamage": 0.000518,
+      "Skeleton": 0.000518
+     }
+    }
+   },
+   "names": [
+    "HealSpirit"
+   ]
+  },
+  "hogrider": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 2123,
+     "names": [
+      "HogRider"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "HogRider"
+     ],
+     "review_5_50": [],
+     "share": {
+      "FireSpiritsProjectile": 0.000471,
+      "Firecracker": 0.000471,
+      "FirecrackerExplosion": 0.000471,
+      "FirecrackerExplosion_EV1": 0.000942,
+      "FirecrackerFireworksBig_EV1": 0.000942,
+      "FreezeIceGolemite": 0.000471,
+      "GoblinBarrelSpell": 0.000942,
+      "GoblinHero": 0.000471,
+      "GoblinHero_Flag_Building": 0.000471,
+      "HogRider": 1.0,
+      "IceGolemite": 0.000471,
+      "IceGolemiteDeathArea": 0.000471,
+      "IceSpiritsProjectile": 0.000471,
+      "LogProjectileRolling": 0.000471,
+      "MightyMiner": 0.000471,
+      "MightyMinerBomb": 0.000471,
+      "Skeleton_EV1": 0.000471,
+      "Witch_EV1_Skeleton_Interval": 0.000471
+     }
+    }
+   },
+   "names": [
+    "HogRider"
+   ]
+  },
+  "hunter": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 403,
+     "names": [
+      "Hunter"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "Hunter"
+     ],
+     "review_5_50": [],
+     "share": {
+      "BarbLogHeroProjectileRolling": 0.002481,
+      "Barbarian_EV1": 0.002481,
+      "GiantSkeletonBomb": 0.002481,
+      "Hunter": 1.0,
+      "Princess_EV1_projectile_aeo": 0.002481
+     }
+    },
+    "1": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 29,
+     "names": [
+      "Hunter_EV1"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "Hunter_EV1"
+     ],
+     "review_5_50": [],
+     "share": {
+      "Hunter_EV1": 1.0
+     }
+    }
+   },
+   "names": [
+    "Hunter",
+    "Hunter_EV1"
+   ]
+  },
+  "icegolemite": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 1286,
+     "names": [
+      "IceGolemite"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "IceGolemite"
+     ],
+     "review_5_50": [],
+     "share": {
+      "BalloonHero": 0.000778,
+      "Barbarian": 0.000778,
+      "DeliveryRecruit": 0.000778,
+      "FreezeIceGolemite": 0.000778,
+      "HogRider": 0.000778,
+      "IceGolemite": 1.0,
+      "IceGolemiteDeathArea": 0.000778,
+      "IceSpiritsProjectile": 0.002333,
+      "RageBarbarianEvoDummyForSpawn": 0.000778,
+      "Skeleton_EV1": 0.000778
+     }
+    },
+    "2": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 318,
+     "names": [
+      "IceGolemiteHero"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "IceGolemiteHero"
+     ],
+     "review_5_50": [],
+     "share": {
+      "BombTowerBomb": 0.003145,
+      "IceGolemiteHero": 1.0,
+      "IceSpiritsProjectile": 0.003145
+     }
+    }
+   },
+   "names": [
+    "IceGolemite",
+    "IceGolemiteHero"
+   ]
+  },
+  "icespirits": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 0.999683,
+     "n_events": 3152,
+     "names": [
+      "IceSpirits"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "IceSpirits"
+     ],
+     "review_5_50": [],
+     "share": {
+      "BarrelGoblin": 0.000317,
+      "Cannon": 0.000317,
+      "DeliveryRecruit": 0.000317,
+      "FireSpiritsProjectile": 0.000317,
+      "Firecracker": 0.000317,
+      "FirecrackerExplosion_EV1": 0.000317,
+      "FirecrackerFireworksBig_EV1": 0.000317,
+      "FreezeIceGolemite": 0.000635,
+      "IceGolemiteDeathArea": 0.000952,
+      "IceGolemiteHero_Death_Aeo": 0.000317,
+      "IceSpirits": 0.999683,
+      "MusketeerTurret": 0.000317,
+      "Princess_EV1_DeathFreeze_Damage": 0.000317,
+      "RoyalDeliveryProjectile": 0.000317,
+      "Skeleton": 0.000317,
+      "Skeleton_EV1": 0.001269
+     }
+    },
+    "1": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 16,
+     "names": [
+      "IceSpirits_EV1"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "IceSpirits_EV1"
+     ],
+     "review_5_50": [],
+     "share": {
+      "IceSpirits_EV1": 1.0
+     }
+    }
+   },
+   "names": [
+    "IceSpirits",
+    "IceSpirits_EV1"
+   ]
+  },
+  "icewizard": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 117,
+     "names": [
+      "IceWizard"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "IceWizard"
+     ],
+     "review_5_50": [],
+     "share": {
+      "IceWizard": 1.0
+     }
+    },
+    "2": {
+     "modal_count": 2,
+     "modal_share": 1.0,
+     "n_events": 2799,
+     "names": [
+      "IceWizardHero",
+      "IceWizardHeroFloatingCube"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "IceWizardHero",
+      "IceWizardHeroFloatingCube"
+     ],
+     "review_5_50": [],
+     "share": {
+      "Barbarian": 0.001072,
+      "FireSpirits": 0.001072,
+      "FireSpiritsProjectile": 0.000715,
+      "Graveyard_rework_Skeleton": 0.00393,
+      "IceWizardHero": 1.0,
+      "IceWizardHeroFloatingCube": 1.0,
+      "LighningSpell": 0.000357,
+      "LogProjectileRolling": 0.000357,
+      "Skeleton": 0.001072,
+      "SkeletonContainerNew": 0.000357,
+      "Skeleton_EV1": 0.000357,
+      "SpearGoblin": 0.000715,
+      "SpearGoblin_Dummy": 0.001072,
+      "TombstoneHeroSkeleton": 0.001072
+     }
+    }
+   },
+   "names": [
+    "IceWizard",
+    "IceWizardHero",
+    "IceWizardHeroFloatingCube"
+   ]
+  },
+  "infernodragon": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 506,
+     "names": [
+      "InfernoDragon"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "InfernoDragon"
+     ],
+     "review_5_50": [],
+     "share": {
+      "Barbarian": 0.001976,
+      "Goblin": 0.001976,
+      "GoblinCurseGoblin": 0.001976,
+      "InfernoDragon": 1.0,
+      "Skeleton": 0.003953
+     }
+    },
+    "1": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 148,
+     "names": [
+      "InfernoDragon_EV1"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "InfernoDragon_EV1"
+     ],
+     "review_5_50": [],
+     "share": {
+      "InfernoDragon_EV1": 1.0
+     }
+    }
+   },
+   "names": [
+    "InfernoDragon",
+    "InfernoDragon_EV1"
+   ]
+  },
+  "infernotower": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 424,
+     "names": [
+      "InfernoTower"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "InfernoTower"
+     ],
+     "review_5_50": [],
+     "share": {
+      "InfernoTower": 1.0,
+      "LogProjectileRolling": 0.002358,
+      "SkeletonArmy_EV1_Spectral": 0.002358
+     }
+    }
+   },
+   "names": [
+    "InfernoTower"
+   ]
+  },
+  "knight": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 2660,
+     "names": [
+      "Knight"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "Knight"
+     ],
+     "review_5_50": [],
+     "share": {
+      "Barbarian": 0.001128,
+      "FireSpirits": 0.001128,
+      "FireSpiritsProjectile": 0.001504,
+      "Graveyard_rework_Skeleton": 0.001128,
+      "Knight": 1.0,
+      "Skeleton": 0.000376,
+      "SkeletonBalloonEvoDummyAeO_DEATH": 0.000376,
+      "SpearGoblin": 0.000376,
+      "SpearGoblin_Dummy": 0.000376,
+      "TombstoneHeroSkeleton": 0.000376,
+      "Witch_EV1_Skeleton_Interval": 0.000376
+     }
+    },
+    "1": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 231,
+     "names": [
+      "Knight_EV1"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "Knight_EV1"
+     ],
+     "review_5_50": [],
+     "share": {
+      "Knight_EV1": 1.0
+     }
+    },
+    "2": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 1621,
+     "names": [
+      "KnightHero"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "KnightHero"
+     ],
+     "review_5_50": [],
+     "share": {
+      "BarrelGoblin": 0.000617,
+      "BlowDartPoisonAeO_baseDamage": 0.000617,
+      "BombTowerBomb": 0.000617,
+      "ElectroSpiritProjectile": 0.001234,
+      "FireSpiritsProjectile": 0.000617,
+      "Goblin": 0.000617,
+      "GoblinDemolisherDeathProjectile": 0.000617,
+      "GoblinDrillDig": 0.000617,
+      "IceSpiritsProjectile": 0.000617,
+      "KnightHero": 1.0,
+      "Skeleton_EV1": 0.000617,
+      "SnowballSpell_EV1_Rolling": 0.000617
+     }
+    }
+   },
+   "names": [
+    "Knight",
+    "KnightHero",
+    "Knight_EV1"
+   ]
+  },
+  "lavahound": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 329,
+     "names": [
+      "LavaHound"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "LavaHound"
+     ],
+     "review_5_50": [],
+     "share": {
+      "LavaHound": 1.0,
+      "Skeleton": 0.00304
+     }
+    }
+   },
+   "names": [
+    "LavaHound"
+   ]
+  },
+  "lightning": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 1011,
+     "names": [
+      "Lightning"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "Lightning"
+     ],
+     "review_5_50": [],
+     "share": {
+      "BarrelGoblin": 0.000989,
+      "FireSpiritsProjectile": 0.000989,
+      "Lightning": 1.0,
+      "PhoenixEgg": 0.000989,
+      "Skeleton": 0.000989,
+      "SkeletonKingSkeleton": 0.000989,
+      "SpearGoblin": 0.000989,
+      "SpearGoblin_Dummy": 0.000989
+     }
+    }
+   },
+   "names": [
+    "Lightning"
+   ]
+  },
+  "littleprince": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 120,
+     "names": [
+      "LittlePrince"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "LittlePrince"
+     ],
+     "review_5_50": [],
+     "share": {
+      "Goblin": 0.008333,
+      "Graveyard_rework_Skeleton": 0.008333,
+      "LittlePrince": 1.0
+     }
+    }
+   },
+   "names": [
+    "LittlePrince"
+   ]
+  },
+  "log": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 3539,
+     "names": [
+      "LogProjectile"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "LogProjectile"
+     ],
+     "review_5_50": [],
+     "share": {
+      "ArcherArrow": 0.000283,
+      "BarrelGoblin": 0.000565,
+      "BlowDartPoisonAeO_baseDamage": 0.000283,
+      "BushGoblin": 0.000283,
+      "DeliveryRecruit": 0.000283,
+      "FireSpiritsProjectile": 0.000848,
+      "FirecrackerExplosion": 0.000283,
+      "FirecrackerExplosion_EV1": 0.000283,
+      "FirecrackerFireworksBig_EV1": 0.000283,
+      "IceGolemiteDeathArea": 0.000283,
+      "IceGolemiteHero_Death_Aeo": 0.000283,
+      "IceSpiritsProjectile": 0.001413,
+      "LogProjectile": 1.0,
+      "Skeleton": 0.000283,
+      "SkeletonContainerNew": 0.000283,
+      "SkeletonKingSkeleton": 0.000283,
+      "Skeleton_EV1": 0.000848,
+      "SpearGoblin_Dummy": 0.000283
+     }
+    }
+   },
+   "names": [
+    "LogProjectile"
+   ]
+  },
+  "megaknight": {
+   "classes": {
+    "0": {
+     "modal_count": 2,
+     "modal_share": 1.0,
+     "n_events": 402,
+     "names": [
+      "MegaKnight",
+      "MegaKnightAppear"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "MegaKnight",
+      "MegaKnightAppear"
+     ],
+     "review_5_50": [],
+     "share": {
+      "GoblinBrawler": 0.002488,
+      "MegaKnight": 1.0,
+      "MegaKnightAppear": 1.0
+     }
+    },
+    "1": {
+     "modal_count": 2,
+     "modal_share": 1.0,
+     "n_events": 212,
+     "names": [
+      "MegaKnight_EV1",
+      "MegaKnight_EV1_appear"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "MegaKnight_EV1",
+      "MegaKnight_EV1_appear"
+     ],
+     "review_5_50": [],
+     "share": {
+      "FirecrackerExplosion": 0.004717,
+      "MegaKnight_EV1": 1.0,
+      "MegaKnight_EV1_appear": 1.0
+     }
+    }
+   },
+   "names": [
+    "MegaKnight",
+    "MegaKnightAppear",
+    "MegaKnight_EV1",
+    "MegaKnight_EV1_appear"
+   ]
+  },
+  "megaminion": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 152,
+     "names": [
+      "MegaMinion"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "MegaMinion"
+     ],
+     "review_5_50": [],
+     "share": {
+      "MegaMinion": 1.0
+     }
+    },
+    "2": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 707,
+     "names": [
+      "MegaMinionHero"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "MegaMinionHero"
+     ],
+     "review_5_50": [],
+     "share": {
+      "Barbarian": 0.001414,
+      "Bat": 0.002829,
+      "GolemDeathExplosion": 0.001414,
+      "Golemite": 0.001414,
+      "HealSpirit": 0.001414,
+      "MegaMinionHero": 1.0,
+      "RageBarbarianBottleEvo": 0.001414,
+      "Skeleton": 0.002829
+     }
+    }
+   },
+   "names": [
+    "MegaMinion",
+    "MegaMinionHero"
+   ]
+  },
+  "mergemaidenmounted": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 174,
+     "names": [
+      "MergeMaiden_Mounted",
+      "MergeMaiden_Normal"
+     ],
+     "names_by_review": [
+      "MergeMaiden_Normal"
+     ],
+     "names_by_share": [
+      "MergeMaiden_Mounted"
+     ],
+     "review_5_50": [
+      "MergeMaiden_Normal"
+     ],
+     "share": {
+      "Ghost_EV1_Summon_Left": 0.005747,
+      "Ghost_EV1_Summon_Right": 0.005747,
+      "MergeMaiden_Mounted": 0.626437,
+      "MergeMaiden_Normal": 0.373563,
+      "SuspiciousBush_DummyAEO": 0.005747
+     }
+    }
+   },
+   "names": [
+    "MergeMaiden_Mounted",
+    "MergeMaiden_Normal"
+   ]
+  },
+  "mightyminer": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 989,
+     "names": [
+      "MightyMiner"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "MightyMiner"
+     ],
+     "review_5_50": [],
+     "share": {
+      "Barbarian": 0.001011,
+      "ElectroSpiritProjectile": 0.001011,
+      "FireSpirits": 0.002022,
+      "FireSpiritsProjectile": 0.001011,
+      "FirecrackerExplosion": 0.001011,
+      "FirecrackerExplosion_EV1": 0.001011,
+      "FirecrackerFireworksBig_EV1": 0.001011,
+      "Goblin": 0.001011,
+      "HogRider": 0.001011,
+      "IceSpiritsProjectile": 0.001011,
+      "MightyMiner": 1.0,
+      "Princess_EV1_projectile_aeo": 0.001011,
+      "Witch_EV1_Skeleton_Interval": 0.001011
+     }
+    }
+   },
+   "names": [
+    "MightyMiner"
+   ]
+  },
+  "miner": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 843,
+     "names": [
+      "Miner"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "Miner"
+     ],
+     "review_5_50": [],
+     "share": {
+      "BalloonHero_Bomb": 0.001186,
+      "LavaPups": 0.001186,
+      "Miner": 1.0,
+      "SkeletonKingSkeleton": 0.001186,
+      "Skeleton_EV1": 0.001186,
+      "WallbreakerProjectile": 0.001186
+     }
+    }
+   },
+   "names": [
+    "Miner"
+   ]
+  },
+  "miniongiant": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 962,
+     "names": [
+      "MinionGiant"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "MinionGiant"
+     ],
+     "review_5_50": [],
+     "share": {
+      "Barbarian": 0.002079,
+      "MinionGiant": 1.0,
+      "Princess_EV1_DeathFreeze": 0.002079
+     }
+    }
+   },
+   "names": [
+    "MinionGiant"
+   ]
+  },
+  "minionhorde": {
+   "classes": {
+    "0": {
+     "modal_count": 6,
+     "modal_share": 1.0,
+     "n_events": 295,
+     "names": [
+      "Minion"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "Minion"
+     ],
+     "review_5_50": [],
+     "share": {
+      "MiniPekka": 0.00339,
+      "Minion": 1.0,
+      "VoodooHog": 0.00339
+     }
+    },
+    "1": {
+     "modal_count": 6,
+     "modal_share": 1.0,
+     "n_events": 215,
+     "names": [
+      "MinionHorde_EV1"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "MinionHorde_EV1"
+     ],
+     "review_5_50": [],
+     "share": {
+      "Barbarian": 0.004651,
+      "MinionHorde_EV1": 1.0,
+      "SkeletonContainerNew": 0.004651
+     }
+    }
+   },
+   "names": [
+    "Minion",
+    "MinionHorde_EV1"
+   ]
+  },
+  "minions": {
+   "classes": {
+    "0": {
+     "modal_count": 3,
+     "modal_share": 1.0,
+     "n_events": 730,
+     "names": [
+      "Minion"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "Minion"
+     ],
+     "review_5_50": [],
+     "share": {
+      "Minion": 1.0,
+      "TombstoneHeroSkeleton": 0.00137,
+      "VoodooHog": 0.00137
+     }
+    }
+   },
+   "names": [
+    "Minion"
+   ]
+  },
+  "minipekka": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 602,
+     "names": [
+      "MiniPekka"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "MiniPekka"
+     ],
+     "review_5_50": [],
+     "share": {
+      "AngryBarbarian_EV1_RageAEO": 0.001661,
+      "MiniPekka": 1.0,
+      "Minion": 0.001661
+     }
+    },
+    "2": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 1249,
+     "names": [
+      "MiniPekkaHero"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "MiniPekkaHero"
+     ],
+     "review_5_50": [],
+     "share": {
+      "AngryBarbarian_EV1_RageAEO": 0.001601,
+      "Barbarian": 0.000801,
+      "BattleHealerHeal": 0.000801,
+      "MiniPekkaHero": 1.0,
+      "VoodooHog": 0.000801
+     }
+    }
+   },
+   "names": [
+    "MiniPekka",
+    "MiniPekkaHero"
+   ]
+  },
+  "minisparkys": {
+   "classes": {
+    "0": {
+     "modal_count": 3,
+     "modal_share": 1.0,
+     "n_events": 839,
+     "names": [
+      "MiniZapMachine"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "MiniZapMachine"
+     ],
+     "review_5_50": [],
+     "share": {
+      "DartBarrellProjectile": 0.001192,
+      "Graveyard_rework_Skeleton": 0.002384,
+      "MiniZapMachine": 1.0,
+      "RageBarbarianEvoDummyForSpawn": 0.001192,
+      "Skeleton": 0.001192,
+      "VoodooHog": 0.001192,
+      "Witch_EV1_Skeleton_Interval": 0.001192
+     }
+    }
+   },
+   "names": [
+    "MiniZapMachine"
+   ]
+  },
+  "monk": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 230,
+     "names": [
+      "Monk"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "Monk"
+     ],
+     "review_5_50": [],
+     "share": {
+      "AngryBarbarian_EV1_RageAEO": 0.004348,
+      "DeliveryRecruit": 0.004348,
+      "Monk": 1.0
+     }
+    }
+   },
+   "names": [
+    "Monk"
+   ]
+  },
+  "mortar": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 766,
+     "names": [
+      "Mortar"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "Mortar"
+     ],
+     "review_5_50": [],
+     "share": {
+      "Barbarian": 0.001305,
+      "GoblinDemolisherDeathProjectile": 0.001305,
+      "Mortar": 1.0,
+      "SkeletonBalloonEvoDummyAeO_DEATH": 0.001305
+     }
+    },
+    "1": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 273,
+     "names": [
+      "Mortar_EV1"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "Mortar_EV1"
+     ],
+     "review_5_50": [],
+     "share": {
+      "Mortar_EV1": 1.0,
+      "Skeleton": 0.003663
+     }
+    }
+   },
+   "names": [
+    "Mortar",
+    "Mortar_EV1"
+   ]
+  },
+  "movingcannon": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 994,
+     "names": [
+      "MovingCannon"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "MovingCannon"
+     ],
+     "review_5_50": [],
+     "share": {
+      "FireSpirits": 0.001006,
+      "MovingCannon": 1.0,
+      "Skeleton": 0.002012,
+      "SkeletonContainerNew": 0.002012
+     }
+    }
+   },
+   "names": [
+    "MovingCannon"
+   ]
+  },
+  "musketeer": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 0.99802,
+     "n_events": 505,
+     "names": [
+      "Musketeer"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "Musketeer"
+     ],
+     "review_5_50": [],
+     "share": {
+      "FreezeIceGolemite": 0.00198,
+      "IceGolemiteDeathArea": 0.00198,
+      "Musketeer": 0.99802,
+      "MusketeerHero": 0.00198
+     }
+    },
+    "1": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 163,
+     "names": [
+      "Musketeer_EV1"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "Musketeer_EV1"
+     ],
+     "review_5_50": [],
+     "share": {
+      "FreezeIceGolemite": 0.006135,
+      "IceGolemiteDeathArea": 0.006135,
+      "Musketeer_EV1": 1.0
+     }
+    },
+    "2": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 810,
+     "names": [
+      "MusketeerHero"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "MusketeerHero"
+     ],
+     "review_5_50": [],
+     "share": {
+      "MusketeerHero": 1.0,
+      "SkeletonContainerNew": 0.001235,
+      "Skeleton_EV1": 0.001235
+     }
+    }
+   },
+   "names": [
+    "Musketeer",
+    "MusketeerHero",
+    "Musketeer_EV1"
+   ]
+  },
+  "pekka": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 481,
+     "names": [
+      "Pekka"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "Pekka"
+     ],
+     "review_5_50": [],
+     "share": {
+      "FireSpiritsProjectile": 0.002079,
+      "Pekka": 1.0
+     }
+    },
+    "1": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 114,
+     "names": [
+      "Pekka_EV1"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "Pekka_EV1"
+     ],
+     "review_5_50": [],
+     "share": {
+      "Pekka_EV1": 1.0
+     }
+    }
+   },
+   "names": [
+    "Pekka",
+    "Pekka_EV1"
+   ]
+  },
+  "phoenix": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 374,
+     "names": [
+      "Phoenix"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "Phoenix"
+     ],
+     "review_5_50": [],
+     "share": {
+      "Phoenix": 1.0,
+      "PhoenixEgg": 0.002674,
+      "TombstoneHeroSkeleton": 0.002674
+     }
+    }
+   },
+   "names": [
+    "Phoenix"
+   ]
+  },
+  "poison": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 1220,
+     "names": [
+      "Poison"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "Poison"
+     ],
+     "review_5_50": [],
+     "share": {
+      "DeliveryRecruit": 0.00082,
+      "ElectroSpiritProjectile": 0.001639,
+      "FireSpirits": 0.002459,
+      "FireSpiritsProjectile": 0.001639,
+      "Goblin": 0.001639,
+      "GoblinDrill": 0.001639,
+      "Graveyard_rework_Skeleton": 0.022131,
+      "Poison": 1.0,
+      "SpearGoblin_Dummy": 0.00082,
+      "TombstoneHeroSkeleton": 0.00082
+     }
+    }
+   },
+   "names": [
+    "Poison"
+   ]
+  },
+  "prince": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 450,
+     "names": [
+      "Prince"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "Prince"
+     ],
+     "review_5_50": [],
+     "share": {
+      "Prince": 1.0
+     }
+    }
+   },
+   "names": [
+    "Prince"
+   ]
+  },
+  "princess": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 1670,
+     "names": [
+      "Princess"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "Princess"
+     ],
+     "review_5_50": [],
+     "share": {
+      "BarrelGoblin": 0.001796,
+      "GoblinDummy": 0.000599,
+      "IceSpiritsProjectile": 0.000599,
+      "Princess": 1.0,
+      "Princess_EV1_DeathFreeze": 0.000599,
+      "SkeletonArmy_EV1_Spectral": 0.000599,
+      "Skeleton_EV1": 0.000599,
+      "WallbreakerProjectile": 0.000599
+     }
+    },
+    "1": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 177,
+     "names": [
+      "Princess_EV1"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "Princess_EV1"
+     ],
+     "review_5_50": [],
+     "share": {
+      "BarrelGoblin": 0.00565,
+      "Princess_EV1": 1.0
+     }
+    }
+   },
+   "names": [
+    "Princess",
+    "Princess_EV1"
+   ]
+  },
+  "rage": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 821,
+     "names": [
+      "RageBottle"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "RageBottle"
+     ],
+     "review_5_50": [],
+     "share": {
+      "AngryBarbarian_EV1_RageAEO": 0.002436,
+      "Bat": 0.001218,
+      "GolemDeathExplosion": 0.001218,
+      "Golemite": 0.001218,
+      "HealSpirit": 0.001218,
+      "HealSpiritProjectile": 0.003654,
+      "RageBottle": 1.0,
+      "Skeleton": 0.001218,
+      "SkeletonArmy_EV1_Spectral": 0.001218,
+      "Zap_EV1_SpawnAOE_medium": 0.001218
+     }
+    }
+   },
+   "names": [
+    "RageBottle"
+   ]
+  },
+  "ragebarbarian": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 909,
+     "names": [
+      "RageBarbarian"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "RageBarbarian"
+     ],
+     "review_5_50": [],
+     "share": {
+      "HealSpirit": 0.0011,
+      "RageBarbarian": 1.0
+     }
+    },
+    "1": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 211,
+     "names": [
+      "RageBarbarian_EV1"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "RageBarbarian_EV1"
+     ],
+     "review_5_50": [],
+     "share": {
+      "Barbarian": 0.004739,
+      "FireSpirits": 0.009479,
+      "RageBarbarian_EV1": 1.0,
+      "VoodooHog": 0.004739
+     }
+    }
+   },
+   "names": [
+    "RageBarbarian",
+    "RageBarbarian_EV1"
+   ]
+  },
+  "ramrider": {
+   "classes": {
+    "0": {
+     "modal_count": 2,
+     "modal_share": 1.0,
+     "n_events": 269,
+     "names": [
+      "Ram",
+      "RamRider"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "Ram",
+      "RamRider"
+     ],
+     "review_5_50": [],
+     "share": {
+      "BarbLogBarbarianHero": 0.003717,
+      "FireSpiritsProjectile": 0.003717,
+      "FirecrackerExplosion": 0.003717,
+      "Ram": 1.0,
+      "RamRider": 1.0
+     }
+    }
+   },
+   "names": [
+    "Ram",
+    "RamRider"
+   ]
+  },
+  "rascals": {
+   "classes": {
+    "0": {
+     "modal_count": 3,
+     "modal_share": 1.0,
+     "n_events": 1132,
+     "names": [
+      "RascalBoy",
+      "RascalGirl"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "RascalBoy",
+      "RascalGirl"
+     ],
+     "review_5_50": [],
+     "share": {
+      "BlowDartPoisonAeO_baseDamage": 0.000883,
+      "FireSpirits": 0.000883,
+      "FireSpiritsProjectile": 0.000883,
+      "Goblin": 0.000883,
+      "Goblin_dummy": 0.000883,
+      "RascalBoy": 1.0,
+      "RascalGirl": 1.0,
+      "Skeleton": 0.000883
+     }
+    }
+   },
+   "names": [
+    "RascalBoy",
+    "RascalGirl"
+   ]
+  },
+  "rocket": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 398,
+     "names": [
+      "RocketSpell"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "RocketSpell"
+     ],
+     "review_5_50": [],
+     "share": {
+      "GoblinHero_Flag_Building": 0.002513,
+      "Princess_EV1_projectile_aeo": 0.002513,
+      "RocketSpell": 1.0,
+      "SuspiciousBush_DummyAEO": 0.002513
+     }
+    }
+   },
+   "names": [
+    "RocketSpell"
+   ]
+  },
+  "ronin": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 364,
+     "names": [
+      "Ronin"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "Ronin"
+     ],
+     "review_5_50": [],
+     "share": {
+      "Ronin": 1.0
+     }
+    }
+   },
+   "names": [
+    "Ronin"
+   ]
+  },
+  "royaldelivery": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 430,
+     "names": [
+      "RoyalDeliveryArea"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "RoyalDeliveryArea"
+     ],
+     "review_5_50": [],
+     "share": {
+      "Bomber": 0.002326,
+      "FireSpiritsProjectile": 0.002326,
+      "IceSpiritsProjectile": 0.004651,
+      "LogProjectileRolling": 0.004651,
+      "RoyalDeliveryArea": 1.0,
+      "SpearGoblin_Dummy": 0.002326
+     }
+    }
+   },
+   "names": [
+    "RoyalDeliveryArea"
+   ]
+  },
+  "royalgiant": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 152,
+     "names": [
+      "RoyalGiant"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "RoyalGiant"
+     ],
+     "review_5_50": [],
+     "share": {
+      "RoyalGiant": 1.0
+     }
+    },
+    "1": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 101,
+     "names": [
+      "RoyalGiant_EV1"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "RoyalGiant_EV1"
+     ],
+     "review_5_50": [],
+     "share": {
+      "RoyalGiant_EV1": 1.0
+     }
+    }
+   },
+   "names": [
+    "RoyalGiant",
+    "RoyalGiant_EV1"
+   ]
+  },
+  "royalhogs": {
+   "classes": {
+    "0": {
+     "modal_count": 4,
+     "modal_share": 1.0,
+     "n_events": 750,
+     "names": [
+      "RoyalHog"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "RoyalHog"
+     ],
+     "review_5_50": [],
+     "share": {
+      "ArcherQueen": 0.001333,
+      "ElectroSpiritProjectile": 0.001333,
+      "Furnace_Rework_Projectile": 0.001333,
+      "RoyalDeliveryProjectile": 0.004,
+      "RoyalHog": 1.0
+     }
+    },
+    "1": {
+     "modal_count": 4,
+     "modal_share": 1.0,
+     "n_events": 223,
+     "names": [
+      "RoyalHog_EV1"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "RoyalHog_EV1"
+     ],
+     "review_5_50": [],
+     "share": {
+      "FireSpirits": 0.008969,
+      "RoyalHog_EV1": 1.0
+     }
+    }
+   },
+   "names": [
+    "RoyalHog",
+    "RoyalHog_EV1"
+   ]
+  },
+  "royalrecruits": {
+   "classes": {
+    "0": {
+     "modal_count": 6,
+     "modal_share": 1.0,
+     "n_events": 246,
+     "names": [
+      "Recruit"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "Recruit"
+     ],
+     "review_5_50": [],
+     "share": {
+      "GoblinBrawler": 0.004065,
+      "GoblinCage_EV1_GoblinBrawler": 0.004065,
+      "Recruit": 1.0
+     }
+    },
+    "1": {
+     "modal_count": 6,
+     "modal_share": 1.0,
+     "n_events": 125,
+     "names": [
+      "Recruit_EV1"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "Recruit_EV1"
+     ],
+     "review_5_50": [],
+     "share": {
+      "Recruit_EV1": 1.0
+     }
+    }
+   },
+   "names": [
+    "Recruit",
+    "Recruit_EV1"
+   ]
+  },
+  "skeletonarmy": {
+   "classes": {
+    "0": {
+     "modal_count": 15,
+     "modal_share": 0.974817,
+     "n_events": 1231,
+     "names": [
+      "Skeleton"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "Skeleton"
+     ],
+     "review_5_50": [],
+     "share": {
+      "BalloonHero_Bomb": 0.000812,
+      "BarrelGoblin": 0.000812,
+      "Bat": 0.001625,
+      "GoblinCurseGoblin": 0.000812,
+      "GoblinGiant": 0.000812,
+      "IceSpiritsProjectile": 0.001625,
+      "Skeleton": 1.0,
+      "SpearGoblinGiant": 0.000812,
+      "SuspiciousBush": 0.000812
+     }
+    },
+    "1": {
+     "modal_count": 16,
+     "modal_share": 0.978395,
+     "n_events": 324,
+     "names": [
+      "SkeletonArmy_EV1_General",
+      "SkeletonArmy_EV1_Soldier"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "SkeletonArmy_EV1_General",
+      "SkeletonArmy_EV1_Soldier"
+     ],
+     "review_5_50": [],
+     "share": {
+      "SkeletonArmy_EV1_General": 1.0,
+      "SkeletonArmy_EV1_Soldier": 1.0,
+      "SkeletonArmy_EV1_Spectral": 0.021605,
+      "SkeletonKingSkeleton": 0.003086
+     }
+    }
+   },
+   "names": [
+    "Skeleton",
+    "SkeletonArmy_EV1_General",
+    "SkeletonArmy_EV1_Soldier"
+   ]
+  },
+  "skeletonballoon": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 1246,
+     "names": [
+      "SkeletonBalloon"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "SkeletonBalloon"
+     ],
+     "review_5_50": [],
+     "share": {
+      "BlowDartPoisonAeO_baseDamage": 0.000803,
+      "FirecrackerExplosion": 0.000803,
+      "Goblin": 0.000803,
+      "Goblin_dummy": 0.000803,
+      "SkeletonBalloon": 1.0,
+      "SkeletonKingSkeleton": 0.001605
+     }
+    },
+    "1": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 430,
+     "names": [
+      "SkeletonBalloon_EV1"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "SkeletonBalloon_EV1"
+     ],
+     "review_5_50": [],
+     "share": {
+      "Balloon": 0.002326,
+      "BlowDartPoisonAeO_baseDamage": 0.002326,
+      "Goblin": 0.002326,
+      "GoblinHero_Flag_Building": 0.002326,
+      "Goblin_dummy": 0.002326,
+      "SkeletonBalloon_EV1": 1.0
+     }
+    }
+   },
+   "names": [
+    "SkeletonBalloon",
+    "SkeletonBalloon_EV1"
+   ]
+  },
+  "skeletondragons": {
+   "classes": {
+    "0": {
+     "modal_count": 2,
+     "modal_share": 1.0,
+     "n_events": 513,
+     "names": [
+      "SkeletonDragon"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "SkeletonDragon"
+     ],
+     "review_5_50": [],
+     "share": {
+      "AngryBarbarian_EV1_RageAEO": 0.001949,
+      "Barbarian": 0.001949,
+      "GolemiteDeathExplosion": 0.001949,
+      "Skeleton": 0.001949,
+      "SkeletonDragon": 1.0
+     }
+    }
+   },
+   "names": [
+    "SkeletonDragon"
+   ]
+  },
+  "skeletonking": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 516,
+     "names": [
+      "SkeletonKing"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "SkeletonKing"
+     ],
+     "review_5_50": [],
+     "share": {
+      "BushGoblin": 0.001938,
+      "Skeleton": 0.001938,
+      "SkeletonKing": 1.0,
+      "Witch_EV1_Skeleton_Interval": 0.001938
+     }
+    }
+   },
+   "names": [
+    "SkeletonKing"
+   ]
+  },
+  "skeletons": {
+   "classes": {
+    "0": {
+     "modal_count": 3,
+     "modal_share": 0.992234,
+     "n_events": 6438,
+     "names": [
+      "Skeleton"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "Skeleton"
+     ],
+     "review_5_50": [],
+     "share": {
+      "ArcherQueenArrow": 0.000155,
+      "BarbLogProjectileRolling": 0.000466,
+      "Barbarian": 0.001398,
+      "Bat_EV1": 0.000155,
+      "DeliveryRecruit": 0.000155,
+      "ElectroSpiritProjectile": 0.000311,
+      "FireSpirits": 0.000777,
+      "FireSpiritsProjectile": 0.000932,
+      "FirecrackerExplosion": 0.000621,
+      "FirecrackerExplosion_EV1": 0.000155,
+      "FirecrackerFireworksBig_EV1": 0.000155,
+      "Goblin": 0.000621,
+      "GoblinDrill": 0.000311,
+      "Graveyard_rework_Skeleton": 0.000777,
+      "HealSpiritProjectile": 0.000155,
+      "IceSpirits": 0.000155,
+      "IceSpiritsProjectile": 0.000155,
+      "IceWizardHero": 0.000155,
+      "IceWizardHeroFloatingCube": 0.000155,
+      "LogProjectileRolling": 0.000311,
+      "Princess_EV1_DeathFreeze": 0.000155,
+      "Princess_EV1_projectile_aeo": 0.000311,
+      "RoyalDeliveryProjectile": 0.000155,
+      "Skeleton": 0.998447,
+      "SpearGoblin_Dummy": 0.000311
+     }
+    },
+    "1": {
+     "modal_count": 3,
+     "modal_share": 0.988318,
+     "n_events": 428,
+     "names": [
+      "Skeleton_EV1"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "Skeleton_EV1"
+     ],
+     "review_5_50": [],
+     "share": {
+      "FireSpirits": 0.002336,
+      "FireSpiritsProjectile": 0.002336,
+      "FreezeIceGolemite": 0.002336,
+      "IceGolemiteDeathArea": 0.002336,
+      "IceSpiritsProjectile": 0.002336,
+      "Skeleton_EV1": 1.0
+     }
+    }
+   },
+   "names": [
+    "Skeleton",
+    "Skeleton_EV1"
+   ]
+  },
+  "skeletonwarriors": {
+   "classes": {
+    "0": {
+     "modal_count": 3,
+     "modal_share": 0.998679,
+     "n_events": 757,
+     "names": [
+      "SkeletonWarrior"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "SkeletonWarrior"
+     ],
+     "review_5_50": [],
+     "share": {
+      "Barbarian": 0.001321,
+      "FireSpirits": 0.001321,
+      "Graveyard_rework_Skeleton": 0.001321,
+      "SkeletonWarrior": 1.0,
+      "Zap_EV1": 0.001321
+     }
+    }
+   },
+   "names": [
+    "SkeletonWarrior"
+   ]
+  },
+  "snowball": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 1277,
+     "names": [
+      "SnowballSpell"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "SnowballSpell"
+     ],
+     "review_5_50": [],
+     "share": {
+      "FireSpiritsProjectile": 0.000783,
+      "Goblin": 0.003132,
+      "Graveyard_rework_Skeleton": 0.007831,
+      "SnowballSpell": 1.0
+     }
+    },
+    "1": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 336,
+     "names": [
+      "SnowballSpell_EV1"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "SnowballSpell_EV1"
+     ],
+     "review_5_50": [],
+     "share": {
+      "DeliveryRecruit": 0.002976,
+      "FireSpiritsProjectile": 0.002976,
+      "Goblin": 0.002976,
+      "Graveyard_rework_Skeleton": 0.005952,
+      "SnowballSpell_EV1": 1.0,
+      "Witch_EV1_Healing_Skeleton": 0.002976
+     }
+    }
+   },
+   "names": [
+    "SnowballSpell",
+    "SnowballSpell_EV1"
+   ]
+  },
+  "speargoblins": {
+   "classes": {
+    "0": {
+     "modal_count": 3,
+     "modal_share": 1.0,
+     "n_events": 150,
+     "names": [
+      "SpearGoblin"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "SpearGoblin"
+     ],
+     "review_5_50": [],
+     "share": {
+      "SpearGoblin": 1.0
+     }
+    }
+   },
+   "names": [
+    "SpearGoblin"
+   ]
+  },
+  "suspiciousbush": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 512,
+     "names": [
+      "SuspiciousBush"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "SuspiciousBush"
+     ],
+     "review_5_50": [],
+     "share": {
+      "BarrelGoblin": 0.001953,
+      "BlowDartPoisonAeO_baseDamage": 0.003906,
+      "GoblinDummy": 0.001953,
+      "Skeleton": 0.003906,
+      "SkeletonArmy_EV1_Spectral": 0.001953,
+      "SkeletonContainerNew": 0.001953,
+      "SuspiciousBush": 1.0
+     }
+    }
+   },
+   "names": [
+    "SuspiciousBush"
+   ]
+  },
+  "tesla": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 1052,
+     "names": [
+      "Tesla"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "Tesla"
+     ],
+     "review_5_50": [],
+     "share": {
+      "FirecrackerFireworksSmall_EV1": 0.000951,
+      "GoblinDemolisherDeathProjectile": 0.000951,
+      "GoblinDrill_EV1": 0.000951,
+      "Tesla": 1.0
+     }
+    },
+    "1": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 248,
+     "names": [
+      "Tesla_EV1"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "Tesla_EV1"
+     ],
+     "review_5_50": [],
+     "share": {
+      "BarbLogProjectileRolling": 0.004032,
+      "FirecrackerExplosion": 0.004032,
+      "Princess_EV1_projectile_aeo": 0.004032,
+      "Tesla_EV1": 1.0
+     }
+    }
+   },
+   "names": [
+    "Tesla",
+    "Tesla_EV1"
+   ]
+  },
+  "threemusketeers": {
+   "classes": {
+    "0": {
+     "modal_count": 3,
+     "modal_share": 1.0,
+     "n_events": 189,
+     "names": [
+      "ThreeMusketeer_Rework_Character_1",
+      "ThreeMusketeer_Rework_Character_2",
+      "ThreeMusketeer_Rework_Character_3"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "ThreeMusketeer_Rework_Character_1",
+      "ThreeMusketeer_Rework_Character_2",
+      "ThreeMusketeer_Rework_Character_3"
+     ],
+     "review_5_50": [],
+     "share": {
+      "ThreeMusketeer_Rework_Character_1": 1.0,
+      "ThreeMusketeer_Rework_Character_2": 1.0,
+      "ThreeMusketeer_Rework_Character_3": 1.0
+     }
+    }
+   },
+   "names": [
+    "ThreeMusketeer_Rework_Character_1",
+    "ThreeMusketeer_Rework_Character_2",
+    "ThreeMusketeer_Rework_Character_3"
+   ]
+  },
+  "tombstone": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 448,
+     "names": [
+      "Tombstone"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "Tombstone"
+     ],
+     "review_5_50": [],
+     "share": {
+      "BalloonBomb": 0.002232,
+      "LavaPups": 0.002232,
+      "Tombstone": 1.0
+     }
+    },
+    "2": {
+     "modal_count": 3,
+     "modal_share": 1.0,
+     "n_events": 364,
+     "names": [
+      "TombstoneHero",
+      "TombstoneHero_Monster_Passive",
+      "TombstoneHero_visual_dummy"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "TombstoneHero",
+      "TombstoneHero_Monster_Passive",
+      "TombstoneHero_visual_dummy"
+     ],
+     "review_5_50": [],
+     "share": {
+      "Graveyard_rework_Skeleton": 0.005495,
+      "TombstoneHero": 1.0,
+      "TombstoneHeroSkeleton": 0.002747,
+      "TombstoneHero_Monster_Passive": 1.0,
+      "TombstoneHero_visual_dummy": 1.0
+     }
+    }
+   },
+   "names": [
+    "Tombstone",
+    "TombstoneHero",
+    "TombstoneHero_Monster_Passive",
+    "TombstoneHero_visual_dummy"
+   ]
+  },
+  "tornado": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 1730,
+     "names": [
+      "Tornado"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "Tornado"
+     ],
+     "review_5_50": [],
+     "share": {
+      "AngryBarbarian_EV1_RageAEO": 0.000578,
+      "Bomber_EV1": 0.000578,
+      "FireSpiritsProjectile": 0.000578,
+      "Goblin": 0.001156,
+      "GoblinDrill": 0.000578,
+      "Graveyard_rework_Skeleton": 0.001156,
+      "LighningSpell": 0.000578,
+      "SpearGoblin_Dummy": 0.000578,
+      "Tornado": 1.0,
+      "Witch_EV1_Skeleton_Interval": 0.000578
+     }
+    }
+   },
+   "names": [
+    "Tornado"
+   ]
+  },
+  "valkyrie": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 277,
+     "names": [
+      "Valkyrie"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "Valkyrie"
+     ],
+     "review_5_50": [],
+     "share": {
+      "Valkyrie": 1.0
+     }
+    },
+    "1": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 81,
+     "names": [
+      "Valkyrie_EV1"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "Valkyrie_EV1"
+     ],
+     "review_5_50": [],
+     "share": {
+      "SpearGoblin_Dummy": 0.012346,
+      "Valkyrie_EV1": 1.0
+     }
+    },
+    "2": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 1213,
+     "names": [
+      "ValkyrieHero"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "ValkyrieHero"
+     ],
+     "review_5_50": [],
+     "share": {
+      "BarrelGoblin": 0.000824,
+      "FirecrackerExplosion": 0.000824,
+      "Goblin": 0.000824,
+      "GoblinDemolisherDeathProjectile": 0.000824,
+      "Skeleton": 0.000824,
+      "SkeletonArmy_EV1_Spectral": 0.001649,
+      "SkeletonContainerNew": 0.000824,
+      "ValkyrieHero": 1.0
+     }
+    }
+   },
+   "names": [
+    "Valkyrie",
+    "ValkyrieHero",
+    "Valkyrie_EV1"
+   ]
+  },
+  "vines": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 488,
+     "names": [
+      "Vines_AeO"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "Vines_AeO"
+     ],
+     "review_5_50": [],
+     "share": {
+      "AngryBarbarian_EV1_RageAEO": 0.002049,
+      "GolemDeathExplosion": 0.002049,
+      "Golemite": 0.002049,
+      "HealSpirit": 0.002049,
+      "SkeletonKingSkeleton": 0.002049,
+      "Vines_AeO": 1.0,
+      "WizardHero_DamageAEO": 0.002049,
+      "WizardHero_MiniTornadoAEO": 0.002049
+     }
+    }
+   },
+   "names": [
+    "Vines_AeO"
+   ]
+  },
+  "wallbreakers": {
+   "classes": {
+    "0": {
+     "modal_count": 2,
+     "modal_share": 1.0,
+     "n_events": 1031,
+     "names": [
+      "Wallbreaker"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "Wallbreaker"
+     ],
+     "review_5_50": [],
+     "share": {
+      "BarrelGoblin": 0.00097,
+      "SkeletonKingSkeleton": 0.00097,
+      "Wallbreaker": 1.0
+     }
+    },
+    "1": {
+     "modal_count": 2,
+     "modal_share": 1.0,
+     "n_events": 141,
+     "names": [
+      "Wallbreaker_EV1"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "Wallbreaker_EV1"
+     ],
+     "review_5_50": [],
+     "share": {
+      "Wallbreaker_EV1": 1.0
+     }
+    }
+   },
+   "names": [
+    "Wallbreaker",
+    "Wallbreaker_EV1"
+   ]
+  },
+  "witch": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 774,
+     "names": [
+      "Witch"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "Witch"
+     ],
+     "review_5_50": [],
+     "share": {
+      "Bat": 0.001292,
+      "HealSpiritProjectile": 0.001292,
+      "Witch": 1.0
+     }
+    },
+    "1": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 558,
+     "names": [
+      "Witch_EV1"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "Witch_EV1"
+     ],
+     "review_5_50": [],
+     "share": {
+      "ElixirGolem4": 0.001792,
+      "GoblinCurseGoblin": 0.001792,
+      "Witch_EV1": 1.0
+     }
+    }
+   },
+   "names": [
+    "Witch",
+    "Witch_EV1"
+   ]
+  },
+  "witchmother": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 728,
+     "names": [
+      "WitchMother"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "WitchMother"
+     ],
+     "review_5_50": [],
+     "share": {
+      "Barbarian": 0.001374,
+      "WitchMother": 1.0
+     }
+    }
+   },
+   "names": [
+    "WitchMother"
+   ]
+  },
+  "wizard": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 0.997076,
+     "n_events": 342,
+     "names": [
+      "Wizard"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "Wizard"
+     ],
+     "review_5_50": [],
+     "share": {
+      "Barbarian": 0.002924,
+      "HealSpirit": 0.002924,
+      "Wizard": 0.997076,
+      "WizardHero": 0.002924
+     }
+    },
+    "1": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 242,
+     "names": [
+      "Wizard_EV1"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "Wizard_EV1"
+     ],
+     "review_5_50": [],
+     "share": {
+      "Wizard_EV1": 1.0
+     }
+    },
+    "2": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 162,
+     "names": [
+      "WizardHero"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "WizardHero"
+     ],
+     "review_5_50": [],
+     "share": {
+      "Barbarian": 0.006173,
+      "WizardHero": 1.0
+     }
+    }
+   },
+   "names": [
+    "Wizard",
+    "WizardHero",
+    "Wizard_EV1"
+   ]
+  },
+  "xbow": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 309,
+     "names": [
+      "Xbow"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "Xbow"
+     ],
+     "review_5_50": [],
+     "share": {
+      "Xbow": 1.0
+     }
+    }
+   },
+   "names": [
+    "Xbow"
+   ]
+  },
+  "zap": {
+   "classes": {
+    "0": {
+     "modal_count": 0,
+     "modal_share": null,
+     "n_events": 2689,
+     "names": [],
+     "names_by_review": [],
+     "names_by_share": [],
+     "review_5_50": [],
+     "share": {
+      "AngryBarbarian_EV1_RageAEO": 0.001116,
+      "BarrelGoblin": 0.000372,
+      "Bat": 0.000372,
+      "FireSpirits": 0.000372,
+      "FireSpiritsProjectile": 0.000372,
+      "GoblinCurseGoblin": 0.008181,
+      "GolemDeathExplosion": 0.000372,
+      "Golemite": 0.000372,
+      "HealSpirit": 0.000744,
+      "HealSpiritProjectile": 0.000372,
+      "LavaPups": 0.000372,
+      "Prince": 0.000372,
+      "RageDamage": 0.000744,
+      "Skeleton": 0.000372,
+      "SkeletonKingSkeleton": 0.000372,
+      "SkeletonTrooper": 0.000372,
+      "SpearGoblin": 0.000372,
+      "VoodooHog": 0.001116
+     }
+    },
+    "1": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 372,
+     "names": [
+      "Zap_EV1"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "Zap_EV1"
+     ],
+     "review_5_50": [],
+     "share": {
+      "FireSpirits": 0.002688,
+      "GoblinCurseGoblin": 0.016129,
+      "HealSpirit": 0.002688,
+      "SkeletonWarrior": 0.002688,
+      "Zap_EV1": 1.0
+     }
+    }
+   },
+   "names": [
+    "Zap_EV1"
+   ]
+  },
+  "zapmachine": {
+   "classes": {
+    "0": {
+     "modal_count": 1,
+     "modal_share": 1.0,
+     "n_events": 733,
+     "names": [
+      "ZapMachine"
+     ],
+     "names_by_review": [],
+     "names_by_share": [
+      "ZapMachine"
+     ],
+     "review_5_50": [],
+     "share": {
+      "Goblin": 0.001364,
+      "ZapMachine": 1.0
+     }
+    }
+   },
+   "names": [
+    "ZapMachine"
+   ]
+  }
+ },
+ "previous": {
+  "names_added": [
+   [
+    "plays",
+    "mergemaidenmounted",
+    "0",
+    "MergeMaiden_Normal"
+   ]
+  ],
+  "revision": "r0",
+  "sha256": "af3b0f21aa12de5a9021ce9a83d4b5a3169a3b0c1e6e5e75a450c23ff24e71ff"
+ },
+ "review": [
+  {
+   "decision": "exclude",
+   "el": "0",
+   "evidence": {
+    "copy_of_own_alive_same_asset_at_D": 7,
+    "events_with_name": 5,
+    "exclusive_of_by_share_names": 0,
+    "in_root_group": 7,
+    "n_events": 72,
+    "objects": 7,
+    "pd_cost": {
+     "3": 5
+    },
+    "pd_cost_class": {
+     "3": 71,
+     "4": 1
+    },
+    "src_birth_minus1": 7
+   },
+   "key": "clone",
+   "kind": "plays",
+   "name": "Bat",
+   "reason": "exclude: a copy made by Clone. Clone duplicates the owner's troops inside its radius at D; each copy is a new object of the original's name with play_birth = the Clone play and src_birth -1, so the names depend on the board at D, not on the card (evidence: in_root_group and src_birth_minus1 equal objects; copy_of_own_alive_same_asset_at_D counts copies whose original of the same asset is still alive at D). The card's own spawn is the Clone object (every play, modal count 1)",
+   "rule": "clone_copies",
+   "share": 0.069444
+  },
+  {
+   "decision": "exclude",
+   "el": "0",
+   "evidence": {
+    "copy_of_own_alive_same_asset_at_D": 4,
+    "events_with_name": 4,
+    "exclusive_of_by_share_names": 0,
+    "in_root_group": 4,
+    "n_events": 72,
+    "objects": 4,
+    "pd_cost": {
+     "3": 4
+    },
+    "pd_cost_class": {
+     "3": 71,
+     "4": 1
+    },
+    "src_birth_minus1": 4
+   },
+   "key": "clone",
+   "kind": "plays",
+   "name": "DarkWitch",
+   "reason": "exclude: a copy made by Clone. Clone duplicates the owner's troops inside its radius at D; each copy is a new object of the original's name with play_birth = the Clone play and src_birth -1, so the names depend on the board at D, not on the card (evidence: in_root_group and src_birth_minus1 equal objects; copy_of_own_alive_same_asset_at_D counts copies whose original of the same asset is still alive at D). The card's own spawn is the Clone object (every play, modal count 1)",
+   "rule": "clone_copies",
+   "share": 0.055556
+  },
+  {
+   "decision": "exclude",
+   "el": "0",
+   "evidence": {
+    "copy_of_own_alive_same_asset_at_D": 7,
+    "events_with_name": 7,
+    "exclusive_of_by_share_names": 0,
+    "in_root_group": 7,
+    "n_events": 72,
+    "objects": 7,
+    "pd_cost": {
+     "3": 7
+    },
+    "pd_cost_class": {
+     "3": 71,
+     "4": 1
+    },
+    "src_birth_minus1": 7
+   },
+   "key": "clone",
+   "kind": "plays",
+   "name": "DartBarrell",
+   "reason": "exclude: a copy made by Clone. Clone duplicates the owner's troops inside its radius at D; each copy is a new object of the original's name with play_birth = the Clone play and src_birth -1, so the names depend on the board at D, not on the card (evidence: in_root_group and src_birth_minus1 equal objects; copy_of_own_alive_same_asset_at_D counts copies whose original of the same asset is still alive at D). The card's own spawn is the Clone object (every play, modal count 1)",
+   "rule": "clone_copies",
+   "share": 0.097222
+  },
+  {
+   "decision": "exclude",
+   "el": "0",
+   "evidence": {
+    "copy_of_own_alive_same_asset_at_D": 5,
+    "events_with_name": 4,
+    "exclusive_of_by_share_names": 0,
+    "in_root_group": 5,
+    "n_events": 72,
+    "objects": 5,
+    "pd_cost": {
+     "3": 4
+    },
+    "pd_cost_class": {
+     "3": 71,
+     "4": 1
+    },
+    "src_birth_minus1": 5
+   },
+   "key": "clone",
+   "kind": "plays",
+   "name": "FireSpirits",
+   "reason": "exclude: a copy made by Clone. Clone duplicates the owner's troops inside its radius at D; each copy is a new object of the original's name with play_birth = the Clone play and src_birth -1, so the names depend on the board at D, not on the card (evidence: in_root_group and src_birth_minus1 equal objects; copy_of_own_alive_same_asset_at_D counts copies whose original of the same asset is still alive at D). The card's own spawn is the Clone object (every play, modal count 1)",
+   "rule": "clone_copies",
+   "share": 0.055556
+  },
+  {
+   "decision": "exclude",
+   "el": "0",
+   "evidence": {
+    "copy_of_own_alive_same_asset_at_D": 3,
+    "events_with_name": 4,
+    "exclusive_of_by_share_names": 0,
+    "in_root_group": 4,
+    "n_events": 72,
+    "objects": 4,
+    "pd_cost": {
+     "3": 4
+    },
+    "pd_cost_class": {
+     "3": 71,
+     "4": 1
+    },
+    "src_birth_minus1": 4
+   },
+   "key": "clone",
+   "kind": "plays",
+   "name": "Furnace_rework",
+   "reason": "exclude: a copy made by Clone. Clone duplicates the owner's troops inside its radius at D; each copy is a new object of the original's name with play_birth = the Clone play and src_birth -1, so the names depend on the board at D, not on the card (evidence: in_root_group and src_birth_minus1 equal objects; copy_of_own_alive_same_asset_at_D counts copies whose original of the same asset is still alive at D). The card's own spawn is the Clone object (every play, modal count 1)",
+   "rule": "clone_copies",
+   "share": 0.055556
+  },
+  {
+   "decision": "exclude",
+   "el": "0",
+   "evidence": {
+    "copy_of_own_alive_same_asset_at_D": 31,
+    "events_with_name": 31,
+    "exclusive_of_by_share_names": 0,
+    "in_root_group": 31,
+    "n_events": 72,
+    "objects": 31,
+    "pd_cost": {
+     "3": 31
+    },
+    "pd_cost_class": {
+     "3": 71,
+     "4": 1
+    },
+    "src_birth_minus1": 31
+   },
+   "key": "clone",
+   "kind": "plays",
+   "name": "GiantSkeleton",
+   "reason": "exclude: a copy made by Clone. Clone duplicates the owner's troops inside its radius at D; each copy is a new object of the original's name with play_birth = the Clone play and src_birth -1, so the names depend on the board at D, not on the card (evidence: in_root_group and src_birth_minus1 equal objects; copy_of_own_alive_same_asset_at_D counts copies whose original of the same asset is still alive at D). The card's own spawn is the Clone object (every play, modal count 1)",
+   "rule": "clone_copies",
+   "share": 0.430556
+  },
+  {
+   "decision": "exclude",
+   "el": "0",
+   "evidence": {
+    "copy_of_own_alive_same_asset_at_D": 7,
+    "events_with_name": 7,
+    "exclusive_of_by_share_names": 0,
+    "in_root_group": 7,
+    "n_events": 72,
+    "objects": 7,
+    "pd_cost": {
+     "3": 7
+    },
+    "pd_cost_class": {
+     "3": 71,
+     "4": 1
+    },
+    "src_birth_minus1": 7
+   },
+   "key": "clone",
+   "kind": "plays",
+   "name": "LavaHound",
+   "reason": "exclude: a copy made by Clone. Clone duplicates the owner's troops inside its radius at D; each copy is a new object of the original's name with play_birth = the Clone play and src_birth -1, so the names depend on the board at D, not on the card (evidence: in_root_group and src_birth_minus1 equal objects; copy_of_own_alive_same_asset_at_D counts copies whose original of the same asset is still alive at D). The card's own spawn is the Clone object (every play, modal count 1)",
+   "rule": "clone_copies",
+   "share": 0.097222
+  },
+  {
+   "decision": "exclude",
+   "el": "0",
+   "evidence": {
+    "copy_of_own_alive_same_asset_at_D": 5,
+    "events_with_name": 5,
+    "exclusive_of_by_share_names": 0,
+    "in_root_group": 5,
+    "n_events": 72,
+    "objects": 5,
+    "pd_cost": {
+     "3": 5
+    },
+    "pd_cost_class": {
+     "3": 71,
+     "4": 1
+    },
+    "src_birth_minus1": 5
+   },
+   "key": "clone",
+   "kind": "plays",
+   "name": "MegaMinionHero",
+   "reason": "exclude: a copy made by Clone. Clone duplicates the owner's troops inside its radius at D; each copy is a new object of the original's name with play_birth = the Clone play and src_birth -1, so the names depend on the board at D, not on the card (evidence: in_root_group and src_birth_minus1 equal objects; copy_of_own_alive_same_asset_at_D counts copies whose original of the same asset is still alive at D). The card's own spawn is the Clone object (every play, modal count 1)",
+   "rule": "clone_copies",
+   "share": 0.069444
+  },
+  {
+   "decision": "exclude",
+   "el": "0",
+   "evidence": {
+    "copy_of_own_alive_same_asset_at_D": 6,
+    "events_with_name": 6,
+    "exclusive_of_by_share_names": 0,
+    "in_root_group": 6,
+    "n_events": 72,
+    "objects": 6,
+    "pd_cost": {
+     "3": 6
+    },
+    "pd_cost_class": {
+     "3": 71,
+     "4": 1
+    },
+    "src_birth_minus1": 6
+   },
+   "key": "clone",
+   "kind": "plays",
+   "name": "MovingCannon",
+   "reason": "exclude: a copy made by Clone. Clone duplicates the owner's troops inside its radius at D; each copy is a new object of the original's name with play_birth = the Clone play and src_birth -1, so the names depend on the board at D, not on the card (evidence: in_root_group and src_birth_minus1 equal objects; copy_of_own_alive_same_asset_at_D counts copies whose original of the same asset is still alive at D). The card's own spawn is the Clone object (every play, modal count 1)",
+   "rule": "clone_copies",
+   "share": 0.083333
+  },
+  {
+   "decision": "exclude",
+   "el": "0",
+   "evidence": {
+    "copy_of_own_alive_same_asset_at_D": 5,
+    "events_with_name": 7,
+    "exclusive_of_by_share_names": 0,
+    "in_root_group": 7,
+    "n_events": 72,
+    "objects": 7,
+    "pd_cost": {
+     "3": 7
+    },
+    "pd_cost_class": {
+     "3": 71,
+     "4": 1
+    },
+    "src_birth_minus1": 7
+   },
+   "key": "clone",
+   "kind": "plays",
+   "name": "RageBarbarian",
+   "reason": "exclude: a copy made by Clone. Clone duplicates the owner's troops inside its radius at D; each copy is a new object of the original's name with play_birth = the Clone play and src_birth -1, so the names depend on the board at D, not on the card (evidence: in_root_group and src_birth_minus1 equal objects; copy_of_own_alive_same_asset_at_D counts copies whose original of the same asset is still alive at D). The card's own spawn is the Clone object (every play, modal count 1)",
+   "rule": "clone_copies",
+   "share": 0.097222
+  },
+  {
+   "decision": "exclude",
+   "el": "0",
+   "evidence": {
+    "copy_of_own_alive_same_asset_at_D": 66,
+    "events_with_name": 9,
+    "exclusive_of_by_share_names": 0,
+    "in_root_group": 66,
+    "n_events": 72,
+    "objects": 66,
+    "pd_cost": {
+     "3": 9
+    },
+    "pd_cost_class": {
+     "3": 71,
+     "4": 1
+    },
+    "src_birth_minus1": 66
+   },
+   "key": "clone",
+   "kind": "plays",
+   "name": "Skeleton",
+   "reason": "exclude: a copy made by Clone. Clone duplicates the owner's troops inside its radius at D; each copy is a new object of the original's name with play_birth = the Clone play and src_birth -1, so the names depend on the board at D, not on the card (evidence: in_root_group and src_birth_minus1 equal objects; copy_of_own_alive_same_asset_at_D counts copies whose original of the same asset is still alive at D). The card's own spawn is the Clone object (every play, modal count 1)",
+   "rule": "clone_copies",
+   "share": 0.125
+  },
+  {
+   "decision": "exclude",
+   "el": "0",
+   "evidence": {
+    "copy_of_own_alive_same_asset_at_D": 22,
+    "events_with_name": 31,
+    "exclusive_of_by_share_names": 0,
+    "in_root_group": 31,
+    "n_events": 72,
+    "objects": 31,
+    "pd_cost": {
+     "3": 31
+    },
+    "pd_cost_class": {
+     "3": 71,
+     "4": 1
+    },
+    "src_birth_minus1": 31
+   },
+   "key": "clone",
+   "kind": "plays",
+   "name": "SkeletonBalloon",
+   "reason": "exclude: a copy made by Clone. Clone duplicates the owner's troops inside its radius at D; each copy is a new object of the original's name with play_birth = the Clone play and src_birth -1, so the names depend on the board at D, not on the card (evidence: in_root_group and src_birth_minus1 equal objects; copy_of_own_alive_same_asset_at_D counts copies whose original of the same asset is still alive at D). The card's own spawn is the Clone object (every play, modal count 1)",
+   "rule": "clone_copies",
+   "share": 0.430556
+  },
+  {
+   "decision": "exclude",
+   "el": "0",
+   "evidence": {
+    "copy_of_own_alive_same_asset_at_D": 6,
+    "events_with_name": 4,
+    "exclusive_of_by_share_names": 0,
+    "in_root_group": 6,
+    "n_events": 72,
+    "objects": 6,
+    "pd_cost": {
+     "3": 4
+    },
+    "pd_cost_class": {
+     "3": 71,
+     "4": 1
+    },
+    "src_birth_minus1": 6
+   },
+   "key": "clone",
+   "kind": "plays",
+   "name": "SkeletonDragon",
+   "reason": "exclude: a copy made by Clone. Clone duplicates the owner's troops inside its radius at D; each copy is a new object of the original's name with play_birth = the Clone play and src_birth -1, so the names depend on the board at D, not on the card (evidence: in_root_group and src_birth_minus1 equal objects; copy_of_own_alive_same_asset_at_D counts copies whose original of the same asset is still alive at D). The card's own spawn is the Clone object (every play, modal count 1)",
+   "rule": "clone_copies",
+   "share": 0.055556
+  },
+  {
+   "decision": "exclude",
+   "el": "0",
+   "evidence": {
+    "copy_of_own_alive_same_asset_at_D": 4,
+    "events_with_name": 9,
+    "exclusive_of_by_share_names": 0,
+    "in_root_group": 9,
+    "n_events": 72,
+    "objects": 9,
+    "pd_cost": {
+     "3": 9
+    },
+    "pd_cost_class": {
+     "3": 71,
+     "4": 1
+    },
+    "src_birth_minus1": 9
+   },
+   "key": "clone",
+   "kind": "plays",
+   "name": "Witch",
+   "reason": "exclude: a copy made by Clone. Clone duplicates the owner's troops inside its radius at D; each copy is a new object of the original's name with play_birth = the Clone play and src_birth -1, so the names depend on the board at D, not on the card (evidence: in_root_group and src_birth_minus1 equal objects; copy_of_own_alive_same_asset_at_D counts copies whose original of the same asset is still alive at D). The card's own spawn is the Clone object (every play, modal count 1)",
+   "rule": "clone_copies",
+   "share": 0.125
+  },
+  {
+   "decision": "exclude",
+   "el": "0",
+   "evidence": {
+    "copy_of_own_alive_same_asset_at_D": 11,
+    "events_with_name": 4,
+    "exclusive_of_by_share_names": 0,
+    "in_root_group": 11,
+    "n_events": 72,
+    "objects": 11,
+    "pd_cost": {
+     "3": 4
+    },
+    "pd_cost_class": {
+     "3": 71,
+     "4": 1
+    },
+    "src_birth_minus1": 11
+   },
+   "key": "clone",
+   "kind": "plays",
+   "name": "Witch_EV1_Skeleton_Interval",
+   "reason": "exclude: a copy made by Clone. Clone duplicates the owner's troops inside its radius at D; each copy is a new object of the original's name with play_birth = the Clone play and src_birth -1, so the names depend on the board at D, not on the card (evidence: in_root_group and src_birth_minus1 equal objects; copy_of_own_alive_same_asset_at_D counts copies whose original of the same asset is still alive at D). The card's own spawn is the Clone object (every play, modal count 1)",
+   "rule": "clone_copies",
+   "share": 0.055556
+  },
+  {
+   "decision": "exclude",
+   "el": "0",
+   "evidence": {
+    "copy_of_own_alive_same_asset_at_D": 4,
+    "events_with_name": 4,
+    "exclusive_of_by_share_names": 0,
+    "in_root_group": 4,
+    "n_events": 72,
+    "objects": 4,
+    "pd_cost": {
+     "3": 4
+    },
+    "pd_cost_class": {
+     "3": 71,
+     "4": 1
+    },
+    "src_birth_minus1": 4
+   },
+   "key": "clone",
+   "kind": "plays",
+   "name": "ZapMachine",
+   "reason": "exclude: a copy made by Clone. Clone duplicates the owner's troops inside its radius at D; each copy is a new object of the original's name with play_birth = the Clone play and src_birth -1, so the names depend on the board at D, not on the card (evidence: in_root_group and src_birth_minus1 equal objects; copy_of_own_alive_same_asset_at_D counts copies whose original of the same asset is still alive at D). The card's own spawn is the Clone object (every play, modal count 1)",
+   "rule": "clone_copies",
+   "share": 0.055556
+  },
+  {
+   "decision": "keep",
+   "el": "0",
+   "evidence": {
+    "copy_of_own_alive_same_asset_at_D": 0,
+    "events_with_name": 65,
+    "exclusive_of_by_share_names": 65,
+    "in_root_group": 65,
+    "n_events": 174,
+    "objects": 65,
+    "pd_cost": {
+     "3": 65
+    },
+    "pd_cost_class": {
+     "3": 65,
+     "6": 109
+    },
+    "src_birth_minus1": 65
+   },
+   "key": "mergemaidenmounted",
+   "kind": "plays",
+   "name": "MergeMaiden_Normal",
+   "reason": "keep: every Merge Maiden play spawns exactly one root object, MergeMaiden_Mounted or MergeMaiden_Normal, never both (evidence: exclusive_of_by_share_names); which one follows the play's cost in pd bits 28-31 (evidence: pd_cost, 3 -> Normal, 6 -> Mounted for Mounted). Both are the card's own root spawn, so both enter the class; the modal count stays 1",
+   "share": 0.373563
+  },
+  {
+   "decision": "exclude",
+   "el": "2",
+   "evidence": {
+    "caster_births_at_d1": 44,
+    "caster_births_per_event_at_d1": 0.055485,
+    "caster_births_per_event_per_tick_near": 0.025063,
+    "caster_effect_births_top": {
+     "IceWizardHero_FreezeAeo@6": 492,
+     "IceWizardHero_FreezeAeo_Dummy@3": 496,
+     "IceWizardHero_IceCube@5": 493
+    },
+    "caster_effect_first_offset_from_d1_top": {
+     "3": 496,
+     "9": 22,
+     "none": 30
+    },
+    "caster_effect_rule": "owner's objects named '<caster name>_*' born D+1..D+41 (offset from D+1)",
+    "copy_of_own_alive_same_asset_at_D": 0,
+    "events_with_name": 44,
+    "exclusive_of_by_share_names": 44,
+    "in_root_group": 44,
+    "n_events": 793,
+    "near_window": "births from the caster at D+1-20..D+1+20 except D+1, per event and tick",
+    "objects": 44,
+    "pd_cost": {
+     "None": 44
+    },
+    "pd_cost_class": {
+     "None": 793
+    },
+    "src_birth_minus1": 0
+   },
+   "key": "icewizard",
+   "kind": "abilities",
+   "name": "IceWizardHeroProjectile",
+   "reason": "exclude: the Ice Wizard hero's ordinary attack projectile, fired from the caster at any time (the same name as every shot of the hero). At D+1 it appears in few abilities (caster_births_per_event_at_d1), within a small factor of the caster's per-tick firing rate in the 40 ticks around it (caster_births_per_event_per_tick_near): a caster in combat firing by coincidence, not an ability spawn (an ability spawn would be in nearly every event). The ability's own effect, IceWizardHero_FreezeAeo_Dummy, is born later than D+1 (mostly D+4: caster_effect_first_offset_from_d1_top, offset 3 from D+1), so the class keeps no D+1 name",
+   "share": 0.055485
+  }
+ ],
+ "review_5_50": [
+  [
+   "abilities",
+   "icewizard",
+   "2",
+   "IceWizardHeroProjectile"
+  ],
+  [
+   "plays",
+   "clone",
+   "0",
+   "Bat"
+  ],
+  [
+   "plays",
+   "clone",
+   "0",
+   "DarkWitch"
+  ],
+  [
+   "plays",
+   "clone",
+   "0",
+   "DartBarrell"
+  ],
+  [
+   "plays",
+   "clone",
+   "0",
+   "FireSpirits"
+  ],
+  [
+   "plays",
+   "clone",
+   "0",
+   "Furnace_rework"
+  ],
+  [
+   "plays",
+   "clone",
+   "0",
+   "GiantSkeleton"
+  ],
+  [
+   "plays",
+   "clone",
+   "0",
+   "LavaHound"
+  ],
+  [
+   "plays",
+   "clone",
+   "0",
+   "MegaMinionHero"
+  ],
+  [
+   "plays",
+   "clone",
+   "0",
+   "MovingCannon"
+  ],
+  [
+   "plays",
+   "clone",
+   "0",
+   "RageBarbarian"
+  ],
+  [
+   "plays",
+   "clone",
+   "0",
+   "Skeleton"
+  ],
+  [
+   "plays",
+   "clone",
+   "0",
+   "SkeletonBalloon"
+  ],
+  [
+   "plays",
+   "clone",
+   "0",
+   "SkeletonDragon"
+  ],
+  [
+   "plays",
+   "clone",
+   "0",
+   "Witch"
+  ],
+  [
+   "plays",
+   "clone",
+   "0",
+   "Witch_EV1_Skeleton_Interval"
+  ],
+  [
+   "plays",
+   "clone",
+   "0",
+   "ZapMachine"
+  ],
+  [
+   "plays",
+   "mergemaidenmounted",
+   "0",
+   "MergeMaiden_Normal"
+  ]
+ ],
+ "review_decisions_not_in_band": [],
+ "revision": "r1",
+ "rule": "per (key, el = pd & 3): asset_first names of the event owner's objects born at D+1 (D+1 < native stop) passing the source and tower-shot filters in >= 0.5 of that class's accepted events, plus the band names a G7 review keeps (`review`); per key the union over el classes. plays: base card (Mirror -> previous accepted card play of the owner); abilities: the caster's base card (the play whose ordinal is the caster's play_birth), el of that play",
+ "schema": "cr-spawn-names-v7.v1",
+ "sha256": "01b4e50c0bbaccbc39914dcb59d5a8de2b87509f855f3ce0141ae82ff4c85cf3",
+ "sources": [
+  {
+   "path": "/opt/sf/work/il-v7/pilot/r0/samples/chunk-r0-00.jsonl.gz",
+   "sha256": "641429dd1d344e26ce0119cd55b37cae8088ebf5c3d4e5550051aa361b40f7a8"
+  },
+  {
+   "path": "/opt/sf/work/il-v7/pilot/r0/samples/chunk-r0-01.jsonl.gz",
+   "sha256": "e4b209129edb4ddc03580e22280d115ee40fd7c7cc063bf956a012cf8abeb320"
+  },
+  {
+   "path": "/opt/sf/work/il-v7/pilot/r0/samples/chunk-r0-02.jsonl.gz",
+   "sha256": "9630b215d558a5c3f8440f896528a4ba61c2419152ad66ac049c886c3143f533"
+  },
+  {
+   "path": "/opt/sf/work/il-v7/pilot/r0/samples/chunk-r0-03.jsonl.gz",
+   "sha256": "6900ce57bb7bd25d25cc43ea25b80b1632b6f7fed60c13c6df0358a7b20c031c"
+  },
+  {
+   "path": "/opt/sf/work/il-v7/pilot/r0/samples/chunk-r0-04.jsonl.gz",
+   "sha256": "8609b80ea3336cac125fb9e78ffbc276f089e076618b26e18b7d220cbc9379de"
+  },
+  {
+   "path": "/opt/sf/work/il-v7/pilot/r0/samples/chunk-r0-05.jsonl.gz",
+   "sha256": "bc9acf7f27947143f6dd0d39221a508e0d4ec307c559359c3d61a10308914713"
+  },
+  {
+   "path": "/opt/sf/work/il-v7/pilot/r0/samples/chunk-r0-06.jsonl.gz",
+   "sha256": "6ed8c086faf0d0630ab63d860b931a6df5a60dd0c9286a312416335ef4fc04a1"
+  },
+  {
+   "path": "/opt/sf/work/il-v7/pilot/r0/samples/chunk-r0-07.jsonl.gz",
+   "sha256": "a2efc605eab8433051f9ddefc915f4bb12fcda9a710691a19fa886c852c024d7"
+  }
+ ],
+ "sources_digest_rule": "sha256 over the decompressed bytes",
+ "spec": "SPEC r3 (spawn link, last paragraph), G7",
+ "thresholds": {
+  "min_share": 0.5,
+  "review_low": 0.05
+ }
+}
