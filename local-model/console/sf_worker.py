@@ -337,6 +337,8 @@ class Worker:
             self.next = self.clock.next_tick(int(t))
             family = FAMILY[d['family']]
             row = seat.rows[-1]['tokens']['row'] if seat.rows else {}
+            if 'ability_ready' in row and row['ability_ready'].any():
+                seat.counts['ability_ready_queries'] += 1
             asked = {'family': family, 'probs': [round(float(p), 4) for p in d.get('probs', [])], 'slot_legal': [int(v) for v in row['slot_legal'].reshape(-1)[:4]] if 'slot_legal' in row else None}
             if family == 'play' and d.get('deck_index', -1) >= 0:
                 decision = {'family': 'play', 'deck_index': d['deck_index'], 'slot': d['slot'], 'x': d['x'], 'y': d['y'], 'cell': d['cell']}

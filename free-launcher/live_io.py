@@ -108,21 +108,31 @@ class TouchChannel:
         self.process.stdin.write(command + "\n")
         self.process.stdin.flush()
 
-    def send(self, points):
+    def send(self, points, *, retry=False):
         start = time.perf_counter()
         if self.native:
             sx, sy = self.scale
             coordinates = [str(round(coord * scale)) for x, y in points
                            for coord, scale in ((x, sx), (y, sy))]
             if len(points) == 2:
-                self.write("placeh " + " ".join(coordinates) + " 8 16")
+                # Leave time for the client to select the card before the tile tap.
+                gesture, timing = ("drag", "6 12") if retry else ("placeh", "60 24")
+                self.write(f"{gesture} {' '.join(coordinates)} {timing}")
             else:
                 self.write("taph " + " ".join(coordinates) + " 16")
             reply = json.loads(self.readline(2))
             if reply.get("ok") is False or reply.get("error"):
                 raise RuntimeError(f"MuMu rejected a touch: {reply}")
         else:
-            command = " && sleep 0.05 && ".join(f"cmd input tap {x} {y}" for x, y in points)
+            if len(points) == 2:
+                if retry:
+                    coordinates = " ".join(str(coord) for point in points for coord in point)
+                    command = f"cmd input swipe {coordinates} 100"
+                else:
+                    command = " && sleep 0.06 && ".join(f"cmd input tap {x} {y}" for x, y in points)
+            else:
+                (x, y), = points
+                command = f"cmd input tap {x} {y}"
             self.write(command + "; echo ARENA_TAP_$?")
             deadline = time.monotonic() + 3
             while time.monotonic() < deadline:

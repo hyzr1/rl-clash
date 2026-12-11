@@ -13,3 +13,4 @@
 !/training/free-finetune/crforge/gradle/wrapper/gradle-wrapper.jar
 .env
 .env.*
+/free-launcher/hyper.settings*

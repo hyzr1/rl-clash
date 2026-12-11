@@ -31,7 +31,7 @@ Throughput measured about 0.31–0.35 full games/s in earlier fair runs and abou
 - **1344** and **10816** come from the 100-deck generalist experiments.
 - **5952** is the pre-handicap reference. **7424** is the brutal continuation. The resume bundle preserves optimizer state and the four frozen generations needed for the adjustable run.
 
-The [launcher source](free-launcher/Hyper.cs) is included. The bundled Windows Python runtime and original third-party Standard Free weights are needed to reproduce the Desktop launcher setup. The release includes the project checkpoints and Kaggle packages.
+The [launcher source](free-launcher/Hyper.cs) is included. The Windows setup below installs the runtime and downloads the menu checkpoints. GitHub Releases holds the larger training and setup files.
 
 GitHub may download the setup archives with periods in place of spaces. Before uploading to Kaggle, rename them to the filenames the notebooks expect:
 
@@ -39,3 +39,17 @@ GitHub may download the setup archives with periods in place of spaces. Before u
 - UC Self-Play Kaggle CPU-Tuned Setup.zip
 
 Kaggle can also mount the extracted setup directory. Attach Moderate League Resume.zip as an additional input for the adjustable run if you want to continue from 7424.
+
+## Setting up Hyper on another Windows PC
+
+Install 64-bit Python 3.11 with the Windows Python launcher and install MuMu. Use the compatible x86_64 game client (build 172612006) and set its display to 900 × 2000. From a clone of this repo, then run:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\Setup-Hyper.ps1
+```
+
+The setup script installs a CPU inference runtime, downloads all ten menu checkpoints and the MuMu helpers, and places the launcher at `free-launcher/Hyper.exe`. The stock launcher options use the released checkpoints directly. Normal launcher settings are recreated on the new machine.
+
+Press **3** for Mirror 10,048, **0** for Mirror 8,128, or **9** for Bait League 16,960. The ability-enabled mirror training notebook and its input ZIP are in the [second checkpoint release](https://github.com/hyzr1/rl-clash/releases/tag/checkpoints-v2). The notebook starts with the 16,000 checkpoint and uses the updated CRForge tables. The first release contains the earlier Kaggle setups and historical checkpoints.
+
+For local training, use a CUDA-enabled PyTorch environment with JDK 21. The launcher runtime is separate from that training environment. With one GPU, the learner and frozen opponent share it.

@@ -1,9 +1,10 @@
-﻿using System;
+using System;
 using System.Diagnostics;
 using System.IO;
 using System.Linq;
 using System.Runtime.InteropServices;
 using System.Text;
+using System.Security.Cryptography;
 
 internal static class Hyper
 {
@@ -12,7 +13,7 @@ internal static class Hyper
     [DllImport("kernel32.dll")] private static extern bool SetConsoleMode(IntPtr handle, uint mode);
 
     private static readonly string Folder = AppDomain.CurrentDomain.BaseDirectory;
-    private static readonly string[] Models = { "40806", "kaggle-g3", "kaggle-rl", "135523", "uc-rl-1344", "bait-rl-1472", "bait-rl-2496", "bait-rl-3904", "bait-rl-5312" };
+    private static readonly string[] Models = { "40806", "kaggle-g3", "mirror-rl-10048", "135523", "uc-rl-1344", "bait-rl-13760", "bait-rl-14592", "bait-rl-16000", "bait-rl-16960", "mirror-rl-8128" };
     private static int selected = 3;
     private static bool color;
     private static int? device;
@@ -24,12 +25,66 @@ internal static class Hyper
     private static readonly string[] Repeats = { "off", "games", "wins", "nonstop" };
     private static readonly string[] Challenges = { "stop", "unlimited", "limit" };
 
+    private static string SettingsPath { get { return Path.Combine(Folder, "hyper.settings"); } }
+
+    private static int ReadInt(string[] values, int index, int fallback, int min, int max)
+    {
+        int value;
+        return Int32.TryParse(values[index], out value) && value >= min && value <= max ? value : fallback;
+    }
+
+    private static void LoadSettings()
+    {
+        try
+        {
+            if (!File.Exists(SettingsPath)) return;
+            var values = File.ReadAllLines(SettingsPath);
+            if (values.Length != 10) return;
+            int model = Array.IndexOf(Models, values[0]);
+            if (model >= 0) selected = model;
+            int id = ReadInt(values, 1, -1, 0, Int32.MaxValue);
+            device = id >= 0 ? (int?)id : null;
+            watch = values[2] == "True";
+            fast = values[3] != "False";
+            repeat = ReadInt(values, 4, 0, 0, Repeats.Length - 1);
+            target = ReadInt(values, 5, 1, 1, Int32.MaxValue);
+            challenge = ReadInt(values, 6, 0, 0, Challenges.Length - 1);
+            gems = ReadInt(values, 7, 100, 1, Int32.MaxValue);
+            diagnostics = values[8] == "True";
+            if (values[9].Length > 0)
+                webhook = Encoding.UTF8.GetString(ProtectedData.Unprotect(
+                    Convert.FromBase64String(values[9]), null, DataProtectionScope.CurrentUser));
+        }
+        catch (Exception error) { Console.Error.WriteLine("Could not read Hyper settings: " + error.Message); }
+    }
+
+    private static void SaveSettings()
+    {
+        string temporary = SettingsPath + "." + Guid.NewGuid().ToString("N") + ".tmp";
+        try
+        {
+            string secret = String.IsNullOrEmpty(webhook) ? "" : Convert.ToBase64String(
+                ProtectedData.Protect(Encoding.UTF8.GetBytes(webhook), null, DataProtectionScope.CurrentUser));
+            File.WriteAllLines(temporary, new[] { Models[selected], device.HasValue ? device.Value.ToString() : "",
+                watch.ToString(), fast.ToString(), repeat.ToString(), target.ToString(),
+                challenge.ToString(), gems.ToString(), diagnostics.ToString(), secret });
+            if (File.Exists(SettingsPath)) File.Replace(temporary, SettingsPath, null);
+            else File.Move(temporary, SettingsPath);
+        }
+        catch (Exception error) { Console.Error.WriteLine("Could not save Hyper settings: " + error.Message); }
+        finally { if (File.Exists(temporary)) File.Delete(temporary); }
+    }
+
     private static ProcessStartInfo Backend(string args)
     {
         var cache = Path.Combine(Folder, "..", "appdata", "local-model");
-        var python = Directory.EnumerateDirectories(cache, "runtime-*")
-            .Select(path => Path.Combine(path, "python.exe")).FirstOrDefault(File.Exists);
-        if (python == null) throw new FileNotFoundException("Model runtime missing.");
+        var python = Path.Combine(cache, "runtime-hyper", "Scripts", "python.exe");
+        if (!File.Exists(python))
+        {
+            python = Directory.Exists(cache) ? Directory.EnumerateDirectories(cache, "runtime-*")
+                .Select(path => Path.Combine(path, "python.exe")).FirstOrDefault(File.Exists) : null;
+        }
+        if (python == null) throw new FileNotFoundException("Model runtime missing. Run Setup-Hyper.ps1.");
         var info = new ProcessStartInfo(python, "-I -B -u \"" + Path.Combine(Folder, "live.py") + "\" " + args)
         {
             WorkingDirectory = Folder,
@@ -89,13 +144,14 @@ internal static class Hyper
         Console.WriteLine();
         Setting("1", "Log Bait", "40806" + (selected == 0 ? "  ◀" : ""));
         Setting("2", "New Kaggle", "G3 · 1,040 games" + (selected == 1 ? "  ◀" : ""));
-        Setting("3", "Old Kaggle", "G1 · 656 games" + (selected == 2 ? "  ◀" : ""));
+        Setting("3", "Mirror RL", "10,048 games" + (selected == 2 ? "  ◀" : ""));
         Setting("4", "Generalist", "135,523 · 49.3% replay card" + (selected == 3 ? "  ◀" : ""));
         Setting("5", "100-Deck RL", "G4 · 1,344 games" + (selected == 4 ? "  ◀" : ""));
-        Setting("6", "Bait League RL", "1,472 games" + (selected == 5 ? "  ◀" : ""));
-        Setting("7", "Bait League RL", "2,496 games" + (selected == 6 ? "  ◀" : ""));
-        Setting("8", "Bait League RL", "3,904 games" + (selected == 7 ? "  ◀" : ""));
-        Setting("9", "Bait League RL", "5,312 games" + (selected == 8 ? "  ◀" : ""));
+        Setting("6", "Bait League RL", "13,760 games" + (selected == 5 ? "  ◀" : ""));
+        Setting("7", "Bait League RL", "14,592 games" + (selected == 6 ? "  ◀" : ""));
+        Setting("8", "Bait League RL", "16,000 games" + (selected == 7 ? "  ◀" : ""));
+        Setting("9", "Bait League RL", "16,960 games" + (selected == 8 ? "  ◀" : ""));
+        Setting("0", "Mirror RL", "8,128 games" + (selected == 9 ? "  ◀" : ""));
         Console.WriteLine();
         Setting("D", "MuMu device", device.HasValue ? device.ToString() : "Automatic");
         Setting("P", "Mode", watch ? "Watch" : "Play");
@@ -107,7 +163,7 @@ internal static class Hyper
         Setting("W", "Discord alerts", String.IsNullOrEmpty(webhook) ? "Off" : "On");
         Setting("X", "Diagnostics", diagnostics ? "On" : "Off");
         Console.WriteLine();
-        Console.WriteLine("  Enter start · 1–9 start model · M select next · Q quit");
+        Console.WriteLine("  Enter start · 0–9 start model · M select next · Q quit");
         Console.WriteLine("  Shift reverses R/T/C/G · Alt+T or Alt+G enters a custom value");
     }
 
@@ -148,6 +204,7 @@ internal static class Hyper
     private static void Main()
     {
         Console.OutputEncoding = Encoding.UTF8;
+        LoadSettings();
         if (!Console.IsOutputRedirected) Console.Title = "Hyper";
         uint mode;
         IntPtr stdout = GetStdHandle(-11);
@@ -179,26 +236,29 @@ internal static class Hyper
                 switch (choice.Trim().ToLowerInvariant())
                 {
                     case "q": return;
-                    case "m": selected = (selected + 1) % Models.Length; continue;
-                    case "d": SelectDevice(); continue;
-                    case "p": watch = !watch; continue;
-                    case "f": fast = !fast; continue;
-                    case "r": repeat = (repeat + (back ? Repeats.Length - 1 : 1)) % Repeats.Length; continue;
-                    case "t": target = custom ? Positive("Match target", target) : Cycle(target, new[] { 1, 2, 3, 5, 10, 20, 50, 100 }, back); continue;
-                    case "c": challenge = (challenge + (back ? Challenges.Length - 1 : 1)) % Challenges.Length; continue;
-                    case "g": gems = custom ? Positive("Gem limit", gems) : Cycle(gems, new[] { 10, 25, 50, 100, 200, 500, 1000 }, back); continue;
+                    case "m": selected = (selected + 1) % Models.Length; SaveSettings(); continue;
+                    case "d": SelectDevice(); SaveSettings(); continue;
+                    case "p": watch = !watch; SaveSettings(); continue;
+                    case "f": fast = !fast; SaveSettings(); continue;
+                    case "r": repeat = (repeat + (back ? Repeats.Length - 1 : 1)) % Repeats.Length; SaveSettings(); continue;
+                    case "t": target = custom ? Positive("Match target", target) : Cycle(target, new[] { 1, 2, 3, 5, 10, 20, 50, 100 }, back); SaveSettings(); continue;
+                    case "c": challenge = (challenge + (back ? Challenges.Length - 1 : 1)) % Challenges.Length; SaveSettings(); continue;
+                    case "g": gems = custom ? Positive("Gem limit", gems) : Cycle(gems, new[] { 10, 25, 50, 100, 200, 500, 1000 }, back); SaveSettings(); continue;
                     case "w":
                         Console.Write("  Paste Discord webhook or leave blank to disable > ");
                         webhook = (Console.ReadLine() ?? "").Trim();
-                        continue;
-                    case "x": diagnostics = !diagnostics; continue;
+                        SaveSettings(); continue;
+                    case "x": diagnostics = !diagnostics; SaveSettings(); continue;
                 }
                 int index;
                 if (choice.Length != 0)
                 {
-                    if (!Int32.TryParse(choice, out index) || index < 1 || index > Models.Length) continue;
+                    if (!Int32.TryParse(choice, out index)) continue;
+                    if (index == 0) index = 10;
+                    if (index < 1 || index > Models.Length) continue;
                     selected = index - 1;
                 }
+                SaveSettings();
                 Run(Models[selected]);
             }
             catch (Exception error) { Console.WriteLine("  " + error.Message); }

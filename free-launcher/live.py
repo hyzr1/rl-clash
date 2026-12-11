@@ -20,6 +20,9 @@ PACKAGE = ROOT / "local-model"
 CACHE = ROOT / "appdata" / "local-model"
 MODEL_HASH = "517176ed7949297c798b8bb8"
 FIRST_TAP_TICK = 95
+# The hand normally updates before the deployed unit lands.
+CARD_RETRY_SECONDS = 0.35
+HAND_DEAL_SECONDS = 0.12
 CARD_RECEIPT_TICKS = 35
 TRAINING = ROOT / "training"
 GAMEPLAY_PRESETS = {
@@ -144,14 +147,15 @@ def local_runner(barrel_placement=False, gameplay=None, training_checkpoint=None
             return answer
 
     checkpoint = CACHE / "model" / f"{MODEL_HASH}.bin"
-    with checkpoint.open("rb") as stream:
-        digest = hashlib.file_digest(stream, "sha256").hexdigest()
-    manifest = (ROOT / "core" / "free.json").read_text(encoding="utf-8")
-    if not digest.startswith(MODEL_HASH) or digest not in manifest:
-        raise ValueError("The checkpoint failed its Free manifest verification.")
+    if not full_checkpoint:
+        with checkpoint.open("rb") as stream:
+            digest = hashlib.file_digest(stream, "sha256").hexdigest()
+        manifest = (ROOT / "core" / "free.json").read_text(encoding="utf-8")
+        if not digest.startswith(MODEL_HASH) or digest not in manifest:
+            raise ValueError("The checkpoint failed its Free manifest verification.")
     crforge_rl = None
     if full_checkpoint:
-        if full_checkpoint in ('crforge-rl', 'kaggle-rl', 'kaggle-g3', 'uc-rl-1344', 'bait-rl-1472', 'bait-rl-2496', 'bait-rl-3904', 'bait-rl-5312'):
+        if full_checkpoint in ('crforge-rl', 'kaggle-rl', 'kaggle-g3', 'uc-rl-1344', 'bait-rl-1472', 'bait-rl-2496', 'bait-rl-3904', 'bait-rl-5312', 'bait-rl-10240', 'bait-rl-12736', 'bait-rl-13760', 'bait-rl-14592', 'bait-rl-16000', 'bait-rl-16960', 'mirror-rl-8128', 'mirror-rl-10048'):
             base_file, rl_file, name = {
                 'crforge-rl': ('free-full-000040806.pt', 'latest.pt', 'Log Bait CRForge RL'),
                 'kaggle-rl': ('free-full-000040806.pt', 'kaggle_latest.pt', 'Log Bait Kaggle G1'),
@@ -161,6 +165,14 @@ def local_runner(barrel_placement=False, gameplay=None, training_checkpoint=None
                 'bait-rl-2496': ('free-full-000040806.pt', 'bait-league-2496.pt', 'Bait League RL (2,496 games)'),
                 'bait-rl-3904': ('free-full-000040806.pt', 'bait-league-3904.pt', 'Bait League RL (3,904 games)'),
                 'bait-rl-5312': ('free-full-000040806.pt', 'bait-league-5312.pt', 'Bait League RL (5,312 games)'),
+                'bait-rl-10240': ('free-full-000040806.pt', 'bait-league-10240.pt', 'Bait League RL (10,240 games)'),
+                'bait-rl-12736': ('free-full-000040806.pt', 'bait-league-12736.pt', 'Bait League RL (12,736 games)'),
+                'bait-rl-13760': ('free-full-000040806.pt', 'bait-league-13760.pt', 'Bait League RL (13,760 games)'),
+                'bait-rl-14592': ('free-full-000040806.pt', 'bait-league-14592.pt', 'Bait League RL (14,592 games)'),
+                'bait-rl-16000': ('free-full-000040806.pt', 'bait-league-16000.pt', 'Bait League RL (16,000 games)'),
+                'bait-rl-16960': ('free-full-000040806.pt', 'bait-league-16960.pt', 'Bait League RL (16,960 games)'),
+                'mirror-rl-8128': ('free-full-000040806.pt', 'mirror-8128.pt', 'Mirror RL (8,128 games)'),
+                'mirror-rl-10048': ('free-full-000040806.pt', 'mirror-10048.pt', 'Mirror RL (10,048 games)'),
             }[full_checkpoint]
             checkpoint = TRAINING / 'free-finetune' / 'launcher-models' / base_file
             crforge_rl = TRAINING / 'free-finetune' / 'crforge-timing-rl' / rl_file
@@ -314,8 +326,10 @@ def live(args, stop, repeat_control):
                     frames = queries = 0
                     battle = tracker = None
                     pending = {}
+                    hand_ready_at = {}
                     last_perf = 0.0
                     touch_ms = confirm_ms = -1.0
+                    decision_ms = 0.0
                     for received, line in stream.until(stop, deadline):
                         frame_wait_ms = (time.perf_counter() - received) * 1000
                         frame = json.loads(line)
@@ -345,27 +359,70 @@ def live(args, stop, repeat_control):
                             runner.start_battle(None, None, local)
                             battle = health["epoch"]
                             pending.clear()
+                            hand_ready_at.clear()
                             if active and args.repeat == "wins":
                                 tracker = ResultTracker(local, frame["game_tick"])
                             print(f"Battle detected | side {local}")
                         tick = frame["game_tick"]
                         runner.result = None
                         hand = player.get("hand_deck_indices") or []
+                        if len(hand) == 4:
+                            first_hand = not hand_ready_at
+                            for slot, card_index in enumerate(hand):
+                                prior = hand_ready_at.get(slot)
+                                if prior is None or prior[0] != card_index:
+                                    hand_ready_at[slot] = (
+                                        card_index, received if first_hand else received + HAND_DEAL_SECONDS
+                                    )
+                        # A queued play is accepted before its card cycles out of the hand.
+                        issued_cards = {}
+                        if pending:
+                            for command in frame.get("queue") or ():
+                                if command.get("side") == local and command.get("kind", 1) == 1:
+                                    card = command.get("card")
+                                    issued_cards[card] = max(issued_cards.get(card, -1), command["t"])
+                        retried_this_frame = False
                         for slot, play in list(pending.items()):
                             if tick <= play["tick"]:
                                 continue
+                            issue_tick = issued_cards.get(play["card"], -1)
+                            if not play["issued"] and issue_tick > play["original_tick"]:
+                                play["issued"] = True
+                                if args.diagnostics:
+                                    print(f"Card {play['card']} queued at tick {issue_tick} "
+                                          f"({(received - play['original_sent_at']) * 1000:.0f} ms).")
                             if slot < len(hand) and hand[slot] != play["card_in_slot"]:
                                 confirm_ms = max(0, (received - play["sent_at"]) * 1000)
                                 if args.diagnostics:
-                                    print(f"Card {play['card']} accepted at tick {tick} ({confirm_ms:.0f} ms).")
+                                    print(f"Card {play['card']} cycled out at tick {tick} ({confirm_ms:.0f} ms).")
                                 del pending[slot]
-                            elif tick - play["tick"] >= CARD_RECEIPT_TICKS:
-                                print(f"Card {play['card']} did not leave the hand after tapping.")
+                            elif play["issued"]:
+                                if tick - play["original_tick"] >= 2 * CARD_RECEIPT_TICKS:
+                                    del pending[slot]
+                            elif play["retried"]:
+                                if tick - play["tick"] >= CARD_RECEIPT_TICKS:
+                                    print(f"Card {play['card']} did not leave the hand after one retry "
+                                          f"(slot {slot + 1}, tile {play['cell']}, "
+                                          f"tick {play['tick']} to {tick}, touch {play['touch_ms']:.0f} ms).")
+                                    del pending[slot]
+                            elif slot >= len(hand) and tick - play["tick"] >= CARD_RECEIPT_TICKS:
                                 del pending[slot]
-                        # The V7 policy reserves elixir for issued actions. Only
-                        # the occupied hand slots need an extra local lock.
-                        runner.blocked_slots = tuple(pending)
-                        runner.send = not args.watch and tick >= FIRST_TAP_TICK
+                            elif (received - play["sent_at"] >= CARD_RETRY_SECONDS
+                                  and slot < len(hand) and hand[slot] == play["card_in_slot"]
+                                  and not args.watch and not stop.is_set() and not retried_this_frame):
+                                if args.diagnostics:
+                                    print(f"Retrying card {play['card']} once at tick {tick}.")
+                                sent_at = time.perf_counter()
+                                touch_ms = touch.send(card_taps(slot, *play["cell"], local), retry=True)
+                                play.update(tick=tick, sent_at=sent_at, touch_ms=touch_ms, retried=True)
+                                retried_this_frame = True
+                        # Match the original player's deal grace period. The reader can
+                        # report a replacement card before the UI accepts a tap on it.
+                        blocked = set(pending)
+                        blocked.update(slot for slot, (_, ready_at) in hand_ready_at.items()
+                                       if received < ready_at)
+                        runner.blocked_slots = tuple(sorted(blocked))
+                        runner.send = not args.watch and tick >= FIRST_TAP_TICK and not retried_this_frame
                         runner.see(frame, [])
                         inference_start = time.perf_counter()
                         moves = runner.decide(frame)
@@ -383,7 +440,9 @@ def live(args, stop, repeat_control):
                             if stop.is_set():
                                 break
                             points = (card_taps(slot, *cell, local) if kind == "play_card"
-                                      else ability_tap(slot, len(player.get("abilities") or [])))
+                                      else ability_tap(slot, sum(bool(a.get("character_id")) and
+                                                                 any(int(u) >= 0 for u in (a.get("units") or ()))
+                                                                 for a in (player.get("abilities") or ()))))
                             if any(not (0 <= x < 900 and 0 <= y < 2000) for x, y in points):
                                 raise RuntimeError("A predicted tap was outside the emulator display.")
                             sent_at = time.perf_counter()
@@ -391,7 +450,9 @@ def live(args, stop, repeat_control):
                             if kind == "play_card":
                                 earlier_plays = len(pending)
                                 pending[slot] = dict(tick=tick, card=card, sent_at=sent_at,
-                                                     card_in_slot=hand[slot])
+                                                     card_in_slot=hand[slot], cell=tuple(cell),
+                                                     touch_ms=touch_ms, retried=False, issued=False,
+                                                     original_tick=tick, original_sent_at=sent_at)
                                 if args.diagnostics:
                                     print(f"Tapped card {card} at tick {tick} ({touch_ms:.0f} ms, "
                                           f"{earlier_plays} earlier pending).")
@@ -437,7 +498,7 @@ if __name__ == "__main__":
     model_options.add_argument("--gameplay", choices=tuple(GAMEPLAY_PRESETS))
     model_options.add_argument("--training-checkpoint")
     model_options.add_argument("--graveyard-checkpoint")
-    model_options.add_argument("--full-checkpoint", choices=('25796', '34428', '9091', '16233', '24412', '32650', '40806', '18517', '83742', '135523', 'crforge-rl', 'kaggle-rl', 'kaggle-g3', 'uc-rl-1344', 'bait-rl-1472', 'bait-rl-2496', 'bait-rl-3904', 'bait-rl-5312'))
+    model_options.add_argument("--full-checkpoint", choices=('25796', '34428', '9091', '16233', '24412', '32650', '40806', '18517', '83742', '135523', 'crforge-rl', 'kaggle-rl', 'kaggle-g3', 'uc-rl-1344', 'bait-rl-1472', 'bait-rl-2496', 'bait-rl-3904', 'bait-rl-5312', 'bait-rl-10240', 'bait-rl-12736', 'bait-rl-13760', 'bait-rl-14592', 'bait-rl-16000', 'bait-rl-16960', 'mirror-rl-8128', 'mirror-rl-10048'))
     args = cli.parse_args()
     if args.list_devices:
         try:

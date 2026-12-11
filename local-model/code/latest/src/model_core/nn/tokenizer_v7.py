@@ -643,8 +643,13 @@ def tokens_from_rows(game: np.void, rows: np.ndarray, ent: np.ndarray, obj: np.n
     G['GLOBAL'] = g
     spec = S.GLOBAL
     ix = (slice(None), 0)
-    _set(spec, g, ix, 'tq', tq / 6000.0)
-    _set(spec, g, ix, 'tq_left', np.maximum(0, 6000 - tq) / 6000.0)
+    import os
+    clock_input = tq
+    if os.environ.get('SF_LIVE_BATTLE_CLOCK') == '1':
+        phase_end = np.where(tq < 3600, 3600, 6000)
+        clock_input = np.minimum(tq, phase_end - 200)
+    _set(spec, g, ix, 'tq', clock_input / 6000.0)
+    _set(spec, g, ix, 'tq_left', np.maximum(0, 6000 - clock_input) / 6000.0)
     _set(spec, g, ix, 'mult', _onehot(rows['multiplier'].astype(np.int64) - 1, 3))
     _set(spec, g, ix, 'overtime', (tq >= 3600).astype(np.float32))
     e_self = rows['elixir'].astype(np.float64) / S.ELIXIR_MAX
