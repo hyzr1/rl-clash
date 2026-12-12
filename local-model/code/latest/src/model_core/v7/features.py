@@ -438,7 +438,14 @@ def ability_bits(row: Mapping[str, Any], owner: int, obs: Mapping[str, Any], ctx
     if pi is None:
         return (False, False)
     for k, slot in enumerate(slots):
-        if not slot or not slot.get('card') or slot.get('unit_index') != pi:
+        if not slot or not slot.get('card'):
+            continue
+        unit_uids = slot.get('unit_uids')
+        if unit_uids is None:
+            same_unit = slot.get('unit_index') == pi
+        else:
+            same_unit = row.get('id') in unit_uids
+        if not same_unit:
             continue
         if 'ab_match' in row:
             match = bool(int(row['ab_match']) >> k & 1)

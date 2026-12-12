@@ -81,7 +81,7 @@ def translate(frame: dict, unknown: set | None=None) -> dict:
             if not a.get('character_id') or not units:
                 slots.append({})
                 continue
-            slots.append({'card': int(a['character_id']), 'cooldown': int(a.get('cooldown_ms') or 0), 'uses': int(a.get('charges', -1)), 'unit_index': index_of.get(int(units[0]), -1), 'card_match': 1, 'ab_ad': 1})
+            slots.append({'card': int(a['character_id']), 'cooldown': int(a.get('cooldown_ms') or 0), 'uses': int(a.get('charges', -1)), 'unit_index': index_of.get(int(units[0]), -1), 'unit_uids': [int(u) for u in units], 'card_match': 1, 'ab_ad': 1})
         players[side] = {'owner': side, 'hand': hand + [-1] * (4 - len(hand)), 'queue': [int(i) for i in p.get('cycle_deck_indices') or ()], 'elixir_fixed': int(p['elixir_raw']), 'ab_slots': slots, 'ab_block_mask': ABILITY_BLOCK_MASK}
     return {'tick': int(frame['game_tick']), 'players': players, 'entities': entities}
 
