@@ -18,6 +18,10 @@
   "ArcherQueen": 7,
   "ArcherQueenArrow": 8,
   "ArcherQueenArrow_Chess": 591,
+  "ArcherQueen_EV1": 767,
+  "ArcherQueen_EV1_Arrow": 768,
+  "ArcherQueen_EV1_Ranger": 769,
+  "ArcherQueen_EV1_Ranger_Arrow": 770,
   "Archer_EV1": 9,
   "Archer_EV1_Arrow": 379,
   "Archer_EV1_ArrowDoubleDamage": 380,
@@ -61,6 +65,7 @@
   "BarbLog_hero": 28,
   "Barbarian": 29,
   "BarbarianHut": 30,
+  "BarbarianKing": 771,
   "BarbarianLauncher": 31,
   "BarbarianLauncherProjectile": 32,
   "BarbarianRage": 394,
@@ -770,8 +775,8 @@
   "prj_goblinstein_doctor": 372,
   "xbow_projectile": 373
  },
- "n_objects": 767,
- "revision": "r0",
+ "n_objects": 772,
+ "revision": "r1",
  "schema": "cr-object-vocab-v7.v1",
  "segments": [
   {
@@ -785,9 +790,14 @@
    "lo": 590,
    "name": "catalog",
    "rule": "data/native_object_catalog.json names not in v6, sorted"
+  },
+  {
+   "hi": 772,
+   "lo": 767,
+   "name": "appended-r1"
   }
  ],
- "sha256": "4a2f0c4258956a21e7f202d67f402149335da4b0f8c0c2583ae63aa0942dc967",
+ "sha256": "6dbe1d30112d0483a7a6c31c9dfbfe6e3965593baebbfc8a968852b854a0765d",
  "sources": {
   "catalog": {
    "path": "data/native_object_catalog.json",

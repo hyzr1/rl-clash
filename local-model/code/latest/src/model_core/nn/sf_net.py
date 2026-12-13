@@ -459,7 +459,7 @@ class StepEncoder(nn.Module):
         self.pad_multiple = 0
 
     @staticmethod
-    def _token_layout(valid_of: Dict[str, torch.Tensor], n: int):
+    def _token_layout(valid_of: Dict[str, torch.Tensor], n: int, *, sort_tokens: bool=True):
         names, valids, offs = ([], [], {})
         off = 1
         for name in S.GROUP_ORDER:
@@ -476,16 +476,17 @@ class StepEncoder(nn.Module):
             valids.append(v)
         dev = valids[0].device
         valid = torch.cat([torch.ones(n, 1, dtype=torch.bool, device=dev)] + valids, dim=1)
-        order = torch.sort((~valid).to(torch.int8), dim=1, stable=True).indices
+        order = torch.sort((~valid).to(torch.int8), dim=1, stable=True).indices if sort_tokens else None
         return (names, valids, offs, valid, order)
 
     @staticmethod
     def host_index(valid_of: Dict[str, torch.Tensor]) -> Dict[str, Any]:
         n = next(iter(valid_of.values())).shape[0]
-        names, valids, offs, valid, order = StepEncoder._token_layout(valid_of, n)
-        total = valid.shape[1]
-        length = min(total, max(8, -(-int(valid.sum(dim=1).max().item()) // 8) * 8))
-        mc = valid.gather(1, order[:, :length])
+        names, valids, _, valid, _ = StepEncoder._token_layout(valid_of, n, sort_tokens=False)
+        counts = valid.sum(dim=1)
+        length = min(valid.shape[1], max(8, -(-int(counts.max().item()) // 8) * 8))
+        # Stable packing moves all valid tokens into a prefix of each row.
+        mc = torch.arange(length, device=valid.device)[None, :] < counts[:, None]
         return {'length': length, 'pslots': mc.reshape(-1).nonzero(as_tuple=True)[0], 'fi': {name: v.reshape(-1).nonzero(as_tuple=True)[0] for name, v in zip(names, valids)}}
 
     def forward(self, groups: Dict[str, Dict[str, torch.Tensor]], pre: Optional[Dict[str, Any]]=None) -> StepOut:
@@ -929,11 +930,22 @@ class SFNet(nn.Module):
             else:
                 ridx = hx['ridx']
             out['cell_row_index'] = ridx
+            rollout_slots = hx.get('rollout_slots') if all_slots and hx is not None else None
+            if rollout_slots is not None:
+                out['cells_all'] = out['family'].new_full((z.shape[0], S.HAND_SLOTS, S.N_CELLS), MASK_FILL)
             if ridx.numel():
                 s = self.cells.run_s(z[ridx], st.mem[ridx], st.mem_mask[ridx])
                 if with_aux:
                     out['aux_threat'] = self.cells.threat_logits(s)
-                if all_slots:
+                if rollout_slots is not None:
+                    local, slots = rollout_slots
+                    rows = ridx[local]
+                    hand = st.hand[rows, slots].unsqueeze(1)
+                    cells = self.cells.run_p(s[local], hand, st.mem[rows], st.mem_mask[rows]).squeeze(1)
+                    if mids is not None:
+                        cells = apply_cell_mask(cells, mids[rows, slots], self.cell_bank)
+                    out['cells_all'][rows, slots] = cells
+                elif all_slots:
                     out['cells_all'] = self.cells.run_p(s, st.hand[ridx], st.mem[ridx], st.mem_mask[ridx])
                     if mids is not None:
                         out['cells_all'] = apply_cell_mask(out['cells_all'], mids[ridx], self.cell_bank)

@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.Diagnostics;
 using System.IO;
 using System.Linq;
@@ -13,7 +13,7 @@ internal static class Hyper
     [DllImport("kernel32.dll")] private static extern bool SetConsoleMode(IntPtr handle, uint mode);
 
     private static readonly string Folder = AppDomain.CurrentDomain.BaseDirectory;
-    private static readonly string[] Models = { "40806", "kaggle-g3", "mirror-rl-10048", "135523", "uc-rl-1344", "bait-rl-13760", "bait-rl-14592", "bait-rl-16000", "bait-rl-16960", "mirror-rl-8128" };
+    private static readonly string[] Models = { "40806", "kaggle-g3", "mirror-rl-10048", "135523", "uc-rl-1344", "bait-rl-13760", "bait-rl-14592", "bait-rl-16000", "bait-rl-16960", "mirror-rl-14144" };
     private static int selected = 3;
     private static bool color;
     private static int? device;
@@ -151,7 +151,7 @@ internal static class Hyper
         Setting("7", "Bait League RL", "14,592 games" + (selected == 6 ? "  ◀" : ""));
         Setting("8", "Bait League RL", "16,000 games" + (selected == 7 ? "  ◀" : ""));
         Setting("9", "Bait League RL", "16,960 games" + (selected == 8 ? "  ◀" : ""));
-        Setting("0", "Mirror RL", "8,128 games" + (selected == 9 ? "  ◀" : ""));
+        Setting("0", "Mirror RL", "14,144 games" + (selected == 9 ? "  ◀" : ""));
         Console.WriteLine();
         Setting("D", "MuMu device", device.HasValue ? device.ToString() : "Automatic");
         Setting("P", "Mode", watch ? "Watch" : "Play");

@@ -1,0 +1,427 @@
+{
+    "total_games":  71834,
+    "decks":  [
+                  {
+                      "uses":  3127,
+                      "rank":  1,
+                      "cards":  [
+                                    "archer-queen-ev1",
+                                    "cannon",
+                                    "earthquake",
+                                    "ice-spirit",
+                                    "royal-delivery",
+                                    "royal-hogs-ev1",
+                                    "skeletons",
+                                    "the-log"
+                                ]
+                  },
+                  {
+                      "uses":  2119,
+                      "rank":  2,
+                      "cards":  [
+                                    "archer-queen-ev1",
+                                    "barbarian-barrel",
+                                    "electro-spirit",
+                                    "fireball",
+                                    "goblin-hut",
+                                    "knight",
+                                    "royal-hogs-ev1",
+                                    "skeletons"
+                                ]
+                  },
+                  {
+                      "uses":  809,
+                      "rank":  3,
+                      "cards":  [
+                                    "berserker",
+                                    "cannon",
+                                    "dart-goblin",
+                                    "goblin-barrel-ev1",
+                                    "ice-spirit",
+                                    "princess",
+                                    "valkyrie-hero",
+                                    "wall-breakers-ev1"
+                                ]
+                  },
+                  {
+                      "uses":  798,
+                      "rank":  4,
+                      "cards":  [
+                                    "baby-dragon-ev1",
+                                    "barbarians",
+                                    "flying-machine",
+                                    "lava-hound",
+                                    "mega-minion-hero",
+                                    "tombstone",
+                                    "void",
+                                    "zap-ev1"
+                                ]
+                  },
+                  {
+                      "uses":  663,
+                      "rank":  5,
+                      "cards":  [
+                                    "archer-queen-ev1",
+                                    "electro-spirit",
+                                    "fireball",
+                                    "knight",
+                                    "skeletons",
+                                    "tesla-ev1",
+                                    "the-log",
+                                    "x-bow"
+                                ]
+                  },
+                  {
+                      "uses":  608,
+                      "rank":  6,
+                      "cards":  [
+                                    "goblin-barrel-ev1",
+                                    "goblin-gang",
+                                    "ice-spirit",
+                                    "inferno-tower",
+                                    "knight-hero",
+                                    "princess-ev1",
+                                    "rocket",
+                                    "the-log"
+                                ]
+                  },
+                  {
+                      "uses":  563,
+                      "rank":  7,
+                      "cards":  [
+                                    "arrows",
+                                    "bandit",
+                                    "battle-ram-ev1",
+                                    "bowler-hero",
+                                    "giant-skeleton",
+                                    "lumberjack-ev1",
+                                    "mother-witch",
+                                    "zappies"
+                                ]
+                  },
+                  {
+                      "uses":  542,
+                      "rank":  8,
+                      "cards":  [
+                                    "archer-queen-ev1",
+                                    "arrows",
+                                    "bandit",
+                                    "barbarians",
+                                    "battle-ram-ev1",
+                                    "elixir-collector",
+                                    "heal-spirit",
+                                    "royal-ghost"
+                                ]
+                  },
+                  {
+                      "uses":  513,
+                      "rank":  9,
+                      "cards":  [
+                                    "archer-queen-ev1",
+                                    "barbarian-barrel",
+                                    "fire-spirit",
+                                    "goblin-hut",
+                                    "knight",
+                                    "minion-giant",
+                                    "skeletons-ev1",
+                                    "void"
+                                ]
+                  },
+                  {
+                      "uses":  495,
+                      "rank":  10,
+                      "cards":  [
+                                    "barbarian-barrel",
+                                    "furnace-ev1",
+                                    "goblin-hut",
+                                    "graveyard",
+                                    "ice-wizard-hero",
+                                    "knight-ev1",
+                                    "poison",
+                                    "skeletons"
+                                ]
+                  },
+                  {
+                      "uses":  488,
+                      "rank":  11,
+                      "cards":  [
+                                    "cannon-ev1",
+                                    "fireball",
+                                    "hog-rider",
+                                    "ice-golem",
+                                    "ice-spirit",
+                                    "musketeer-hero",
+                                    "skeletons-ev1",
+                                    "the-log"
+                                ]
+                  },
+                  {
+                      "uses":  465,
+                      "rank":  12,
+                      "cards":  [
+                                    "archer-queen",
+                                    "cannon-ev1",
+                                    "earthquake",
+                                    "ice-spirit",
+                                    "royal-delivery",
+                                    "royal-hogs-ev1",
+                                    "skeletons",
+                                    "the-log"
+                                ]
+                  },
+                  {
+                      "uses":  456,
+                      "rank":  13,
+                      "cards":  [
+                                    "goblin-curse",
+                                    "golem",
+                                    "inferno-dragon-ev1",
+                                    "miner",
+                                    "night-witch",
+                                    "skeleton-king",
+                                    "void",
+                                    "zap-ev1"
+                                ]
+                  },
+                  {
+                      "uses":  454,
+                      "rank":  14,
+                      "cards":  [
+                                    "arrows",
+                                    "bowler-hero",
+                                    "giant",
+                                    "giant-snowball-ev1",
+                                    "graveyard",
+                                    "guards",
+                                    "witch-ev1",
+                                    "zappies"
+                                ]
+                  },
+                  {
+                      "uses":  443,
+                      "rank":  15,
+                      "cards":  [
+                                    "giant-ev1",
+                                    "heal-spirit",
+                                    "mini-pekka-hero",
+                                    "sparky",
+                                    "tornado",
+                                    "vines",
+                                    "wizard-ev1",
+                                    "zap"
+                                ]
+                  },
+                  {
+                      "uses":  433,
+                      "rank":  16,
+                      "cards":  [
+                                    "archer-queen-ev1",
+                                    "bandit",
+                                    "electro-spirit",
+                                    "giant-snowball",
+                                    "lightning",
+                                    "mega-knight-ev1",
+                                    "ram-rider",
+                                    "royal-ghost"
+                                ]
+                  },
+                  {
+                      "uses":  384,
+                      "rank":  17,
+                      "cards":  [
+                                    "elixir-golem",
+                                    "goblin-curse",
+                                    "night-witch",
+                                    "rage",
+                                    "skeleton-army-ev1",
+                                    "skeleton-king",
+                                    "void",
+                                    "witch-ev1"
+                                ]
+                  },
+                  {
+                      "uses":  318,
+                      "rank":  18,
+                      "cards":  [
+                                    "barbarian-barrel",
+                                    "cannon-ev1",
+                                    "earthquake",
+                                    "electro-spirit",
+                                    "firecracker-ev1",
+                                    "hog-rider",
+                                    "mighty-miner",
+                                    "skeletons"
+                                ]
+                  },
+                  {
+                      "uses":  310,
+                      "rank":  19,
+                      "cards":  [
+                                    "cannon",
+                                    "fireball",
+                                    "hog-rider",
+                                    "ice-golem-hero",
+                                    "ice-spirit",
+                                    "musketeer-ev1",
+                                    "skeletons-ev1",
+                                    "the-log"
+                                ]
+                  },
+                  {
+                      "uses":  306,
+                      "rank":  20,
+                      "cards":  [
+                                    "arrows",
+                                    "elite-barbarians-ev1",
+                                    "elixir-collector",
+                                    "giant-hero",
+                                    "heal-spirit",
+                                    "mini-pekka",
+                                    "rage",
+                                    "witch-ev1"
+                                ]
+                  },
+                  {
+                      "uses":  306,
+                      "rank":  21,
+                      "cards":  [
+                                    "barbarian-barrel-hero",
+                                    "electro-spirit",
+                                    "fireball",
+                                    "fisherman",
+                                    "hunter",
+                                    "royal-ghost-ev1",
+                                    "royal-giant-ev1",
+                                    "skeletons"
+                                ]
+                  },
+                  {
+                      "uses":  292,
+                      "rank":  22,
+                      "cards":  [
+                                    "archer-queen-ev1",
+                                    "barbarian-barrel",
+                                    "electro-spirit",
+                                    "goblin-hut",
+                                    "knight",
+                                    "royal-hogs-ev1",
+                                    "skeletons",
+                                    "void"
+                                ]
+                  },
+                  {
+                      "uses":  283,
+                      "rank":  23,
+                      "cards":  [
+                                    "arrows",
+                                    "bats",
+                                    "giant-hero",
+                                    "mini-pekka",
+                                    "minion-horde-ev1",
+                                    "skeleton-army",
+                                    "sparky",
+                                    "zap-ev1"
+                                ]
+                  },
+                  {
+                      "uses":  281,
+                      "rank":  24,
+                      "cards":  [
+                                    "archer-queen-ev1",
+                                    "bandit",
+                                    "electro-spirit",
+                                    "mega-knight-ev1",
+                                    "ram-rider",
+                                    "royal-ghost",
+                                    "void",
+                                    "zap"
+                                ]
+                  },
+                  {
+                      "uses":  258,
+                      "rank":  25,
+                      "cards":  [
+                                    "cannon-ev1",
+                                    "earthquake",
+                                    "firecracker-ev1",
+                                    "hog-rider",
+                                    "ice-spirit",
+                                    "skeletons",
+                                    "the-log",
+                                    "valkyrie-hero"
+                                ]
+                  },
+                  {
+                      "uses":  235,
+                      "rank":  26,
+                      "cards":  [
+                                    "cannon",
+                                    "dart-goblin",
+                                    "goblin-barrel-ev1",
+                                    "ice-spirit",
+                                    "princess",
+                                    "skeleton-army-ev1",
+                                    "valkyrie-hero",
+                                    "wall-breakers"
+                                ]
+                  },
+                  {
+                      "uses":  232,
+                      "rank":  27,
+                      "cards":  [
+                                    "bomber",
+                                    "cannon",
+                                    "fire-spirit",
+                                    "giant-snowball-ev1",
+                                    "goblin-drill-ev1",
+                                    "knight-hero",
+                                    "rocket",
+                                    "skeletons"
+                                ]
+                  },
+                  {
+                      "uses":  231,
+                      "rank":  28,
+                      "cards":  [
+                                    "arrows",
+                                    "elixir-golem",
+                                    "goblin-curse",
+                                    "night-witch",
+                                    "skeleton-army-ev1",
+                                    "skeleton-king",
+                                    "void",
+                                    "wizard-ev1"
+                                ]
+                  },
+                  {
+                      "uses":  228,
+                      "rank":  29,
+                      "cards":  [
+                                    "archer-queen-ev1",
+                                    "cannon",
+                                    "earthquake",
+                                    "electro-spirit",
+                                    "royal-delivery",
+                                    "royal-hogs-ev1",
+                                    "skeletons",
+                                    "the-log"
+                                ]
+                  },
+                  {
+                      "uses":  224,
+                      "rank":  30,
+                      "cards":  [
+                                    "archer-queen-ev1",
+                                    "electro-spirit",
+                                    "knight",
+                                    "skeletons",
+                                    "tesla-ev1",
+                                    "the-log",
+                                    "void",
+                                    "x-bow"
+                                ]
+                  }
+              ],
+    "source":  "https://royaleapi.com/decks/popular?time=3d\u0026sort=pop\u0026size=30\u0026players=PvP\u0026min_ranked_trophies=0\u0026max_ranked_trophies=4400\u0026min_elixir=1\u0026max_elixir=9\u0026evo=None\u0026min_cycle_elixir=4\u0026max_cycle_elixir=28\u0026mode=detail\u0026type=TopRanked\u0026use_all_forms=false",
+    "window":  "3d"
+}

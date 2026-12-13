@@ -69,6 +69,7 @@ def translate(frame: dict, unknown: set | None=None) -> dict:
             if hp is not None:
                 tags = us.get('tags') or (0, 0)
                 row.update(max_hp=int(e['max_hp']), ab_busy=_byte(ent[30], 0) if len(ent) > 30 else 0, ab_lock=_byte(ent[22], 2) if len(ent) > 30 else 0, uflags=int(tags[0]) | int(tags[1]) << 32)
+        row['is_tower'] = family == 5 and e.get('card_id') == -1
         index_of[uid] = row['play_index']
         entities.append(row)
     players = [None, None]

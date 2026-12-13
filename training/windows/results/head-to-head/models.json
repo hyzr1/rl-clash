@@ -1,0 +1,26 @@
+{
+  "Bait-16960": {
+    "path": "checkpoints/bait-league-16960.pt",
+    "sha256": "8338aa50e10fed89d454c14a548e30084bd828247c33885dffc1947feff440e6"
+  },
+  "Mirror-14144": {
+    "path": "checkpoints/mirror-14144.pt",
+    "sha256": "4021f90f5366846a7655f15ab685010fac08ae4ae1226b3387f119bf4be52988"
+  },
+  "FP32-1536": {
+    "path": "runs/uc-fp32-overnight/promotion-0000-000001536-yd4l_sdd/candidate.pt",
+    "sha256": "bbe5847f68dad10de3019ba85cbfa9f364e4a2cc4fb1881d8a6acdf17f52c109"
+  },
+  "FP32-4992": {
+    "path": "runs/uc-fp32-overnight/promotion-0000-000004992-9pbrbwgl/candidate.pt",
+    "sha256": "f6082c58ed4b245d024014357088b758528a555f12b747954d0e598b4f2f0576"
+  },
+  "FP32-14592": {
+    "path": "runs/uc-fp32-overnight/promotion-0000-000014592-xtui3guc/candidate.pt",
+    "sha256": "6382e65188df794d1c491cd60a55fd4d0311a81db01554926a2709d2f3145c9f"
+  },
+  "FP32-24192": {
+    "path": "runs/uc-fp32-overnight/promotion-0000-000024192-_wjcf_59/candidate.pt",
+    "sha256": "53e81940ae243263ff7585a322eb3b75c018457ccc158b726c992f30e44d750d"
+  }
+}

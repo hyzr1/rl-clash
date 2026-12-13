@@ -12,6 +12,10 @@
    "ability": "ArcherQueenRapid",
    "elixir": 1
   },
+  "ArcherQueen_EV1": {
+   "ability": "ArcherQueen_EV1_Ability",
+   "elixir": 1
+  },
   "BalloonHero": {
    "ability": "BalloonHero_Ability",
    "elixir": 2
@@ -19,6 +23,10 @@
   "BarbLogBarbarianHero": {
    "ability": "BarbLogHeroAbility",
    "elixir": 1
+  },
+  "BarbarianKing": {
+   "ability": "BarbarianKing_Ability",
+   "elixir": 3
   },
   "BerserkerHero": {
    "ability": "BerserkerHeroAbility",

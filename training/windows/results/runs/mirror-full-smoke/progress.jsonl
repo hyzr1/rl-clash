@@ -1,0 +1,8 @@
+{"game":1,"seed":40806,"learner_seat":0,"crowns":[0,1],"reward":-1,"tick":3681,"fault":"none","promotion_eligible":true,"wins":0,"losses":1,"draws":0,"generation":0,"decision_ticks":15,"ppo_epochs":2}
+{"game":2,"seed":40806,"learner_seat":1,"crowns":[1,0],"reward":-1,"tick":3681,"fault":"none","promotion_eligible":true,"wins":0,"losses":2,"draws":0,"generation":0,"decision_ticks":15,"ppo_epochs":2}
+{"game":3,"seed":40808,"learner_seat":0,"crowns":[1,0],"reward":1,"tick":3681,"fault":"none","promotion_eligible":true,"wins":1,"losses":2,"draws":0,"generation":0,"decision_ticks":15,"ppo_epochs":2}
+{"game":4,"seed":40809,"learner_seat":0,"crowns":[0,1],"reward":-1,"tick":3681,"fault":"none","promotion_eligible":true,"wins":1,"losses":3,"draws":0,"generation":0,"decision_ticks":15,"ppo_epochs":2}
+{"game":5,"seed":40807,"learner_seat":0,"crowns":[2,1],"reward":1,"tick":4237,"fault":"none","promotion_eligible":true,"wins":2,"losses":3,"draws":0,"generation":0,"decision_ticks":15,"ppo_epochs":2}
+{"game":6,"seed":40808,"learner_seat":1,"crowns":[1,0],"reward":-1,"tick":4374,"fault":"none","promotion_eligible":true,"wins":2,"losses":4,"draws":0,"generation":0,"decision_ticks":15,"ppo_epochs":2}
+{"game":7,"seed":40807,"learner_seat":1,"crowns":[0,1],"reward":1,"tick":4412,"fault":"none","promotion_eligible":true,"wins":3,"losses":4,"draws":0,"generation":0,"decision_ticks":15,"ppo_epochs":2}
+{"game":8,"seed":40809,"learner_seat":1,"crowns":[2,1],"reward":-1,"tick":4850,"fault":"none","wins":3,"losses":5,"draws":0,"generation":0,"decision_ticks":15,"ppo_epochs":2}

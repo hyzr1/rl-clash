@@ -1,0 +1,8 @@
+{"game":1,"seed":830170,"learner_seat":0,"crowns":[0,0],"reward":0,"tick":120,"fault":"none","promotion_eligible":false,"wins":0,"losses":0,"draws":1,"generation":0,"decision_ticks":15,"ppo_epochs":2,"opponent_rank":null}
+{"game":2,"seed":830170,"learner_seat":1,"crowns":[0,0],"reward":0,"tick":120,"fault":"none","promotion_eligible":false,"wins":0,"losses":0,"draws":2,"generation":0,"decision_ticks":15,"ppo_epochs":2,"opponent_rank":null}
+{"game":3,"seed":830171,"learner_seat":0,"crowns":[0,0],"reward":0,"tick":120,"fault":"none","promotion_eligible":false,"wins":0,"losses":0,"draws":3,"generation":0,"decision_ticks":15,"ppo_epochs":2,"opponent_rank":25}
+{"game":4,"seed":830171,"learner_seat":1,"crowns":[0,0],"reward":0,"tick":120,"fault":"none","promotion_eligible":false,"wins":0,"losses":0,"draws":4,"generation":0,"decision_ticks":15,"ppo_epochs":2,"opponent_rank":25}
+{"game":5,"seed":830172,"learner_seat":0,"crowns":[0,0],"reward":0,"tick":120,"fault":"none","promotion_eligible":false,"wins":0,"losses":0,"draws":5,"generation":0,"decision_ticks":15,"ppo_epochs":2,"opponent_rank":4}
+{"game":6,"seed":830172,"learner_seat":1,"crowns":[0,0],"reward":0,"tick":120,"fault":"none","promotion_eligible":false,"wins":0,"losses":0,"draws":6,"generation":0,"decision_ticks":15,"ppo_epochs":2,"opponent_rank":4}
+{"game":7,"seed":830173,"learner_seat":0,"crowns":[0,0],"reward":0,"tick":120,"fault":"none","promotion_eligible":false,"wins":0,"losses":0,"draws":7,"generation":0,"decision_ticks":15,"ppo_epochs":2,"opponent_rank":1}
+{"game":8,"seed":830173,"learner_seat":1,"crowns":[0,0],"reward":0,"tick":120,"fault":"none","promotion_eligible":false,"wins":0,"losses":0,"draws":8,"generation":0,"decision_ticks":15,"ppo_epochs":2,"opponent_rank":1}

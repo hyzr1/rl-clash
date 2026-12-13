@@ -155,7 +155,7 @@ def local_runner(barrel_placement=False, gameplay=None, training_checkpoint=None
             raise ValueError("The checkpoint failed its Free manifest verification.")
     crforge_rl = None
     if full_checkpoint:
-        if full_checkpoint in ('crforge-rl', 'kaggle-rl', 'kaggle-g3', 'uc-rl-1344', 'bait-rl-1472', 'bait-rl-2496', 'bait-rl-3904', 'bait-rl-5312', 'bait-rl-10240', 'bait-rl-12736', 'bait-rl-13760', 'bait-rl-14592', 'bait-rl-16000', 'bait-rl-16960', 'mirror-rl-8128', 'mirror-rl-10048'):
+        if full_checkpoint in ('crforge-rl', 'kaggle-rl', 'kaggle-g3', 'uc-rl-1344', 'bait-rl-1472', 'bait-rl-2496', 'bait-rl-3904', 'bait-rl-5312', 'bait-rl-10240', 'bait-rl-12736', 'bait-rl-13760', 'bait-rl-14592', 'bait-rl-16000', 'uc-fp32-1536', 'bait-rl-16960', 'mirror-rl-8128', 'mirror-rl-10048', 'mirror-rl-14144'):
             base_file, rl_file, name = {
                 'crforge-rl': ('free-full-000040806.pt', 'latest.pt', 'Log Bait CRForge RL'),
                 'kaggle-rl': ('free-full-000040806.pt', 'kaggle_latest.pt', 'Log Bait Kaggle G1'),
@@ -171,6 +171,8 @@ def local_runner(barrel_placement=False, gameplay=None, training_checkpoint=None
                 'bait-rl-14592': ('free-full-000040806.pt', 'bait-league-14592.pt', 'Bait League RL (14,592 games)'),
                 'bait-rl-16000': ('free-full-000040806.pt', 'bait-league-16000.pt', 'Bait League RL (16,000 games)'),
                 'bait-rl-16960': ('free-full-000040806.pt', 'bait-league-16960.pt', 'Bait League RL (16,960 games)'),
+                'uc-fp32-1536': ('free-full-000040806.pt', 'uc-fp32-1536.pt', 'UC FP32 (1,536 games)'),
+                'mirror-rl-14144': ('free-full-000040806.pt', 'mirror-14144.pt', 'Mirror RL (14,144 games)'),
                 'mirror-rl-8128': ('free-full-000040806.pt', 'mirror-8128.pt', 'Mirror RL (8,128 games)'),
                 'mirror-rl-10048': ('free-full-000040806.pt', 'mirror-10048.pt', 'Mirror RL (10,048 games)'),
             }[full_checkpoint]
@@ -292,6 +294,7 @@ def live(args, stop, repeat_control):
     protocol, adb, serial, runtime = device_profile(args, stop)
     sys.path.insert(0, str(Path(__file__).resolve().parent))
     from play_again import ResultTracker, play_again
+    from match_history import MatchHistory
     from live_io import LatestFrames, TouchChannel
     from tap_points import ability_tap, card_taps
     dims = protocol.adb_run(adb, serial, "shell", "wm", "size")
@@ -299,6 +302,13 @@ def live(args, stop, repeat_control):
     if not sizes or sizes[-1] != ("900", "2000"):
         raise RuntimeError("MuMu must use the recovered 900 x 2000 touch layout.")
     runner = local_runner(args.barrel_placement, args.gameplay, args.training_checkpoint, args.graveyard_checkpoint, args.full_checkpoint)
+    history = None
+    names = {}
+    if not args.watch:
+        try:
+            names = json.loads((PACKAGE / "engine_names.json").read_text(encoding="utf-8"))["names"]
+        except (OSError, ValueError, KeyError) as error:
+            print(f"Match history will use card IDs: {error}")
     try:
         guard = protocol.BattleClockGuard()
         deadline = time.monotonic() + args.seconds if args.seconds else float("inf")
@@ -325,6 +335,7 @@ def live(args, stop, repeat_control):
                     print("Waiting for a live 1v1 battle.")
                     frames = queries = 0
                     battle = tracker = None
+                    last_gate_status = None
                     pending = {}
                     hand_ready_at = {}
                     last_perf = 0.0
@@ -335,7 +346,14 @@ def live(args, stop, repeat_control):
                         frame = json.loads(line)
                         frames += 1
                         if not frame.get("battle_active"):
+                            if args.diagnostics and last_gate_status != "no_active_battle":
+                                print("Battle control: waiting for an active 1v1 battle.", flush=True)
+                                last_gate_status = "no_active_battle"
                             if battle is not None:
+                                if history is not None:
+                                    history.finish("unknown", "battle ended without a confirmed result")
+                                    history = None
+                                tracker = None
                                 runner.end_battle()
                                 battle = None
                                 pending.clear()
@@ -343,25 +361,37 @@ def live(args, stop, repeat_control):
                             continue
                         health = guard.observe(frame)
                         local = health["local_side"]
-                        if tracker and frame.get("coherent"):
+                        if args.diagnostics and health["status"] != last_gate_status:
+                            last_gate_status = health["status"]
+                            print(f"Battle control: {last_gate_status} | tick {frame.get('game_tick')}", flush=True)
+                        if history is not None and health["epoch"] == battle:
+                            history.observe(frame)
+                        if tracker and health["epoch"] == battle and frame.get("coherent"):
                             outcome = tracker.update(frame)
                             if outcome:
                                 won, reason = outcome
                                 print(f"Battle result: {'won' if won else 'lost' if won is False else 'undecided'} ({reason}).")
-                                active.on_result(won)
+                                if history is not None:
+                                    history.finish("win" if won is True else "loss" if won is False else "unknown", reason)
+                                if active and args.repeat == "wins":
+                                    active.on_result(won)
                         if not health["can_control"]:
                             continue
                         player = next((p for p in frame["players"] if p.get("side") == local), {})
                         if len(frame["players"]) != 2 or len(player.get("deck_card_ids") or []) != 8:
                             continue
                         if health["epoch"] != battle:
+                            if history is not None:
+                                history.finish("unknown", "next battle started without a confirmed result")
                             runner.end_battle()
                             runner.start_battle(None, None, local)
                             battle = health["epoch"]
                             pending.clear()
                             hand_ready_at.clear()
-                            if active and args.repeat == "wins":
-                                tracker = ResultTracker(local, frame["game_tick"])
+                            tracker = ResultTracker(local, frame["game_tick"]) if not args.watch else None
+                            if not args.watch:
+                                history = MatchHistory(local, runner.model_name, "Hyper", names)
+                                history.observe(frame)
                             print(f"Battle detected | side {local}")
                         tick = frame["game_tick"]
                         runner.result = None
@@ -479,6 +509,8 @@ def live(args, stop, repeat_control):
                 protocol.adb_run(adb, serial, "shell", "rm", "-f", protocol.REMOTE_READER,
                                  timeout=5, check=False)
     finally:
+        if history is not None:
+            history.finish("unknown", "launcher stopped without a confirmed result")
         runner.close()
 
 if __name__ == "__main__":
@@ -498,7 +530,7 @@ if __name__ == "__main__":
     model_options.add_argument("--gameplay", choices=tuple(GAMEPLAY_PRESETS))
     model_options.add_argument("--training-checkpoint")
     model_options.add_argument("--graveyard-checkpoint")
-    model_options.add_argument("--full-checkpoint", choices=('25796', '34428', '9091', '16233', '24412', '32650', '40806', '18517', '83742', '135523', 'crforge-rl', 'kaggle-rl', 'kaggle-g3', 'uc-rl-1344', 'bait-rl-1472', 'bait-rl-2496', 'bait-rl-3904', 'bait-rl-5312', 'bait-rl-10240', 'bait-rl-12736', 'bait-rl-13760', 'bait-rl-14592', 'bait-rl-16000', 'bait-rl-16960', 'mirror-rl-8128', 'mirror-rl-10048'))
+    model_options.add_argument("--full-checkpoint", choices=('25796', '34428', '9091', '16233', '24412', '32650', '40806', '18517', '83742', '135523', 'crforge-rl', 'kaggle-rl', 'kaggle-g3', 'uc-rl-1344', 'bait-rl-1472', 'bait-rl-2496', 'bait-rl-3904', 'bait-rl-5312', 'bait-rl-10240', 'bait-rl-12736', 'bait-rl-13760', 'bait-rl-14592', 'bait-rl-16000', 'uc-fp32-1536', 'bait-rl-16960', 'mirror-rl-8128', 'mirror-rl-10048', 'mirror-rl-14144'))
     args = cli.parse_args()
     if args.list_devices:
         try:

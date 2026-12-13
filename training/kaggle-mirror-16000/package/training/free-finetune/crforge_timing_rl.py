@@ -12,6 +12,8 @@ import json
 import os
 from pathlib import Path
 import sys
+import subprocess
+import tempfile
 import time
 
 import numpy as np
@@ -38,6 +40,7 @@ if "JAVA_HOME" not in os.environ and DEFAULT_JDK.exists():
 from crforge_env import LadderConfig, VectorBattle
 from crforge_free_adapter import Adapter, ConversionError
 from probe_trainability import sf_worker
+from model_core.nn.sf_net import StepEncoder
 
 # Log Bait deck matching native_logbait_mirror.py / native_timing_rl.py
 KEYS = "goblin-barrel-ev1 valkyrie-hero dart-goblin princess skeleton-army-ev1 cannon ice-spirit wall-breakers".split()
@@ -101,6 +104,7 @@ def _checkpoint(path: Path, actor: nn.Module, optimizer: torch.optim.Optimizer,
     if full_finetune:
         payload["model_ema"] = actor.state_dict()
         payload["model_config"] = actor.cfg.__dict__ if hasattr(actor, "cfg") else None
+        payload["vocab_extension"] = sf_worker.VOCAB_EXTENSION
     else:
         payload["residual_actor"] = actor.state_dict()
     torch.save(payload, tmp)
@@ -108,7 +112,7 @@ def _checkpoint(path: Path, actor: nn.Module, optimizer: torch.optim.Optimizer,
 
 
 def _stack_tokens(tok_list: list[dict], device: torch.device, dtype: torch.dtype,
-                  *, packed: bool = False) -> tuple[dict, torch.Tensor]:
+                  *, packed: bool = False, host_index: bool = False, sparse_cells: bool = False) -> tuple[dict, torch.Tensor]:
     groups = {}
     batch = len(tok_list)
     for gname in tok_list[0]["groups"]:
@@ -131,6 +135,17 @@ def _stack_tokens(tok_list: list[dict], device: torch.device, dtype: torch.dtype
             groups[gname][k] = arr
     row = {k: np.concatenate([t["row"][k] for t in tok_list], axis=0)
            for k in ("slot_legal", "ability_ready", "cell_mask_id", "pos")}
+    rollout_slots = None
+    if sparse_cells:
+        legal = row["slot_legal"].astype(bool, copy=False)
+        active = np.flatnonzero(legal.any(axis=1))
+        local, slots = np.nonzero(legal[active])
+        rollout_slots = tuple(torch.as_tensor(arr, device=device) for arr in (active, local, slots))
+    step_index = None
+    if host_index:
+        step_index = StepEncoder.host_index({name: torch.from_numpy(group["valid"]) for name, group in groups.items()})
+        step_index["pslots"] = step_index["pslots"].to(device, non_blocking=True)
+        step_index["fi"] = {name: value.to(device, non_blocking=True) for name, value in step_index["fi"].items()}
     if packed:
         fields = [(group, key, array) for group in (*groups.values(), row)
                   for key, array in group.items()]
@@ -142,7 +157,12 @@ def _stack_tokens(tok_list: list[dict], device: torch.device, dtype: torch.dtype
                 group[key] = ten.to(device=device, dtype=dtype if array.dtype.kind == "f" else ten.dtype,
                                     non_blocking=device.type == "cuda")
     pos = row.pop("pos").to(dtype=dtype)
-    return {"groups": groups, "row": row}, pos
+    tokens = {"groups": groups, "row": row}
+    if step_index is not None:
+        tokens["step_index"] = step_index
+    if rollout_slots is not None:
+        tokens["rollout_slots"] = rollout_slots
+    return tokens, pos
 
 
 def _transfer_packed(fields, device, float_dtype):
@@ -324,9 +344,16 @@ def _single_row_batch(tokens, pos, threats):
     row["row_valid"] = torch.ones((size, 1), dtype=torch.bool, device=pos.device)
     row["pos"] = pos.reshape(size, 1)
     row["tq"] = torch.round(pos.double() * sf_worker.EA.S.TQ_STEP).long().reshape(size, 1)
-    return {"groups": {name: {key: value.unsqueeze(1) for key, value in group.items()}
-                       for name, group in tokens["groups"].items()},
-            "row": row, "labels": {"threat": threats.reshape(size, 1)}}
+    batch = {"groups": {name: {key: value.unsqueeze(1) for key, value in group.items()}
+                        for name, group in tokens["groups"].items()},
+             "row": row, "labels": {"threat": threats.reshape(size, 1)}}
+    if "step_index" in tokens:
+        indices = torch.arange(size, device=pos.device)
+        batch["host_index"] = {"rv": indices, "ridx": indices, "step": tokens["step_index"]}
+        if "rollout_slots" in tokens:
+            active, local, slots = tokens["rollout_slots"]
+            batch["host_index"].update(ridx=active, rollout_slots=(local, slots))
+    return batch
 
 
 def _single_row_policy(model, tokens, pos, threats):
@@ -343,7 +370,7 @@ def _rollout_policy(model, tokens, pos, threats, amp):
 
 
 @torch.inference_mode()
-def _packed_rollout(model, rows, threats, seats, device, dtype, amp, packed_input=False):
+def _packed_rollout(model, rows, threats, seats, device, dtype, amp, packed_input=False, host_index=False, sparse_cells=False):
     indices = [i for i, side in enumerate(seats) if (i, side) in rows]
     shapes = {"family": (3,), "slot": (4,), "cells": (4, 576), "value": (),
               "ability": (sf_worker.EA.S.ABILITY_POINTER,)}
@@ -353,7 +380,7 @@ def _packed_rollout(model, rows, threats, seats, device, dtype, amp, packed_inpu
         return restored
     keys = [(i, seats[i]) for i in indices]
     tokens, pos = _stack_tokens([rows[key]["tokens"] for key in keys], device, dtype,
-                                packed=packed_input)
+                                packed=packed_input, host_index=host_index, sparse_cells=sparse_cells)
     out = _rollout_policy(model, tokens, pos, torch.tensor([threats[k] for k in keys], device=device), amp)
     fields = [out[key].reshape(len(indices), -1).float() for key in shapes]
     packed = torch.cat(fields, dim=1).cpu().numpy()
@@ -366,14 +393,19 @@ def _packed_rollout(model, rows, threats, seats, device, dtype, amp, packed_inpu
 
 
 def _build_sfnet_batch(steps: list[dict], device: torch.device, dtype: torch.dtype,
-                       *, packed: bool = False) -> tuple[dict, torch.Tensor, torch.Tensor]:
+                       *, packed: bool = False, host_index: bool = False) -> tuple[dict, torch.Tensor, torch.Tensor]:
     toks = [s["tok"] for s in steps]
-    tt, pos = _stack_tokens(toks, device, dtype, packed=packed)
+    tt, pos = _stack_tokens(toks, device, dtype, packed=packed, host_index=host_index)
     b = len(steps)
     threats = torch.tensor([s["threat"] for s in steps], device=device)
     batch = _single_row_batch(tt, pos, threats)
     play_mask = torch.tensor([s["act_play"] > 0.5 for s in steps], dtype=torch.bool, device=device).view(b, 1)
     play_slot = torch.tensor([s["act_slot"] if s["act_play"] > 0.5 else -1 for s in steps], dtype=torch.long, device=device).view(b, 1)
+    if host_index:
+        played = torch.tensor([i for i, step in enumerate(steps) if step["act_play"] > 0.5],
+                              dtype=torch.long, device=device)
+        batch["host_index"].update(ridx=played, pidx=played,
+                                   pidx_local=torch.arange(played.numel(), device=device))
     return batch, play_mask, play_slot
 
 
@@ -398,6 +430,7 @@ def _ppo_update_full(
     minibatch_size: int = 64,
     amp: bool = False,
     packed_input: bool = False,
+    host_index: bool = False,
 ) -> dict[str, float]:
     steps, adv_list, ret_list = [], [], []
     for traj in trajectories:
@@ -440,31 +473,34 @@ def _ppo_update_full(
         idx = perm[start:start + minibatch_size]
         mb_steps = [steps[j] for j in idx]
         idx_t = torch.tensor(idx, dtype=torch.long, device=device)
-        batch, cell_rows, play_slot = _build_sfnet_batch(mb_steps, device, dtype, packed=packed_input)
+        batch, cell_rows, play_slot = _build_sfnet_batch(
+            mb_steps, device, dtype, packed=packed_input, host_index=host_index)
         with torch.no_grad(), torch.autocast("cuda", dtype=torch.float16, enabled=amp):
             ref = frozen_model(batch, cell_rows=cell_rows, play_slot=play_slot, with_aux=False)
-        act_play_t = torch.tensor([s["act_play"] for s in mb_steps], dtype=torch.float32, device=device)
         act_slot_t = torch.tensor([s["act_slot"] for s in mb_steps], dtype=torch.long, device=device)
         slot_legal_t = torch.from_numpy(np.stack([s["slot_legal"] for s in mb_steps])).to(device)
         old_lp_t = torch.tensor([s["logp"] for s in mb_steps], dtype=torch.float32, device=device)
-        playing = act_play_t > 0.5
+        plays = [i for i, step in enumerate(mb_steps) if step["act_play"] > 0.5]
+        playing = torch.tensor(plays, dtype=torch.long, device=device)
+        using_ability = torch.tensor([i for i, step in enumerate(mb_steps) if step["family"] == 2],
+                                     dtype=torch.long, device=device)
         c_mask = c_act = None
-        if playing.any():
-            p_indices = playing.nonzero(as_tuple=True)[0].tolist()
-            c_mask = torch.from_numpy(np.stack([mb_steps[k]["legal_cells"] for k in p_indices])).to(device)
-            c_act = torch.tensor([mb_steps[k]["act_cell"] for k in p_indices], dtype=torch.long, device=device)
+        if plays:
+            c_mask = torch.from_numpy(np.stack([mb_steps[k]["legal_cells"] for k in plays])).to(device)
+            c_act = torch.tensor([mb_steps[k]["act_cell"] for k in plays], dtype=torch.long, device=device)
         families = torch.tensor([s["family"] for s in mb_steps], device=device)
         pointers = torch.tensor(np.stack([s["ability_ptrs"] for s in mb_steps]), device=device)
         ability_slots = torch.tensor([s["ability_slot"] for s in mb_steps], device=device)
         family_legal = torch.stack((slot_legal_t.any(dim=1), (pointers >= 0).any(dim=1)), dim=1)
         cached_batches.append((batch, cell_rows, play_slot, ref, idx_t, families, act_slot_t,
                                slot_legal_t, old_lp_t, playing, c_mask, c_act,
-                               pointers, ability_slots, family_legal))
+                               pointers, ability_slots, family_legal, using_ability))
 
     scaler = torch.amp.GradScaler("cuda", enabled=(device.type == "cuda"))
+    totals = torch.zeros(3, dtype=torch.float64, device=device)
     for _ in range(epochs):
         for (batch, cell_rows, play_slot, ref, idx_t, families, act_slot_t, slot_legal_t,
-             old_lp_t, playing, c_mask, c_act, pointers, ability_slots, family_legal) in cached_batches:
+             old_lp_t, playing, c_mask, c_act, pointers, ability_slots, family_legal, using_ability) in cached_batches:
             with torch.amp.autocast("cuda", dtype=torch.float16, enabled=amp):
                 out = learner_model(batch, cell_rows=cell_rows, play_slot=play_slot, with_aux=False)
 
@@ -474,7 +510,6 @@ def _ppo_update_full(
                 ent = family_dist.entropy()
                 kl = torch.distributions.kl_divergence(family_dist, ref_dist)
 
-                using_ability = families == 2
                 selected = pointers[using_ability]
                 if selected.numel():
                     indices = selected.clamp_min(0)
@@ -486,7 +521,7 @@ def _ppo_update_full(
                     ent[using_ability] += 0.25 * ability_dist.entropy()
                     kl[using_ability] += torch.distributions.kl_divergence(ability_dist, ref_ability)
 
-                if playing.any():
+                if playing.numel():
                     s_logits = out["slot"][playing].float().masked_fill(~slot_legal_t[playing], -1e9)
                     r_s_logits = ref["slot"][playing].float().masked_fill(~slot_legal_t[playing], -1e9)
                     s_dist = torch.distributions.Categorical(logits=s_logits)
@@ -529,10 +564,9 @@ def _ppo_update_full(
             scaler.step(optimizer)
             scaler.update()
 
-            tot_pi += float(pi_loss.detach())
-            tot_v += float(v_loss.detach())
-            tot_ent += float(ent.mean().detach())
+            totals += torch.stack((pi_loss.detach(), v_loss.detach(), ent.detach().mean()))
             updates += 1
+    tot_pi, tot_v, tot_ent = totals.tolist()
 
     learner_model.eval()
     return {
@@ -551,6 +585,8 @@ def load_ranked_pool(path, worker, vector, limit=100):
     pool = []
     for source in json.loads(path.read_text(encoding="utf-8"))["decks"]:
         keys = source["cards"]
+        if set(keys) == set(KEYS):
+            continue
         if any(key not in vocab for key in keys):
             continue
         rows = [base_rows.get(key.removesuffix("-ev1").removesuffix("-hero")) for key in keys]
@@ -588,7 +624,15 @@ def main() -> None:
     parser.add_argument("--device", default="auto", choices=("auto", "cpu", "cuda"), help="Torch device for SFNet and PPO")
     parser.add_argument("--meta-pool", action="store_true", help="Mix 50%% meta decks into opponent matchups (from meta_decks.json)")
     parser.add_argument("--ranked-decks", type=Path, help="Sample both decks from the most-used CRForge-compatible ranked variants")
-    parser.add_argument("--ranked-opponents", type=Path, help="Keep learner on Log Bait and mix mirrors with top 50 ranked opponents")
+    parser.add_argument("--ranked-opponents", type=Path, help="Keep learner on Log Bait against mirrors and ranked decks")
+    parser.add_argument("--ranked-pool-size", type=int, default=50)
+    parser.add_argument("--pool-champion", action="store_true",
+                        help="Track a champion for the validated pool without promoting the training opponent")
+    parser.add_argument("--league-eval-games", type=int, default=400,
+                        help="Independent seat-swapped games per ranked league promotion evaluation")
+    parser.add_argument("--eval-seed", type=int, default=830170)
+    parser.add_argument("--frozen-checkpoint", type=Path, help="Evaluation opponent weights")
+    parser.add_argument("--preflight-decks", action="store_true", help="Validate the ranked pool without playing")
     parser.add_argument("--full-finetune", action="store_true", help="Fine-tune all 26M SFNet parameters (timing + card + 576-tile placement + value)")
     parser.add_argument("--lr", type=float, default=None)
     parser.add_argument("--promote-winrate", type=float, default=0.0,
@@ -597,6 +641,12 @@ def main() -> None:
     parser.add_argument("--save-replays", action="store_true", help="Save each evaluation match as a CRForge replay")
     parser.add_argument("--games", type=int, help="Optional limit for a smoke test")
     parser.add_argument("--profile-stages", action="store_true", help="Report observation, inference, PPO and remaining wall times")
+    parser.add_argument("--host-index", action="store_true", help="Build token indices on the CPU to avoid CUDA synchronizations")
+    parser.add_argument("--sparse-cells", action="store_true", help="Decode placement logits only for legal hand slots")
+    parser.add_argument("--snapshot-seconds", type=int, default=1200)
+    parser.add_argument("--stop-after-batch-file", type=Path,
+                        help="Stop after the next checkpoint if this file exists")
+    parser.add_argument("--tf32", action="store_true", help="Allow TF32 CUDA matrix multiplies")
     parser.add_argument("--cuda-amp", action="store_true", help="Use FP16 for CUDA rollout and PPO forwards")
     parser.add_argument("--prep-threads", type=int, default=0, help="Reuse this many CPU observation workers")
     parser.add_argument("--packed-rollout", action="store_true", help="Batch only active seats and collect one output buffer per policy")
@@ -606,6 +656,12 @@ def main() -> None:
     parser.add_argument("--ppo-minibatch", type=int, default=64,
                         help="Full-model PPO observations per optimizer step (CUDA minimum: 256)")
     args = parser.parse_args()
+    if args.snapshot_seconds < 1:
+        parser.error("--snapshot-seconds must be positive")
+    if args.sparse_cells and not args.host_index:
+        parser.error("--sparse-cells requires --host-index")
+    if args.host_index and (not args.packed_rollout or args.evaluate_checkpoint):
+        parser.error("--host-index requires packed training rollouts")
     if args.packed_input and not args.packed_rollout:
         parser.error("--packed-input requires --packed-rollout")
     if args.ppo_minibatch < 1:
@@ -627,13 +683,37 @@ def main() -> None:
     torch.manual_seed(40806)
 
     use_device = torch.device("cuda" if (args.device == "auto" and torch.cuda.is_available()) or args.device == "cuda" else "cpu")
+    if args.tf32:
+        if use_device.type != "cuda":
+            parser.error("--tf32 requires CUDA")
+        torch.set_float32_matmul_precision("high")
+    else:
+        torch.set_float32_matmul_precision("highest")
+    if use_device.type == "cuda":
+        precision = "FP16 autocast" if args.cuda_amp else "TF32" if args.tf32 else "strict FP32"
+        print(f"CUDA precision: {precision}", flush=True)
     if args.cuda_amp and (use_device.type != "cuda" or not args.full_finetune):
         parser.error("--cuda-amp requires CUDA full-model training")
 
     if not args.full_finetune:
         parser.error("This mirror trainer requires --full-finetune")
-    if args.meta_pool or args.ranked_decks or args.ranked_opponents:
-        parser.error("This mirror trainer uses one fixed deck on both sides")
+    if args.meta_pool or args.ranked_decks:
+        parser.error("This trainer keeps the learner on Log Bait")
+    if args.ranked_opponents and args.pairs % 4:
+        parser.error("The ranked league needs a multiple of four pairs for the 25/75 mix")
+    if args.ranked_pool_size < 1:
+        parser.error("The ranked deck pool size must be positive")
+    if args.frozen_checkpoint and not args.evaluate_checkpoint:
+        parser.error("--frozen-checkpoint requires --evaluate-checkpoint")
+    if args.pool_champion and (not args.ranked_opponents or args.promote_winrate or args.evaluate_checkpoint
+                               or args.league_eval_games < 400 or args.league_eval_games % 8):
+        parser.error("--pool-champion requires ranked training and at least 400 evaluation games in multiples of eight")
+    if args.preflight_decks and not args.ranked_opponents:
+        parser.error("--preflight-decks requires --ranked-opponents")
+    if args.ranked_opponents and args.promote_winrate and (
+        args.league_eval_games < 400 or args.league_eval_games % 8
+    ):
+        parser.error("Promotable ranked runs need an evaluation of at least 400 games in multiples of eight")
 
     # Load frozen seed policy once in memory
     worker = sf_worker.Worker()
@@ -692,6 +772,7 @@ def main() -> None:
         prev = torch.load(latest, map_location="cpu", weights_only=True)
         if args.full_finetune and "model_ema" in prev:
             learner_model.load_state_dict(prev["model_ema"])
+            sf_worker.warm_start_vocab(learner_model, prev, tables)
         elif not args.full_finetune and "residual_actor" in prev:
             actor.load_state_dict(prev["residual_actor"])
         if "optimizer" in prev:
@@ -709,8 +790,11 @@ def main() -> None:
                 promoted = args.out / f"gen-{generation:04d}.pt"
                 if not promoted.exists():
                     raise FileNotFoundError(f"Resume requires the frozen league opponent: {promoted}")
-                opp_model.load_state_dict(torch.load(promoted, map_location="cpu", weights_only=True)["model_ema"])
+                frozen = torch.load(promoted, map_location="cpu", weights_only=True)
+                opp_model.load_state_dict(frozen["model_ema"])
+                sf_worker.warm_start_vocab(opp_model, frozen, tables)
                 opp_model.eval()
+                print(f"Frozen opponent: {promoted.name}, checkpoint games={frozen.get('games')}", flush=True)
             else:
                 opponent_actor = ResidualPolicyNet(model.cfg.d_model).to(device)
                 opponent_actor.load_state_dict(actor.state_dict())
@@ -721,6 +805,11 @@ def main() -> None:
             parser.error("Evaluation requires --full-finetune and a fresh output directory")
         candidate = torch.load(args.evaluate_checkpoint, map_location="cpu", weights_only=True)
         learner_model.load_state_dict(candidate["model_ema"])
+        sf_worker.warm_start_vocab(learner_model, candidate, tables)
+        if args.frozen_checkpoint:
+            frozen = torch.load(args.frozen_checkpoint, map_location="cpu", weights_only=True)
+            opp_model.load_state_dict(frozen["model_ema"])
+            sf_worker.warm_start_vocab(opp_model, frozen, tables)
     n_envs = args.pairs * 2
     vector = VectorBattle(
         n_envs,
@@ -740,14 +829,17 @@ def main() -> None:
     adapter = Adapter(vector.metadata)
     ranked_pool = load_ranked_pool(args.ranked_decks, worker, vector) if args.ranked_decks else []
     if args.ranked_opponents:
-        opp_pool.extend(load_ranked_pool(args.ranked_opponents, worker, vector, limit=50))
+        opp_pool.extend(load_ranked_pool(args.ranked_opponents, worker, vector, limit=args.ranked_pool_size))
     logged_pool = opp_pool[1:] if args.ranked_opponents else ranked_pool
     if logged_pool:
-        (args.out / "deck-pool.json").write_text(
-            json.dumps([{k: v for k, v in deck.items() if k != "cards"} for deck in logged_pool], indent=2),
-            encoding="utf-8",
-        )
+        pool_path = args.out / "deck-pool.json"
+        pool_data = [{k: v for k, v in deck.items() if k != "cards"} for deck in logged_pool]
+        if games and (not pool_path.exists() or json.loads(pool_path.read_text(encoding="utf-8")) != pool_data):
+            raise ValueError("Resume requires the original validated deck pool")
+        pool_path.write_text(json.dumps(pool_data, indent=2), encoding="utf-8")
         print(f"Loaded {len(logged_pool)} ranked deck variants", flush=True)
+    if args.preflight_decks:
+        return
     idx_map = {k: vector.schema.header[k][0] for k in set(TOWER_FIELDS) | {"tick", "elixir", "crowns", "crowns_enemy", "overtime"}}
     recent_rewards: deque[int] = deque(maxlen=100)
     progress_path = args.out / "progress.jsonl"
@@ -772,10 +864,20 @@ def main() -> None:
                 match = saved_results[number]
                 if match.get("promotion_eligible") and "opponent_rank" in match:
                     promotion_windows[match["opponent_rank"] is not None].append(match["reward"])
-    save_at = time.monotonic() + 1200
+    save_at = time.monotonic() + args.snapshot_seconds
+    pool_champion = args.out / "pool-champion.pt"
+    if args.pool_champion:
+        print("Validated-pool champion check: above 60% in both groups on 400+ fresh games; "
+              "training opponent stays frozen", flush=True)
     end_games = None if args.games is None else games + args.games
-    seed_base = 830170 if args.evaluate_checkpoint else 40806
+    seed_base = args.eval_seed if args.evaluate_checkpoint else 40806
     rng = np.random.default_rng(seed_base + games)
+    eval_rank_order = []
+    if args.ranked_opponents and args.evaluate_checkpoint:
+        deck_rng = np.random.default_rng(seed_base)
+        needed = (args.games or n_envs) * 3 // 8
+        while len(eval_rank_order) < needed:
+            eval_rank_order.extend(deck_rng.permutation(np.arange(1, len(opp_pool))).tolist())
 
     with ExitStack() as stack:
         stack.callback(vector.close)
@@ -788,18 +890,23 @@ def main() -> None:
             while end_games is None or games < end_games:
                 ability_counts = {True: 0, False: 0}
                 batch_t0 = time.perf_counter()
+                if args.profile_stages and device.type == "cuda":
+                    torch.cuda.reset_peak_memory_stats(device)
                 prep_seconds = inference_seconds = 0.0
                 pair_idx = games // 2
                 seeds = [seed_base + pair_idx + p for p in range(args.pairs) for _ in (0, 1)]
                 learner_seats = [i % 2 for i in range(n_envs)]
-                # Half mirror, half meta-pool opponents (paired so both seats share the same opponent deck)
+                # Each group of four seat-swapped pairs has one mirror and three ranked pairs.
                 opp_choices = []
                 if args.ranked_opponents:
                     opponent_rng = np.random.default_rng(seed_base + games)
                 for p in range(args.pairs):
-                    if len(opp_pool) > 1 and (pair_idx + p) % 2 == 1:
-                        index = (int(opponent_rng.integers(1, len(opp_pool))) if args.ranked_opponents
-                                 else 1 + ((pair_idx + p) // 2) % (len(opp_pool) - 1))
+                    if len(opp_pool) > 1 and (pair_idx + p) % 4 != 0:
+                        if eval_rank_order:
+                            pair = pair_idx + p
+                            index = eval_rank_order[(pair - pair // 4 - 1) % len(eval_rank_order)]
+                        else:
+                            index = int(opponent_rng.integers(1, len(opp_pool)))
                         opp_entry = opp_pool[index]
                     else:
                         opp_entry = opp_pool[0]
@@ -1003,9 +1110,9 @@ def main() -> None:
                         with torch.inference_mode():
                             if packed:
                                 l_args = (learner_model, row_cache, threat_map, learner_seats, device, dtype,
-                                          args.cuda_amp, args.packed_input)
+                                          args.cuda_amp, args.packed_input, args.host_index, args.sparse_cells)
                                 o_args = (opp_model, row_cache, threat_map, [1-s for s in learner_seats], opp_device, dtype,
-                                          args.cuda_amp, args.packed_input)
+                                          args.cuda_amp, args.packed_input, args.host_index, args.sparse_cells)
                                 if gpu_workers is None:
                                     out_l, out_o = _packed_rollout(*l_args), _packed_rollout(*o_args)
                                 else:
@@ -1343,7 +1450,8 @@ def main() -> None:
                 if args.full_finetune:
                     ppo_stats = _ppo_update_full(learner_model, model, optimizer, trajectories,
                                                  dt_scale=dt_scale, epochs=args.ppo_epochs, amp=args.cuda_amp,
-                                                 minibatch_size=args.ppo_minibatch, packed_input=args.packed_input)
+                                                 minibatch_size=args.ppo_minibatch, packed_input=args.packed_input,
+                                                 host_index=args.host_index)
                 else:
                     ppo_stats = _ppo_update(actor, optimizer, trajectories, dt_scale=dt_scale)
                 elapsed = time.perf_counter() - batch_t0
@@ -1359,9 +1467,62 @@ def main() -> None:
                 recent_wr = sum(r > 0 for r in recent_rewards) / max(1, len(recent_rewards))
 
                 promotion_ready = len(recent_rewards) >= 100 and recent_wr >= args.promote_winrate
-                if args.meta_pool or args.ranked_opponents:
-                    promotion_ready = all(len(window) == 50 and sum(r > 0 for r in window) / 50 >= args.promote_winrate
+                if args.ranked_opponents:
+                    threshold = 0.60 if args.pool_champion else args.promote_winrate
+                    promotion_ready = all(len(window) == 50 and sum(r > 0 for r in window) / 50 > threshold
                                           for window in promotion_windows.values())
+                    if (args.promote_winrate > 0 or args.pool_champion) and promotion_ready:
+                        eval_dir = Path(tempfile.mkdtemp(
+                            prefix=f"promotion-{generation:04d}-{games:09d}-", dir=args.out))
+                        candidate_path = eval_dir / "candidate.pt"
+                        _checkpoint(candidate_path, actor, optimizer, games, wins, losses, draws,
+                                    generation, full_finetune=True, include_optimizer=False, base_name=args.base.name)
+                        if args.pool_champion:
+                            frozen_path = pool_champion if pool_champion.is_file() else args.base
+                            # A failed or interrupted evaluation must not lose the completed update.
+                            _checkpoint(latest, actor, optimizer, games, wins, losses, draws,
+                                        generation, full_finetune=True, base_name=args.base.name)
+                        else:
+                            frozen_path = args.out / f"gen-{generation:04d}.pt" if generation else args.base
+                        if device.type == "cuda":
+                            torch.cuda.empty_cache()
+                        eval_pair_count = args.league_eval_games // 2
+                        eval_pairs = max(pairs for pairs in range(4, args.pairs + 1, 4)
+                                         if eval_pair_count % pairs == 0)
+                        cmd = [
+                            sys.executable, "-u", str(Path(__file__).resolve()),
+                            "--base", str(args.base), "--install", str(args.install), "--tables", str(args.tables),
+                            "--out", str(eval_dir / "matches"), "--full-finetune", "--device", device.type,
+                            "--threads", str(args.threads), "--torch-threads", str(args.torch_threads),
+                            "--decision-ticks", str(args.decision_ticks), "--max-ticks", str(args.max_ticks),
+                            "--prep-threads", str(args.prep_threads), "--pairs", str(eval_pairs),
+                            "--games", str(args.league_eval_games), "--eval-seed", str(1000000000 + games),
+                            "--ranked-opponents", str(args.ranked_opponents), "--ranked-pool-size", str(args.ranked_pool_size),
+                            "--evaluate-checkpoint", str(candidate_path), "--frozen-checkpoint", str(frozen_path),
+                        ]
+                        print(f"Evaluating promotion candidate at game {games}", flush=True)
+                        result = subprocess.run(cmd, check=False)
+                        promotion_ready = False
+                        if result.returncode == 0:
+                            rows = [json.loads(line) for line in (eval_dir / "matches/progress.jsonl").read_text(
+                                encoding="utf-8").splitlines()]
+                            groups = [[row for row in rows if (row["opponent_rank"] is not None) == ranked]
+                                      for ranked in (False, True)]
+                            rates = [sum(row["reward"] > 0 for row in group) / len(group) if group else 0
+                                     for group in groups]
+                            promotion_ready = (len(rows) == args.league_eval_games
+                                               and all(row["promotion_eligible"] for row in rows)
+                                               and all(rate > threshold for rate in rates))
+                            print(f"Promotion evaluation | mirror={rates[0]:.1%} UC={rates[1]:.1%}", flush=True)
+                        else:
+                            print(f"Promotion evaluation failed with exit code {result.returncode}", flush=True)
+                        if args.pool_champion and promotion_ready:
+                            _checkpoint(pool_champion, actor, optimizer, games, wins, losses, draws,
+                                        generation, full_finetune=True, include_optimizer=False,
+                                        base_name=args.base.name)
+                            print(f"[POOL CHAMPION] accepted at game {games}", flush=True)
+                        for window in promotion_windows.values():
+                            window.clear()
                 if args.promote_winrate > 0 and promotion_ready:
                     generation += 1
                     _checkpoint(args.out / f"gen-{generation:04d}.pt", actor, optimizer, games, wins, losses, draws,
@@ -1380,9 +1541,17 @@ def main() -> None:
 
                 if time.monotonic() >= save_at:
                     _checkpoint(args.out / f"crforge-{games:08d}.pt", actor, optimizer, games, wins, losses, draws,
-                                generation, full_finetune=args.full_finetune, include_optimizer=not logged_pool, base_name=args.base.name)
-                    save_at = time.monotonic() + 1200
+                                generation, full_finetune=args.full_finetune, base_name=args.base.name)
+                    save_at += args.snapshot_seconds
+                    while save_at <= time.monotonic():
+                        save_at += args.snapshot_seconds
                 _checkpoint(latest, actor, optimizer, games, wins, losses, draws, generation, full_finetune=args.full_finetune, base_name=args.base.name)
+                if args.profile_stages:
+                    wall = time.perf_counter() - batch_t0
+                    memory = (f" | peak CUDA reserved={torch.cuda.max_memory_reserved(device) / 2**30:.2f} GiB"
+                              if device.type == "cuda" else "")
+                    print(f"Committed batch | {n_envs / wall:.2f} games/s including saves and evaluations{memory}",
+                          flush=True)
 
                 if args.promote_winrate > 0:
                     for pattern, keep in (("crforge-*.pt", 16), ("gen-*.pt", 6)):
@@ -1399,6 +1568,9 @@ def main() -> None:
                     f"| {gps:.2f} games/s | {tps:.0f} ticks/s | pi={ppo_stats['policy_loss']:.4f} v={ppo_stats['value_loss']:.4f}",
                     flush=True,
                 )
+                if args.stop_after_batch_file and args.stop_after_batch_file.is_file():
+                    print("Stop requested. Latest checkpoint committed.", flush=True)
+                    break
         except KeyboardInterrupt:
             print("Stopped cleanly after last saved batch.", flush=True)
 

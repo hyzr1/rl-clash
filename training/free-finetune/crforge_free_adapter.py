@@ -6,6 +6,7 @@ event stream, and fields absent from the board are represented as unavailable.
 """
 from collections import defaultdict
 import json
+from operator import itemgetter
 from pathlib import Path
 import numpy as np
 
@@ -21,6 +22,10 @@ class Adapter:
         self.header = defaultdict(list)
         for i, name in enumerate(self.schema['header_fields']): self.header[name].append(i)
         self.ent = {name:i for i,name in enumerate(self.schema['entity_fields'])}
+        self._entity_columns = itemgetter(*(self.ent[name] for name in (
+            'kind', 'side', 'row', 'id', 'x', 'y', 'hp', 'max_hp', 'level', 'deploy_ms',
+            'dx', 'dy', 'state', 'aim_x', 'aim_y', 'target', 'time_left_ms',
+        )))
         path = ROOT / 'local-model' / 'code' / 'latest' / 'data' / 'asset_names_v7.json'
         table = json.loads(path.read_text(encoding='utf-8'))['names']
         self.ids = defaultdict(list)
@@ -33,8 +38,9 @@ class Adapter:
     def field(self, obs, name):
         positions = self.header.get(name)
         if not positions: raise ConversionError(f'missing header field {name}')
-        values = [int(obs[i]) for i in positions]
-        return values[0] if len(values)==1 else values
+        if len(positions) == 1:
+            return int(obs[positions[0]])
+        return [int(obs[i]) for i in positions]
 
     def convert(self, obs):
         if obs.shape != (int(self.schema['seat_ints']),): raise ConversionError('wrong observation shape')
@@ -45,26 +51,22 @@ class Adapter:
         if not 0 <= count <= self.schema['max_entities']: raise ConversionError('invalid entity count')
         rows = obs[self.schema['header_ints']:].reshape(self.schema['max_entities'],self.schema['entity_ints'])[:count]
         entities=[]
-        fields = self.ent
         for row in rows.tolist():
-            def val(name): return row[fields[name]]
-            kind, rel, index = val('kind'), val('side'), val('row')
+            (kind, rel, index, uid, x, y, hp, max_hp, level, deploy_ms,
+             dx, dy, state, aim_x, aim_y, target, time_left_ms) = self._entity_columns(row)
             if rel == 2: raise ConversionError('neutral entity owner unsupported')
             if rel not in (0,1): raise ConversionError('invalid entity owner')
             if kind not in (1,2,3,4): raise ConversionError('unsupported entity kind')
             mapped = 0 <= index < len(self.vocab)
             name = self.vocab[index] if mapped else None
-            x,y = val('x'), val('y')
             if seat == 1: x,y = 18000-x,32000-y
-            hp = val('hp')
-            entities.append({'simulator_id':val('id'), 'kind':kind, 'owner':seat if rel==0 else 1-seat,
+            entities.append({'simulator_id':uid, 'kind':kind, 'owner':seat if rel==0 else 1-seat,
                              'asset_id':self.assets[index] if mapped else None,
                              'name':name, 'x':x, 'y':y,
-                             'hp':None if hp < 0 else hp, 'max_hp':val('max_hp'),
-                             'level':val('level'), 'deploy_left_ms':val('deploy_ms'),
-                             'dx':val('dx'), 'dy':val('dy'),
-                             'state':val('state'), 'aim_x':val('aim_x'), 'aim_y':val('aim_y'),
-                             'target':val('target'), 'time_left_ms':val('time_left_ms')})
+                             'hp':None if hp < 0 else hp, 'max_hp':max_hp,
+                             'level':level, 'deploy_left_ms':deploy_ms,
+                             'dx':dx, 'dy':dy, 'state':state, 'aim_x':aim_x, 'aim_y':aim_y,
+                             'target':target, 'time_left_ms':time_left_ms})
         return {'tick':self.field(obs,'tick'), 'seat':seat, 'elixir_fixed':self.field(obs,'elixir'),
                 'hand_card_ids':self.field(obs,'hand_card'), 'deck_card_ids':self.field(obs,'deck'),
                 'entities':entities}

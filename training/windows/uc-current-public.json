@@ -1,0 +1,442 @@
+{
+    "source":  "https://royaleapi.com/decks/popular?lang=en\u0026max_elixir=9\u0026max_retro_royale_trophies=10000\u0026max_trophies=7500\u0026min_elixir=1\u0026mode=detail\u0026players=PvP\u0026size=30\u0026sort=pop\u0026time=7d\u0026type=TopRanked",
+    "retrieved_on":  "2026-12-12",
+    "excluded_exact_mirror_rank":  11,
+    "decks":  [
+                  {
+                      "rank":  1,
+                      "uses":  28565,
+                      "win_pct":  52,
+                      "cards":  [
+                                    "arrows",
+                                    "bandit",
+                                    "battle-ram-ev1",
+                                    "bowler-hero",
+                                    "giant-skeleton",
+                                    "lumberjack-ev1",
+                                    "mother-witch",
+                                    "zappies"
+                                ]
+                  },
+                  {
+                      "rank":  2,
+                      "uses":  24754,
+                      "win_pct":  51.1,
+                      "cards":  [
+                                    "barbarian-barrel",
+                                    "furnace-ev1",
+                                    "goblin-hut",
+                                    "graveyard",
+                                    "ice-wizard-hero",
+                                    "knight-ev1",
+                                    "poison",
+                                    "skeletons"
+                                ]
+                  },
+                  {
+                      "rank":  3,
+                      "uses":  16619,
+                      "win_pct":  50,
+                      "cards":  [
+                                    "cannon-ev1",
+                                    "fireball",
+                                    "hog-rider",
+                                    "ice-golem",
+                                    "ice-spirit",
+                                    "musketeer-hero",
+                                    "skeletons-ev1",
+                                    "the-log"
+                                ]
+                  },
+                  {
+                      "rank":  4,
+                      "uses":  15781,
+                      "win_pct":  51.4,
+                      "cards":  [
+                                    "arrows",
+                                    "bandit",
+                                    "battle-ram-ev1",
+                                    "electro-wizard-hero",
+                                    "furnace",
+                                    "giant-skeleton",
+                                    "heal-spirit",
+                                    "lumberjack-ev1"
+                                ]
+                  },
+                  {
+                      "rank":  5,
+                      "uses":  null,
+                      "win_pct":  null,
+                      "cards":  [
+                                    "baby-dragon-ev1",
+                                    "barbarian-barrel",
+                                    "bowler-hero",
+                                    "electro-giant-ev1",
+                                    "goblin-hut",
+                                    "lightning",
+                                    "mother-witch",
+                                    "tornado"
+                                ]
+                  },
+                  {
+                      "rank":  6,
+                      "uses":  14049,
+                      "win_pct":  50.3,
+                      "cards":  [
+                                    "archer-queen",
+                                    "cannon-ev1",
+                                    "earthquake",
+                                    "ice-spirit",
+                                    "royal-delivery",
+                                    "royal-hogs-ev1",
+                                    "skeletons",
+                                    "the-log"
+                                ]
+                  },
+                  {
+                      "rank":  7,
+                      "uses":  13740,
+                      "win_pct":  51.9,
+                      "cards":  [
+                                    "barbarian-barrel",
+                                    "bats-ev1",
+                                    "cannon-ev1",
+                                    "ice-wizard-hero",
+                                    "knight",
+                                    "lightning",
+                                    "minion-giant",
+                                    "skeletons"
+                                ]
+                  },
+                  {
+                      "rank":  8,
+                      "uses":  13513,
+                      "win_pct":  50.5,
+                      "cards":  [
+                                    "archers-ev1",
+                                    "electro-spirit",
+                                    "fireball",
+                                    "knight-hero",
+                                    "skeletons",
+                                    "tesla-ev1",
+                                    "the-log",
+                                    "x-bow"
+                                ]
+                  },
+                  {
+                      "rank":  9,
+                      "uses":  13494,
+                      "win_pct":  52.3,
+                      "cards":  [
+                                    "barbarian-barrel",
+                                    "cannon-cart",
+                                    "fireball",
+                                    "goblin-gang",
+                                    "ice-wizard-hero",
+                                    "mortar-ev1",
+                                    "rascals",
+                                    "skeleton-barrel-ev1"
+                                ]
+                  },
+                  {
+                      "rank":  12,
+                      "uses":  12485,
+                      "win_pct":  49.3,
+                      "cards":  [
+                                    "berserker",
+                                    "cannon",
+                                    "dart-goblin",
+                                    "goblin-barrel-ev1",
+                                    "ice-spirit",
+                                    "princess",
+                                    "valkyrie-hero",
+                                    "wall-breakers-ev1"
+                                ]
+                  },
+                  {
+                      "rank":  13,
+                      "uses":  10953,
+                      "win_pct":  49.1,
+                      "cards":  [
+                                    "goblin-barrel-ev1",
+                                    "goblin-gang",
+                                    "ice-spirit",
+                                    "inferno-tower",
+                                    "knight-hero",
+                                    "princess-ev1",
+                                    "rocket",
+                                    "the-log"
+                                ]
+                  },
+                  {
+                      "rank":  14,
+                      "uses":  10928,
+                      "win_pct":  49.4,
+                      "cards":  [
+                                    "barbarian-barrel-hero",
+                                    "electro-spirit",
+                                    "fireball",
+                                    "fisherman",
+                                    "hunter",
+                                    "royal-ghost-ev1",
+                                    "royal-giant-ev1",
+                                    "skeletons"
+                                ]
+                  },
+                  {
+                      "rank":  15,
+                      "uses":  10749,
+                      "win_pct":  49.8,
+                      "cards":  [
+                                    "barbarian-barrel",
+                                    "earthquake",
+                                    "electro-spirit",
+                                    "firecracker-ev1",
+                                    "hog-rider",
+                                    "mighty-miner",
+                                    "skeletons",
+                                    "tesla-ev1"
+                                ]
+                  },
+                  {
+                      "rank":  16,
+                      "uses":  10264,
+                      "win_pct":  50.8,
+                      "cards":  [
+                                    "barbarian-barrel",
+                                    "cannon-ev1",
+                                    "earthquake",
+                                    "electro-spirit",
+                                    "firecracker-ev1",
+                                    "hog-rider",
+                                    "mighty-miner",
+                                    "skeletons"
+                                ]
+                  },
+                  {
+                      "rank":  17,
+                      "uses":  9546,
+                      "win_pct":  51.4,
+                      "cards":  [
+                                    "dart-goblin",
+                                    "goblin-barrel-ev1",
+                                    "ice-spirit",
+                                    "inferno-tower",
+                                    "knight-hero",
+                                    "princess",
+                                    "skeleton-army-ev1",
+                                    "the-log"
+                                ]
+                  },
+                  {
+                      "rank":  18,
+                      "uses":  8558,
+                      "win_pct":  53.6,
+                      "cards":  [
+                                    "bandit",
+                                    "battle-ram-ev1",
+                                    "electro-wizard-hero",
+                                    "furnace",
+                                    "giant-skeleton",
+                                    "heal-spirit",
+                                    "lumberjack-ev1",
+                                    "mother-witch"
+                                ]
+                  },
+                  {
+                      "rank":  19,
+                      "uses":  7259,
+                      "win_pct":  50.9,
+                      "cards":  [
+                                    "arrows",
+                                    "bowler-hero",
+                                    "giant",
+                                    "giant-snowball-ev1",
+                                    "graveyard",
+                                    "guards",
+                                    "witch-ev1",
+                                    "zappies"
+                                ]
+                  },
+                  {
+                      "rank":  20,
+                      "uses":  7057,
+                      "win_pct":  51.6,
+                      "cards":  [
+                                    "baby-dragon-ev1",
+                                    "balloon",
+                                    "barbarians",
+                                    "fireball",
+                                    "lava-hound",
+                                    "mega-minion-hero",
+                                    "tombstone",
+                                    "zap-ev1"
+                                ]
+                  },
+                  {
+                      "rank":  21,
+                      "uses":  6800,
+                      "win_pct":  50.3,
+                      "cards":  [
+                                    "fire-spirit",
+                                    "giant-snowball-ev1",
+                                    "goblin-demolisher",
+                                    "goblin-drill-ev1",
+                                    "knight-hero",
+                                    "poison",
+                                    "skeletons",
+                                    "tesla"
+                                ]
+                  },
+                  {
+                      "rank":  22,
+                      "uses":  6769,
+                      "win_pct":  50.6,
+                      "cards":  [
+                                    "barbarian-barrel",
+                                    "berserker-hero",
+                                    "electro-dragon-ev1",
+                                    "elite-barbarians-ev1",
+                                    "elixir-collector",
+                                    "golem",
+                                    "skeleton-dragons",
+                                    "tornado"
+                                ]
+                  },
+                  {
+                      "rank":  23,
+                      "uses":  6674,
+                      "win_pct":  50.5,
+                      "cards":  [
+                                    "goblin-curse",
+                                    "golem",
+                                    "inferno-dragon-ev1",
+                                    "miner",
+                                    "night-witch",
+                                    "skeleton-army-ev1",
+                                    "skeleton-king",
+                                    "zap"
+                                ]
+                  },
+                  {
+                      "rank":  24,
+                      "uses":  6516,
+                      "win_pct":  50.5,
+                      "cards":  [
+                                    "balloon-hero",
+                                    "barbarian-barrel",
+                                    "bomb-tower",
+                                    "giant-snowball",
+                                    "ice-golem",
+                                    "miner",
+                                    "musketeer-ev1",
+                                    "skeletons-ev1"
+                                ]
+                  },
+                  {
+                      "rank":  25,
+                      "uses":  6508,
+                      "win_pct":  52.5,
+                      "cards":  [
+                                    "baby-dragon-ev1",
+                                    "barbarians",
+                                    "fireball",
+                                    "flying-machine",
+                                    "lava-hound",
+                                    "mega-minion-hero",
+                                    "tombstone",
+                                    "zap-ev1"
+                                ]
+                  },
+                  {
+                      "rank":  26,
+                      "uses":  5726,
+                      "win_pct":  50.8,
+                      "cards":  [
+                                    "giant-ev1",
+                                    "heal-spirit",
+                                    "mini-pekka-hero",
+                                    "sparky",
+                                    "tornado",
+                                    "vines",
+                                    "wizard-ev1",
+                                    "zap"
+                                ]
+                  },
+                  {
+                      "rank":  27,
+                      "uses":  5617,
+                      "win_pct":  52,
+                      "cards":  [
+                                    "barbarian-barrel",
+                                    "bats-ev1",
+                                    "cannon-ev1",
+                                    "fireball",
+                                    "ice-wizard-hero",
+                                    "knight",
+                                    "minion-giant",
+                                    "skeletons"
+                                ]
+                  },
+                  {
+                      "rank":  28,
+                      "uses":  5433,
+                      "win_pct":  51.3,
+                      "cards":  [
+                                    "bandit",
+                                    "battle-ram-ev1",
+                                    "electro-wizard-hero",
+                                    "fireball",
+                                    "magic-archer",
+                                    "pekka",
+                                    "royal-ghost-ev1",
+                                    "zap"
+                                ]
+                  },
+                  {
+                      "rank":  29,
+                      "uses":  5373,
+                      "win_pct":  52.1,
+                      "cards":  [
+                                    "arrows",
+                                    "bowler-hero",
+                                    "giant",
+                                    "giant-snowball-ev1",
+                                    "graveyard",
+                                    "mini-pekka",
+                                    "witch-ev1",
+                                    "zappies"
+                                ]
+                  },
+                  {
+                      "rank":  30,
+                      "uses":  null,
+                      "win_pct":  null,
+                      "cards":  [
+                                    "bandit",
+                                    "battle-ram-ev1",
+                                    "electro-wizard-hero",
+                                    "fireball",
+                                    "furnace",
+                                    "pekka",
+                                    "royal-ghost-ev1",
+                                    "zap"
+                                ]
+                  },
+                  {
+                      "uses":  null,
+                      "rank":  10,
+                      "win_pct":  null,
+                      "cards":  [
+                                    "arrows",
+                                    "bomber",
+                                    "elite-barbarians-ev1",
+                                    "golem",
+                                    "mini-pekka-hero",
+                                    "night-witch",
+                                    "phoenix",
+                                    "zap-ev1"
+                                ]
+                  }
+              ]
+}
