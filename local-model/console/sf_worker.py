@@ -65,6 +65,7 @@ if os.environ.get('SF_LIVE_BATTLE_CLOCK') == '1':
     live_features.battle_decided = live_battle_decided
     live_schema.play_landing_decided = live_landing_decided
 from model_core.nn.sf_net import SFNet, SFNetConfig, count_parameters
+from model_core.nn.vocab_compat import warm_start_vocab
 from model_core.barrel_placement import BARREL_KEYS, BarrelPlacement
 from model_core.v7 import vocab as V
 try:
@@ -162,10 +163,12 @@ class Worker:
             config['policy_params'] = G0
             model = SFNet(SFNetConfig.from_dict(config)).eval()
             result = model.load_state_dict(ck['model_ema'])
+            vocab_checkpoint = ck
             if self.crforge_rl_path:
                 rl_ck = torch.load(self.crforge_rl_path, map_location='cpu', weights_only=True)
                 if rl_ck.get('full_finetune') and 'model_ema' in rl_ck:
                     result = model.load_state_dict(rl_ck['model_ema'])
+                    vocab_checkpoint = rl_ck
                 elif 'residual_actor' in rl_ck:
                     d_model = model.cfg.d_model
                     actor = torch.nn.Module()
@@ -234,6 +237,7 @@ class Worker:
                         return out
                     model.peek = _rl_peek
             tables = TABLES if TABLES is not None else EA.AdapterTables(EA.ROOT)
+            warm_start_vocab(model, vocab_checkpoint, tables)
             info = {'checkpoint': Path(checkpoint).name, 'parameters': count_parameters(model), 'generation': copy.deepcopy(ck.get('generation')), 'trainer': copy.deepcopy(ck.get('trainer')), 'schema': copy.deepcopy(ck.get('schema')), 'load': str(result), 'guard': GUARD, 'input_rules': config.get('input_rules'), 'decoding': 'G0: card, tile and ability take the best choice; act / wait is sampled'}
             self.model, self.tables, self.info = (model, tables, info)
         except BaseException:

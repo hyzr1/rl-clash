@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.Diagnostics;
 using System.IO;
 using System.Linq;
@@ -13,7 +13,7 @@ internal static class Hyper
     [DllImport("kernel32.dll")] private static extern bool SetConsoleMode(IntPtr handle, uint mode);
 
     private static readonly string Folder = AppDomain.CurrentDomain.BaseDirectory;
-    private static readonly string[] Models = { "40806", "kaggle-g3", "mirror-rl-10048", "135523", "uc-rl-1344", "mirror-rl-14144", "mirror-rl-8128", "bait-rl-3904", "bait-rl-16960" };
+    private static readonly string[] Models = { "40806", "kaggle-g3", "mirror-rl-10048", "135523", "uc-rl-1344", "uc-fp32-14592", "mirror-rl-8128", "bait-rl-3904", "bait-rl-16960", "mirror-rl-14144" };
     private static int selected = 3;
     private static bool color;
     private static int? device;
@@ -143,10 +143,11 @@ internal static class Hyper
         Setting("3", "Mirror RL", "10,048 games" + (selected == 2 ? "  ◀" : ""));
         Setting("4", "Generalist", "135,523 · 49.3% replay card" + (selected == 3 ? "  ◀" : ""));
         Setting("5", "100-Deck RL", "G4 · 1,344 games" + (selected == 4 ? "  ◀" : ""));
-        Setting("6", "Mirror RL", "14,144 games" + (selected == 5 ? "  ◀" : ""));
+        Setting("6", "UC FP32", "14,592 games" + (selected == 5 ? "  ◀" : ""));
         Setting("7", "Mirror RL", "8,128 games" + (selected == 6 ? "  ◀" : ""));
         Setting("8", "Bait League RL", "3,904 games" + (selected == 7 ? "  ◀" : ""));
         Setting("9", "Bait League RL", "16,960 games" + (selected == 8 ? "  ◀" : ""));
+        Setting("0", "Mirror RL", "14,144 games" + (selected == 9 ? "  ?" : ""));
         Console.WriteLine();
         Setting("D", "MuMu device", device.HasValue ? device.ToString() : "Automatic");
         Setting("P", "Mode", watch ? "Watch" : "Play");
@@ -249,7 +250,9 @@ internal static class Hyper
                 int index;
                 if (choice.Length != 0)
                 {
-                    if (!Int32.TryParse(choice, out index) || index < 1 || index > Models.Length) continue;
+                    if (!Int32.TryParse(choice, out index)) continue;
+                    if (index == 0) index = 10;
+                    if (index < 1 || index > Models.Length) continue;
                     selected = index - 1;
                 }
                 SaveSettings();

@@ -3185,6 +3185,32 @@
    "key": "mirrorev1",
    "kind": "spell",
    "native_gid": 28000006
+  },
+  {
+   "base_id": 4,
+   "card_key": "archer-queen-ev1",
+   "el": 1,
+   "elixir": 5,
+   "evo_cycle": 1,
+   "form": 1,
+   "id": 245,
+   "is_spell": false,
+   "key": "archerqueenev1",
+   "kind": "troop",
+   "native_gid": 26000072
+  },
+  {
+   "base_id": 246,
+   "card_key": "barbarian-king",
+   "el": 0,
+   "elixir": 7,
+   "evo_cycle": null,
+   "form": 0,
+   "id": 246,
+   "is_spell": false,
+   "key": "barbarianking",
+   "kind": "troop",
+   "native_gid": 26000108
   }
  ],
  "evo_cycle_source": {
@@ -3826,14 +3852,14 @@
  "id_rule": "0 <pad>, 1 <unk>, 2..181 = v6 card_vocab() (sorted norm_key(registry card_id)); forms appended from 182 in (form, key) order, form 1 = evolution, 2 = hero; later keys append-only",
  "lookup": "exact on norm_key(registry_card_id); unknown -> error unless --extend-vocab (r+1)",
  "n_base": 182,
- "n_cards": 245,
+ "n_cards": 247,
  "previous": {
   "revision": "r1",
   "sha256": "ebb46a98de0c570b77fb3c9038dea7362150462530c99a0d6136a3e777112a8d"
  },
- "revision": "r2",
+ "revision": "r3",
  "schema": "cr-card-vocab.v2",
- "sha256": "d2b3ad6b1555d80b14f0b479cd2471b7e4f4c202b09b4f245f178aa7b7d367cb",
+ "sha256": "1f7a84e6215da865caa7419047c38ad7af9c678f6107264fa04bdf40f00d5b91",
  "sources": {
   "card_rules": {
    "path": "native-v7/card_rules.json",

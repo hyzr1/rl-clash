@@ -72,6 +72,34 @@
    "source": "projectiles.toml",
    "visual_only": false
   },
+  "ArcherQueen_EV1": {
+   "kind": "troop",
+   "move_speed": 60,
+   "radius": 500,
+   "source": "CRForge 17.456.261210 / characters / ArcherQueen_EV1",
+   "visual_only": false
+  },
+  "ArcherQueen_EV1_Arrow": {
+   "kind": "projectile",
+   "move_speed": 800,
+   "radius": null,
+   "source": "CRForge 17.456.261210 / projectiles / ArcherQueen_EV1_Arrow",
+   "visual_only": false
+  },
+  "ArcherQueen_EV1_Ranger": {
+   "kind": "troop",
+   "move_speed": 60,
+   "radius": 500,
+   "source": "CRForge 17.456.261210 / characters / ArcherQueen_EV1_Ranger",
+   "visual_only": false
+  },
+  "ArcherQueen_EV1_Ranger_Arrow": {
+   "kind": "projectile",
+   "move_speed": 600,
+   "radius": null,
+   "source": "CRForge 17.456.261210 / projectiles / ArcherQueen_EV1_Ranger_Arrow",
+   "visual_only": false
+  },
   "Archer_EV1": {
    "kind": "troop",
    "radius": null,
@@ -304,6 +332,13 @@
    "kind": "building",
    "radius": null,
    "source": "characters/barbarianhut.toml",
+   "visual_only": false
+  },
+  "BarbarianKing": {
+   "kind": "troop",
+   "move_speed": 60,
+   "radius": 750,
+   "source": "CRForge 17.456.261210 / characters / BarbarianKing",
    "visual_only": false
   },
   "BarbarianLauncher": {

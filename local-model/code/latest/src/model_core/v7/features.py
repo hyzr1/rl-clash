@@ -32,7 +32,7 @@ KING_SLOT = (0, 3)
 MIRROR_KEYS = frozenset({'mirror'})
 SPIRIT_EMPRESS_KEYS = frozenset({'spiritempress', 'mergemaiden', 'mergemaidenmounted'})
 MINIMUM_PLAY_COST_KEYS = SPIRIT_EMPRESS_KEYS
-CHAMPION_KEYS = frozenset({'archerqueen', 'bossbandit', 'goblinstein', 'goldenknight', 'littleprince', 'mightyminer', 'monk', 'skeletonking'})
+CHAMPION_KEYS = frozenset({'archerqueen', 'barbarianking', 'bossbandit', 'goblinstein', 'goldenknight', 'littleprince', 'mightyminer', 'monk', 'skeletonking'})
 ELIXIR_COLLECTOR_PREFIX = 'ElixirCollector'
 ELIXIR_GOLEM_PREFIX = 'ElixirGolem'
 

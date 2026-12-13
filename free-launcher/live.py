@@ -151,7 +151,7 @@ def local_runner(barrel_placement=False, gameplay=None, training_checkpoint=None
         raise ValueError("The checkpoint failed its Free manifest verification.")
     crforge_rl = None
     if full_checkpoint:
-        if full_checkpoint in ('crforge-rl', 'kaggle-rl', 'kaggle-g3', 'uc-rl-1344', 'bait-rl-1472', 'bait-rl-2496', 'bait-rl-3904', 'mirror-rl-8128', 'mirror-rl-10048', 'mirror-rl-14144', 'bait-rl-16960'):
+        if full_checkpoint in ('crforge-rl', 'kaggle-rl', 'kaggle-g3', 'uc-rl-1344', 'bait-rl-1472', 'bait-rl-2496', 'bait-rl-3904', 'mirror-rl-8128', 'mirror-rl-10048', 'mirror-rl-14144', 'uc-fp32-1536', 'uc-fp32-14592', 'bait-rl-16960'):
             base_file, rl_file, name = {
                 'crforge-rl': ('free-full-000040806.pt', 'latest.pt', 'Log Bait CRForge RL'),
                 'kaggle-rl': ('free-full-000040806.pt', 'kaggle_latest.pt', 'Log Bait Kaggle G1'),
@@ -161,6 +161,8 @@ def local_runner(barrel_placement=False, gameplay=None, training_checkpoint=None
                 'bait-rl-2496': ('free-full-000040806.pt', 'bait-league-2496.pt', 'Bait League RL (2,496 games)'),
                 'bait-rl-3904': ('free-full-000040806.pt', 'bait-league-3904.pt', 'Bait League RL (3,904 games)'),
                 'bait-rl-16960': ('free-full-000040806.pt', 'bait-league-16960.pt', 'Bait League RL (16,960 games)'),
+                'uc-fp32-1536': ('free-full-000040806.pt', 'uc-fp32-1536.pt', 'UC FP32 (1,536 games)'),
+                'uc-fp32-14592': ('free-full-000040806.pt', 'uc-fp32-14592.pt', 'UC FP32 (14,592 games)'),
                 'mirror-rl-14144': ('free-full-000040806.pt', 'mirror-14144.pt', 'Mirror RL (14,144 games)'),
                 'mirror-rl-10048': ('free-full-000040806.pt', 'mirror-10048.pt', 'Mirror RL (10,048 games)'),
                 'mirror-rl-8128': ('free-full-000040806.pt', 'mirror-8128.pt', 'Mirror RL (8,128 games)'),
@@ -442,7 +444,7 @@ if __name__ == "__main__":
     model_options.add_argument("--gameplay", choices=tuple(GAMEPLAY_PRESETS))
     model_options.add_argument("--training-checkpoint")
     model_options.add_argument("--graveyard-checkpoint")
-    model_options.add_argument("--full-checkpoint", choices=('25796', '34428', '9091', '16233', '24412', '32650', '40806', '18517', '83742', '135523', 'crforge-rl', 'kaggle-rl', 'kaggle-g3', 'uc-rl-1344', 'bait-rl-1472', 'bait-rl-2496', 'bait-rl-3904', 'mirror-rl-8128', 'mirror-rl-10048', 'mirror-rl-14144', 'bait-rl-16960'))
+    model_options.add_argument("--full-checkpoint", choices=('25796', '34428', '9091', '16233', '24412', '32650', '40806', '18517', '83742', '135523', 'crforge-rl', 'kaggle-rl', 'kaggle-g3', 'uc-rl-1344', 'bait-rl-1472', 'bait-rl-2496', 'bait-rl-3904', 'mirror-rl-8128', 'mirror-rl-10048', 'mirror-rl-14144', 'uc-fp32-1536', 'uc-fp32-14592', 'bait-rl-16960'))
     args = cli.parse_args()
     if args.list_devices:
         try:

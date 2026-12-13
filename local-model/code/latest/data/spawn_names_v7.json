@@ -829,10 +829,18 @@
       "IceSpiritsProjectile": 0.001618,
       "RoyalHog": 0.001618
      }
+    },
+    "1": {
+     "names": [
+      "ArcherQueen_EV1",
+      "ArcherQueen_EV1_Ranger"
+     ]
     }
    },
    "names": [
-    "ArcherQueen"
+    "ArcherQueen",
+    "ArcherQueen_EV1",
+    "ArcherQueen_EV1_Ranger"
    ]
   },
   "arrows": {
@@ -1064,6 +1072,18 @@
    },
    "names": [
     "BarbarianHut"
+   ]
+  },
+  "barbarianking": {
+   "classes": {
+    "0": {
+     "names": [
+      "BarbarianKing"
+     ]
+    }
+   },
+   "names": [
+    "BarbarianKing"
    ]
   },
   "barbarians": {
@@ -6027,10 +6047,10 @@
   ]
  ],
  "review_decisions_not_in_band": [],
- "revision": "r1",
+ "revision": "r2",
  "rule": "per (key, el = pd & 3): asset_first names of the event owner's objects born at D+1 (D+1 < native stop) passing the source and tower-shot filters in >= 0.5 of that class's accepted events, plus the band names a G7 review keeps (`review`); per key the union over el classes. plays: base card (Mirror -> previous accepted card play of the owner); abilities: the caster's base card (the play whose ordinal is the caster's play_birth), el of that play",
  "schema": "cr-spawn-names-v7.v1",
- "sha256": "01b4e50c0bbaccbc39914dcb59d5a8de2b87509f855f3ce0141ae82ff4c85cf3",
+ "sha256": "d7e69cfe7c055a0695b440020ad7b6cd8321a9b21e362c1ea4af40b51b49a9e5",
  "sources": [
   {
    "path": "/opt/sf/work/il-v7/pilot/r0/samples/chunk-r0-00.jsonl.gz",
