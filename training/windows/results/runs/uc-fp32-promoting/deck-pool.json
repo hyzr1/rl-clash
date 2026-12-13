@@ -1,0 +1,698 @@
+[
+  {
+    "uses": 3127,
+    "rank": 1,
+    "rows": [
+      "ArcherQueen",
+      "Cannon",
+      "Earthquake",
+      "IceSpirits",
+      "RoyalDelivery",
+      "RoyalHogs",
+      "Skeletons",
+      "Log"
+    ],
+    "flags": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "uses": 2119,
+    "rank": 2,
+    "rows": [
+      "ArcherQueen",
+      "BarbLog",
+      "ElectroSpirit",
+      "Fireball",
+      "GoblinHut",
+      "Knight",
+      "RoyalHogs",
+      "Skeletons"
+    ],
+    "flags": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "uses": 809,
+    "rank": 3,
+    "rows": [
+      "Berserker",
+      "Cannon",
+      "BlowdartGoblin",
+      "GoblinBarrel",
+      "IceSpirits",
+      "Princess",
+      "Valkyrie",
+      "Wallbreakers"
+    ],
+    "flags": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      2,
+      1
+    ]
+  },
+  {
+    "uses": 798,
+    "rank": 4,
+    "rows": [
+      "BabyDragon",
+      "Barbarians",
+      "DartBarrell",
+      "LavaHound",
+      "MegaMinion",
+      "Tombstone",
+      "DarkMagic",
+      "Zap"
+    ],
+    "flags": [
+      1,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "uses": 663,
+    "rank": 5,
+    "rows": [
+      "ArcherQueen",
+      "ElectroSpirit",
+      "Fireball",
+      "Knight",
+      "Skeletons",
+      "Tesla",
+      "Log",
+      "Xbow"
+    ],
+    "flags": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "uses": 608,
+    "rank": 6,
+    "rows": [
+      "GoblinBarrel",
+      "GoblinGang",
+      "IceSpirits",
+      "InfernoTower",
+      "Knight",
+      "Princess",
+      "Rocket",
+      "Log"
+    ],
+    "flags": [
+      1,
+      0,
+      0,
+      0,
+      2,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "uses": 563,
+    "rank": 7,
+    "rows": [
+      "Arrows",
+      "Assassin",
+      "BattleRam",
+      "Bowler",
+      "GiantSkeleton",
+      "RageBarbarian",
+      "WitchMother",
+      "MiniSparkys"
+    ],
+    "flags": [
+      0,
+      0,
+      1,
+      2,
+      0,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "uses": 542,
+    "rank": 8,
+    "rows": [
+      "ArcherQueen",
+      "Arrows",
+      "Assassin",
+      "Barbarians",
+      "BattleRam",
+      "Elixir Collector",
+      "Heal",
+      "Ghost"
+    ],
+    "flags": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "uses": 513,
+    "rank": 9,
+    "rows": [
+      "ArcherQueen",
+      "BarbLog",
+      "FireSpirits",
+      "GoblinHut",
+      "Knight",
+      "MinionGiant",
+      "Skeletons",
+      "DarkMagic"
+    ],
+    "flags": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "uses": 495,
+    "rank": 10,
+    "rows": [
+      "BarbLog",
+      "FirespiritHut",
+      "GoblinHut",
+      "Graveyard",
+      "IceWizard",
+      "Knight",
+      "Poison",
+      "Skeletons"
+    ],
+    "flags": [
+      0,
+      1,
+      0,
+      0,
+      2,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "uses": 488,
+    "rank": 11,
+    "rows": [
+      "Cannon",
+      "Fireball",
+      "HogRider",
+      "IceGolemite",
+      "IceSpirits",
+      "Musketeer",
+      "Skeletons",
+      "Log"
+    ],
+    "flags": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      2,
+      1,
+      0
+    ]
+  },
+  {
+    "uses": 465,
+    "rank": 12,
+    "rows": [
+      "ArcherQueen",
+      "Cannon",
+      "Earthquake",
+      "IceSpirits",
+      "RoyalDelivery",
+      "RoyalHogs",
+      "Skeletons",
+      "Log"
+    ],
+    "flags": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "uses": 456,
+    "rank": 13,
+    "rows": [
+      "GoblinCurse",
+      "Golem",
+      "InfernoDragon",
+      "Miner",
+      "DarkWitch",
+      "SkeletonKing",
+      "DarkMagic",
+      "Zap"
+    ],
+    "flags": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "uses": 454,
+    "rank": 14,
+    "rows": [
+      "Arrows",
+      "Bowler",
+      "Giant",
+      "Snowball",
+      "Graveyard",
+      "SkeletonWarriors",
+      "Witch",
+      "MiniSparkys"
+    ],
+    "flags": [
+      0,
+      2,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "uses": 443,
+    "rank": 15,
+    "rows": [
+      "Giant",
+      "Heal",
+      "MiniPekka",
+      "ZapMachine",
+      "Tornado",
+      "Vines",
+      "Wizard",
+      "Zap"
+    ],
+    "flags": [
+      1,
+      0,
+      2,
+      0,
+      0,
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "uses": 433,
+    "rank": 16,
+    "rows": [
+      "ArcherQueen",
+      "Assassin",
+      "ElectroSpirit",
+      "Snowball",
+      "Lightning",
+      "MegaKnight",
+      "RamRider",
+      "Ghost"
+    ],
+    "flags": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "uses": 384,
+    "rank": 17,
+    "rows": [
+      "ElixirGolem",
+      "GoblinCurse",
+      "DarkWitch",
+      "Rage",
+      "SkeletonArmy",
+      "SkeletonKing",
+      "DarkMagic",
+      "Witch"
+    ],
+    "flags": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "uses": 318,
+    "rank": 18,
+    "rows": [
+      "BarbLog",
+      "Cannon",
+      "Earthquake",
+      "ElectroSpirit",
+      "Firecracker",
+      "HogRider",
+      "MightyMiner",
+      "Skeletons"
+    ],
+    "flags": [
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "uses": 310,
+    "rank": 19,
+    "rows": [
+      "Cannon",
+      "Fireball",
+      "HogRider",
+      "IceGolemite",
+      "IceSpirits",
+      "Musketeer",
+      "Skeletons",
+      "Log"
+    ],
+    "flags": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      1,
+      1,
+      0
+    ]
+  },
+  {
+    "uses": 306,
+    "rank": 20,
+    "rows": [
+      "Arrows",
+      "AngryBarbarians",
+      "Elixir Collector",
+      "Giant",
+      "Heal",
+      "MiniPekka",
+      "Rage",
+      "Witch"
+    ],
+    "flags": [
+      0,
+      1,
+      0,
+      2,
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "uses": 306,
+    "rank": 21,
+    "rows": [
+      "BarbLog",
+      "ElectroSpirit",
+      "Fireball",
+      "Fisherman",
+      "Hunter",
+      "Ghost",
+      "RoyalGiant",
+      "Skeletons"
+    ],
+    "flags": [
+      2,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0
+    ]
+  },
+  {
+    "uses": 292,
+    "rank": 22,
+    "rows": [
+      "ArcherQueen",
+      "BarbLog",
+      "ElectroSpirit",
+      "GoblinHut",
+      "Knight",
+      "RoyalHogs",
+      "Skeletons",
+      "DarkMagic"
+    ],
+    "flags": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "uses": 283,
+    "rank": 23,
+    "rows": [
+      "Arrows",
+      "Bats",
+      "Giant",
+      "MiniPekka",
+      "MinionHorde",
+      "SkeletonArmy",
+      "ZapMachine",
+      "Zap"
+    ],
+    "flags": [
+      0,
+      0,
+      2,
+      0,
+      1,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "uses": 281,
+    "rank": 24,
+    "rows": [
+      "ArcherQueen",
+      "Assassin",
+      "ElectroSpirit",
+      "MegaKnight",
+      "RamRider",
+      "Ghost",
+      "DarkMagic",
+      "Zap"
+    ],
+    "flags": [
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "uses": 258,
+    "rank": 25,
+    "rows": [
+      "Cannon",
+      "Earthquake",
+      "Firecracker",
+      "HogRider",
+      "IceSpirits",
+      "Skeletons",
+      "Log",
+      "Valkyrie"
+    ],
+    "flags": [
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      2
+    ]
+  },
+  {
+    "uses": 232,
+    "rank": 27,
+    "rows": [
+      "Bomber",
+      "Cannon",
+      "FireSpirits",
+      "Snowball",
+      "GoblinDrill",
+      "Knight",
+      "Rocket",
+      "Skeletons"
+    ],
+    "flags": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      2,
+      0,
+      0
+    ]
+  },
+  {
+    "uses": 231,
+    "rank": 28,
+    "rows": [
+      "Arrows",
+      "ElixirGolem",
+      "GoblinCurse",
+      "DarkWitch",
+      "SkeletonArmy",
+      "SkeletonKing",
+      "DarkMagic",
+      "Wizard"
+    ],
+    "flags": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "uses": 228,
+    "rank": 29,
+    "rows": [
+      "ArcherQueen",
+      "Cannon",
+      "Earthquake",
+      "ElectroSpirit",
+      "RoyalDelivery",
+      "RoyalHogs",
+      "Skeletons",
+      "Log"
+    ],
+    "flags": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "uses": 224,
+    "rank": 30,
+    "rows": [
+      "ArcherQueen",
+      "ElectroSpirit",
+      "Knight",
+      "Skeletons",
+      "Tesla",
+      "Log",
+      "DarkMagic",
+      "Xbow"
+    ],
+    "flags": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ]
+  }
+]
