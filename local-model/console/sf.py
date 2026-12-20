@@ -90,9 +90,31 @@ def deck_of(player: dict) -> list[dict]:
     flags = list(player.get('deck_form_flags') or ()) + [0] * 8
     return [{'gid': int(c), 'form': FORMS.get(int(flags[i]), 'base')} for i, c in enumerate(player['deck_card_ids'])]
 
+def queue_event(c, casters):
+    """Card IDs identify plays. Ability commands identify the caster instead."""
+    try:
+        side,t,uid=int(c['side']),int(c['t']),int(c['a'])
+        kind=int(c.get('kind',1))
+        if side not in (0,1) or t<0:
+            return None
+        if kind==1:
+            card=int(c.get('card') or 0)
+            if card<=0:
+                return None
+            return (side,t,card,uid,int(c['b']),True)
+        # Other command types must reference a known ability unit.
+        if uid<=0 or (kind!=2 and (side,uid) not in casters):
+            return None
+        return (side,t,0,uid,0,False)
+    except (ValueError,KeyError,TypeError):
+        return None
+
 def command(c: dict, index: int) -> dict:
-    play = int(c.get('kind', 1)) == 1
-    return {'owner': int(c['side']), 'source_index': int(index), 'tap': int(c['t']), 'D': int(c['t']) + 20, 'kind': 'play' if play else 'ability', 'card_gid': int(c['card']), 'x': int(c['a']), 'y': int(c['b']), 'pd': int(c.get('pd') or 0), 'cgid': None if play else int(c['a'])}
+    play=int(c.get('kind',1))==1
+    return dict(owner=int(c['side']),source_index=int(index),tap=int(c['t']),D=int(c['t'])+20,
+                kind='play' if play else 'ability',card_gid=int(c['card']) if play else None,
+                x=int(c['a']) if play else 0,y=int(c['b']) if play else 0,
+                pd=int(c.get('pd') or 0) if play else None,cgid=None if play else int(c['a']))
 OWN_LANDING = 20
 SEEN_AFTER = 14
 GIVE_UP = 82 + SEEN_AFTER + 6
@@ -230,13 +252,19 @@ class FreeRunner:
                     self.messages.append('Standard Free is active for this battle. The selected Log Bait model requires Goblin Barrel.')
                 return []
             opp, own_d = ([], [])
+            casters={(int(p['side']),int(u)) for p in frame['players']
+                     for slot in p.get('abilities') or () for u in slot.get('units') or () if u is not None and int(u)>0}
             for c in frame.get('queue') or ():
-                if int(c.get('card') or 0) <= 0 or c.get('side') is None:
+                key=queue_event(c,casters)
+                if key is None:
                     continue
-                key = (int(c['side']), int(c['t']), int(c['card']), int(c['a']), int(c['b']))
+                is_play=key[-1]
                 if key in self.commands:
                     continue
                 if int(c['side']) == self.side:
+                    if not is_play:
+                        self.commands[key]={}
+                        continue
                     mine = next((o for o in self.own if o['card'] == int(c['card']) and (not o['seen'])), None)
                     self.commands[key] = mine or {}
                     if mine is not None:
@@ -249,6 +277,8 @@ class FreeRunner:
                 self.counter[int(c['side'])] += 1
                 self.commands[key] = rec
                 opp.append(rec)
+                if not is_play and getattr(self,'diagnostics',False):
+                    self.messages.append(f"Opponent ability at tick {rec['tap']} from unit {rec['cgid']}")
                 self.outcomes.append((rec['D'] + 1, dict(rec, status='accepted')))
             for o in [o for o in self.own if not o['seen'] and tick - o['rec']['tap'] > GIVE_UP]:
                 o['seen'] = True

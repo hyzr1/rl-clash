@@ -127,6 +127,21 @@ def play_again(args, protocol, adb, serial, pid, programs, workspace, stop, suff
             repeat_control.tap(lambda: protocol.adb_run(adb, device, "shell", "-n", "input", "tap",
                                 str(round(x)), str(round(y)), timeout=5))
 
+    from event_close import probe
+    def event_loop():
+        # The event can remain on top while normal navigation waits for the lobby.
+        while not done.wait(2.5):
+            if stop.is_set() or repeat_control.cancelled.is_set() or active.mode == "off":
+                return
+            position = probe(adb, serial)
+            if position and active.mode != "off":
+                try:
+                    tap(serial, *position)
+                    print("Play again: dismissed Naughty or Nice results.", flush=True)
+                except (OSError, RuntimeError, subprocess.SubprocessError) as error:
+                    print(f"Event close failed: {error}", flush=True)
+
+    event_thread = None
     def step_loop():
         last_state = ""
         while active.mode != "off" and not stop.is_set() and not done.is_set() and not repeat_control.cancelled.is_set():
@@ -164,11 +179,15 @@ def play_again(args, protocol, adb, serial, pid, programs, workspace, stop, suff
         print(f"Play again enabled ({args.repeat}).")
         thread = threading.Thread(target=step_loop, name="play-again", daemon=True)
         thread.start()
+        event_thread = threading.Thread(target=event_loop, name="event-close", daemon=True)
+        event_thread.start()
         yield active
     finally:
         done.set()
         if active:
             active.mode = "off"
+        if event_thread and event_thread.ident is not None:
+            event_thread.join(timeout=5)
         if thread:
             thread.join(timeout=7)
         for path in installed:

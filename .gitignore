@@ -14,3 +14,12 @@
 .env
 .env.*
 /free-launcher/hyper.settings*
+
+/.train/
+/work/runs/**/ranked.jsonl
+/work/runs/**/session.json
+/work/distributed-drill/invite-token.txt
+**/*.settings
+**/*.log
+**/*.out
+**/*.err

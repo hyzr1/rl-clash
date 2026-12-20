@@ -227,6 +227,18 @@ def find(serial: str, label: str, els: list[dict] | None=None) -> dict | None:
         k = int(k)
     if '/' in label:
         parent, name = label.rsplit('/', 1)
+        # New lobby exports three renamed backgrounds. Only the rightmost is the menu.
+        # Resolve the same control for both home detection and menu dismissal.
+        if label == 'button_list_menu/button_bg' and k == 3:
+            modern = [e for e in els if e['name'] == 'main_screen_top_button_bg'
+                      and list(e['path'][-4:]) == ['profile_strip', 'profile_button',
+                                                  'button_list_menu', 'button_timeline']]
+            if modern:
+                w, h = screen_size(serial)
+                right = [e for e in modern if e['x'] > .85 * w and e['y'] < .2 * h]
+                if len(right) == 1:
+                    return right[0]
+                return None
         hit = [e for e in els if name.lower() in (e['name'].lower(), e['text'].strip().lower()) and parent.lower() in (p.lower() for p in e['path'])]
         hit.sort(key=lambda e: (e['x'], e['y']))
         return hit[k - 1] if len(hit) >= k else None
