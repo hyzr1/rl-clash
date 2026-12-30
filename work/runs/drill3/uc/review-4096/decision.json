@@ -1,0 +1,19 @@
+{
+  "games": 4096,
+  "champion": "champion-00000000.pt",
+  "screen": {
+    "games": 96,
+    "candidate": 0.4583333333333333,
+    "incumbent": 0.34375,
+    "gain": 0.11458333333333333,
+    "se": 0.07329562114612453
+  },
+  "promoted": false,
+  "confirmation": {
+    "games": 192,
+    "candidate": 0.7864583333333334,
+    "incumbent": 0.7291666666666666,
+    "gain": 0.057291666666666664,
+    "se": 0.03838130460430775
+  }
+}

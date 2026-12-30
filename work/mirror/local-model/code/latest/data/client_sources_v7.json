@@ -1,0 +1,1487 @@
+{
+ "ab_ad_assets": {
+  "assets": {},
+  "note": "per-asset ab_ad table for V8 (part A); empty until V8 runs on the pilot"
+ },
+ "columns": {
+  "BURROW.game": {
+   "note": "auxiliary target / critic input only (closure)",
+   "role": "label"
+  },
+  "BURROW.new_state": {
+   "note": "auxiliary target / critic input only (closure)",
+   "role": "label"
+  },
+  "BURROW.old_state": {
+   "note": "auxiliary target / critic input only (closure)",
+   "role": "label"
+  },
+  "BURROW.tick": {
+   "note": "auxiliary target / critic input only (closure)",
+   "role": "label"
+  },
+  "BURROW.uid": {
+   "note": "auxiliary target / critic input only (closure)",
+   "role": "label"
+  },
+  "BURROW.x": {
+   "note": "auxiliary target / critic input only (closure)",
+   "role": "label"
+  },
+  "BURROW.y": {
+   "note": "auxiliary target / critic input only (closure)",
+   "role": "label"
+  },
+  "ENT.ab": {
+   "role": "policy",
+   "sources": [
+    "derived:ability_bits",
+    "derived:spawn_link"
+   ]
+  },
+  "ENT.born_dt": {
+   "role": "policy",
+   "sources": [
+    "history:first_seen",
+    "raw:tick"
+   ]
+  },
+  "ENT.deploy_left": {
+   "role": "policy",
+   "sources": [
+    "raw:units[k].deploy_left_ms"
+   ]
+  },
+  "ENT.head_x": {
+   "role": "policy",
+   "sources": [
+    "raw:units[k].heading"
+   ]
+  },
+  "ENT.head_y": {
+   "role": "policy",
+   "sources": [
+    "raw:units[k].heading"
+   ]
+  },
+  "ENT.hp": {
+   "role": "policy",
+   "sources": [
+    "raw:units[k].hp"
+   ]
+  },
+  "ENT.is_self": {
+   "role": "policy",
+   "sources": [
+    "raw:units[k].side"
+   ]
+  },
+  "ENT.level": {
+   "role": "policy",
+   "sources": [
+    "raw:units[k].level"
+   ]
+  },
+  "ENT.max_hp": {
+   "role": "policy",
+   "sources": [
+    "raw:units[k].max_hp"
+   ]
+  },
+  "ENT.obj": {
+   "role": "policy",
+   "sources": [
+    "raw:units[k].name",
+    "table:object_vocab_v7"
+   ]
+  },
+  "ENT.shot_target_uid": {
+   "role": "policy",
+   "sources": [
+    "derived:shot_target_uid"
+   ]
+  },
+  "ENT.spawn_event": {
+   "role": "policy",
+   "sources": [
+    "derived:spawn_link"
+   ]
+  },
+  "ENT.state": {
+   "role": "policy",
+   "sources": [
+    "raw:units[k].state"
+   ]
+  },
+  "ENT.uid": {
+   "role": "policy",
+   "sources": [
+    "raw:units[k].id"
+   ]
+  },
+  "ENT.vx": {
+   "role": "policy",
+   "sources": [
+    "raw:units[k].vx"
+   ]
+  },
+  "ENT.vy": {
+   "role": "policy",
+   "sources": [
+    "raw:units[k].vy"
+   ]
+  },
+  "ENT.vz": {
+   "role": "policy",
+   "sources": [
+    "raw:units[k].z",
+    "raw:units[k].pz"
+   ]
+  },
+  "ENT.x2": {
+   "role": "policy",
+   "sources": [
+    "raw:units[k].x"
+   ]
+  },
+  "ENT.y2": {
+   "role": "policy",
+   "sources": [
+    "raw:units[k].y"
+   ]
+  },
+  "ENT.z": {
+   "role": "policy",
+   "sources": [
+    "raw:units[k].z"
+   ]
+  },
+  "EVT.D": {
+   "role": "policy",
+   "sources": [
+    "history:own_pending",
+    "history:accepted_plays_by_owner"
+   ]
+  },
+  "EVT.card": {
+   "role": "policy",
+   "sources": [
+    "context:deck",
+    "history:own_pending"
+   ]
+  },
+  "EVT.card_vis": {
+   "role": "policy",
+   "sources": [
+    "derived:card_vis"
+   ]
+  },
+  "EVT.caster_obj": {
+   "role": "policy",
+   "sources": [
+    "derived:ability_caster_at_tap",
+    "table:object_vocab_v7"
+   ]
+  },
+  "EVT.caster_uid": {
+   "role": "policy",
+   "sources": [
+    "derived:ability_caster_at_tap"
+   ]
+  },
+  "EVT.cost": {
+   "role": "policy",
+   "sources": [
+    "derived:own_event_cost",
+    "derived:opp_event"
+   ]
+  },
+  "EVT.cost_paid": {
+   "note": "native verdict cost (never an input)",
+   "role": "audit"
+  },
+  "EVT.deck": {
+   "role": "policy",
+   "sources": [
+    "history:own_pending"
+   ]
+  },
+  "EVT.el_vis": {
+   "role": "policy",
+   "sources": [
+    "derived:own_event_el",
+    "derived:opp_event"
+   ]
+  },
+  "EVT.forced_deal": {
+   "note": "replay metadata",
+   "role": "audit"
+  },
+  "EVT.game": {
+   "note": "index / bookkeeping",
+   "role": "meta"
+  },
+  "EVT.gx": {
+   "role": "policy",
+   "sources": [
+    "history:own_pending"
+   ]
+  },
+  "EVT.gy": {
+   "role": "policy",
+   "sources": [
+    "history:own_pending"
+   ]
+  },
+  "EVT.idx": {
+   "note": "event key (own: the seat's tap counter live)",
+   "role": "meta"
+  },
+  "EVT.kind": {
+   "role": "policy",
+   "sources": [
+    "history:own_pending",
+    "derived:opp_event"
+   ]
+  },
+  "EVT.owner": {
+   "role": "policy",
+   "sources": [
+    "history:accepted_plays_by_owner"
+   ]
+  },
+  "EVT.pd_flags": {
+   "note": "raw pd & 3",
+   "role": "audit"
+  },
+  "EVT.pd_src": {
+   "note": "pd source code",
+   "role": "audit"
+  },
+  "EVT.raw_x": {
+   "role": "policy",
+   "sources": [
+    "history:own_pending",
+    "derived:opp_event"
+   ]
+  },
+  "EVT.raw_y": {
+   "role": "policy",
+   "sources": [
+    "history:own_pending",
+    "derived:opp_event"
+   ]
+  },
+  "EVT.status": {
+   "role": "policy",
+   "sources": [
+    "history:accepted_plays_by_owner"
+   ]
+  },
+  "EVT.tap": {
+   "role": "policy",
+   "sources": [
+    "history:own_pending",
+    "derived:opp_event"
+   ]
+  },
+  "GAME.bur_hi": {
+   "note": "game metadata / labels; never an input",
+   "role": "label"
+  },
+  "GAME.bur_lo": {
+   "note": "game metadata / labels; never an input",
+   "role": "label"
+  },
+  "GAME.case_digest": {
+   "note": "game metadata / labels; never an input",
+   "role": "label"
+  },
+  "GAME.caster_resolution": {
+   "note": "game metadata / labels; never an input",
+   "role": "label"
+  },
+  "GAME.deck_card": {
+   "role": "policy",
+   "sources": [
+    "context:deck",
+    "note: own half only"
+   ]
+  },
+  "GAME.deck_cost": {
+   "role": "policy",
+   "sources": [
+    "context:deck",
+    "table:card_vocab_v7"
+   ]
+  },
+  "GAME.deck_el": {
+   "note": "deck_el_mask (the policy uses card form ids)",
+   "role": "audit"
+  },
+  "GAME.deck_level": {
+   "role": "policy",
+   "sources": [
+    "context:deck",
+    "note: own half only"
+   ]
+  },
+  "GAME.evt_hi": {
+   "note": "game metadata / labels; never an input",
+   "role": "label"
+  },
+  "GAME.evt_lo": {
+   "note": "game metadata / labels; never an input",
+   "role": "label"
+  },
+  "GAME.export_revision": {
+   "note": "game metadata / labels; never an input",
+   "role": "label"
+  },
+  "GAME.final_crowns": {
+   "note": "game metadata / labels; never an input",
+   "role": "label"
+  },
+  "GAME.first_forced_deal": {
+   "note": "game metadata / labels; never an input",
+   "role": "label"
+  },
+  "GAME.forced_deals": {
+   "note": "game metadata / labels; never an input",
+   "role": "label"
+  },
+  "GAME.form_mismatch": {
+   "note": "training-only form mask (bit per owner): set for every owner with a forced deal (first_forced_deal[o] >= 0), a past event known at its tap, never from a mismatch observed later (causal); tokens_from_rows masks those columns from first_forced_deal on; observed mismatches are counted in G9 and counts form_mismatch_observed_side{o}; never encoded",
+   "role": "label"
+  },
+  "GAME.hp_l1_rel": {
+   "note": "game metadata / labels; never an input",
+   "role": "label"
+  },
+  "GAME.hp_total_rel": {
+   "note": "game metadata / labels; never an input",
+   "role": "label"
+  },
+  "GAME.life_hi": {
+   "note": "game metadata / labels; never an input",
+   "role": "label"
+  },
+  "GAME.life_lo": {
+   "note": "game metadata / labels; never an input",
+   "role": "label"
+  },
+  "GAME.method": {
+   "note": "game metadata / labels; never an input",
+   "role": "label"
+  },
+  "GAME.mode_native": {
+   "note": "game metadata / labels; never an input",
+   "role": "label"
+  },
+  "GAME.mode_recorded": {
+   "note": "game metadata / labels; never an input",
+   "role": "label"
+  },
+  "GAME.n_equivalent_plans": {
+   "note": "game metadata / labels; never an input",
+   "role": "label"
+  },
+  "GAME.native_stop": {
+   "note": "game metadata / labels; never an input",
+   "role": "label"
+  },
+  "GAME.not_reached": {
+   "note": "game metadata / labels; never an input",
+   "role": "label"
+  },
+  "GAME.outcome_exact": {
+   "note": "game metadata / labels; never an input",
+   "role": "label"
+  },
+  "GAME.plan_sha256": {
+   "note": "game metadata / labels; never an input",
+   "role": "label"
+  },
+  "GAME.population": {
+   "role": "policy",
+   "sources": [
+    "context:population"
+   ]
+  },
+  "GAME.post_end_rows_dropped": {
+   "note": "game metadata / labels; never an input",
+   "role": "label"
+  },
+  "GAME.real_end": {
+   "note": "game metadata / labels; never an input",
+   "role": "label"
+  },
+  "GAME.rejected": {
+   "note": "game metadata / labels; never an input",
+   "role": "label"
+  },
+  "GAME.replay_id": {
+   "note": "index / bookkeeping",
+   "role": "meta"
+  },
+  "GAME.result": {
+   "note": "game metadata / labels; never an input",
+   "role": "label"
+  },
+  "GAME.row_hi": {
+   "note": "index / bookkeeping",
+   "role": "meta"
+  },
+  "GAME.row_lo": {
+   "note": "index / bookkeeping",
+   "role": "meta"
+  },
+  "GAME.seed": {
+   "note": "game metadata / labels; never an input",
+   "role": "label"
+  },
+  "GAME.six_hp_exact": {
+   "note": "game metadata / labels; never an input",
+   "role": "label"
+  },
+  "GAME.source_end": {
+   "note": "game metadata / labels; never an input",
+   "role": "label"
+  },
+  "GAME.split": {
+   "note": "index / bookkeeping",
+   "role": "meta"
+  },
+  "GAME.thp_hi": {
+   "note": "game metadata / labels; never an input",
+   "role": "label"
+  },
+  "GAME.thp_lo": {
+   "note": "game metadata / labels; never an input",
+   "role": "label"
+  },
+  "GAME.tower_hp_matches": {
+   "note": "game metadata / labels; never an input",
+   "role": "label"
+  },
+  "GAME.tower_max_hp": {
+   "role": "policy",
+   "sources": [
+    "raw:towers[k].max_hp"
+   ]
+  },
+  "GAME.tower_obj": {
+   "role": "policy",
+   "sources": [
+    "raw:towers[k].id",
+    "raw:units[k].name"
+   ]
+  },
+  "GAME.tower_uid": {
+   "role": "policy",
+   "sources": [
+    "raw:towers[k].id"
+   ]
+  },
+  "LIFE.born": {
+   "note": "auxiliary target / critic input only (closure)",
+   "role": "label"
+  },
+  "LIFE.btx": {
+   "note": "auxiliary target / critic input only (closure)",
+   "role": "label"
+  },
+  "LIFE.bty": {
+   "note": "auxiliary target / critic input only (closure)",
+   "role": "label"
+  },
+  "LIFE.bx": {
+   "note": "auxiliary target / critic input only (closure)",
+   "role": "label"
+  },
+  "LIFE.by": {
+   "note": "auxiliary target / critic input only (closure)",
+   "role": "label"
+  },
+  "LIFE.died": {
+   "note": "auxiliary target / critic input only (closure); last_seen + 1 with a true remaining life, -1 alive at the end, -2 removed at/after terminal.finish_tick or alive at the tick-6001 arena clear (no resolution label)",
+   "role": "label"
+  },
+  "LIFE.family": {
+   "note": "auxiliary target / critic input only (closure)",
+   "role": "label"
+  },
+  "LIFE.game": {
+   "note": "auxiliary target / critic input only (closure)",
+   "role": "label"
+  },
+  "LIFE.gone": {
+   "note": "auxiliary target / critic input only (closure); first absent tick (last_seen + 1) of every removed object, died -2 objects included; -1 alive at the end; aux_threat presence",
+   "role": "label"
+  },
+  "LIFE.ltx": {
+   "note": "auxiliary target / critic input only (closure)",
+   "role": "label"
+  },
+  "LIFE.lty": {
+   "note": "auxiliary target / critic input only (closure)",
+   "role": "label"
+  },
+  "LIFE.lx": {
+   "note": "auxiliary target / critic input only (closure)",
+   "role": "label"
+  },
+  "LIFE.ly": {
+   "note": "auxiliary target / critic input only (closure)",
+   "role": "label"
+  },
+  "LIFE.obj_first": {
+   "note": "auxiliary target / critic input only (closure)",
+   "role": "label"
+  },
+  "LIFE.obj_last": {
+   "note": "auxiliary target / critic input only (closure)",
+   "role": "label"
+  },
+  "LIFE.owner": {
+   "note": "auxiliary target / critic input only (closure)",
+   "role": "label"
+  },
+  "LIFE.play_birth": {
+   "note": "auxiliary target / critic input only (closure)",
+   "role": "label"
+  },
+  "LIFE.spawn_event": {
+   "note": "auxiliary target / critic input only (closure)",
+   "role": "label"
+  },
+  "LIFE.src_birth": {
+   "note": "auxiliary target / critic input only (closure)",
+   "role": "label"
+  },
+  "LIFE.tgt_last": {
+   "note": "auxiliary target / critic input only (closure)",
+   "role": "label"
+  },
+  "LIFE.uid": {
+   "note": "auxiliary target / critic input only (closure)",
+   "role": "label"
+  },
+  "OBJ.area_left": {
+   "role": "policy",
+   "sources": [
+    "raw:units[k].area_left_ms"
+   ]
+  },
+  "OBJ.born_dt": {
+   "role": "policy",
+   "sources": [
+    "history:first_seen",
+    "raw:tick"
+   ]
+  },
+  "OBJ.countdown": {
+   "role": "policy",
+   "sources": [
+    "raw:units[k].deploy_left_ms"
+   ]
+  },
+  "OBJ.eta": {
+   "role": "policy",
+   "sources": [
+    "derived:eta"
+   ]
+  },
+  "OBJ.family": {
+   "role": "policy",
+   "sources": [
+    "raw:units[k].family"
+   ]
+  },
+  "OBJ.flags": {
+   "role": "policy",
+   "sources": [
+    "raw:units[k].tx",
+    "derived:target_unchanged",
+    "table:projectile_motion_v7",
+    "derived:spawn_link"
+   ]
+  },
+  "OBJ.is_self": {
+   "role": "policy",
+   "sources": [
+    "raw:units[k].side"
+   ]
+  },
+  "OBJ.obj": {
+   "role": "policy",
+   "sources": [
+    "raw:units[k].name",
+    "table:object_vocab_v7"
+   ]
+  },
+  "OBJ.source_uid": {
+   "role": "policy",
+   "sources": [
+    "raw:units[k].source_id"
+   ]
+  },
+  "OBJ.spawn_event": {
+   "role": "policy",
+   "sources": [
+    "derived:spawn_link"
+   ]
+  },
+  "OBJ.target_uid": {
+   "role": "policy",
+   "sources": [
+    "raw:units[k].target_id"
+   ]
+  },
+  "OBJ.tx2": {
+   "role": "policy",
+   "sources": [
+    "raw:units[k].tx"
+   ]
+  },
+  "OBJ.ty2": {
+   "role": "policy",
+   "sources": [
+    "raw:units[k].ty"
+   ]
+  },
+  "OBJ.uid": {
+   "role": "policy",
+   "sources": [
+    "raw:units[k].id"
+   ]
+  },
+  "OBJ.vx": {
+   "role": "policy",
+   "sources": [
+    "raw:units[k].vx"
+   ]
+  },
+  "OBJ.vy": {
+   "role": "policy",
+   "sources": [
+    "raw:units[k].vy"
+   ]
+  },
+  "OBJ.vz": {
+   "role": "policy",
+   "sources": [
+    "raw:units[k].z",
+    "raw:units[k].pz"
+   ]
+  },
+  "OBJ.x2": {
+   "role": "policy",
+   "sources": [
+    "raw:units[k].x"
+   ]
+  },
+  "OBJ.y2": {
+   "role": "policy",
+   "sources": [
+    "raw:units[k].y"
+   ]
+  },
+  "OBJ.z": {
+   "role": "policy",
+   "sources": [
+    "raw:units[k].z"
+   ]
+  },
+  "PRIV.opp_el": {
+   "note": "auxiliary target / critic input only (closure)",
+   "role": "label"
+  },
+  "PRIV.opp_evo": {
+   "note": "auxiliary target / critic input only (closure)",
+   "role": "label"
+  },
+  "PRIV.opp_hand": {
+   "note": "auxiliary target / critic input only (closure)",
+   "role": "label"
+  },
+  "PRIV.opp_queue": {
+   "note": "auxiliary target / critic input only (closure)",
+   "role": "label"
+  },
+  "ROW.crowns": {
+   "role": "policy",
+   "sources": [
+    "derived:crowns"
+   ]
+  },
+  "ROW.elixir": {
+   "role": "policy",
+   "sources": [
+    "raw:self.elixir_fixed"
+   ]
+  },
+  "ROW.game": {
+   "note": "index / bookkeeping",
+   "role": "meta"
+  },
+  "ROW.hand_cost": {
+   "role": "policy",
+   "sources": [
+    "derived:hand_cost"
+   ]
+  },
+  "ROW.hand_cost_eng": {
+   "note": "engine pd >> 28 (G9 audit)",
+   "role": "audit"
+  },
+  "ROW.hand_deck": {
+   "role": "policy",
+   "sources": [
+    "raw:self.hand[i].deck_index"
+   ]
+  },
+  "ROW.hand_evo": {
+   "role": "policy",
+   "sources": [
+    "derived:own_form_state"
+   ]
+  },
+  "ROW.hand_flags": {
+   "role": "policy",
+   "sources": [
+    "derived:affordable",
+    "derived:legal_at_dispatch",
+    "derived:known",
+    "derived:own_form_state"
+   ]
+  },
+  "ROW.kind": {
+   "note": "label / training metadata, never an input",
+   "role": "label"
+  },
+  "ROW.lab_ability_uid": {
+   "note": "label / training metadata, never an input",
+   "role": "label"
+  },
+  "ROW.lab_cost": {
+   "note": "label / training metadata, never an input",
+   "role": "label"
+  },
+  "ROW.lab_deck": {
+   "note": "label / training metadata, never an input",
+   "role": "label"
+  },
+  "ROW.lab_event": {
+   "note": "label / training metadata, never an input",
+   "role": "label"
+  },
+  "ROW.lab_gx": {
+   "note": "label / training metadata, never an input",
+   "role": "label"
+  },
+  "ROW.lab_gy": {
+   "note": "label / training metadata, never an input",
+   "role": "label"
+  },
+  "ROW.lab_slot": {
+   "note": "label / training metadata, never an input",
+   "role": "label"
+  },
+  "ROW.lab_status": {
+   "note": "label / training metadata, never an input",
+   "role": "label"
+  },
+  "ROW.multiplier": {
+   "role": "policy",
+   "sources": [
+    "derived:multiplier"
+   ]
+  },
+  "ROW.n_ent": {
+   "role": "policy",
+   "sources": [
+    "raw:units[k].id",
+    "raw:units[k].hp"
+   ]
+  },
+  "ROW.n_obj": {
+   "role": "policy",
+   "sources": [
+    "raw:units[k].id",
+    "raw:units[k].hp"
+   ]
+  },
+  "ROW.next_deck": {
+   "role": "policy",
+   "sources": [
+    "raw:self.next_deck_index"
+   ]
+  },
+  "ROW.opp_elixir": {
+   "role": "policy",
+   "sources": [
+    "raw:opp.elixir_fixed"
+   ]
+  },
+  "ROW.queue": {
+   "role": "policy",
+   "sources": [
+    "raw:self.queue"
+   ]
+  },
+  "ROW.seq": {
+   "note": "index / bookkeeping",
+   "role": "meta"
+  },
+  "ROW.side": {
+   "note": "index / bookkeeping",
+   "role": "meta"
+  },
+  "ROW.stratum": {
+   "note": "label / training metadata, never an input",
+   "role": "label"
+  },
+  "ROW.threat": {
+   "note": "sampling metadata (threat predicate), never an input",
+   "role": "label"
+  },
+  "ROW.tick": {
+   "role": "policy",
+   "sources": [
+    "raw:tick"
+   ]
+  },
+  "ROW.tower_flags": {
+   "role": "policy",
+   "sources": [
+    "derived:tower_flags"
+   ]
+  },
+  "ROW.tower_hp": {
+   "role": "policy",
+   "sources": [
+    "raw:towers[k].hp",
+    "raw:towers[k].id",
+    "context:towers"
+   ]
+  },
+  "ROW.weight": {
+   "note": "label / training metadata, never an input",
+   "role": "label"
+  },
+  "TOWERHP.game": {
+   "note": "auxiliary target / critic input only (closure)",
+   "role": "label"
+  },
+  "TOWERHP.hp": {
+   "note": "auxiliary target / critic input only (closure)",
+   "role": "label"
+  },
+  "TOWERHP.tick": {
+   "note": "auxiliary target / critic input only (closure)",
+   "role": "label"
+  }
+ },
+ "context": {
+  "deck": "configured own deck: deck index -> (card form id, level, static cost); D3 runtime self-check",
+  "population": "configured population (never inferred)",
+  "towers": "tower uids and max HP in world slot order (G.tower_uid, G.tower_max_hp)"
+ },
+ "created_by": "tool",
+ "derived": {
+  "ability_bits": {
+   "inputs": [
+    "self.ab_slots[k].*",
+    "opp.ab_slots[k].*",
+    "self.ab_block_mask",
+    "opp.ab_block_mask",
+    "units[k].play_index",
+    "units[k].ab_busy",
+    "units[k].ab_lock",
+    "units[k].uflags",
+    "units[k].name",
+    "towers[k].hp",
+    "battle_over",
+    "table.ability_costs"
+   ],
+   "rule": " / D3 (offsets.json:109): bound = slot card set, unit_index == play_index, card match (entity ab_match bit, else slot card_match and unit name in ability_costs), lock 0; ready = bound, not battle_over, own king tower SLOT HP > 0, cooldown <= 0, uses != 0, ab_ad != 0, busy 0, (uflags & mask) == 0"
+  },
+  "ability_caster_at_tap": {
+   "inputs": [
+    "cmdq.caster",
+    "units[k].id",
+    "units[k].name",
+    "derived.ability_bits",
+    "table.ability_costs"
+   ],
+   "rule": "ability caster known at the TAP (causality, G7): the unit the press names if it is ready (ab bit1) in the tap snapshot, else the unique ready own unit when exactly one is ready, else none (-1). Training: the exporter's events[].pending_cgid (= obs.self.pending cgid), named by tap_caster_name / caster_name; client: cmdq.caster of the own command checked against the tap snapshot. EVT.caster_uid, caster_obj and the ability cost (ability_costs[name]) all use it; never the landing-resolved cgid (a press rejected at the landing has cgid -1, which PENDING would leak). Pilot r1: every event with a landing cgid >= 0 has the same tap cgid."
+  },
+  "affordable": {
+   "inputs": [
+    "derived.hand_cost",
+    "self.elixir_fixed"
+   ],
+   "rule": ": deck_index >= 0 and floor(elixir_fixed/10000) >= hand_cost (pending not subtracted)"
+  },
+  "card_vis": {
+   "inputs": [
+    "derived.own_event_el",
+    "derived.opp_event"
+   ],
+   "rule": "form id if the play shows hero (el bit1) or evolved (el bit0), else base id; both seats (public form)"
+  },
+  "crowns": {
+   "inputs": [
+    "towers[k].hp",
+    "towers[k].id",
+    "context.towers"
+   ],
+   "rule": "3 if the enemy king tower slot HP <= 0 (or gone), else destroyed enemy princess towers; per side"
+  },
+  "eta": {
+   "inputs": [
+    "units[k].x",
+    "units[k].y",
+    "units[k].tx",
+    "units[k].ty",
+    "units[k].vx",
+    "units[k].vy",
+    "units[k].name",
+    "units[k].side",
+    "units[k].id",
+    "history.first_seen",
+    "tick",
+    "table.projectile_motion_v7"
+   ],
+   "rule": "vocab.projectile_eta: the frozen integer step law (each tick d = isqrt(dx^2+dy^2); d <= speed -> done; else move trunc(d*speed/|d|)) for eta_model linear_exact with a valid target; stationary rows (vx == vy == 0) per eta_stationary, plus the stationary_model wait from age = t - born and group_last_offset = vocab.snapshot_group_last_offset(unit, snapshot units, born source) (max id of the snapshot's units with the same name, history first-seen born and side, minus the unit's id; age and grouping read history.first_seen, never the snapshot's born field, which a real client does not have; the one function the importer and deploy call, re-implemented by the validator); else -1. Current state only: died / rem(t) never feed it"
+  },
+  "hand_cost": {
+   "inputs": [
+    "self.hand[i].deck_index",
+    "context.deck",
+    "self.elixir_fixed",
+    "history.mirror_reference",
+    "table.card_vocab_v7",
+    "table.spirit_empress_keys",
+    "table.mirror_keys"
+   ],
+   "rule": ": static elixir[base_id]; Spirit Empress 6 if floor(elixir_fixed/10000) >= 6 else 3; Mirror 1 + mirror_reference (else 1)"
+  },
+  "known": {
+   "inputs": [
+    "self.hand[i].deck_index",
+    "context.deck"
+   ],
+   "rule": "deck_index >= 0 (own deck configured)"
+  },
+  "legal_at_dispatch": {
+   "inputs": [
+    "self.elixir_fixed",
+    "tick",
+    "history.own_pending",
+    "derived.hand_cost"
+   ],
+   "rule": ": t+20 >= 90; min(100000, elixir_fixed + generation to t+20) - pending costs >= minimum_play_cost(hand_cost at D after pending plays); slot not pending"
+  },
+  "multiplier": {
+   "inputs": [
+    "tick"
+   ],
+   "rule": "1 if t < 2400, 2 if t < 4800, else 3"
+  },
+  "opp_event": {
+   "inputs": [
+    "cmdq.tap",
+    "cmdq.seat",
+    "cmdq.x",
+    "cmdq.y",
+    "cmdq.card",
+    "cmdq.pd",
+    "cmdq.caster",
+    "cmdq.presence",
+    "opp.elixir_fixed",
+    "table.ability_costs",
+    "table.card_vocab_v7"
+   ],
+   "rule": "cost pd >> 28 (abilities ability_costs[caster]); el pd & 3; card_vis = base by native_gid, form by pd bits; live from the command queue Q (+0x48 pd, +0x38 selection, +0x28/+0x2C click)"
+  },
+  "own_event_cost": {
+   "inputs": [
+    "derived.hand_cost",
+    "history.own_pending",
+    "self.elixir_fixed",
+    "context.deck",
+    "derived.ability_caster_at_tap"
+   ],
+   "rule": "own play EVT.cost at the tap = the engine's charge: static cards static cost; Mirror 1 + visible cost of the own last accepted non-Mirror play landing before its D (own pending plays with D' < tap + 20 land first); Spirit Empress 6 iff floor((elixir_fixed at the tap - own pending costs)/10000) >= 6 else 3 (pilot r0: 128/128 and 174/174); abilities ABILITY_COSTS of the caster known at the tap (derived.ability_caster_at_tap)"
+  },
+  "own_event_el": {
+   "inputs": [
+    "derived.own_form_state"
+   ],
+   "rule": "own_form_state with D < tap: bit0 evolved, bit1 hero"
+  },
+  "own_form_state": {
+   "inputs": [
+    "history.own_accepted_plays",
+    "context.deck",
+    "table.card_vocab_v7"
+   ],
+   "rule": ": n_j = own accepted plays of slot j with D < t; ev1: counter = n mod (c+1) + 1, evolved = n mod (c+1) == c with c = card_vocab_v7 evo_cycle (r1, frozen); hero form: hero"
+  },
+  "shot_target_uid": {
+   "inputs": [
+    "units[k].source_id",
+    "units[k].target_id"
+   ],
+   "rule": "target_id of the live projectile (largest id) whose source_id == uid"
+  },
+  "spawn_link": {
+   "inputs": [
+    "units[k].play_index",
+    "units[k].side",
+    "history.first_seen",
+    "history.accepted_plays_by_owner",
+    "history.root_born"
+   ],
+   "rule": ": the p-th accepted card play with D < t of the unit's CURRENT owner, p = its CURRENT play_index (both can change after birth: a reflected projectile takes the reflector's side and play counter); root = first-seen owner and play_index equal the current ones and born == root_born[(owner, p)]"
+  },
+  "target_unchanged": {
+   "inputs": [
+    "units[k].tx",
+    "units[k].ty",
+    "history.first_seen"
+   ],
+   "rule": "world tx, ty at t == first-seen btx, bty and the birth was observed"
+  },
+  "tower_flags": {
+   "inputs": [
+    "towers[k].id",
+    "towers[k].hp",
+    "context.towers"
+   ],
+   "rule": "bit0 present (tower row in the snapshot), bit1 destroyed (slot HP <= 0), bit2 activated (king slot, present, hp < max_hp; v6 _tower_features rule)"
+  }
+ },
+ "features_version": "features-v7.r1",
+ "history": {
+  "accepted_plays_by_owner": {
+   "inputs": [
+    "on_dispatch"
+   ],
+   "rule": "accepted card plays per owner with D < t in (D, idx) order (opponent: acceptance from the exact elixir drop at D+1)"
+  },
+  "first_seen": {
+   "inputs": [
+    "units[k].*"
+   ],
+   "rule": "{uid: born, owner, family, bx, by, btx, bty, src_birth, play_index}; tracker births with born <= t, else first sighting"
+  },
+  "mirror_reference": {
+   "inputs": [
+    "own_accepted_plays"
+   ],
+   "rule": "visible cost (the cost recorded at its tap) of the own most recent accepted non-Mirror card play with D < t, champions included (pilot r0 engine 3,917/3,917)"
+  },
+  "opp_elixir_public": {
+   "inputs": [
+    "on_dispatch"
+   ],
+   "rule": " integer tracker, diagnostic only (never a column)"
+  },
+  "own_accepted_plays": {
+   "inputs": [
+    "on_dispatch"
+   ],
+   "rule": "own accepted card plays with D < t (own outcome rule at D+1,)"
+  },
+  "own_pending": {
+   "inputs": [
+    "on_own_tap"
+   ],
+   "rule": "own taps with tap < t <= D (D = tap + 20 in training, D_live on the client)"
+  },
+  "root_born": {
+   "inputs": [
+    "first_seen"
+   ],
+   "rule": "born of the first group of objects with a new (owner, play_index)"
+  }
+ },
+ "offsets": "work/client-memory/offsets.json (client struct offsets; x86_64 worker values, arm64 calibration pending)",
+ "raw": {
+  "battle_over": {
+   "path": "B+0x1E0 (battle.over_flag); native training: the terminal state (obs key battle_over, default 0)",
+   "source": "FIELD"
+  },
+  "cmdq.card": {
+   "path": "deploy command +0x38 original selection asset -> gid (Mirror stays Mirror)",
+   "source": "FIELD"
+  },
+  "cmdq.caster": {
+   "path": "ability command +0x28: caster object id",
+   "source": "FIELD"
+  },
+  "cmdq.pd": {
+   "path": "deploy command +0x48 (cmdq.cmd_sel_pd = selection +16): cost bits 28-31, hero bit 1, evolved bit 0",
+   "source": "FIELD"
+  },
+  "cmdq.presence": {
+   "path": "the command stays in Q until D = tap + 20 (removal), OPP_PENDING tap + delta_arr <= t < D",
+   "source": "FIELD"
+  },
+  "cmdq.seat": {
+   "path": "command account +0x14/+0x18 matched to the seat table B+0x30+8*seat",
+   "source": "FIELD"
+  },
+  "cmdq.tap": {
+   "path": "Q=*(H+0x38), vector Q+8; command +0x10 (cmdq.cmd_tick): the click tick",
+   "source": "FIELD"
+  },
+  "cmdq.x": {
+   "path": "deploy command +0x28 (cmdq.cmd_x), world, tile centre",
+   "source": "FIELD"
+  },
+  "cmdq.y": {
+   "path": "deploy command +0x2C",
+   "source": "FIELD"
+  },
+  "crowns": {
+   "note": "crowns getter (P+0x33C reads 0 live): G9 lag report",
+   "source": "ENGINE"
+  },
+  "masks": {
+   "note": "worker mask responses",
+   "source": "ENGINE"
+  },
+  "multiplier": {
+   "note": "obs.multiplier is asserted against the tick rule (G9); the policy uses the tick rule",
+   "source": "ENGINE"
+  },
+  "opp.ab_block_mask": {
+   "path": "as self.ab_block_mask",
+   "source": "FIELD"
+  },
+  "opp.ab_slots[k].*": {
+   "path": "as self.ab_slots, other seat",
+   "source": "FIELD"
+  },
+  "opp.elixir_fixed": {
+   "path": "P[opp]+0x2F8 (player.elixir_fixed), other seat (D1)",
+   "source": "FIELD"
+  },
+  "opponent": {
+   "note": "legacy obs.opponent block: never read (closure)",
+   "source": "ENGINE"
+  },
+  "players[*].elixir.available": {
+   "note": "engine getter (subtracts reservations)",
+   "source": "ENGINE"
+  },
+  "players[*].elixir.raw": {
+   "note": "engine getter",
+   "source": "ENGINE"
+  },
+  "players[*].hand_cards": {
+   "note": "put_card os/fs/cost/pd",
+   "source": "ENGINE"
+  },
+  "self.ab_block_mask": {
+   "path": "runtime global RV_ABILITY_BLOCK_MASK (root.ability_block_mask_va)",
+   "source": "FIELD"
+  },
+  "self.ab_slots[k].ab_ad": {
+   "path": "byte +0xAD of the slot's ability asset (ability.activatable)",
+   "source": "FIELD"
+  },
+  "self.ab_slots[k].card": {
+   "path": "slot +0x90 != 0 (ability_slot.card)",
+   "source": "FIELD"
+  },
+  "self.ab_slots[k].card_match": {
+   "path": "*(slot.card+0x710) == *(asset(U)+0x710) != 0 for a live own unit U with play_index == unit_index (RV_CARD_ASSET_MATCH)",
+   "source": "FIELD"
+  },
+  "self.ab_slots[k].cooldown": {
+   "path": "slot +0x78 (ability_slot.cooldown)",
+   "source": "FIELD"
+  },
+  "self.ab_slots[k].unit_index": {
+   "path": "P+0x3A0/+0x3A8 slot +0x68 (ability_slot.unit_index)",
+   "source": "FIELD"
+  },
+  "self.ab_slots[k].uses": {
+   "path": "slot +0x80 (ability_slot.uses)",
+   "source": "FIELD"
+  },
+  "self.abilities": {
+   "note": "mask ability_units validate(): G9 audit of ability ready",
+   "source": "ENGINE"
+  },
+  "self.elixir_fixed": {
+   "path": "P+0x2F8 (player.elixir_fixed), own seat",
+   "source": "FIELD"
+  },
+  "self.hand[i].affordable": {
+   "note": "mask affordable (engine call): G9 audit of bit0",
+   "source": "ENGINE"
+  },
+  "self.hand[i].cost": {
+   "note": "mask cost (engine call): G9 audit of hand_cost",
+   "source": "ENGINE"
+  },
+  "self.hand[i].deck_index": {
+   "path": "P+0x210 (player.hand_map), deck index per hand slot",
+   "source": "FIELD"
+  },
+  "self.hand[i].el": {
+   "note": "pd & 3: audit",
+   "source": "ENGINE"
+  },
+  "self.hand[i].evo_counter": {
+   "note": "(pd >> 7) & 3: audit",
+   "source": "ENGINE"
+  },
+  "self.hand[i].pd": {
+   "note": "selection constructor (engine call): G9 audit of own_form_state, hand_cost_eng",
+   "source": "ENGINE"
+  },
+  "self.next_deck_index": {
+   "path": "queue[0] of P+0x220",
+   "source": "FIELD"
+  },
+  "self.queue": {
+   "path": "P+0x220 data / +0x22C size (player.queue_data, queue_size)",
+   "source": "FIELD"
+  },
+  "tick": {
+   "path": "H+0x60 (offsets.json h.clock)",
+   "source": "FIELD"
+  },
+  "towers[k].hp": {
+   "path": "HP component path: flags +0x30 bit 4, count +0x24 >= 3, array +0x18[2], hp +0x10",
+   "source": "FIELD"
+  },
+  "towers[k].id": {
+   "path": "entity +0x8 (entity.id)",
+   "source": "FIELD"
+  },
+  "towers[k].max_hp": {
+   "path": "HP component +0x14 (hp_max_delta)",
+   "source": "FIELD"
+  },
+  "units[k].a_has": {
+   "note": "audit build only",
+   "source": "ENGINE"
+  },
+  "units[k].a_hpc": {
+   "note": "audit build only",
+   "source": "ENGINE"
+  },
+  "units[k].a_validate": {
+   "note": "audit build only",
+   "source": "ENGINE"
+  },
+  "units[k].ab_busy": {
+   "path": "entity +0x1E4",
+   "source": "FIELD"
+  },
+  "units[k].ab_lock": {
+   "path": "entity +0x172",
+   "source": "FIELD"
+  },
+  "units[k].area_left_ms": {
+   "path": "area +0x100 (word 64, RV_AREA_LEFT_OFFSET)",
+   "source": "FIELD"
+  },
+  "units[k].born": {
+   "inputs": [
+    "units[k].id",
+    "tick"
+   ],
+   "rule": "native: tracker born; client: first read containing the uid (PublicHistory.observe_objects)",
+   "source": "HISTORY"
+  },
+  "units[k].btx": {
+   "inputs": [
+    "units[k].tx"
+   ],
+   "rule": "tx at the first observation",
+   "source": "HISTORY"
+  },
+  "units[k].bty": {
+   "inputs": [
+    "units[k].ty"
+   ],
+   "rule": "ty at the first observation",
+   "source": "HISTORY"
+  },
+  "units[k].bx": {
+   "inputs": [
+    "units[k].x"
+   ],
+   "rule": "x at the first observation",
+   "source": "HISTORY"
+  },
+  "units[k].by": {
+   "inputs": [
+    "units[k].y"
+   ],
+   "rule": "y at the first observation",
+   "source": "HISTORY"
+  },
+  "units[k].cls": {
+   "note": "vtable class, audit only",
+   "source": "ENGINE"
+  },
+  "units[k].deploy_left_ms": {
+   "path": "entity +0x15C (348)",
+   "source": "FIELD"
+  },
+  "units[k].family": {
+   "inputs": [
+    "units[k].id"
+   ],
+   "rule": "id // 1000000 (RV_ID_CLASS_DIVISOR)",
+   "source": "DERIVED"
+  },
+  "units[k].heading": {
+   "path": "entity +0xF8 (248)",
+   "source": "FIELD"
+  },
+  "units[k].hp": {
+   "path": "HP component path; null when the object has no HP component",
+   "source": "FIELD"
+  },
+  "units[k].id": {
+   "path": "entity +0x8",
+   "source": "FIELD"
+  },
+  "units[k].level": {
+   "path": "entity +0x120 (288)",
+   "source": "FIELD"
+  },
+  "units[k].max_hp": {
+   "path": "HP component path",
+   "source": "FIELD"
+  },
+  "units[k].name": {
+   "fallback": "the game record's asset_names by units[k].asset_id (training), then table.asset_names_v7 (features.unit_name); unresolved fails closed",
+   "path": "asset name via entity +0x48 asset -> +0x28 name (entity.asset, asset_name)",
+   "source": "FIELD"
+  },
+  "units[k].play_index": {
+   "path": "entity +0x98 (RV_ENTITY_PLAY_INDEX_OFFSET 152)",
+   "source": "FIELD"
+  },
+  "units[k].pz": {
+   "path": "entity +0x90 (previous z)",
+   "source": "FIELD"
+  },
+  "units[k].side": {
+   "path": "owner +0x78 matched to the seat table B+0x30+8*seat (never inferred)",
+   "source": "FIELD"
+  },
+  "units[k].source_id": {
+   "path": "projectile +0x100 / area +0x120 pointer, resolved by address match against the live list",
+   "source": "FIELD"
+  },
+  "units[k].src_birth": {
+   "inputs": [
+    "units[k].source_id"
+   ],
+   "rule": "source_id at the first observation",
+   "source": "HISTORY"
+  },
+  "units[k].state": {
+   "path": "entity +0x11C (284)",
+   "source": "FIELD"
+  },
+  "units[k].target_id": {
+   "path": "projectile +0x108 pointer, resolved by address match",
+   "source": "FIELD"
+  },
+  "units[k].tx": {
+   "path": "projectile words 72/73 (+0x120, RV_PROJECTILE_TARGET_OFFSET)",
+   "source": "FIELD"
+  },
+  "units[k].ty": {
+   "path": "+0x124",
+   "source": "FIELD"
+  },
+  "units[k].uflags": {
+   "path": "entity +0xB0",
+   "source": "FIELD"
+  },
+  "units[k].vx": {
+   "inputs": [
+    "units[k].x"
+   ],
+   "rule": "x - px (entity.prev_pos +0x84)",
+   "source": "DERIVED"
+  },
+  "units[k].vy": {
+   "inputs": [
+    "units[k].y"
+   ],
+   "rule": "y - py (+0x88)",
+   "source": "DERIVED"
+  },
+  "units[k].x": {
+   "path": "entity +0x7C (entity.pos)",
+   "source": "FIELD"
+  },
+  "units[k].y": {
+   "path": "entity +0x80",
+   "source": "FIELD"
+  },
+  "units[k].z": {
+   "path": "entity +0x8C (RV_ENTITY_Z_OFFSET 140)",
+   "source": "FIELD"
+  }
+ },
+ "revision": "r4",
+ "schema": "cr-client-sources-v7.v1",
+ "sha256": "b36bde44f633e5bc0c1f78874b5dfd90f3e8738e03e1e3a2c5f62f6c84c0d177",
+ "spec": "SPEC r3,, (D3)",
+ "tables": {
+  "ability_costs": {
+   "file": "native-v7/ability_costs.json",
+   "use": "ability units (per-unit card match fallback) and ability costs"
+  },
+  "asset_names_v7": {
+   "file": "data/asset_names_v7.json",
+   "use": "asset id -> name fallback when the game's asset_names (or the live asset pointer) has no name"
+  },
+  "card_vocab_v7": {
+   "fields": [
+    "base_id",
+    "form",
+    "elixir",
+    "evo_cycle",
+    "key"
+   ],
+   "file": "data/card_vocab_v7.json"
+  },
+  "mirror_keys": {
+   "values": [
+    "mirror"
+   ]
+  },
+  "object_vocab_v7": {
+   "file": "data/object_vocab_v7.json"
+  },
+  "projectile_motion_v7": {
+   "file": "data/projectile_motion_v7.json",
+   "use": "eta (vocab.projectile_eta) and homing"
+  },
+  "spirit_empress_keys": {
+   "values": [
+    "mergemaiden",
+    "mergemaidenmounted",
+    "spiritempress"
+   ]
+  }
+ }
+}

@@ -1,0 +1,168 @@
+{
+ "counts": {
+  "by_population": {
+   "NULL": 0,
+   "challenge_eventdeck": 5224,
+   "friendly": 848,
+   "ladder": 2224,
+   "other": 0,
+   "ranked": 39362,
+   "tournament": 350
+  },
+  "by_recorded_asset": {
+   "Challenge_AllCards_EventDeck_NoSet": 5224,
+   "Friendly": 89,
+   "Friendly_FixedDeckOrder": 1,
+   "Ladder": 2224,
+   "Ranked1v1_NewArena": 2077,
+   "Ranked1v1_NewArena2": 37285,
+   "Showdown_Friendly": 759,
+   "Tournament": 350
+  },
+  "excluded": {
+   "Friendly_FixedDeckOrder": 1
+  },
+  "n_cases": 48009,
+  "override_reasons": {
+   "Recorded Ranked levels exceed the current asset Tournament clamp; use measured Ladder-level policy": 39362
+  },
+  "recorded_ne_native": 39362
+ },
+ "created_by": "tool",
+ "excluded_assets": [
+  "Friendly_FixedDeckOrder"
+ ],
+ "mode_rule": "id 0 = NULL; every recorded and native (gid, asset) of the scan, sorted by gid; later gids append-only",
+ "modes": [
+  {
+   "asset": null,
+   "gid": null,
+   "id": 0,
+   "population": "NULL"
+  },
+  {
+   "asset": "Ladder",
+   "gid": 72000006,
+   "id": 1,
+   "population": "ladder"
+  },
+  {
+   "asset": "Friendly",
+   "gid": 72000007,
+   "id": 2,
+   "population": "friendly"
+  },
+  {
+   "asset": "Tournament",
+   "gid": 72000009,
+   "id": 3,
+   "population": "tournament"
+  },
+  {
+   "asset": "Friendly_FixedDeckOrder",
+   "gid": 72000054,
+   "id": 4,
+   "population": null
+  },
+  {
+   "asset": "Showdown_Friendly",
+   "gid": 72000065,
+   "id": 5,
+   "population": "friendly"
+  },
+  {
+   "asset": "Ranked1v1_NewArena",
+   "gid": 72000450,
+   "id": 6,
+   "population": "ranked"
+  },
+  {
+   "asset": "Ranked1v1_NewArena2",
+   "gid": 72000464,
+   "id": 7,
+   "population": "ranked"
+  },
+  {
+   "asset": "Challenge_AllCards_EventDeck_NoSet",
+   "gid": 72000474,
+   "id": 8,
+   "population": "challenge_eventdeck"
+  }
+ ],
+ "population_default": "other",
+ "population_key": "case.json mode.recorded_asset (rules in order; no match -> other; missing -> NULL)",
+ "population_rules": [
+  {
+   "match": "prefix",
+   "pattern": "Ranked1v1_",
+   "population": "ranked"
+  },
+  {
+   "match": "exact",
+   "pattern": "Ladder",
+   "population": "ladder"
+  },
+  {
+   "match": "prefix",
+   "pattern": "Challenge_",
+   "population": "challenge_eventdeck"
+  },
+  {
+   "match": "exact",
+   "pattern": "Tournament",
+   "population": "tournament"
+  },
+  {
+   "match": "exact",
+   "pattern": "Friendly",
+   "population": "friendly"
+  },
+  {
+   "match": "exact",
+   "pattern": "Showdown_Friendly",
+   "population": "friendly"
+  }
+ ],
+ "populations": [
+  {
+   "id": 0,
+   "name": "NULL"
+  },
+  {
+   "id": 1,
+   "name": "ranked"
+  },
+  {
+   "id": 2,
+   "name": "ladder"
+  },
+  {
+   "id": 3,
+   "name": "challenge_eventdeck"
+  },
+  {
+   "id": 4,
+   "name": "tournament"
+  },
+  {
+   "id": 5,
+   "name": "friendly"
+  },
+  {
+   "id": 6,
+   "name": "other"
+  }
+ ],
+ "revision": "r0",
+ "schema": "cr-game-mode-vocab-v7.v1",
+ "sha256": "ea6071958ca9b1119a6cfd936d1153b03fdb4e057dcb13734b4f6c249c5d7e69",
+ "sources": {
+  "cases": {
+   "cases_dir": "/opt/sf/work/il-v6/full-export/cases",
+   "n_cases": 48009,
+   "n_dirs": 48009,
+   "scan_sha256": "70dcb4755971a494c3b8a277189dbae0830275c5ff1eb6b20df833681d3b6d27"
+  }
+ },
+ "spec": "SPEC r3"
+}

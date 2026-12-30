@@ -1,0 +1,781 @@
+{
+  "training/free-finetune/launcher-models/free-full-000040806.pt": [
+    "5d5b9a816de99c616354aaffeb9b29007ecb4ed618ca09d9adcdbaf335dd04ed",
+    [
+      "000-00.part",
+      "000-01.part"
+    ]
+  ],
+  "training/free-finetune/crforge-timing-rl/bait-league-16960.pt": [
+    "8338aa50e10fed89d454c14a548e30084bd828247c33885dffc1947feff440e6",
+    [
+      "001-00.part",
+      "001-01.part",
+      "001-02.part",
+      "001-03.part"
+    ]
+  ],
+  "work/runs/mk-night/live.pt": [
+    "cd601bb3940461146a0bdf668d763e34c2149e973a4c815def19dae797fb07ed",
+    [
+      "002-00.part",
+      "002-01.part"
+    ]
+  ],
+  "work/runs/aq-trio/hyper-champion.pt": [
+    "222fa83233a3153b0da30299e498101f9fa9d8a5b5323ddee0321c7ad33e6008",
+    [
+      "003-00.part",
+      "003-01.part"
+    ]
+  ],
+  "work/runs/drill3/live.pt": [
+    "d57aa6576ad9723dbc2a4364285553f63a36d805f3bba5f68119a84dd86e7804",
+    [
+      "004-00.part",
+      "004-01.part"
+    ]
+  ],
+  "work/runs/miner-wb/live.pt": [
+    "d8ad4d6a4dd830bed38bf369be3be38bfef5fa14ca1805dabfe04448295beed3",
+    [
+      "005-00.part",
+      "005-01.part"
+    ]
+  ],
+  "work/runs/miner-wb/trial-00056320.pt": [
+    "1576e1ccc78f9ed0be21c45d0998792abbcdcc91af63988b3bc684d1cc029009",
+    [
+      "006-00.part",
+      "006-01.part"
+    ]
+  ],
+  "work/runs/miner-wb/dual-latest.pt": [
+    "6d69f5db4f66332a216222f47c6d8c3e4b6e109becb0267276b9e3bbc4181115",
+    [
+      "007-00.part",
+      "007-01.part",
+      "007-02.part",
+      "007-03.part",
+      "007-04.part",
+      "007-05.part"
+    ]
+  ],
+  "work/runs/drill3/uc/dual-latest.pt": [
+    "f21b1d1188f2bb0759fe5a035a59045428b096f46d549eb9c6ae25769d8416e1",
+    [
+      "008-00.part",
+      "008-01.part",
+      "008-02.part",
+      "008-03.part",
+      "008-04.part"
+    ]
+  ],
+  "work/runs/drill3/uc/trial-00023552.pt": [
+    "270628fff5676a33016c904d9cc147e99860a01c6ab692bda68f74a932bcd80c",
+    [
+      "009-00.part",
+      "009-01.part"
+    ]
+  ],
+  "work/runs/miner-wb/base.pt": [
+    "d57aa6576ad9723dbc2a4364285553f63a36d805f3bba5f68119a84dd86e7804",
+    [
+      "004-00.part",
+      "004-01.part"
+    ]
+  ],
+  "work/runs/drill3/uc/base.pt": [
+    "222fa83233a3153b0da30299e498101f9fa9d8a5b5323ddee0321c7ad33e6008",
+    [
+      "003-00.part",
+      "003-01.part"
+    ]
+  ],
+  "work/runs/uc-fp32-promoting/crforge-00060288.pt": [
+    "1542505cae8b46b74f2de2c03aa1f4a36affbd8ebaf8924cc2f4f17cad4866e5",
+    [
+      "010-00.part",
+      "010-01.part",
+      "010-02.part",
+      "010-03.part"
+    ]
+  ],
+  "classic-launcher/Hyper Decks.exe": [
+    "073759c417641ac2f4095d5afa169cf94391a716d6a3b400892b17076eab451c",
+    [
+      "011-00.part"
+    ]
+  ],
+  "work/runs/miner-wb/args.txt": [
+    "b431efbb02c84d586376bf4a7aaed64b288620073991960daa1a5b3baff98991",
+    [
+      "012-00.part"
+    ]
+  ],
+  "work/runs/miner-wb/champion-00000000.pt": [
+    "d57aa6576ad9723dbc2a4364285553f63a36d805f3bba5f68119a84dd86e7804",
+    [
+      "004-00.part",
+      "004-01.part"
+    ]
+  ],
+  "work/runs/miner-wb/champion-00003072.pt": [
+    "5ccb58d138c750f415d84446bb269b4ef5696704bea97e6d52ea4ec1f8ddd520",
+    [
+      "013-00.part",
+      "013-01.part"
+    ]
+  ],
+  "work/runs/miner-wb/champion-00016384.pt": [
+    "0a16efc6a65ba4ab493017ce4c564e5d26b5d15320e812d02f5e9fc5be6d17b3",
+    [
+      "014-00.part",
+      "014-01.part"
+    ]
+  ],
+  "work/runs/miner-wb/champion-00025600.pt": [
+    "bf87b78a7fd86a29d5730853578405e755dd353ef247c8a8bf41d7a2f39d910f",
+    [
+      "015-00.part",
+      "015-01.part"
+    ]
+  ],
+  "work/runs/miner-wb/champion-00026624.pt": [
+    "bf0d458ef2c8b121056cdc281d2a3206a9b308b5eda8b09183869a44502b5797",
+    [
+      "016-00.part",
+      "016-01.part"
+    ]
+  ],
+  "work/runs/miner-wb/champion-00033792.pt": [
+    "835aca151a9b5d01ceca96c02fb3ad01ae455ca9f2e5b825cf7e3f367460aa2a",
+    [
+      "017-00.part",
+      "017-01.part"
+    ]
+  ],
+  "work/runs/miner-wb/champion-00034816.pt": [
+    "d97422a9295e8694b3b0a9369bd5cf541e777a1e9bce59776e7f366766f61e66",
+    [
+      "018-00.part",
+      "018-01.part"
+    ]
+  ],
+  "work/runs/miner-wb/champion-00037888.pt": [
+    "7d6fd17d549c10e030c2890ac8c4bbe06c13ee567a18788fdf02b01220847a75",
+    [
+      "019-00.part",
+      "019-01.part"
+    ]
+  ],
+  "work/runs/miner-wb/champion-00039936.pt": [
+    "ad7cd786afc938a15c6cac2aa1f9b7df214c3897d159a0e1f852303b6f45915c",
+    [
+      "020-00.part",
+      "020-01.part"
+    ]
+  ],
+  "work/runs/miner-wb/champion-00040960.pt": [
+    "db0dbb3b9115e0342479515303518d4c8b9d95ab7c65d543db842ec030bf0420",
+    [
+      "021-00.part",
+      "021-01.part"
+    ]
+  ],
+  "work/runs/miner-wb/champion-00044032.pt": [
+    "41239c4a6f8b86f191735a0d3dd356cfc86d94b253b12dec8b90a66e18aabb7c",
+    [
+      "022-00.part",
+      "022-01.part"
+    ]
+  ],
+  "work/runs/miner-wb/champion-00053248.pt": [
+    "d8ad4d6a4dd830bed38bf369be3be38bfef5fa14ca1805dabfe04448295beed3",
+    [
+      "005-00.part",
+      "005-01.part"
+    ]
+  ],
+  "work/runs/miner-wb/curriculum-view.json": [
+    "a5fb321e55e276856cde33dffe33ac7c315df39aed89341057706e969b40ae88",
+    [
+      "023-00.part"
+    ]
+  ],
+  "work/runs/miner-wb/deck-pool.json": [
+    "6077704ac209dea501ee091b4995851a7dde050ef4e6ad4e21c56d38739cac78",
+    [
+      "024-00.part"
+    ]
+  ],
+  "work/runs/miner-wb/hyper-champion.pt": [
+    "6746421a0f68734bccd8095c89a17432e05bd288678c04f88b026159870e7d5a",
+    [
+      "025-00.part",
+      "025-01.part"
+    ]
+  ],
+  "work/runs/miner-wb/matchup-review-status.json": [
+    "2e5c219c46b6b21350a65e8561f45a93743c42d57a4afe8d374d9f8caf9aaf28",
+    [
+      "026-00.part"
+    ]
+  ],
+  "work/runs/miner-wb/matchup-reviewed.json": [
+    "5a91fdd4d22c19e89070f327d59666d3f35c246e30e7c3eba7074529d5b1ee38",
+    [
+      "027-00.part"
+    ]
+  ],
+  "work/runs/miner-wb/pool45.json": [
+    "04bb83292dde925dc8341351d494229db1a2c4c685c33ff2cac86d744309b568",
+    [
+      "028-00.part"
+    ]
+  ],
+  "work/runs/miner-wb/progress.jsonl": [
+    "767fdff91cead916d77416c056f86ae4be2c3e2509f02d3653ac75da489c2413",
+    [
+      "029-00.part"
+    ]
+  ],
+  "work/runs/miner-wb/ranked.jsonl": [
+    "744e5968882c31433bbb1b49a3f983119fb6360df8663d9c28e0b1cf95f006a6",
+    [
+      "030-00.part"
+    ]
+  ],
+  "work/runs/miner-wb/session.json": [
+    "8586f31c2518242f5e9522d03d59f5beecd42a72f69d4c41ad8a8e970b50ad5a",
+    [
+      "031-00.part"
+    ]
+  ],
+  "work/runs/miner-wb/STOP": [
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    []
+  ],
+  "work/runs/miner-wb/STOP-TRAIN": [
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    []
+  ],
+  "work/runs/drill3/uc/all.json": [
+    "27a89e2b0312b203adecefc668f4cd3163432105e13826bc9f0694f0afb22b49",
+    [
+      "033-00.part"
+    ]
+  ],
+  "work/runs/drill3/uc/args.txt": [
+    "8a82812b0bbeb0e3129e47f43476eb2d47b03e81f26b583c3257c6dfebc03553",
+    [
+      "034-00.part"
+    ]
+  ],
+  "work/runs/drill3/uc/champion-00000000.pt": [
+    "222fa83233a3153b0da30299e498101f9fa9d8a5b5323ddee0321c7ad33e6008",
+    [
+      "003-00.part",
+      "003-01.part"
+    ]
+  ],
+  "work/runs/drill3/uc/champion-00011264.pt": [
+    "d57aa6576ad9723dbc2a4364285553f63a36d805f3bba5f68119a84dd86e7804",
+    [
+      "004-00.part",
+      "004-01.part"
+    ]
+  ],
+  "work/runs/drill3/uc/curriculum-view.json": [
+    "ef9e9506c596ae8de9bfda1348cadd866b53524e46a33155ffe16a6dce41f33a",
+    [
+      "035-00.part"
+    ]
+  ],
+  "work/runs/drill3/uc/deck-pool.json": [
+    "6077704ac209dea501ee091b4995851a7dde050ef4e6ad4e21c56d38739cac78",
+    [
+      "024-00.part"
+    ]
+  ],
+  "work/runs/drill3/uc/hyper-champion.pt": [
+    "8675a44ac9e56c90bf95c48fd348923b2ae544cdb988cabc1829c07c75bae1ec",
+    [
+      "036-00.part",
+      "036-01.part"
+    ]
+  ],
+  "work/runs/drill3/uc/pool10.json": [
+    "429dfb5342acdc527671b427fa827c24dc03b6fe1b3612dca90cbadaf0d07de3",
+    [
+      "037-00.part"
+    ]
+  ],
+  "work/runs/drill3/uc/pool20.json": [
+    "a9255124686612f1067286581acd25164f24191db9549ff2419cc2d144dfcc92",
+    [
+      "038-00.part"
+    ]
+  ],
+  "work/runs/drill3/uc/pool30.json": [
+    "be93e24d22a33c716725c9613b99372799912bc3f5c5d44221c781bc57fad889",
+    [
+      "039-00.part"
+    ]
+  ],
+  "work/runs/drill3/uc/pool45.json": [
+    "04bb83292dde925dc8341351d494229db1a2c4c685c33ff2cac86d744309b568",
+    [
+      "028-00.part"
+    ]
+  ],
+  "work/runs/drill3/uc/progress.jsonl": [
+    "f0ed1f117e5015dfb64ddc854a3a1f99b7f913c37e21f3b218555d654d9e941b",
+    [
+      "040-00.part"
+    ]
+  ],
+  "work/runs/drill3/uc/STOP-TRAIN": [
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    []
+  ],
+  "work/mirror/tables/actions.json": [
+    "e0516b580a3592f251c919dd8d22ca94d34dae4662b0f31b5eab0ff39cbe0886",
+    [
+      "041-00.part"
+    ]
+  ],
+  "work/mirror/tables/area_effect_objects.json": [
+    "c6904f41eda3354a71175624940594855eeef4d10bc8b7f7145a514bb9b6a8a1",
+    [
+      "042-00.part"
+    ]
+  ],
+  "work/mirror/tables/arenas.json": [
+    "1cc6a4af8cf6e6f9baf3fc3ae5dd8b4a60506e1f23b6ec7dd5b68f7fd82ec7f5",
+    [
+      "043-00.part"
+    ]
+  ],
+  "work/mirror/tables/battle_timelines.json": [
+    "82977d6dbfeac883bf6939fb59f0da38ecfab36fca39e621f7d546038e597ad6",
+    [
+      "044-00.part"
+    ]
+  ],
+  "work/mirror/tables/buildings.json": [
+    "46c2a590a13780a3da19695314b92427befd48f3f14e49e7c51d94f9ee97b778",
+    [
+      "045-00.part"
+    ]
+  ],
+  "work/mirror/tables/card_groups.json": [
+    "15329b92b7dbe82f3507fcbaf6c1d837f043383fbb6a30593a5343f46e405117",
+    [
+      "046-00.part"
+    ]
+  ],
+  "work/mirror/tables/characters.json": [
+    "fabda531489ba42918fb6ff02fce71cfd2ff62c53f8635d9931df8dc3c93b2fb",
+    [
+      "047-00.part"
+    ]
+  ],
+  "work/mirror/tables/character_abilities.json": [
+    "7705ab46d7cf7f83d5381535a8bb4dfb6bf55015179c7dde4fea1bf9e78c211f",
+    [
+      "048-00.part"
+    ]
+  ],
+  "work/mirror/tables/character_buffs.json": [
+    "ea86111e0a839134d0c93029b36834a361293cec42a71f6ab72cff0598902af7",
+    [
+      "049-00.part"
+    ]
+  ],
+  "work/mirror/tables/damage_types.json": [
+    "59a2df40fabf73020e836c3391a772b8d6bff170892ea0a89f1fca9b1ee2f7fa",
+    [
+      "050-00.part"
+    ]
+  ],
+  "work/mirror/tables/exp_levels.json": [
+    "eb27c2eecc8ba9b6704cb6049d0e78fb3d0eb61d487186234ff9015d4290fa64",
+    [
+      "051-00.part"
+    ]
+  ],
+  "work/mirror/tables/game_modes.json": [
+    "88793e859d2f30a4e7ea3acc38a0e830664ac46ab6b68e49eed7bbf8293d6436",
+    [
+      "052-00.part"
+    ]
+  ],
+  "work/mirror/tables/game_object_filters.json": [
+    "80ed1810fde866d9efa811488efdb2ee2360b179a56870fad0d0149a96173d94",
+    [
+      "053-00.part"
+    ]
+  ],
+  "work/mirror/tables/game_tags.json": [
+    "8c71d5a1ef17cc191f2591d2967c168d194f7e78f579c1e8ee366b270fb22570",
+    [
+      "054-00.part"
+    ]
+  ],
+  "work/mirror/tables/globals.json": [
+    "d9ec4b834685870a4bd3998a6d3e3fbe2036c4c8bbf3959e5206fec6e441ff2e",
+    [
+      "055-00.part"
+    ]
+  ],
+  "work/mirror/tables/locations.json": [
+    "19fce7fc5dfed3ec06cfd3c9d1f7c239c2b486321cdbd7c2ef43f0607d1011b3",
+    [
+      "056-00.part"
+    ]
+  ],
+  "work/mirror/tables/projectiles.json": [
+    "139635f05f06adb259ab458f7ea778d48fe6d47657f7a3438e6c650dc45c75e2",
+    [
+      "057-00.part"
+    ]
+  ],
+  "work/mirror/tables/rarities.json": [
+    "00920698887953493e950fcef7e9dbf6a070ce4ace3a9b8010efe532c6170024",
+    [
+      "058-00.part"
+    ]
+  ],
+  "work/mirror/tables/shapes.json": [
+    "83eab594d6f61bb7923dafd427f57327163b61f90b248d3e41bf277d76841453",
+    [
+      "059-00.part"
+    ]
+  ],
+  "work/mirror/tables/spawn_groups.json": [
+    "078c0ac92c319235cc733224c0a62f04021616c40dd0dd4a30385b2242ca939b",
+    [
+      "060-00.part"
+    ]
+  ],
+  "work/mirror/tables/spells_buildings.json": [
+    "0755235c676bbe94f2a56f4103e529a5de5b4800e84f0e84360de1a8b2ef5245",
+    [
+      "061-00.part"
+    ]
+  ],
+  "work/mirror/tables/spells_characters.json": [
+    "76d9ee652fae7033147b6b9777750fac8ca8085e101e501536d68fdcc7c84968",
+    [
+      "062-00.part"
+    ]
+  ],
+  "work/mirror/tables/spells_evolved.json": [
+    "b2dcc5e61fa438664917f5dad4ec15886ba9eb06a7d410175c024a5d30aa1f2e",
+    [
+      "063-00.part"
+    ]
+  ],
+  "work/mirror/tables/spells_hero_form.json": [
+    "ce7bcd8d6c71ffbde6d2b331a5ed75e6e7ce4fe4cb6040f9669d8384b9ee4e1e",
+    [
+      "064-00.part"
+    ]
+  ],
+  "work/mirror/tables/spells_other.json": [
+    "ef665778432c07ada02c7cd4fa92b439c9529999caf06f49c31d5dbf508e933d",
+    [
+      "065-00.part"
+    ]
+  ],
+  "work/mirror/tables/support_cards.json": [
+    "fb80f5012c896222d426d5e7073524b5a13930fddac4c1d810396b801e0c288f",
+    [
+      "066-00.part"
+    ]
+  ],
+  "work/mirror/tables/support_rarities.json": [
+    "16ce9beac37e9475778f363935a2f7610a2351dcdb86a858e5e850bf7d03d838",
+    [
+      "067-00.part"
+    ]
+  ],
+  "work/mirror/tables/target_resolvers.json": [
+    "48ec2fa81fd6ddfb198ebc820cf4bc75190ab7ee07d56b3c72eee6aa64600c31",
+    [
+      "068-00.part"
+    ]
+  ],
+  "work/mirror/tables/variables.json": [
+    "d72343fd88ee9c2b74604db57eefa6beb55df1a947e88266fc353d2e235142fe",
+    [
+      "069-00.part"
+    ]
+  ],
+  "work/mirror/tables/tilemaps/tilemap.csv": [
+    "93af091258a3d57081c50d638eb98ea45f4ea8dd21a0893cc35a0e32ba3a457f",
+    [
+      "070-00.part"
+    ]
+  ],
+  "work/mirror/tables/tilemaps/tilemap_2v2.csv": [
+    "2c0dddfea487bafb79fa51133a41b246df3c42399b08c130891b2bd5b11e387c",
+    [
+      "071-00.part"
+    ]
+  ],
+  "work/mirror/tables/tilemaps/tilemap_3v3.csv": [
+    "987fc8455b736958e3bd8a02f9c42c1e21df53feb8a406d7d530c36049add9fa",
+    [
+      "072-00.part"
+    ]
+  ],
+  "work/mirror/tables/tilemaps/tilemap_allrandom.csv": [
+    "5035868932f90d751ce2a1014ddc535abeaae419f807f68d14074a8bca35a8b6",
+    [
+      "073-00.part"
+    ]
+  ],
+  "work/mirror/tables/tilemaps/tilemap_allrandom_princess.csv": [
+    "46152324295d3cd66fc35257624a43aac3f0941195dbec1439b3c16c9dc5fe8b",
+    [
+      "074-00.part"
+    ]
+  ],
+  "work/mirror/tables/tilemaps/tilemap_battleground.csv": [
+    "41c6667488062b08c071a63cee94a9f40a239349cb08f108aee4002f1d0c66ef",
+    [
+      "075-00.part"
+    ]
+  ],
+  "work/mirror/tables/tilemaps/tilemap_battleground_2v2.csv": [
+    "2be26c6ef949e7a1d2cbe95ae780beb2dc60acd7a71679b1631569b45bccf653",
+    [
+      "076-00.part"
+    ]
+  ],
+  "work/mirror/tables/tilemaps/tilemap_bushes.csv": [
+    "0286dd32a768806d079703f020421dd0a4505c06d0c03317b1c0d28b02d2feec",
+    [
+      "077-00.part"
+    ]
+  ],
+  "work/mirror/tables/tilemaps/tilemap_chess.csv": [
+    "e037fe7d1635433ca760d3e6a835749343d110656092755e6f1c43fd69fa920b",
+    [
+      "078-00.part"
+    ]
+  ],
+  "work/mirror/tables/tilemaps/tilemap_clan_boat_attack.csv": [
+    "8e9bf002cad511cc4fa48917635a1525feb763db95d394c4d5d956592a9bc1f5",
+    [
+      "079-00.part"
+    ]
+  ],
+  "work/mirror/tables/tilemaps/tilemap_elixir_barrel.csv": [
+    "4f81cb3a2dad56c6df9e9cf8b4e6fd698de054bd8957668ce5b60a69f8dff3ca",
+    [
+      "080-00.part"
+    ]
+  ],
+  "work/mirror/tables/tilemaps/tilemap_elixir_barrel_2v2.csv": [
+    "e26f7c3a3e801af1e34f41d290671292760d17433c38fdffa87b9d48ad3cba56",
+    [
+      "081-00.part"
+    ]
+  ],
+  "work/mirror/tables/tilemaps/tilemap_kingofthehill.csv": [
+    "9422daa43c334bca90bb9c53800b322b43642ff87cd67c7a61a5789499558dff",
+    [
+      "082-00.part"
+    ]
+  ],
+  "work/mirror/tables/tilemaps/tilemap_kingofthehill_2v2.csv": [
+    "ba2bf93a194cd64657e2904d0199a4318b4a85f8497b474d0b923a3245420752",
+    [
+      "083-00.part"
+    ]
+  ],
+  "work/mirror/tables/tilemaps/tilemap_lovebuff.csv": [
+    "11b81b7e91f12b0c525c4cdfba63b39d6674de41ff4bcabff7882c92a3bb5210",
+    [
+      "084-00.part"
+    ]
+  ],
+  "work/mirror/tables/tilemaps/tilemap_lovebuff_2v2.csv": [
+    "cf9a5ecb8a908c685fd1deac2ba9404e18654adcc461461cff5ced7838e1a4cb",
+    [
+      "085-00.part"
+    ]
+  ],
+  "work/mirror/tables/tilemaps/tilemap_notowers.csv": [
+    "8213aae7fe04a036bbc7491d9ae33c06ed2fdbf41e47e11d62f844f3482c9f5c",
+    [
+      "086-00.part"
+    ]
+  ],
+  "work/mirror/tables/tilemaps/tilemap_no_king.csv": [
+    "9f2aaf8422b82e187bd05052bb5561de52be9cba228902bcc294829d1e813aaf",
+    [
+      "087-00.part"
+    ]
+  ],
+  "work/mirror/tables/tilemaps/tilemap_prototype_wide.csv": [
+    "a5edd7c29514745188295ec369ec705dda597cc525ac2309a1b0b60314cbbbb5",
+    [
+      "088-00.part"
+    ]
+  ],
+  "work/mirror/tables/tilemaps/tilemap_pve.csv": [
+    "622d057a3fa47c57a1a3cf4ece05a600a1ccd0ee867c6de31838908abe2e8149",
+    [
+      "089-00.part"
+    ]
+  ],
+  "work/mirror/tables/tilemaps/tilemap_spooky_chess.csv": [
+    "bdfae9353588762b97e38aa32e97a945ebb704e46afa43c86a4ecfef38740593",
+    [
+      "090-00.part"
+    ]
+  ],
+  "work/mirror/tables/tilemaps/tilemap_stage.csv": [
+    "1f03f2d58e3c8aa9f954192bb5b85d0764550f401a1d0ce341d6b3f03964f899",
+    [
+      "091-00.part"
+    ]
+  ],
+  "work/mirror/tables/tilemaps/tilemap_table.csv": [
+    "b7597dd24cd66141fc054ae4fdb57d14737584cd58c9077aa8a4462edda69016",
+    [
+      "092-00.part"
+    ]
+  ],
+  "work/mirror/tables/tilemaps/tilemap_table_2v2.csv": [
+    "162952d02f17cc28559995da23a9347e286c8a1421e22c49d5924f2ed31e7519",
+    [
+      "093-00.part"
+    ]
+  ],
+  "work/mirror/tables/tilemaps/tilemap_tombstone.csv": [
+    "5f42a8510991eaa5f878602a6b9ea600943d5fae85a99d1ad261fe913a62f249",
+    [
+      "094-00.part"
+    ]
+  ],
+  "work/mirror/tables/tilemaps/tilemap_touchdown.csv": [
+    "810460b92055092e7f3578765ac4263ea1cf234b4a4f710d60e4eade693dd40e",
+    [
+      "095-00.part"
+    ]
+  ],
+  "work/mirror/tables/tilemaps/tilemap_touchdown_2v2.csv": [
+    "bb7b33e4d95ef4de64efb2100fe359326b96ac01f313d55c8d58b674bbff9fa2",
+    [
+      "096-00.part"
+    ]
+  ],
+  "work/mirror/tables/tilemaps/tilemap_tve.csv": [
+    "6970851caf369ed74fca05ada440265012685b84a3f81dbfbd8c157e09b9e300",
+    [
+      "097-00.part"
+    ]
+  ],
+  "work/mirror/tables/tilemaps/tilemap_untitled.csv": [
+    "978c708920539155721d655b499fe642ada7443caf36f0cfa37b6b67d4d87989",
+    [
+      "098-00.part"
+    ]
+  ],
+  "work/mirror/crforge/env/build/install/env/bin/env.bat": [
+    "dedbb2ec79303738cf02c5900998cb5f04225bc0f066ca5daec32e2ed9b1bf90",
+    [
+      "099-00.part"
+    ]
+  ],
+  "work/mirror/crforge/env/build/install/env/lib/aircompressor-2.0.3.jar": [
+    "b86bb66f610079e0bf790d62e2ff68853eb0dc4748a6d68ae28bce92b68094aa",
+    [
+      "100-00.part"
+    ]
+  ],
+  "work/mirror/crforge/env/build/install/env/lib/core-1.0-SNAPSHOT.jar": [
+    "2de2ac643c6a86eb5c8863ce8d68dc5261ab8ae6fe424cbb2103988c62f337c3",
+    [
+      "101-00.part"
+    ]
+  ],
+  "work/mirror/crforge/env/build/install/env/lib/env-1.0-SNAPSHOT.jar": [
+    "8998e5a2d8b476bcca57056a5e55bdb9e26c079ef6214f098dfe6549bbc500e1",
+    [
+      "102-00.part"
+    ]
+  ],
+  "work/mirror/crforge/env/build/install/env/lib/jackson-annotations-2.23.jar": [
+    "e5b60c3088e0887b290ff9226394354589a1dad583743944b7f5538661056b4c",
+    [
+      "103-00.part"
+    ]
+  ],
+  "work/mirror/crforge/env/build/install/env/lib/jackson-core-2.23.0.jar": [
+    "449798beb4c4ec26de9cc25b39ca2198036883fb905ca968cbef7136d19a25d9",
+    [
+      "104-00.part"
+    ]
+  ],
+  "work/mirror/crforge/env/build/install/env/lib/jackson-databind-2.23.0.jar": [
+    "abd1edd2736c764da03fe6cb7a9de70d48dd0a198aed131604c564bff62f9cc1",
+    [
+      "105-00.part"
+    ]
+  ],
+  "work/runs/dual-60288/counter-00045056.pt": [
+    "e9223c123e4c8ace57f27d905043d3f97c0c0c7d759babf40ab073357fc24302",
+    [
+      "pilot-0.part",
+      "pilot-1.part"
+    ]
+  ],
+  "core/build/winport/x86_64/fast_tap": [
+    "18d81a8aac52cb955767d37c65a4b51669d4fb2e5935e7c69c5444b4f3bb1cc3",
+    [
+      "tool-0.part"
+    ]
+  ],
+  "core/build/winport/x86_64/live_sampler_tbi": [
+    "b6efe17f0f7f38387130a45e7e2a9bdc0f2550d78c6047881b93323b01363888",
+    [
+      "tool-1.part"
+    ]
+  ],
+  "core/build/winport/x86_64/popup_probe": [
+    "233a839d532c86c3e9a42df4a6698f56e0c15cdadcd61e429dfb8998f491cf08",
+    [
+      "tool-2.part"
+    ]
+  ],
+  "core/build/winport/x86_64/ui_dump": [
+    "4e80f9fbaeabb9a045c7ec4e6efd6ed13835a326b764cef8b1ebff9873ff5f7a",
+    [
+      "tool-3.part"
+    ]
+  ],
+  "core/build/winport/x86_64/hyper-mumu-tools.zip": [
+    "19e1f41317546a3e28a4aa7259f1dee4c467f76bdff34f43203cee90f7df7407",
+    [
+      "tool-4.part"
+    ]
+  ],
+  "work/mirror/tables/build.properties": [
+    "74bc893af697a819507bb4462543f0554fd4115abe7d5158d6005c3af2b746d7",
+    [
+      "tool-5.part"
+    ]
+  ],
+  "work/mirror/crforge/env/build/install/env/bin/env": [
+    "308f5de939ef43aef7c72eeed8894968e9c7d6db41a85409c98ad4f83df806d1",
+    [
+      "tool-6.part"
+    ]
+  ]
+}

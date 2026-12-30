@@ -1,0 +1,1020 @@
+{
+ "schema": "cr-tap-residue.v7",
+ "revision": "r3",
+ "spec": "docs/SPEC.md r3 \u00a72.2",
+ "measured_at": "2026-11-06T06:52:25Z",
+ "source": "/opt/sf/work/il-v6/full-export/cases/*/source-events.tsv",
+ "clock": "max(0, tick) % 10 (the exporter tap clock); each tap row counts once",
+ "case_dirs": 48009,
+ "games": 48009,
+ "taps": 3304721,
+ "counts": [
+  83,
+  937979,
+  404999,
+  334846,
+  331573,
+  327077,
+  326762,
+  322938,
+  237129,
+  81335
+ ],
+ "counts_sha256": "ed0dc181b957ef9596b05b77b93e3e2c4a811f43d7bc7722d08ab354ee6461b9",
+ "p_tap": [
+  2.5e-05,
+  0.28383,
+  0.122552,
+  0.101324,
+  0.100333,
+  0.098973,
+  0.098877,
+  0.09772,
+  0.071755,
+  0.024612
+ ],
+ "p_tap_definition": "P_TAP[r] = counts[r] / taps exactly (Fraction); the floats above are for display",
+ "detail": {
+  "counts_raw_tick_mod_10": [
+   83,
+   937979,
+   404999,
+   334846,
+   331573,
+   327077,
+   326762,
+   322938,
+   237129,
+   81335
+  ],
+  "counts_unique_owner_clock": [
+   83,
+   937708,
+   404947,
+   334800,
+   331538,
+   327048,
+   326719,
+   322901,
+   237111,
+   81328
+  ],
+  "counts_by_owner": [
+   [
+    77,
+    467973,
+    202531,
+    167596,
+    165186,
+    163467,
+    163288,
+    161043,
+    118534,
+    40723
+   ],
+   [
+    6,
+    470006,
+    202468,
+    167250,
+    166387,
+    163610,
+    163474,
+    161895,
+    118595,
+    40612
+   ]
+  ],
+  "counts_play": [
+   82,
+   898315,
+   387501,
+   320514,
+   317520,
+   313119,
+   312994,
+   309100,
+   227125,
+   77810
+  ],
+  "counts_ability": [
+   1,
+   39664,
+   17498,
+   14332,
+   14053,
+   13958,
+   13768,
+   13838,
+   10004,
+   3525
+  ],
+  "negative_ticks": 0,
+  "zero_ticks": 0,
+  "other_owner_rows": 0,
+  "games_with_residue0_tap": 43,
+  "same_residue_rate_own_pairs": 0.16559861424397457,
+  "same_residue_rate_cross_owner_pairs": 0.16522346728943474,
+  "same_residue_rate_independent": 0.150787591705621
+ },
+ "seconds": 4.5,
+ "constants": {
+  "schema": "cr-il-sampling.v7",
+  "revision": "r3",
+  "U": 10,
+  "KAPPA": {
+   "base": "3/20",
+   "threat": "3/5"
+  },
+  "BETA": {
+   "per_owner": 20,
+   "pooled": 25
+  },
+  "profile_variant": "pooled",
+  "tap_residue_counts": [
+   83,
+   937979,
+   404999,
+   334846,
+   331573,
+   327077,
+   326762,
+   322938,
+   237129,
+   81335
+  ],
+  "P_TAP_sha256": "ed0dc181b957ef9596b05b77b93e3e2c4a811f43d7bc7722d08ab354ee6461b9",
+  "threat_version": "threat-v1"
+ },
+ "profile": {
+  "variant": "pooled",
+  "beta": 25,
+  "alternative": {
+   "variant": "per_owner",
+   "beta": 20
+  },
+  "rule": "Q[g,o][r] = (n[r] + beta * P_TAP[r]) / (n + beta); per_owner: n = owner o taps of game g; pooled: n = both owners taps of game g (same Q for both owners)",
+  "decision": "r1 = spec r3 pilot default (per_owner, beta 20); r2 (before the final pilot re-export) keeps the variant with the lower G4 (b) relative-residue AUC (spec \u00a72.2): the full-corpus simulation below picks pooled beta 40; part F audit_phase_v7.py on the pilot confirms it",
+  "end_guard": "wait candidates only at 1 <= t_k <= min(real_end_tick, native_stop_tick - 1) (no snapshot at or after the native stop; \u00a72.9)",
+  "simulation_choice": {
+   "criterion": "smallest maximum G4 (b) relative-residue AUC over strata and channels (simulation)",
+   "max_relative_auc": {
+    "per_owner:20": 0.50934,
+    "pooled:40": 0.5052,
+    "pooled:30": 0.50548,
+    "pooled:50": 0.50594
+   },
+   "best": "pooled:40"
+  },
+  "decision_r3": "r3 (export_revision 3): pooled beta 40 -> 25. set-r2 (48,008 games, pooled:40) failed the G4 (b) full rule (threat.opp AUC 0.510031, CI [0.508776, 0.511238]). The full-generation profile simulation (scratch/FULL/sim_profiles_v7.py: the exporter's own hash draws re-drawn under each profile, scored by tools/audit_phase_v7.py; it reproduces pooled:40 exactly) gives pooled:25 max AUC 0.508438, CI upper 0.509707, full rule pass, no G4 (c) alarm; pooled:20-24 raise age alarms, pooled:28+ fail the full rule. Only BETA changes: counts, KAPPA, U, block hashes, the end guard and every action row stay as in r2.",
+  "simulation_r3": {
+   "source": "/opt/sf/training/v7/full/gates/SUMMARY.json key G4b_profile_simulation",
+   "source_sha256": "7d7ed0445e6f2a6cd6fff51dd31b71f0a59bc1840820b2b9942e45728ee0db16",
+   "generation": "set-r2",
+   "criterion": "largest G4 (b) AUC over all cells and its CI upper <= 0.51, no G4 (c) alarm",
+   "rules": {
+    "global": {
+     "max_auc": 0.519533,
+     "max_ci_upper": 0.520819,
+     "full_rule": false,
+     "alarms": [
+      "base.own100",
+      "base.opp100",
+      "threat.own100",
+      "threat.opp100",
+      "base.age",
+      "threat.age"
+     ]
+    },
+    "per_owner:20": {
+     "max_auc": 0.513947,
+     "max_ci_upper": 0.515177,
+     "full_rule": false,
+     "alarms": [
+      "threat.opp100"
+     ]
+    },
+    "per_owner:40": {
+     "max_auc": 0.515174,
+     "max_ci_upper": 0.516418,
+     "full_rule": false,
+     "alarms": [
+      "threat.opp100"
+     ]
+    },
+    "per_owner:80": {
+     "max_auc": 0.516516,
+     "max_ci_upper": 0.517784,
+     "full_rule": false,
+     "alarms": [
+      "base.opp100",
+      "threat.opp100",
+      "base.age",
+      "threat.age"
+     ]
+    },
+    "pooled:12": {
+     "max_auc": 0.507203,
+     "max_ci_upper": 0.508062,
+     "full_rule": true,
+     "alarms": [
+      "base.age",
+      "threat.age"
+     ]
+    },
+    "pooled:16": {
+     "max_auc": 0.507067,
+     "max_ci_upper": 0.508302,
+     "full_rule": true,
+     "alarms": [
+      "base.age",
+      "threat.age"
+     ]
+    },
+    "pooled:20": {
+     "max_auc": 0.507654,
+     "max_ci_upper": 0.50884,
+     "full_rule": true,
+     "alarms": [
+      "base.age",
+      "threat.age"
+     ]
+    },
+    "pooled:21": {
+     "max_auc": 0.507848,
+     "max_ci_upper": 0.509044,
+     "full_rule": true,
+     "alarms": [
+      "base.age",
+      "threat.age"
+     ]
+    },
+    "pooled:22": {
+     "max_auc": 0.508023,
+     "max_ci_upper": 0.509349,
+     "full_rule": true,
+     "alarms": [
+      "base.age"
+     ]
+    },
+    "pooled:23": {
+     "max_auc": 0.50819,
+     "max_ci_upper": 0.509469,
+     "full_rule": true,
+     "alarms": [
+      "base.age"
+     ]
+    },
+    "pooled:24": {
+     "max_auc": 0.508333,
+     "max_ci_upper": 0.509609,
+     "full_rule": true,
+     "alarms": [
+      "base.age"
+     ]
+    },
+    "pooled:25": {
+     "max_auc": 0.508438,
+     "max_ci_upper": 0.509707,
+     "full_rule": true,
+     "alarms": []
+    },
+    "pooled:26": {
+     "max_auc": 0.508636,
+     "max_ci_upper": 0.509879,
+     "full_rule": true,
+     "alarms": []
+    },
+    "pooled:27": {
+     "max_auc": 0.508753,
+     "max_ci_upper": 0.509983,
+     "full_rule": true,
+     "alarms": []
+    },
+    "pooled:28": {
+     "max_auc": 0.508867,
+     "max_ci_upper": 0.510052,
+     "full_rule": false,
+     "alarms": []
+    },
+    "pooled:32": {
+     "max_auc": 0.509199,
+     "max_ci_upper": 0.510448,
+     "full_rule": false,
+     "alarms": []
+    },
+    "pooled:36": {
+     "max_auc": 0.509585,
+     "max_ci_upper": 0.510783,
+     "full_rule": false,
+     "alarms": []
+    },
+    "pooled:40": {
+     "max_auc": 0.510031,
+     "max_ci_upper": 0.511238,
+     "full_rule": false,
+     "alarms": []
+    },
+    "pooled:80": {
+     "max_auc": 0.512277,
+     "max_ci_upper": 0.513526,
+     "full_rule": false,
+     "alarms": []
+    },
+    "pooled:160": {
+     "max_auc": 0.514484,
+     "max_ci_upper": 0.5157,
+     "full_rule": false,
+     "alarms": [
+      "threat.opp100",
+      "base.age",
+      "threat.age"
+     ]
+    },
+    "pooled:320": {
+     "max_auc": 0.516531,
+     "max_ci_upper": 0.517723,
+     "full_rule": false,
+     "alarms": [
+      "base.own100",
+      "base.opp100",
+      "threat.own100",
+      "threat.opp100",
+      "base.age",
+      "threat.age"
+     ]
+    }
+   },
+   "best": "pooled:25"
+  }
+ },
+ "simulation": {
+  "method": "tools/measure_tap_residue_v7.py simulate over the cached v6 games: real action rows (every source tap with a snapshot before the native stop) against wait rows drawn by sampling.py; threat stratum by a proxy (an opponent accepted event with D + 1 <= t <= D + 20, D = tap + 20); wait candidates only at t < native stop (sampling r2 end guard); G4 (b) AUC = grouped 5-fold CV of one-hot residues, 95% CI by game-cluster bootstrap (200); relative residues only at gaps >= 40; G4 (c): residue max gap and KL at gaps >= 40 / >= 100, conditional KL of #EVENT_RECENT ages = 0 mod 10 given their number (ages >= 40)",
+  "rules": {
+   "per_owner:20": {
+    "games": 48009,
+    "rows": {
+     "wait_base": 5174848,
+     "wait_threat": 3826655,
+     "action": 3296633
+    },
+    "base": {
+     "auc_abs_t_mod_10": {
+      "auc": 0.50115,
+      "ci95": [
+       0.50076,
+       0.50155
+      ]
+     },
+     "auc_own_rel_gap40": {
+      "auc": 0.50692,
+      "ci95": [
+       0.50642,
+       0.50739
+      ]
+     },
+     "auc_opp_rel_gap40": {
+      "auc": 0.50934,
+      "ci95": [
+       0.50885,
+       0.50981
+      ]
+     },
+     "diag": {
+      "own40": {
+       "max_gap": 0.008962,
+       "kl_nats": 0.0003601,
+       "res0_action": 0.17341,
+       "res0_wait": 0.18237,
+       "n_action": 2158139,
+       "n_wait": 3395908
+      },
+      "opp40": {
+       "max_gap": 0.012945,
+       "kl_nats": 0.000707,
+       "res0_action": 0.17938,
+       "res0_wait": 0.16644,
+       "n_action": 1899335,
+       "n_wait": 3995516
+      },
+      "own100": {
+       "max_gap": 0.008427,
+       "kl_nats": 0.0002718,
+       "res0_action": 0.1741,
+       "res0_wait": 0.18253,
+       "n_action": 1234232,
+       "n_wait": 1919157
+      },
+      "opp100": {
+       "max_gap": 0.009296,
+       "kl_nats": 0.0003216,
+       "res0_action": 0.17609,
+       "res0_wait": 0.16679,
+       "n_action": 805474,
+       "n_wait": 2161101
+      }
+     },
+     "age_cond_kl_bits": 0.001077
+    },
+    "threat": {
+     "auc_abs_t_mod_10": {
+      "auc": 0.50375,
+      "ci95": [
+       0.50312,
+       0.50453
+      ]
+     },
+     "auc_own_rel_gap40": {
+      "auc": 0.50848,
+      "ci95": [
+       0.50763,
+       0.50939
+      ]
+     },
+     "auc_opp_rel_gap40": {
+      "auc": null,
+      "ci95": null
+     },
+     "diag": {
+      "own40": {
+       "max_gap": 0.009164,
+       "kl_nats": 0.0005138,
+       "res0_action": 0.1752,
+       "res0_wait": 0.18437,
+       "n_action": 463974,
+       "n_wait": 2468746
+      },
+      "opp40": {
+       "n_action": 0,
+       "n_wait": 0
+      },
+      "own100": {
+       "max_gap": 0.008137,
+       "kl_nats": 0.0002696,
+       "res0_action": 0.18047,
+       "res0_wait": 0.1886,
+       "n_action": 197177,
+       "n_wait": 1031132
+      },
+      "opp100": {
+       "n_action": 0,
+       "n_wait": 0
+      }
+     },
+     "age_cond_kl_bits": 0.001038
+    }
+   },
+   "pooled:40": {
+    "games": 48009,
+    "rows": {
+     "wait_base": 5177870,
+     "wait_threat": 3828983,
+     "action": 3296633
+    },
+    "base": {
+     "auc_abs_t_mod_10": {
+      "auc": 0.50116,
+      "ci95": [
+       0.50076,
+       0.50154
+      ]
+     },
+     "auc_own_rel_gap40": {
+      "auc": 0.5034,
+      "ci95": [
+       0.50288,
+       0.50388
+      ]
+     },
+     "auc_opp_rel_gap40": {
+      "auc": 0.50516,
+      "ci95": [
+       0.50467,
+       0.50562
+      ]
+     },
+     "diag": {
+      "own40": {
+       "max_gap": 0.001996,
+       "kl_nats": 8.8e-05,
+       "res0_action": 0.17341,
+       "res0_wait": 0.1741,
+       "n_action": 2158139,
+       "n_wait": 3395902
+      },
+      "opp40": {
+       "max_gap": 0.00475,
+       "kl_nats": 0.0001947,
+       "res0_action": 0.17938,
+       "res0_wait": 0.17463,
+       "n_action": 1899335,
+       "n_wait": 4000723
+      },
+      "own100": {
+       "max_gap": 0.001759,
+       "kl_nats": 3.56e-05,
+       "res0_action": 0.1741,
+       "res0_wait": 0.17399,
+       "n_action": 1234232,
+       "n_wait": 1919036
+      },
+      "opp100": {
+       "max_gap": 0.001353,
+       "kl_nats": 2e-05,
+       "res0_action": 0.17609,
+       "res0_wait": 0.1751,
+       "n_action": 805474,
+       "n_wait": 2163840
+      }
+     },
+     "age_cond_kl_bits": 0.001075
+    },
+    "threat": {
+     "auc_abs_t_mod_10": {
+      "auc": 0.50401,
+      "ci95": [
+       0.5034,
+       0.50484
+      ]
+     },
+     "auc_own_rel_gap40": {
+      "auc": 0.5052,
+      "ci95": [
+       0.5044,
+       0.50607
+      ]
+     },
+     "auc_opp_rel_gap40": {
+      "auc": null,
+      "ci95": null
+     },
+     "diag": {
+      "own40": {
+       "max_gap": 0.004258,
+       "kl_nats": 0.0002505,
+       "res0_action": 0.1752,
+       "res0_wait": 0.17626,
+       "n_action": 463974,
+       "n_wait": 2468713
+      },
+      "opp40": {
+       "n_action": 0,
+       "n_wait": 0
+      },
+      "own100": {
+       "max_gap": 0.002017,
+       "kl_nats": 5.85e-05,
+       "res0_action": 0.18047,
+       "res0_wait": 0.18019,
+       "n_action": 197177,
+       "n_wait": 1031217
+      },
+      "opp100": {
+       "n_action": 0,
+       "n_wait": 0
+      }
+     },
+     "age_cond_kl_bits": 0.001003
+    }
+   },
+   "pooled:30": {
+    "games": 48009,
+    "rows": {
+     "wait_base": 5177139,
+     "wait_threat": 3828655,
+     "action": 3296633
+    },
+    "base": {
+     "auc_abs_t_mod_10": {
+      "auc": 0.50115,
+      "ci95": [
+       0.5008,
+       0.50152
+      ]
+     },
+     "auc_own_rel_gap40": {
+      "auc": 0.50362,
+      "ci95": [
+       0.50311,
+       0.50408
+      ]
+     },
+     "auc_opp_rel_gap40": {
+      "auc": 0.50416,
+      "ci95": [
+       0.50369,
+       0.50461
+      ]
+     },
+     "diag": {
+      "own40": {
+       "max_gap": 0.002618,
+       "kl_nats": 9.71e-05,
+       "res0_action": 0.17341,
+       "res0_wait": 0.17603,
+       "n_action": 2158139,
+       "n_wait": 3395901
+      },
+      "opp40": {
+       "max_gap": 0.003059,
+       "kl_nats": 0.0001388,
+       "res0_action": 0.17938,
+       "res0_wait": 0.17656,
+       "n_action": 1899335,
+       "n_wait": 4000899
+      },
+      "own100": {
+       "max_gap": 0.002046,
+       "kl_nats": 4.52e-05,
+       "res0_action": 0.1741,
+       "res0_wait": 0.17602,
+       "n_action": 1234232,
+       "n_wait": 1919070
+      },
+      "opp100": {
+       "max_gap": 0.001063,
+       "kl_nats": 1.68e-05,
+       "res0_action": 0.17609,
+       "res0_wait": 0.17712,
+       "n_action": 805474,
+       "n_wait": 2163998
+      }
+     },
+     "age_cond_kl_bits": 0.001535
+    },
+    "threat": {
+     "auc_abs_t_mod_10": {
+      "auc": 0.50409,
+      "ci95": [
+       0.50346,
+       0.50492
+      ]
+     },
+     "auc_own_rel_gap40": {
+      "auc": 0.50548,
+      "ci95": [
+       0.50469,
+       0.50644
+      ]
+     },
+     "auc_opp_rel_gap40": {
+      "auc": null,
+      "ci95": null
+     },
+     "diag": {
+      "own40": {
+       "max_gap": 0.004469,
+       "kl_nats": 0.0002565,
+       "res0_action": 0.1752,
+       "res0_wait": 0.17809,
+       "n_action": 463974,
+       "n_wait": 2468868
+      },
+      "opp40": {
+       "n_action": 0,
+       "n_wait": 0
+      },
+      "own100": {
+       "max_gap": 0.002317,
+       "kl_nats": 6.88e-05,
+       "res0_action": 0.18047,
+       "res0_wait": 0.18216,
+       "n_action": 197177,
+       "n_wait": 1031378
+      },
+      "opp100": {
+       "n_action": 0,
+       "n_wait": 0
+      }
+     },
+     "age_cond_kl_bits": 0.001254
+    }
+   },
+   "pooled:50": {
+    "games": 48009,
+    "rows": {
+     "wait_base": 5178326,
+     "wait_threat": 3829340,
+     "action": 3296633
+    },
+    "base": {
+     "auc_abs_t_mod_10": {
+      "auc": 0.50109,
+      "ci95": [
+       0.50063,
+       0.5015
+      ]
+     },
+     "auc_own_rel_gap40": {
+      "auc": 0.5037,
+      "ci95": [
+       0.50322,
+       0.50423
+      ]
+     },
+     "auc_opp_rel_gap40": {
+      "auc": 0.50594,
+      "ci95": [
+       0.50546,
+       0.5064
+      ]
+     },
+     "diag": {
+      "own40": {
+       "max_gap": 0.002216,
+       "kl_nats": 9.77e-05,
+       "res0_action": 0.17341,
+       "res0_wait": 0.17255,
+       "n_action": 2158139,
+       "n_wait": 3395816
+      },
+      "opp40": {
+       "max_gap": 0.006286,
+       "kl_nats": 0.0002584,
+       "res0_action": 0.17938,
+       "res0_wait": 0.1731,
+       "n_action": 1899335,
+       "n_wait": 4000392
+      },
+      "own100": {
+       "max_gap": 0.001659,
+       "kl_nats": 4.56e-05,
+       "res0_action": 0.1741,
+       "res0_wait": 0.17244,
+       "n_action": 1234232,
+       "n_wait": 1919002
+      },
+      "opp100": {
+       "max_gap": 0.002595,
+       "kl_nats": 4.44e-05,
+       "res0_action": 0.17609,
+       "res0_wait": 0.17349,
+       "n_action": 805474,
+       "n_wait": 2163589
+      }
+     },
+     "age_cond_kl_bits": 0.000921
+    },
+    "threat": {
+     "auc_abs_t_mod_10": {
+      "auc": 0.50398,
+      "ci95": [
+       0.50335,
+       0.5048
+      ]
+     },
+     "auc_own_rel_gap40": {
+      "auc": 0.50588,
+      "ci95": [
+       0.50503,
+       0.50674
+      ]
+     },
+     "auc_opp_rel_gap40": {
+      "auc": null,
+      "ci95": null
+     },
+     "diag": {
+      "own40": {
+       "max_gap": 0.004209,
+       "kl_nats": 0.0002604,
+       "res0_action": 0.1752,
+       "res0_wait": 0.17484,
+       "n_action": 463974,
+       "n_wait": 2468576
+      },
+      "opp40": {
+       "n_action": 0,
+       "n_wait": 0
+      },
+      "own100": {
+       "max_gap": 0.001876,
+       "kl_nats": 6.89e-05,
+       "res0_action": 0.18047,
+       "res0_wait": 0.17859,
+       "n_action": 197177,
+       "n_wait": 1031049
+      },
+      "opp100": {
+       "n_action": 0,
+       "n_wait": 0
+      }
+     },
+     "age_cond_kl_bits": 0.00099
+    }
+   },
+   "global": {
+    "games": 48009,
+    "rows": {
+     "wait_base": 5184475,
+     "wait_threat": 3834711,
+     "action": 3296633
+    },
+    "base": {
+     "auc_abs_t_mod_10": {
+      "auc": 0.50083,
+      "ci95": [
+       0.5001,
+       0.50155
+      ]
+     },
+     "auc_own_rel_gap40": {
+      "auc": 0.51295,
+      "ci95": [
+       0.5125,
+       0.51337
+      ]
+     },
+     "auc_opp_rel_gap40": {
+      "auc": 0.51505,
+      "ci95": [
+       0.51454,
+       0.51554
+      ]
+     },
+     "diag": {
+      "own40": {
+       "max_gap": 0.017012,
+       "kl_nats": 0.0013068,
+       "res0_action": 0.17341,
+       "res0_wait": 0.1564,
+       "n_action": 2158139,
+       "n_wait": 3395944
+      },
+      "opp40": {
+       "max_gap": 0.02235,
+       "kl_nats": 0.0020172,
+       "res0_action": 0.17938,
+       "res0_wait": 0.15703,
+       "n_action": 1899335,
+       "n_wait": 3998557
+      },
+      "own100": {
+       "max_gap": 0.017819,
+       "kl_nats": 0.0012599,
+       "res0_action": 0.1741,
+       "res0_wait": 0.15628,
+       "n_action": 1234232,
+       "n_wait": 1919046
+      },
+      "opp100": {
+       "max_gap": 0.018649,
+       "kl_nats": 0.0013637,
+       "res0_action": 0.17609,
+       "res0_wait": 0.15744,
+       "n_action": 805474,
+       "n_wait": 2162014
+      }
+     },
+     "age_cond_kl_bits": 0.010925
+    },
+    "threat": {
+     "auc_abs_t_mod_10": {
+      "auc": 0.50377,
+      "ci95": [
+       0.50292,
+       0.50482
+      ]
+     },
+     "auc_own_rel_gap40": {
+      "auc": 0.51422,
+      "ci95": [
+       0.51335,
+       0.51516
+      ]
+     },
+     "auc_opp_rel_gap40": {
+      "auc": null,
+      "ci95": null
+     },
+     "diag": {
+      "own40": {
+       "max_gap": 0.016541,
+       "kl_nats": 0.0014574,
+       "res0_action": 0.1752,
+       "res0_wait": 0.15866,
+       "n_action": 463974,
+       "n_wait": 2467717
+      },
+      "opp40": {
+       "n_action": 0,
+       "n_wait": 0
+      },
+      "own100": {
+       "max_gap": 0.018089,
+       "kl_nats": 0.0012692,
+       "res0_action": 0.18047,
+       "res0_wait": 0.16238,
+       "n_action": 197177,
+       "n_wait": 1030008
+      },
+      "opp100": {
+       "n_action": 0,
+       "n_wait": 0
+      }
+     },
+     "age_cond_kl_bits": 0.01257
+    }
+   },
+   "v6grid": {
+    "games": 48009,
+    "rows": {
+     "wait_base": 6212711,
+     "wait_threat": 0,
+     "action": 3296633
+    },
+    "base": {
+     "auc_abs_t_mod_10": {
+      "auc": 0.99999,
+      "ci95": [
+       0.99998,
+       0.99999
+      ]
+     },
+     "auc_own_rel_gap40": {
+      "auc": 0.69907,
+      "ci95": [
+       0.6983,
+       0.69994
+      ]
+     },
+     "auc_opp_rel_gap40": {
+      "auc": 0.70312,
+      "ci95": [
+       0.70231,
+       0.70388
+      ]
+     },
+     "diag": {
+      "own40": {
+       "max_gap": 0.187968,
+       "kl_nats": 1.4289708,
+       "res0_action": 0.17341,
+       "res0_wait": 4e-05,
+       "n_action": 2158139,
+       "n_wait": 4016067
+      },
+      "opp40": {
+       "max_gap": 0.189837,
+       "kl_nats": 1.4876246,
+       "res0_action": 0.17938,
+       "res0_wait": 4e-05,
+       "n_action": 1899335,
+       "n_wait": 3985377
+      },
+      "own100": {
+       "max_gap": 0.186941,
+       "kl_nats": 1.4137485,
+       "res0_action": 0.1741,
+       "res0_wait": 5e-05,
+       "n_action": 1234232,
+       "n_wait": 2177811
+      },
+      "opp100": {
+       "max_gap": 0.188014,
+       "kl_nats": 1.4361919,
+       "res0_action": 0.17609,
+       "res0_wait": 4e-05,
+       "n_action": 805474,
+       "n_wait": 2150739
+      }
+     },
+     "age_cond_kl_bits": 9.584082
+    },
+    "threat": {
+     "auc_abs_t_mod_10": {
+      "auc": null,
+      "ci95": null
+     },
+     "auc_own_rel_gap40": {
+      "auc": null,
+      "ci95": null
+     },
+     "auc_opp_rel_gap40": {
+      "auc": null,
+      "ci95": null
+     },
+     "diag": {
+      "own40": {
+       "n_action": 463974,
+       "n_wait": 0
+      },
+      "opp40": {
+       "n_action": 0,
+       "n_wait": 0
+      },
+      "own100": {
+       "n_action": 197177,
+       "n_wait": 0
+      },
+      "opp100": {
+       "n_action": 0,
+       "n_wait": 0
+      }
+     },
+     "age_cond_kl_bits": 0.989843
+    }
+   }
+  }
+ }
+}

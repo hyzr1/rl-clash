@@ -1,0 +1,714 @@
+{
+ "schema": "cr-threat-objects.v1",
+ "revision": "r1",
+ "provisional": false,
+ "mode": "samples",
+ "rule": "family-4 objects of the play owner with play_birth == accepted-card-play ordinal and born == D+1 (root group) of an accepted spell-card play (Mirror -> mirrored card); src_birth must not be an object with HP other than the owner's King tower; tower shots have play_birth -1",
+ "continuation_rule": "plus continuation projectiles: family-4 objects of the same (owner, play_birth) group born exactly at the died tick (last_seen + 1) of a CARD_CAST object of that play, not troop shots (LogProjectile -> LogProjectileRolling); --strict-d1 drops them",
+ "names": [
+  "ArrowsSpell",
+  "BarbLogHeroProjectile",
+  "BarbLogHeroProjectileRolling",
+  "BarbLogProjectile",
+  "BarbLogProjectileRolling",
+  "FireballSpell",
+  "GoblinBarrelSpell",
+  "GoblinBarrelSpell_EV1",
+  "GoblinBarrelSpell_EV1_Decoy",
+  "LogProjectile",
+  "LogProjectileRolling",
+  "RocketSpell",
+  "SnowballSpell",
+  "SnowballSpell_EV1",
+  "SnowballSpell_EV1_Rolling"
+ ],
+ "names_sha256": "e36c6e642d76eb5137ba2571ab2364feefbff5dca725d496f2e882ffbd4cb452",
+ "names_d1": [
+  "ArrowsSpell",
+  "BarbLogHeroProjectile",
+  "BarbLogProjectile",
+  "FireballSpell",
+  "GoblinBarrelSpell",
+  "GoblinBarrelSpell_EV1",
+  "GoblinBarrelSpell_EV1_Decoy",
+  "LogProjectile",
+  "RocketSpell",
+  "SnowballSpell",
+  "SnowballSpell_EV1"
+ ],
+ "names_continuation": [
+  "BarbLogHeroProjectileRolling",
+  "BarbLogProjectileRolling",
+  "LogProjectileRolling",
+  "SnowballSpell_EV1_Rolling"
+ ],
+ "per_name": {
+  "ArrowsSpell": {
+   "n_objects": 61599,
+   "n_plays": 2054,
+   "n_games": 667,
+   "cards": [
+    "Arrows",
+    "Arrows (via Mirror)"
+   ],
+   "n_objects_any_origin": 61599
+  },
+  "BarbLogHeroProjectile": {
+   "n_objects": 657,
+   "n_plays": 657,
+   "n_games": 142,
+   "cards": [
+    "BarbLog",
+    "BarbLog (via Mirror)"
+   ],
+   "n_objects_any_origin": 657
+  },
+  "BarbLogProjectile": {
+   "n_objects": 4933,
+   "n_plays": 4933,
+   "n_games": 894,
+   "cards": [
+    "BarbLog",
+    "BarbLog (via Mirror)"
+   ],
+   "n_objects_any_origin": 4933
+  },
+  "FireballSpell": {
+   "n_objects": 2489,
+   "n_plays": 2489,
+   "n_games": 748,
+   "cards": [
+    "Fireball",
+    "Fireball (via Mirror)"
+   ],
+   "n_objects_any_origin": 2489
+  },
+  "GoblinBarrelSpell": {
+   "n_objects": 1538,
+   "n_plays": 1538,
+   "n_games": 359,
+   "cards": [
+    "GoblinBarrel",
+    "GoblinBarrel (via Mirror)"
+   ],
+   "n_objects_any_origin": 1538
+  },
+  "GoblinBarrelSpell_EV1": {
+   "n_objects": 382,
+   "n_plays": 382,
+   "n_games": 238,
+   "cards": [
+    "GoblinBarrel"
+   ],
+   "n_objects_any_origin": 382
+  },
+  "GoblinBarrelSpell_EV1_Decoy": {
+   "n_objects": 382,
+   "n_plays": 382,
+   "n_games": 238,
+   "cards": [
+    "GoblinBarrel"
+   ],
+   "n_objects_any_origin": 382
+  },
+  "LogProjectile": {
+   "n_objects": 3539,
+   "n_plays": 3539,
+   "n_games": 657,
+   "cards": [
+    "Log",
+    "Log (via Mirror)"
+   ],
+   "n_objects_any_origin": 3539
+  },
+  "RocketSpell": {
+   "n_objects": 398,
+   "n_plays": 398,
+   "n_games": 174,
+   "cards": [
+    "Rocket",
+    "Rocket (via Mirror)"
+   ],
+   "n_objects_any_origin": 398
+  },
+  "SnowballSpell": {
+   "n_objects": 1277,
+   "n_plays": 1277,
+   "n_games": 345,
+   "cards": [
+    "Snowball"
+   ],
+   "n_objects_any_origin": 1277
+  },
+  "SnowballSpell_EV1": {
+   "n_objects": 336,
+   "n_plays": 336,
+   "n_games": 225,
+   "cards": [
+    "Snowball"
+   ],
+   "n_objects_any_origin": 336
+  }
+ },
+ "per_name_continuation": {
+  "BarbLogHeroProjectileRolling": {
+   "n_objects": 656,
+   "n_plays": 656,
+   "n_games": 142,
+   "cards": [
+    "BarbLog",
+    "BarbLog (via Mirror)"
+   ],
+   "n_objects_any_origin": 656,
+   "born_minus_D": [
+    9
+   ]
+  },
+  "BarbLogProjectileRolling": {
+   "n_objects": 4932,
+   "n_plays": 4932,
+   "n_games": 894,
+   "cards": [
+    "BarbLog",
+    "BarbLog (via Mirror)"
+   ],
+   "n_objects_any_origin": 4933,
+   "born_minus_D": [
+    9
+   ]
+  },
+  "LogProjectileRolling": {
+   "n_objects": 3539,
+   "n_plays": 3539,
+   "n_games": 657,
+   "cards": [
+    "Log",
+    "Log (via Mirror)"
+   ],
+   "n_objects_any_origin": 3539,
+   "born_minus_D": [
+    9
+   ]
+  },
+  "SnowballSpell_EV1_Rolling": {
+   "n_objects": 336,
+   "n_plays": 336,
+   "n_games": 225,
+   "cards": [
+    "Snowball"
+   ],
+   "n_objects_any_origin": 336,
+   "born_minus_D": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33
+   ]
+  }
+ },
+ "fallback_only": {},
+ "spell_cards": {
+  "Arrows": {
+   "n_plays": 2054,
+   "n_with_projectile": 2054,
+   "n_games": 667,
+   "mirror_plays": 2,
+   "root_families": {
+    "4": 61599
+   },
+   "root_names": {
+    "ArrowsSpell": 61599
+   },
+   "n_empty_root": 0,
+   "later_projectiles": {}
+  },
+  "BarbLog": {
+   "n_plays": 5590,
+   "n_with_projectile": 5590,
+   "n_games": 997,
+   "mirror_plays": 2,
+   "root_families": {
+    "4": 5590
+   },
+   "root_names": {
+    "BarbLogHeroProjectile": 657,
+    "BarbLogProjectile": 4933
+   },
+   "n_empty_root": 0,
+   "later_projectiles": {
+    "BarbLogHeroProjectileReRolling": 135,
+    "BarbLogHeroProjectileRolling": 656,
+    "BarbLogProjectileRolling": 4932
+   }
+  },
+  "Clone": {
+   "n_plays": 72,
+   "n_with_projectile": 0,
+   "n_games": 27,
+   "mirror_plays": 1,
+   "root_families": {
+    "3": 72,
+    "5": 252
+   },
+   "root_names": {
+    "BabyDragon": 2,
+    "Barbarian": 6,
+    "BarrelGoblin": 3,
+    "Bat": 7,
+    "Clone": 72,
+    "DarkWitch": 4,
+    "DartBarrell": 7,
+    "ElectroWizardHero": 3,
+    "FireSpirits": 5,
+    "Furnace_rework": 4,
+    "GiantSkeleton": 31,
+    "Golem": 2,
+    "Golemite": 1,
+    "Knight": 3,
+    "LavaHound": 7,
+    "MegaMinionHero": 5,
+    "MiniZapMachine": 6,
+    "Minion": 10,
+    "MovingCannon": 6,
+    "RageBarbarian": 7,
+    "Skeleton": 66,
+    "SkeletonBalloon": 31,
+    "SkeletonDragon": 6,
+    "ThreeMusketeer_Rework_Character_3": 1,
+    "TombstoneHeroSkeleton": 2,
+    "Witch": 9,
+    "WitchMother": 1,
+    "Witch_EV1_Skeleton_Interval": 11,
+    "Wizard": 1,
+    "WizardHero": 1,
+    "ZapMachine": 4
+   },
+   "n_empty_root": 0,
+   "later_projectiles": {
+    "BabyDragonProjectile": 5,
+    "DartBarrellProjectile": 48,
+    "FireSpiritsProjectile": 9,
+    "Furnace_Rework_Projectile": 8,
+    "LavaHoundProjectile": 2,
+    "LavaPupProjectile": 17,
+    "MegaMinionHeroProjectile": 7,
+    "MinionSpit": 15,
+    "MovingCannonProjectile": 26,
+    "SkeletonDragonProjectile": 9,
+    "ThreeMusketeer_Rework_Projectile": 4,
+    "VoodooProjectile": 6,
+    "WitchProjectile": 35,
+    "Wizard_hero_ground_projectile": 4,
+    "ZapMachineProjectile": 1,
+    "chr_wizardProjectile": 1
+   }
+  },
+  "DarkMagic": {
+   "n_plays": 64,
+   "n_with_projectile": 0,
+   "n_games": 23,
+   "mirror_plays": 0,
+   "root_families": {
+    "3": 64
+   },
+   "root_names": {
+    "DarkMagicAOE": 64
+   },
+   "n_empty_root": 0,
+   "later_projectiles": {}
+  },
+  "Earthquake": {
+   "n_plays": 647,
+   "n_with_projectile": 0,
+   "n_games": 149,
+   "mirror_plays": 0,
+   "root_families": {
+    "3": 1294
+   },
+   "root_names": {
+    "Earthquake": 647,
+    "EarthquakeHiddenDamage": 647
+   },
+   "n_empty_root": 0,
+   "later_projectiles": {}
+  },
+  "Fireball": {
+   "n_plays": 2489,
+   "n_with_projectile": 2489,
+   "n_games": 748,
+   "mirror_plays": 1,
+   "root_families": {
+    "4": 2489
+   },
+   "root_names": {
+    "FireballSpell": 2489
+   },
+   "n_empty_root": 0,
+   "later_projectiles": {}
+  },
+  "Freeze": {
+   "n_plays": 399,
+   "n_with_projectile": 0,
+   "n_games": 155,
+   "mirror_plays": 2,
+   "root_families": {
+    "3": 399
+   },
+   "root_names": {
+    "Freeze": 399
+   },
+   "n_empty_root": 0,
+   "later_projectiles": {}
+  },
+  "GoblinBarrel": {
+   "n_plays": 1920,
+   "n_with_projectile": 1920,
+   "n_games": 359,
+   "mirror_plays": 25,
+   "root_families": {
+    "4": 2302
+   },
+   "root_names": {
+    "GoblinBarrelSpell": 1538,
+    "GoblinBarrelSpell_EV1": 382,
+    "GoblinBarrelSpell_EV1_Decoy": 382
+   },
+   "n_empty_root": 0,
+   "later_projectiles": {}
+  },
+  "GoblinCurse": {
+   "n_plays": 280,
+   "n_with_projectile": 0,
+   "n_games": 96,
+   "mirror_plays": 0,
+   "root_families": {
+    "3": 560
+   },
+   "root_names": {
+    "GoblinCurse": 280,
+    "GoblinCurseBase": 280
+   },
+   "n_empty_root": 0,
+   "later_projectiles": {}
+  },
+  "Graveyard": {
+   "n_plays": 954,
+   "n_with_projectile": 0,
+   "n_games": 295,
+   "mirror_plays": 0,
+   "root_families": {
+    "3": 954
+   },
+   "root_names": {
+    "Graveyard_rework": 954
+   },
+   "n_empty_root": 0,
+   "later_projectiles": {}
+  },
+  "Heal": {
+   "n_plays": 1929,
+   "n_with_projectile": 0,
+   "n_games": 405,
+   "mirror_plays": 0,
+   "root_families": {
+    "5": 1927
+   },
+   "root_names": {
+    "HealSpirit": 1927
+   },
+   "n_empty_root": 2,
+   "later_projectiles": {
+    "HealSpiritProjectile": 1497
+   }
+  },
+  "Lightning": {
+   "n_plays": 1011,
+   "n_with_projectile": 0,
+   "n_games": 383,
+   "mirror_plays": 0,
+   "root_families": {
+    "3": 1011
+   },
+   "root_names": {
+    "Lightning": 1011
+   },
+   "n_empty_root": 0,
+   "later_projectiles": {
+    "LighningSpell": 2428
+   }
+  },
+  "Log": {
+   "n_plays": 3539,
+   "n_with_projectile": 3539,
+   "n_games": 657,
+   "mirror_plays": 3,
+   "root_families": {
+    "4": 3539
+   },
+   "root_names": {
+    "LogProjectile": 3539
+   },
+   "n_empty_root": 0,
+   "later_projectiles": {
+    "LogProjectileRolling": 3539
+   }
+  },
+  "MergeMaiden": {
+   "n_plays": 174,
+   "n_with_projectile": 0,
+   "n_games": 46,
+   "mirror_plays": 0,
+   "root_families": {
+    "5": 174
+   },
+   "root_names": {
+    "MergeMaiden_Mounted": 109,
+    "MergeMaiden_Normal": 65
+   },
+   "n_empty_root": 0,
+   "later_projectiles": {
+    "MergeMaidenProjectile_Mounted": 908
+   }
+  },
+  "Poison": {
+   "n_plays": 1220,
+   "n_with_projectile": 0,
+   "n_games": 295,
+   "mirror_plays": 2,
+   "root_families": {
+    "3": 1220
+   },
+   "root_names": {
+    "Poison": 1220
+   },
+   "n_empty_root": 0,
+   "later_projectiles": {}
+  },
+  "Rage": {
+   "n_plays": 821,
+   "n_with_projectile": 0,
+   "n_games": 252,
+   "mirror_plays": 0,
+   "root_families": {
+    "5": 821
+   },
+   "root_names": {
+    "RageBottle": 821
+   },
+   "n_empty_root": 0,
+   "later_projectiles": {}
+  },
+  "Rocket": {
+   "n_plays": 398,
+   "n_with_projectile": 398,
+   "n_games": 174,
+   "mirror_plays": 2,
+   "root_families": {
+    "4": 398
+   },
+   "root_names": {
+    "RocketSpell": 398
+   },
+   "n_empty_root": 0,
+   "later_projectiles": {}
+  },
+  "RoyalDelivery": {
+   "n_plays": 430,
+   "n_with_projectile": 0,
+   "n_games": 105,
+   "mirror_plays": 2,
+   "root_families": {
+    "3": 430
+   },
+   "root_names": {
+    "RoyalDeliveryArea": 430
+   },
+   "n_empty_root": 0,
+   "later_projectiles": {
+    "RoyalDeliveryProjectile": 429
+   }
+  },
+  "Snowball": {
+   "n_plays": 1613,
+   "n_with_projectile": 1613,
+   "n_games": 345,
+   "mirror_plays": 0,
+   "root_families": {
+    "4": 1613
+   },
+   "root_names": {
+    "SnowballSpell": 1277,
+    "SnowballSpell_EV1": 336
+   },
+   "n_empty_root": 0,
+   "later_projectiles": {
+    "SnowballSpell_EV1_Rolling": 336
+   }
+  },
+  "Tornado": {
+   "n_plays": 1730,
+   "n_with_projectile": 0,
+   "n_games": 547,
+   "mirror_plays": 0,
+   "root_families": {
+    "3": 1730
+   },
+   "root_names": {
+    "Tornado": 1730
+   },
+   "n_empty_root": 0,
+   "later_projectiles": {}
+  },
+  "Vines": {
+   "n_plays": 488,
+   "n_with_projectile": 0,
+   "n_games": 166,
+   "mirror_plays": 0,
+   "root_families": {
+    "3": 488
+   },
+   "root_names": {
+    "Vines_AeO": 488
+   },
+   "n_empty_root": 0,
+   "later_projectiles": {}
+  },
+  "Zap": {
+   "n_plays": 3061,
+   "n_with_projectile": 0,
+   "n_games": 813,
+   "mirror_plays": 0,
+   "root_families": {
+    "3": 372
+   },
+   "root_names": {
+    "Zap_EV1": 372
+   },
+   "n_empty_root": 2689,
+   "later_projectiles": {}
+  }
+ },
+ "spell_cards_not_in_data": [
+  "GlobalClone",
+  "GlobalLightning",
+  "GoblinPartyRocket",
+  "Mirror",
+  "WarmSpell"
+ ],
+ "spell_cards_without_projectile": [
+  "Clone",
+  "DarkMagic",
+  "Earthquake",
+  "Freeze",
+  "GoblinCurse",
+  "Graveyard",
+  "Heal",
+  "Lightning",
+  "MergeMaiden",
+  "Poison",
+  "Rage",
+  "RoyalDelivery",
+  "Tornado",
+  "Vines",
+  "Zap"
+ ],
+ "non_spell_d1_projectiles": {
+  "MegaKnightAppear": {
+   "n_objects": 402,
+   "n_plays": 402,
+   "cards": [
+    "MegaKnight",
+    "MegaKnight (via Mirror)"
+   ]
+  },
+  "MegaKnight_EV1_appear": {
+   "n_objects": 212,
+   "n_plays": 212,
+   "cards": [
+    "MegaKnight"
+   ]
+  }
+ },
+ "counts": {
+  "accepted_card_plays": 132011,
+  "accepted_spell_plays": 30883,
+  "games": 2000,
+  "games_with_play_index": 2000
+ },
+ "sources": [
+  {
+   "path": "/opt/sf/work/il-v7/pilot/r0/samples/chunk-r0-00.jsonl.gz",
+   "sha256": "641429dd1d344e26ce0119cd55b37cae8088ebf5c3d4e5550051aa361b40f7a8"
+  },
+  {
+   "path": "/opt/sf/work/il-v7/pilot/r0/samples/chunk-r0-01.jsonl.gz",
+   "sha256": "e4b209129edb4ddc03580e22280d115ee40fd7c7cc063bf956a012cf8abeb320"
+  },
+  {
+   "path": "/opt/sf/work/il-v7/pilot/r0/samples/chunk-r0-02.jsonl.gz",
+   "sha256": "9630b215d558a5c3f8440f896528a4ba61c2419152ad66ac049c886c3143f533"
+  },
+  {
+   "path": "/opt/sf/work/il-v7/pilot/r0/samples/chunk-r0-03.jsonl.gz",
+   "sha256": "6900ce57bb7bd25d25cc43ea25b80b1632b6f7fed60c13c6df0358a7b20c031c"
+  },
+  {
+   "path": "/opt/sf/work/il-v7/pilot/r0/samples/chunk-r0-04.jsonl.gz",
+   "sha256": "8609b80ea3336cac125fb9e78ffbc276f089e076618b26e18b7d220cbc9379de"
+  },
+  {
+   "path": "/opt/sf/work/il-v7/pilot/r0/samples/chunk-r0-05.jsonl.gz",
+   "sha256": "bc9acf7f27947143f6dd0d39221a508e0d4ec307c559359c3d61a10308914713"
+  },
+  {
+   "path": "/opt/sf/work/il-v7/pilot/r0/samples/chunk-r0-06.jsonl.gz",
+   "sha256": "6ed8c086faf0d0630ab63d860b931a6df5a60dd0c9286a312416335ef4fc04a1"
+  },
+  {
+   "path": "/opt/sf/work/il-v7/pilot/r0/samples/chunk-r0-07.jsonl.gz",
+   "sha256": "a2efc605eab8433051f9ddefc915f4bb12fcda9a710691a19fa886c852c024d7"
+  },
+  {
+   "path": "native-v7/card_rules.json",
+   "sha256": "96514469dc17a184814ea6476dbc5ac760420e8f108d70f8b832fcfe5ffe9742"
+  }
+ ],
+ "previous": {
+  "revision": "r0",
+  "file_sha256": "ee4207b205fc7c95c16a83de7c05ecd5b071e2a3aea9920b8d032449d4c2a753",
+  "names_sha256": "e36c6e642d76eb5137ba2571ab2364feefbff5dca725d496f2e882ffbd4cb452",
+  "self_sha256": null,
+  "mode": "traces",
+  "provisional": true,
+  "names_added": [],
+  "names_removed": [],
+  "names_d1_added": [],
+  "names_d1_removed": [],
+  "threat_predicate_changed": false
+ },
+ "sha256": "278f295f003dba825ca845086cc10d528e1120bda77dd64b22afea366e487ed3"
+}

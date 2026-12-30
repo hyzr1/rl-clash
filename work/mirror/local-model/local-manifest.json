@@ -1,0 +1,529 @@
+{
+  "source_root": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9",
+  "file_count": 87,
+  "total_bytes": 2604510,
+  "files": [
+    {
+      "path": "code/latest/data/asset_names_v7.json",
+      "size": 512114,
+      "sha256": "43019d368741ac6f4ae57f065bc9985890185bcc5702b9bd06a9b2b48dad7069",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\code\\latest\\data\\asset_names_v7.json"
+    },
+    {
+      "path": "code/latest/data/card_vocab_v7.json",
+      "size": 69927,
+      "sha256": "6d68f3cfcf860538862a59a457ffb00d3ebe8edbc0d829bd6529b91b53710152",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\code\\latest\\data\\card_vocab_v7.json"
+    },
+    {
+      "path": "code/latest/data/client_sources_v7.json",
+      "size": 35711,
+      "sha256": "a3454f4c7309d1b9a6811ff2e1c1b3ad9c7abceb4669b2c86cd85b6e5dcbefb2",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\code\\latest\\data\\client_sources_v7.json"
+    },
+    {
+      "path": "code/latest/data/enums_v7.json",
+      "size": 7052,
+      "sha256": "f5e8a0ab644e5f4b4d6409f4084a4b095d6e82c3d5d7f7c0e2ec41286c75aa4b",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\code\\latest\\data\\enums_v7.json"
+    },
+    {
+      "path": "code/latest/data/game_mode_vocab_v7.json",
+      "size": 3188,
+      "sha256": "e41aaba598477275edcec0e01c4e3fc998aaa604f7446c8e7552c72c6097e75b",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\code\\latest\\data\\game_mode_vocab_v7.json"
+    },
+    {
+      "path": "code/latest/data/native_object_catalog.json",
+      "size": 97939,
+      "sha256": "2cb3ae84b5b57dcfa0cae024d4d46585701bb93dfc336faefd3fb2db3a02c1a1",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\code\\latest\\data\\native_object_catalog.json"
+    },
+    {
+      "path": "code/latest/data/object_alias_visual_v7.json",
+      "size": 13355,
+      "sha256": "34d070589905b8ee9f476d2de542dc3814078035b1cf6c479b746a554faebfce",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\code\\latest\\data\\object_alias_visual_v7.json"
+    },
+    {
+      "path": "code/latest/data/object_vocab_v7.json",
+      "size": 23572,
+      "sha256": "fa692204bf0c5d9789b59b9c6858c54c67f471c7819a96250004f07ae459fc61",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\code\\latest\\data\\object_vocab_v7.json"
+    },
+    {
+      "path": "code/latest/data/opp_cmd_arrival_v7.json",
+      "size": 2935,
+      "sha256": "bebbfc38caba9e0ad1048e005b5cb4a9d3337b05118431ae6c2a309926a90261",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\code\\latest\\data\\opp_cmd_arrival_v7.json"
+    },
+    {
+      "path": "code/latest/data/projectile_motion_v7.json",
+      "size": 136386,
+      "sha256": "9415db18daec1165fdbc46089a35d348685b8b2b847932b27db49a4a1d52c41d",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\code\\latest\\data\\projectile_motion_v7.json"
+    },
+    {
+      "path": "code/latest/data/spawn_names_v7.json",
+      "size": 129667,
+      "sha256": "7aac32a3238efd7d0798c4185e47351652cae55343d345e83ba8f4c88599df2b",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\code\\latest\\data\\spawn_names_v7.json"
+    },
+    {
+      "path": "code/latest/data/tap_residue_v7.json",
+      "size": 21471,
+      "sha256": "8f5c6f7d4ea5171b70e315abd60199f4b1ac530294083ccfed888cf63ec44d0a",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\code\\latest\\data\\tap_residue_v7.json"
+    },
+    {
+      "path": "code/latest/data/threat_objects_v7.json",
+      "size": 14570,
+      "sha256": "dd99639cdfd546e45a0dd4fef2c3a71971eefb75dbc91057225dbeef14360f5a",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\code\\latest\\data\\threat_objects_v7.json"
+    },
+    {
+      "path": "code/latest/native-v7/ability_costs.json",
+      "size": 2632,
+      "sha256": "b56119f8629c43f19901a9e67f46bb23f174bcf5dba9547fadfe9ceba67d6306",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\code\\latest\\native-v7\\ability_costs.json"
+    },
+    {
+      "path": "code/latest/src/model_core/__init__.py",
+      "size": 1411,
+      "sha256": "55d4ef393002d89f89a59f0ed5291ec3f9fa80302e27194860093159c3baf7ba",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\code\\latest\\src\\model_core\\__init__.py"
+    },
+    {
+      "path": "code/latest/src/model_core/abi_gate.py",
+      "size": 5150,
+      "sha256": "b8d3e700723042ac18baee0bb6156a83ad398a68ad057c542648a8a65bae0185",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\code\\latest\\src\\model_core\\abi_gate.py"
+    },
+    {
+      "path": "code/latest/src/model_core/abilities.py",
+      "size": 2305,
+      "sha256": "f8a3e236ac39e77c6d786900960a99b0413f244c0958dfa4f762d89727193ada",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\code\\latest\\src\\model_core\\abilities.py"
+    },
+    {
+      "path": "code/latest/src/model_core/admission.py",
+      "size": 6256,
+      "sha256": "ab4f26db93bdadc4bdab83bae7be192b613d054437a57a4fa7e8501b3d891cce",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\code\\latest\\src\\model_core\\admission.py"
+    },
+    {
+      "path": "code/latest/src/model_core/batch.py",
+      "size": 5295,
+      "sha256": "94e147cddc141f442154d55ddd1db81dac2518fdbfbac6c7359c7d74fcf58f03",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\code\\latest\\src\\model_core\\batch.py"
+    },
+    {
+      "path": "code/latest/src/model_core/card_costs.py",
+      "size": 336,
+      "sha256": "59981a40c28cb7af2226e7b03743c197bdba61aee91f9c851ad3974dcfc7b718",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\code\\latest\\src\\model_core\\card_costs.py"
+    },
+    {
+      "path": "code/latest/src/model_core/cards.py",
+      "size": 3497,
+      "sha256": "5a058d189964212777117175674c33afece5ec5e7ee303a0530ca82f1255cfa3",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\code\\latest\\src\\model_core\\cards.py"
+    },
+    {
+      "path": "code/latest/src/model_core/cli.py",
+      "size": 2411,
+      "sha256": "fb76eb38aee833cea2fe1f65beb6aa9ff33c80d60c6d9d55835d7aafc8db9065",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\code\\latest\\src\\model_core\\cli.py"
+    },
+    {
+      "path": "code/latest/src/model_core/dataset.py",
+      "size": 4131,
+      "sha256": "b8a2e38058555dd91ff9b25ed8aaa37cccdf2151f9b2da1bb86b35461f1684d4",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\code\\latest\\src\\model_core\\dataset.py"
+    },
+    {
+      "path": "code/latest/src/model_core/differential.py",
+      "size": 6898,
+      "sha256": "df579141c324ca30446b21e503c7f2d1a7f5a14db925ce91e06b469b1e8a733d",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\code\\latest\\src\\model_core\\differential.py"
+    },
+    {
+      "path": "code/latest/src/model_core/engine.py",
+      "size": 42111,
+      "sha256": "10ead59ee8e9408a6cc8df8ba4be2c4fa573de1f6cb1971ec64d2c558b3e8fe6",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\code\\latest\\src\\model_core\\engine.py"
+    },
+    {
+      "path": "code/latest/src/model_core/fixed.py",
+      "size": 1594,
+      "sha256": "53c116bc2e1e7fd76263a30e32d85890739931100908e533a0d1c0ee82b0928b",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\code\\latest\\src\\model_core\\fixed.py"
+    },
+    {
+      "path": "code/latest/src/model_core/headless.py",
+      "size": 34676,
+      "sha256": "7f352d8e5f99c4bfa63847986b7b205c894b017dae5f5bd38e5fe52061669f20",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\code\\latest\\src\\model_core\\headless.py"
+    },
+    {
+      "path": "code/latest/src/model_core/logic_catalog.py",
+      "size": 6045,
+      "sha256": "ee55991315f54b104240bd0c8e07c62a505367d7496c53b215873ce4a939b353",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\code\\latest\\src\\model_core\\logic_catalog.py"
+    },
+    {
+      "path": "code/latest/src/model_core/mechanics.py",
+      "size": 10085,
+      "sha256": "fa6d7ae0e4642c9dae6db314ad908fe7c83a6d7b680897095722f91e7927df65",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\code\\latest\\src\\model_core\\mechanics.py"
+    },
+    {
+      "path": "code/latest/src/model_core/model.py",
+      "size": 8779,
+      "sha256": "ff28bdeefdb99bbd8fc4e29f09277b25725b66f86e778cb4d803f529d05ebc64",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\code\\latest\\src\\model_core\\model.py"
+    },
+    {
+      "path": "code/latest/src/model_core/native_env.py",
+      "size": 38581,
+      "sha256": "15899fa2aa600d5df79e30812126c89c22b1aa8856126928e5a13962028862bb",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\code\\latest\\src\\model_core\\native_env.py"
+    },
+    {
+      "path": "code/latest/src/model_core/nn/__init__.py",
+      "size": 251,
+      "sha256": "f4b1299f09e3744ce01721e477d72df0c3cc33134f6d7ed0a77fe33936350e1e",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\code\\latest\\src\\model_core\\nn\\__init__.py"
+    },
+    {
+      "path": "code/latest/src/model_core/nn/amp_policy.py",
+      "size": 5973,
+      "sha256": "0d83087717eda44ac9a464bd5963994f487d2c9ce2a9afdd7c328891620a5a27",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\code\\latest\\src\\model_core\\nn\\amp_policy.py"
+    },
+    {
+      "path": "code/latest/src/model_core/nn/config.py",
+      "size": 3702,
+      "sha256": "3144c06190d8f10df81307d7ada01913f7d801b0933b8fa639f425035ee4edd3",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\code\\latest\\src\\model_core\\nn\\config.py"
+    },
+    {
+      "path": "code/latest/src/model_core/nn/elixir_online.py",
+      "size": 7693,
+      "sha256": "554cda4035796ece9b2fd4c598b6383747b429f777c40c34a6b6881aa191a739",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\code\\latest\\src\\model_core\\nn\\elixir_online.py"
+    },
+    {
+      "path": "code/latest/src/model_core/nn/embedding.py",
+      "size": 3948,
+      "sha256": "bcc32b7df0d6242998389af868cff816cbcd99cc8a05d23dc2649e8a30180a72",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\code\\latest\\src\\model_core\\nn\\embedding.py"
+    },
+    {
+      "path": "code/latest/src/model_core/nn/heads.py",
+      "size": 6473,
+      "sha256": "2c4abcaa362f7e54e8898927101585d029720cc55d992590fb99de1de5b9d916",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\code\\latest\\src\\model_core\\nn\\heads.py"
+    },
+    {
+      "path": "code/latest/src/model_core/nn/npz_storage.py",
+      "size": 1827,
+      "sha256": "51e8a3517be2d3ee9cbc461f1e29224a54a721a5c5fa658babebd60d0c1dacdf",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\code\\latest\\src\\model_core\\nn\\npz_storage.py"
+    },
+    {
+      "path": "code/latest/src/model_core/nn/schema_sfnet_v1.py",
+      "size": 20759,
+      "sha256": "b301314babc6c0419b0d26f5f5c3d66a41af9314beb503bbef7b8ad081285c5d",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\code\\latest\\src\\model_core\\nn\\schema_sfnet_v1.py"
+    },
+    {
+      "path": "code/latest/src/model_core/nn/sf_net.py",
+      "size": 55709,
+      "sha256": "1f8509244b61152cb3fee0fc11a0648b8740bc3abe6a0f3e9258ebbdb47a8fa8",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\code\\latest\\src\\model_core\\nn\\sf_net.py"
+    },
+    {
+      "path": "code/latest/src/model_core/nn/token_schema.py",
+      "size": 11222,
+      "sha256": "90b44a38e7d516d394098e30dd9bf379d6ef99444efce23495278d67f3ff8eae",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\code\\latest\\src\\model_core\\nn\\token_schema.py"
+    },
+    {
+      "path": "code/latest/src/model_core/nn/tokenizer_npz.py",
+      "size": 44856,
+      "sha256": "7ef5c8f7c0eede623301dd71d37cb4e7e16cbe91bb3b9c53a556d2decf42b937",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\code\\latest\\src\\model_core\\nn\\tokenizer_npz.py"
+    },
+    {
+      "path": "code/latest/src/model_core/nn/tokenizer_v7.py",
+      "size": 72885,
+      "sha256": "d2e29d7db88af90f7fff3ca46f3bd50c40ebff5db6c81122e35dab79a02e579a",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\code\\latest\\src\\model_core\\nn\\tokenizer_v7.py"
+    },
+    {
+      "path": "code/latest/src/model_core/nn/transformer_policy.py",
+      "size": 24272,
+      "sha256": "18857a37bb12544be8b4787d46fa858498aaabd3f450f8a4451b3442285f043c",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\code\\latest\\src\\model_core\\nn\\transformer_policy.py"
+    },
+    {
+      "path": "code/latest/src/model_core/observation.py",
+      "size": 5568,
+      "sha256": "b759ea0eb148ba86672c45f6b418523e5cc4072d90ca2e98b992d658a5466173",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\code\\latest\\src\\model_core\\observation.py"
+    },
+    {
+      "path": "code/latest/src/model_core/pathing.py",
+      "size": 1526,
+      "sha256": "6b130ab0fb1989d1b45770563f7226e9d099cbba887ec3af32dc56ec28e459e1",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\code\\latest\\src\\model_core\\pathing.py"
+    },
+    {
+      "path": "code/latest/src/model_core/ppo/__init__.py",
+      "size": 5,
+      "sha256": "9f56e761d79bfdb34304a012586cb04d16b435ef6130091a97702e559260a2f2",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\code\\latest\\src\\model_core\\ppo\\__init__.py"
+    },
+    {
+      "path": "code/latest/src/model_core/ppo/buffer.py",
+      "size": 60331,
+      "sha256": "e589266196fa303f6e52f190f12fe4cb3180589e839ee67491200849fd8fdf3d",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\code\\latest\\src\\model_core\\ppo\\buffer.py"
+    },
+    {
+      "path": "code/latest/src/model_core/ppo/client_mask.py",
+      "size": 5963,
+      "sha256": "3335aba39e7ab7ae82e378d2757e9461965a405fd137d483e78207ec4bef54a3",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\code\\latest\\src\\model_core\\ppo\\client_mask.py"
+    },
+    {
+      "path": "code/latest/src/model_core/ppo/config.py",
+      "size": 100463,
+      "sha256": "d2f43f93438ed691b350717aee28ba7dfe380d3f8cfeeb6f4cc04f4672a6d60d",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\code\\latest\\src\\model_core\\ppo\\config.py"
+    },
+    {
+      "path": "code/latest/src/model_core/ppo/drift.py",
+      "size": 22179,
+      "sha256": "2b6f51c778f8482716dc4086b13e38eeb24732524537f85af2c89eca858277d4",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\code\\latest\\src\\model_core\\ppo\\drift.py"
+    },
+    {
+      "path": "code/latest/src/model_core/ppo/gae.py",
+      "size": 23065,
+      "sha256": "08c38da1c16a018156d814a1abf6e68a443c35207fe686d771decce3f9d7135d",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\code\\latest\\src\\model_core\\ppo\\gae.py"
+    },
+    {
+      "path": "code/latest/src/model_core/ppo/learner.py",
+      "size": 144241,
+      "sha256": "7f91235aa487db1038459274ce93bbda7d2e62dd1271dd66e14d815e2f77632d",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\code\\latest\\src\\model_core\\ppo\\learner.py"
+    },
+    {
+      "path": "code/latest/src/model_core/ppo/logprob.py",
+      "size": 13326,
+      "sha256": "952898fe04e13be6fbe28b296d6581167a81372ec74c8d32a15bce97d27d7035",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\code\\latest\\src\\model_core\\ppo\\logprob.py"
+    },
+    {
+      "path": "code/latest/src/model_core/ppo/losses.py",
+      "size": 16467,
+      "sha256": "77cbed134bff06ca4443c5898db2c769b313e1eed3f16efc722e9fd0afe04ec0",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\code\\latest\\src\\model_core\\ppo\\losses.py"
+    },
+    {
+      "path": "code/latest/src/model_core/ppo/monitor.py",
+      "size": 61624,
+      "sha256": "6a2fe802035e3f71eb3bf1dd7bcec53da42d60ff9d1a37997b1422e73eeccc13",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\code\\latest\\src\\model_core\\ppo\\monitor.py"
+    },
+    {
+      "path": "code/latest/src/model_core/ppo/overlap.py",
+      "size": 12615,
+      "sha256": "ee32e3d9c176bd4920d77b8543fc7a71c662a94b62f31d3bd966ea945e8dd0e1",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\code\\latest\\src\\model_core\\ppo\\overlap.py"
+    },
+    {
+      "path": "code/latest/src/model_core/ppo/phase_rules.py",
+      "size": 9369,
+      "sha256": "99c5c68a4b3f7edfad66906c6bb73e796a3223fec55afbf1cbc4b2885a67cb04",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\code\\latest\\src\\model_core\\ppo\\phase_rules.py"
+    },
+    {
+      "path": "code/latest/src/model_core/ppo/pipeline.py",
+      "size": 11409,
+      "sha256": "b1f1e3e18afa2ec7df3684429f99b255ab59df901f02863a384448353682957b",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\code\\latest\\src\\model_core\\ppo\\pipeline.py"
+    },
+    {
+      "path": "code/latest/src/model_core/ppo/stats.py",
+      "size": 22501,
+      "sha256": "78d8ad036797e0009f5528a2598fb08f2eba7b5496129a43faddbcdd1d5c772e",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\code\\latest\\src\\model_core\\ppo\\stats.py"
+    },
+    {
+      "path": "code/latest/src/model_core/ppo/timing.py",
+      "size": 8513,
+      "sha256": "46d1f5d2e56e82c68cc2f87993969e2c969b1da1aef319a220417c4c3d1e0e77",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\code\\latest\\src\\model_core\\ppo\\timing.py"
+    },
+    {
+      "path": "code/latest/src/model_core/replay.py",
+      "size": 4032,
+      "sha256": "7fe45a08e215d5fe2319c9a0c385acd57fa73f6fc695d7ea72461440a8e5384c",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\code\\latest\\src\\model_core\\replay.py"
+    },
+    {
+      "path": "code/latest/src/model_core/rl_env.py",
+      "size": 23152,
+      "sha256": "a6aeb28f562e9c4a65b83159eedd23361856bc31011bd96ba05beb66d8091cf8",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\code\\latest\\src\\model_core\\rl_env.py"
+    },
+    {
+      "path": "code/latest/src/model_core/rng.py",
+      "size": 2230,
+      "sha256": "726f5c4140bea24e8d51bcef6c81234c02a6376a79330734c29b0e84271ceb1e",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\code\\latest\\src\\model_core\\rng.py"
+    },
+    {
+      "path": "code/latest/src/model_core/royaleapi.py",
+      "size": 18840,
+      "sha256": "1e2e573592575f9df5d6d435d670848067f57e4d9a24669a4fab4fcc0a2fac1c",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\code\\latest\\src\\model_core\\royaleapi.py"
+    },
+    {
+      "path": "code/latest/src/model_core/sc_data.py",
+      "size": 13354,
+      "sha256": "7f209935d45f3f2f1790e8bb1092b4d431697d5ef7dea57c55c5903c83d4104a",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\code\\latest\\src\\model_core\\sc_data.py"
+    },
+    {
+      "path": "code/latest/src/model_core/timeline.py",
+      "size": 3102,
+      "sha256": "d41b11b998d585e95d2b495db14b895d76a800227149ad7e0d36cf574e38eb2d",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\code\\latest\\src\\model_core\\timeline.py"
+    },
+    {
+      "path": "code/latest/src/model_core/towers.py",
+      "size": 8637,
+      "sha256": "e792f371198ca62b2b641d04e7a6cdc91ef7ddcd226175a22c5303cddef84337",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\code\\latest\\src\\model_core\\towers.py"
+    },
+    {
+      "path": "code/latest/src/model_core/trace.py",
+      "size": 10840,
+      "sha256": "4a9669e824f1e932c3639737fbf14499bfe15dea12fb53e956ca01fb10d8c6e0",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\code\\latest\\src\\model_core\\trace.py"
+    },
+    {
+      "path": "code/latest/src/model_core/train/__init__.py",
+      "size": 194,
+      "sha256": "34237ffe288e48252b0802ee0c5d525d13840d0272c6477802e3164714156176",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\code\\latest\\src\\model_core\\train\\__init__.py"
+    },
+    {
+      "path": "code/latest/src/model_core/train/checkpoint.py",
+      "size": 9917,
+      "sha256": "051c2e6f074c15ea340e25b3ccd20a538c0b1146d1f093662bdb152c273d657d",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\code\\latest\\src\\model_core\\train\\checkpoint.py"
+    },
+    {
+      "path": "code/latest/src/model_core/train/il.py",
+      "size": 29434,
+      "sha256": "8b5310ffedf30d4b845e5a7b590b207bd8c8e0ede10d9ce78c8b1dcc57d60bab",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\code\\latest\\src\\model_core\\train\\il.py"
+    },
+    {
+      "path": "code/latest/src/model_core/train/il_v7.py",
+      "size": 98060,
+      "sha256": "2f4b312505f2109d04687981baa1740546a41d6bc1f69fe9e81627559ff18b97",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\code\\latest\\src\\model_core\\train\\il_v7.py"
+    },
+    {
+      "path": "code/latest/src/model_core/v7/__init__.py",
+      "size": 5,
+      "sha256": "9f56e761d79bfdb34304a012586cb04d16b435ef6130091a97702e559260a2f2",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\code\\latest\\src\\model_core\\v7\\__init__.py"
+    },
+    {
+      "path": "code/latest/src/model_core/v7/buffs.py",
+      "size": 3087,
+      "sha256": "7c8164736ddc65e18ed3a38f7132546d2f2b97b3209ae3bda4bf94b95aa3cbb2",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\code\\latest\\src\\model_core\\v7\\buffs.py"
+    },
+    {
+      "path": "code/latest/src/model_core/v7/features.py",
+      "size": 36051,
+      "sha256": "b2df9573d7a8e7e7fb4cb3c732e983f92327a12ac219e16f2cebc9dd8a3ef39f",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\code\\latest\\src\\model_core\\v7\\features.py"
+    },
+    {
+      "path": "code/latest/src/model_core/v7/obs.py",
+      "size": 13585,
+      "sha256": "a0e24b6d21209628c9bc9fc143f2b8e86fc052b89ca8c76230a4c98f5cffdc43",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\code\\latest\\src\\model_core\\v7\\obs.py"
+    },
+    {
+      "path": "code/latest/src/model_core/v7/runtime_guard.py",
+      "size": 3997,
+      "sha256": "d13df4b35cfd69f86e1666814955878b11700fc91be9e2eeded33452bf9e14c5",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\code\\latest\\src\\model_core\\v7\\runtime_guard.py"
+    },
+    {
+      "path": "code/latest/src/model_core/v7/sampling.py",
+      "size": 9831,
+      "sha256": "41d795aa2f230dfc66d08d197a8e5957e5cee468a70667b7f9532436425554df",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\code\\latest\\src\\model_core\\v7\\sampling.py"
+    },
+    {
+      "path": "code/latest/src/model_core/v7/storage.py",
+      "size": 16563,
+      "sha256": "f8bfd108d6bf2755fc891d1b2c8c59647ffa502cbcec29acad6af1d94631811b",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\code\\latest\\src\\model_core\\v7\\storage.py"
+    },
+    {
+      "path": "code/latest/src/model_core/v7/vocab.py",
+      "size": 25305,
+      "sha256": "9d12ed17939d8e121fb554126b539600a008593fe3976110bba4703a815c9d45",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\code\\latest\\src\\model_core\\v7\\vocab.py"
+    },
+    {
+      "path": "code/latest/src/model_core/versioning.py",
+      "size": 7398,
+      "sha256": "35ffc9a89fff23ab1626a8468d3ce5a4d53bef7b2904122f8ec1b19e88060f57",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\code\\latest\\src\\model_core\\versioning.py"
+    },
+    {
+      "path": "code/latest/tools/env_adapter.py",
+      "size": 79411,
+      "sha256": "af51a2ceb06a8218faa9620f9597b2f6c80c817069dc6e5c6d360d635cafece4",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\code\\latest\\tools\\env_adapter.py"
+    },
+    {
+      "path": "code/latest/tools/import_native_il_v7.py",
+      "size": 59510,
+      "sha256": "3057b4dfb52cabf5d936db96d571706e014e8a1b1fdf81ad70d245fa83f2860d",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\code\\latest\\tools\\import_native_il_v7.py"
+    },
+    {
+      "path": "console/sf.py",
+      "size": 19967,
+      "sha256": "617e1883ec7fa54bfe8ab7a8ba98c08e304c2bc1a99253c0e40f5cc8748b19e2",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\console\\sf.py"
+    },
+    {
+      "path": "console/sf_worker.py",
+      "size": 16217,
+      "sha256": "22d1c9bebd4d14b3044d3a3de86d9c171670025f868520b81409a6b42d88e0f8",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\console\\sf_worker.py"
+    },
+    {
+      "path": "engine_names.json",
+      "size": 62976,
+      "sha256": "701185fecd03d3aeaeea5528ba62c4cca2fff66a97f7709152bba6ad267aaf8a",
+      "origin": "C:\\Users\\Administrator\\AppData\\Local\\Clash AI\\local-model\\code-4fa1ef85830b8ba9\\engine_names.json"
+    }
+  ]
+}

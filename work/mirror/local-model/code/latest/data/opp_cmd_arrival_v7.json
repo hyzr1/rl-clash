@@ -1,0 +1,138 @@
+{
+ "counts": {
+  "1": 1,
+  "10": 8,
+  "2": 0,
+  "3": 5,
+  "4": 6,
+  "5": 4,
+  "6": 5,
+  "7": 3,
+  "8": 3,
+  "9": 3
+ },
+ "created_by": "tool",
+ "definition": "delta_arr = first snapshot tick listing the opponent command in Q = *(H+0x38) - click tick (cmd+0x10); OPP_PENDING visible iff tap + delta_arr <= t < D = tap + 20",
+ "median": 6.0,
+ "n": 38,
+ "note": "client recordings work/client-memory/runs/battle8-cmdq and battle9-cmdq of 2026-11-05 (Mac repo, read-only), copied byte-identical (same sha256) to the NAS scratch path below for the freeze",
+ "own_commands_not_used": {
+  "median": 7.5,
+  "n": 22,
+  "range": [
+   3,
+   13
+  ]
+ },
+ "pmf": {
+  "1": 0.041666666666666664,
+  "10": 0.1875,
+  "2": 0.020833333333333332,
+  "3": 0.125,
+  "4": 0.14583333333333334,
+  "5": 0.10416666666666667,
+  "6": 0.125,
+  "7": 0.08333333333333333,
+  "8": 0.08333333333333333,
+  "9": 0.08333333333333333
+ },
+ "provisional": true,
+ "provisional_until": "G11 (>= 3 live battles at 20 ms) and n >= 200; then re-freeze as r+1",
+ "revision": "r0",
+ "rule": "work/client-memory/checks/cmdq.py: battle snapshots (not over); command key (t, id_hi, id_lo, x, y, vt); types 153/189/89/172; issuer seat from cmdq.accounts; opponent = the seat whose hand is not readable; each delta is an upper bound by the snapshot interval",
+ "runs": [
+  {
+   "command_types": {
+    "153": 34,
+    "189": 3
+   },
+   "local_seat": 1,
+   "opponent_delta": [
+    1,
+    3,
+    3,
+    3,
+    3,
+    4,
+    4,
+    5,
+    5,
+    6,
+    6,
+    6,
+    7,
+    8,
+    8,
+    9,
+    9,
+    9,
+    10,
+    10,
+    10,
+    10,
+    10
+   ],
+   "path": "/opt/sf/work/il-v7/scratch/D/client-runs/battle8-cmdq/native.jsonl",
+   "removal_minus_click_plus_20": {
+    "0": 37
+   },
+   "run": "battle8-cmdq",
+   "seat_rule": "click side (median y < 16000 -> seat 0)",
+   "sha256": "bcb3efbb95177a4ed530415f6a4de97744792189570eb707bde0660d43713d87",
+   "snapshot_tick_gaps": {
+    "0": 1442,
+    "1": 5561,
+    "2": 76
+   },
+   "snapshots": 7080,
+   "unknown_seat": 0
+  },
+  {
+   "command_types": {
+    "153": 20,
+    "189": 3
+   },
+   "local_seat": 1,
+   "opponent_delta": [
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    5,
+    6,
+    6,
+    7,
+    7,
+    8,
+    10,
+    10,
+    10
+   ],
+   "path": "/opt/sf/work/il-v7/scratch/D/client-runs/battle9-cmdq/native.jsonl",
+   "removal_minus_click_plus_20": {
+    "0": 23
+   },
+   "run": "battle9-cmdq",
+   "seat_rule": "cmdq.accounts",
+   "sha256": "34721e1a1001e25dfe8525abf70fc7ee802754c9b5f915bc92272b295c937909",
+   "snapshot_tick_gaps": {
+    "0": 3826,
+    "1": 2647,
+    "2": 2
+   },
+   "snapshots": 6476,
+   "unknown_seat": 0
+  }
+ ],
+ "schema": "cr-opp-cmd-arrival-v7.v1",
+ "sha256": "9dc4fe14874d356bffb83e1395426be7fac0aa000c7c42f8d6f183cda4b7cb5f",
+ "smoothing": 1.0,
+ "smoothing_rule": "add-one over 1..10 (pmf[k] = (count[k] + 1) / (n + 10))",
+ "spec": "SPEC r3 Conventions (Visibility, D2), collate, G11",
+ "support": [
+  1,
+  10
+ ]
+}
