@@ -1,0 +1,460 @@
+{
+ "table": "variables",
+ "id": 187,
+ "version": "17.456.261210",
+ "content_sha": "68fd183ca597b6745fe238f12111055900b92717",
+ "rows": {
+  "LP_AttackCount": {
+   "index": 0,
+   "class": "LogicVariableData",
+   "columns": {}
+  },
+  "LP_GraceTimer": {
+   "index": 1,
+   "class": "LogicVariableData",
+   "columns": {}
+  },
+  "BarbarianKing_Pull_Duration": {
+   "index": 2,
+   "class": "LogicVariableData",
+   "columns": {
+    "DefaultValue": 700
+   }
+  },
+  "BarbarianKing_Rage_Quest_Progress": {
+   "index": 3,
+   "class": "LogicVariableData",
+   "columns": {}
+  },
+  "BarbarianKing_Rage_Quest_Requirement": {
+   "index": 4,
+   "class": "LogicVariableData",
+   "columns": {
+    "DefaultValue": 4
+   }
+  },
+  "SkeletonKing_ResurrectCharges": {
+   "index": 5,
+   "class": "LogicVariableData",
+   "columns": {
+    "DefaultValue": 0
+   }
+  },
+  "MegaKnight_EV1_Do_Uppercut_Counter": {
+   "index": 6,
+   "class": "LogicVariableData",
+   "columns": {
+    "DefaultValue": 0
+   }
+  },
+  "InfernoDragon_EV1_AttackCount": {
+   "index": 7,
+   "class": "LogicVariableData",
+   "columns": {}
+  },
+  "InfernoDragon_EV1_AttackDecayCounter": {
+   "index": 8,
+   "class": "LogicVariableData",
+   "columns": {}
+  },
+  "InfernoDragon_EV1_DecayTime": {
+   "index": 9,
+   "class": "LogicVariableData",
+   "columns": {
+    "DefaultValue": 7000
+   }
+  },
+  "Furnace_EV1_Spawn_Side_Ticker": {
+   "index": 10,
+   "class": "LogicVariableData",
+   "columns": {}
+  },
+  "ThreeMusketeer_Rework_melee_range": {
+   "index": 11,
+   "class": "LogicVariableData",
+   "columns": {
+    "DefaultValue": 1600
+   }
+  },
+  "MiniPekkaHero_levelStack": {
+   "index": 12,
+   "class": "LogicVariableData",
+   "columns": {}
+  },
+  "MiniPekkaHero_ability_played": {
+   "index": 13,
+   "class": "LogicVariableData",
+   "columns": {}
+  },
+  "MiniPekka_hero_heal_percent": {
+   "index": 14,
+   "class": "LogicVariableData",
+   "columns": {
+    "DefaultValue": 30
+   }
+  },
+  "WizardHero_is_flying": {
+   "index": 15,
+   "class": "LogicVariableData",
+   "columns": {}
+  },
+  "MegaMinion_override_button": {
+   "index": 16,
+   "class": "LogicVariableData",
+   "columns": {}
+  },
+  "MegaMinion_has_returned": {
+   "index": 17,
+   "class": "LogicVariableData",
+   "columns": {}
+  },
+  "BarbLog_hero_another_deploy": {
+   "index": 18,
+   "class": "LogicVariableData",
+   "columns": {}
+  },
+  "BarbLog_hero_ability_played": {
+   "index": 19,
+   "class": "LogicVariableData",
+   "columns": {}
+  },
+  "BarbLog_hero_heal_percent": {
+   "index": 20,
+   "class": "LogicVariableData",
+   "columns": {
+    "DefaultValue": 50
+   }
+  },
+  "BalloonHero_Skeletrooper_Speed_Rampup": {
+   "index": 21,
+   "class": "LogicVariableData",
+   "columns": {}
+  },
+  "MinionHorde_EV1_has_taken_damage": {
+   "index": 22,
+   "class": "LogicVariableData",
+   "columns": {}
+  },
+  "BowlerHero_is_playing_ability": {
+   "index": 23,
+   "class": "LogicVariableData",
+   "columns": {}
+  },
+  "Bowler_hero_tower_in_range_effect": {
+   "index": 24,
+   "class": "LogicVariableData",
+   "columns": {}
+  },
+  "WARP_TIME": {
+   "index": 25,
+   "class": "LogicVariableData",
+   "columns": {}
+  },
+  "Tombstone_HealthPercent": {
+   "index": 26,
+   "class": "LogicVariableData",
+   "columns": {}
+  },
+  "Tombstone_Champion_Inactive": {
+   "index": 27,
+   "class": "LogicVariableData",
+   "columns": {}
+  },
+  "Tombstone_Destroy_Sequence_Started": {
+   "index": 28,
+   "class": "LogicVariableData",
+   "columns": {}
+  },
+  "Tombstone_Level": {
+   "index": 29,
+   "class": "LogicVariableData",
+   "columns": {
+    "DefaultValue": -1
+   }
+  },
+  "ValkyrieHero_SpinDuration": {
+   "index": 30,
+   "class": "LogicVariableData",
+   "columns": {}
+  },
+  "ValkyrieHero_Max_SpinDuration": {
+   "index": 31,
+   "class": "LogicVariableData",
+   "columns": {
+    "DefaultValue": 3500
+   }
+  },
+  "ElectroWizardHero_Spin_Animation_Done": {
+   "index": 32,
+   "class": "LogicVariableData",
+   "columns": {}
+  },
+  "ElectroGiant_EV1_Delevel_Counter": {
+   "index": 33,
+   "class": "LogicVariableData",
+   "columns": {
+    "DefaultValue": 0
+   }
+  },
+  "ElectroGiant_EV1_Delevel_Amount": {
+   "index": 34,
+   "class": "LogicVariableData",
+   "columns": {
+    "DefaultValue": -1
+   }
+  },
+  "ElectroGiant_EV1_First_Delevel_Amount": {
+   "index": 35,
+   "class": "LogicVariableData",
+   "columns": {
+    "DefaultValue": -1
+   }
+  },
+  "ElectroGiant_EV1_Charge_Reset": {
+   "index": 36,
+   "class": "LogicVariableData",
+   "columns": {
+    "DefaultValue": 0
+   }
+  },
+  "Princess_EV1_attack_count": {
+   "index": 37,
+   "class": "LogicVariableData",
+   "columns": {}
+  },
+  "Princess_EV1_reload_frequency": {
+   "index": 38,
+   "class": "LogicVariableData",
+   "columns": {
+    "DefaultValue": 2
+   }
+  },
+  "AngryBarbarian_EV1_can_play_ready_effect": {
+   "index": 39,
+   "class": "LogicVariableData",
+   "columns": {}
+  },
+  "AngryBarbarian_EV_has_projectile": {
+   "index": 40,
+   "class": "LogicVariableData",
+   "columns": {}
+  },
+  "AngryBarbarian_EV1_attack_sequence": {
+   "index": 41,
+   "class": "LogicVariableData",
+   "columns": {}
+  },
+  "AngryBarbarian_EV1_min_range": {
+   "index": 42,
+   "class": "LogicVariableData",
+   "columns": {
+    "DefaultValue": 3000
+   }
+  },
+  "IceWizardHero_is_pending_ability": {
+   "index": 43,
+   "class": "LogicVariableData",
+   "columns": {}
+  },
+  "IceWizardHero_ability_from_kill": {
+   "index": 44,
+   "class": "LogicVariableData",
+   "columns": {}
+  },
+  "IceWizardHero_cube_inflight": {
+   "index": 45,
+   "class": "LogicVariableData",
+   "columns": {}
+  },
+  "IceWizardHero_has_spawn_cube": {
+   "index": 46,
+   "class": "LogicVariableData",
+   "columns": {}
+  },
+  "Archer_EV1_power_shot_min_range": {
+   "index": 47,
+   "class": "LogicVariableData",
+   "columns": {
+    "DefaultValue": 4500
+   }
+  },
+  "giant_evo_attack_amount": {
+   "index": 48,
+   "class": "LogicVariableData",
+   "columns": {}
+  },
+  "giant_evo_started_rage": {
+   "index": 49,
+   "class": "LogicVariableData",
+   "columns": {}
+  },
+  "giant_rage_offset": {
+   "index": 50,
+   "class": "LogicVariableData",
+   "columns": {
+    "DefaultValue": -2500
+   }
+  },
+  "giant_evo_current_attack_sequence": {
+   "index": 51,
+   "class": "LogicVariableData",
+   "columns": {}
+  },
+  "Berserker_crazy_2_ability_used": {
+   "index": 52,
+   "class": "LogicVariableData",
+   "columns": {}
+  },
+  "ElixirGolem2_crazy_maxHP": {
+   "index": 53,
+   "class": "LogicVariableData",
+   "columns": {}
+  },
+  "Furnace_crazy_2_Spawn_Side_Ticker": {
+   "index": 54,
+   "class": "LogicVariableData",
+   "columns": {}
+  },
+  "IceWizard_2026_cold_count": {
+   "index": 55,
+   "class": "LogicVariableData",
+   "columns": {}
+  },
+  "RoyalGiant_crazy_1_Spawn_Side_Ticker": {
+   "index": 56,
+   "class": "LogicVariableData",
+   "columns": {}
+  },
+  "ArrowsSpell_crazy2_can_spawn": {
+   "index": 57,
+   "class": "LogicVariableData",
+   "columns": {}
+  },
+  "Assassin_crazy_1_clone_already_dash": {
+   "index": 58,
+   "class": "LogicVariableData",
+   "columns": {}
+  },
+  "SkeletonBalloon_chaos_1_counter": {
+   "index": 59,
+   "class": "LogicVariableData",
+   "columns": {}
+  },
+  "SkeletonBalloon_chaos_1_counter_max": {
+   "index": 60,
+   "class": "LogicVariableData",
+   "columns": {
+    "DefaultValue": 10
+   }
+  },
+  "ThreeMusketeers_crazy_2_elements_in_group": {
+   "index": 61,
+   "class": "LogicVariableData",
+   "columns": {}
+  },
+  "Valkyrie_crazy_3_AttackCount": {
+   "index": 62,
+   "class": "LogicVariableData",
+   "columns": {}
+  },
+  "Valkyrie_crazy_3_DecayCounter": {
+   "index": 63,
+   "class": "LogicVariableData",
+   "columns": {}
+  },
+  "Valkyrie_crazy_3_ResetTime": {
+   "index": 64,
+   "class": "LogicVariableData",
+   "columns": {
+    "DefaultValue": 3000
+   }
+  },
+  "Balloon_crazy_1_bombs_drop": {
+   "index": 65,
+   "class": "LogicVariableData",
+   "columns": {}
+  },
+  "ElectroDragon_crazy_1_attack_count": {
+   "index": 66,
+   "class": "LogicVariableData",
+   "columns": {}
+  },
+  "ElectroDragon_special_attack_frequency": {
+   "index": 67,
+   "class": "LogicVariableData",
+   "columns": {
+    "DefaultValue": 2
+   }
+  },
+  "ElectroGiant_crazy_2_Spawn_Side_Ticker": {
+   "index": 68,
+   "class": "LogicVariableData",
+   "columns": {}
+  },
+  "ElixirCollector_crazy_1_man_gen_count": {
+   "index": 69,
+   "class": "LogicVariableData",
+   "columns": {}
+  },
+  "Lightning_crazy1_already_hit": {
+   "index": 70,
+   "class": "LogicVariableData",
+   "columns": {}
+  },
+  "Lightning_crazy2_already_hit": {
+   "index": 71,
+   "class": "LogicVariableData",
+   "columns": {}
+  },
+  "Miner_crazy_1_arrived": {
+   "index": 72,
+   "class": "LogicVariableData",
+   "columns": {}
+  },
+  "Miner_crazy_3_attack_count": {
+   "index": 73,
+   "class": "LogicVariableData",
+   "columns": {}
+  },
+  "Arrows_crazy_L_can_spawn": {
+   "index": 74,
+   "class": "LogicVariableData",
+   "columns": {}
+  },
+  "Berserker_crazy_L_ability_used": {
+   "index": 75,
+   "class": "LogicVariableData",
+   "columns": {}
+  },
+  "ElixirGolem2_crazy_L_maxHP": {
+   "index": 76,
+   "class": "LogicVariableData",
+   "columns": {}
+  },
+  "Furnace_crazy_L_Spawn_Side_Ticker": {
+   "index": 77,
+   "class": "LogicVariableData",
+   "columns": {}
+  },
+  "Lightning_crazy_L_already_hit": {
+   "index": 78,
+   "class": "LogicVariableData",
+   "columns": {}
+  },
+  "Poison_crazy_L_redeploy_killed": {
+   "index": 79,
+   "class": "LogicVariableData",
+   "columns": {}
+  },
+  "ThreeMusketeers_crazy_L_elements_in_group": {
+   "index": 80,
+   "class": "LogicVariableData",
+   "columns": {}
+  },
+  "Fisherman_crazy_4_can_cage_target": {
+   "index": 81,
+   "class": "LogicVariableData",
+   "columns": {}
+  }
+ }
+}

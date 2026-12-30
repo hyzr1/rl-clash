@@ -1,0 +1,1472 @@
+{
+ "table": "game_object_filters",
+ "id": 166,
+ "version": "17.456.261210",
+ "content_sha": "68fd183ca597b6745fe238f12111055900b92717",
+ "rows": {
+  "DefaultCharacterTargets": {
+   "index": 0,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "FilterDescriptionTID": "TID_TARGETS_AIR_AND_GROUND",
+    "FilterTags": "NO_CHECKAVOIDANCE,NO_CHECKCOLLISIONS",
+    "Filters": [
+     "Hidden",
+     "Underground",
+     "Cloning",
+     "Invisible",
+     "NoHitpointComponent"
+    ],
+    "MatchTeamEnemy": true,
+    "MatchTypeCharacters": true
+   }
+  },
+  "GroundCharacterTargets": {
+   "index": 1,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "FilterTags": "NO_CHECKAVOIDANCE,NO_CHECKCOLLISIONS",
+    "Filters": [
+     "Hidden",
+     "Underground",
+     "DashImmune",
+     "Dragging",
+     "Cloning",
+     "Jumping",
+     "Flying",
+     "Invisible",
+     "NoHitpointComponent"
+    ],
+    "MatchTeamEnemy": true,
+    "MatchTypeCharacters": true
+   }
+  },
+  "GroundCharacterTargetsNoSummoner": {
+   "index": 2,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "FilterTags": "NO_CHECKAVOIDANCE,NO_CHECKCOLLISIONS",
+    "Filters": [
+     "Hidden",
+     "Underground",
+     "DashImmune",
+     "Dragging",
+     "Cloning",
+     "Jumping",
+     "Flying",
+     "Invisible",
+     "NoHitpointComponent",
+     "Summoner"
+    ],
+    "MatchTeamEnemy": true,
+    "MatchTypeCharacters": true
+   }
+  },
+  "GroundCharacterTargetsNoInactive": {
+   "index": 3,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "FilterTags": "NO_CHECKAVOIDANCE,NO_CHECKCOLLISIONS,INACTIVE",
+    "Filters": [
+     "Hidden",
+     "Underground",
+     "DashImmune",
+     "Dragging",
+     "Cloning",
+     "Jumping",
+     "Flying",
+     "Invisible",
+     "NoHitpointComponent"
+    ],
+    "MatchTeamEnemy": true,
+    "MatchTypeCharacters": true
+   }
+  },
+  "GroundCharacterTargetsNoBuildings": {
+   "index": 4,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "FilterTags": "NO_CHECKAVOIDANCE,NO_CHECKCOLLISIONS,DASHING,UNTARGETABLE",
+    "Filters": [
+     "Hidden",
+     "Underground",
+     "Buildings",
+     "DashImmune",
+     "Dragging",
+     "Cloning",
+     "Jumping",
+     "Flying",
+     "Invisible",
+     "NoHitpointComponent"
+    ],
+    "MatchTeamEnemy": true,
+    "MatchTypeCharacters": true
+   }
+  },
+  "ForcedCharacterTargets": {
+   "index": 5,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "FilterTags": "NO_CHECKAVOIDANCE,NO_CHECKCOLLISIONS,UNTARGETABLE",
+    "Filters": [
+     "Hidden",
+     "NoHitpointComponent"
+    ],
+    "MatchTeamEnemy": true,
+    "MatchTypeCharacters": true
+   }
+  },
+  "PassiveForcedHitGroundCharacters": {
+   "index": 6,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "FilterTags": "NO_CHECKCOLLISIONS",
+    "Filters": [
+     "Hidden",
+     "Underground",
+     "NoHitpointComponent",
+     "Flying",
+     "Jumping",
+     "DashImmune"
+    ],
+    "MatchTeamEnemy": true,
+    "MatchTypeCharacters": true
+   }
+  },
+  "passive_hit_ground_characters_not_same": {
+   "index": 7,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "FilterTags": "NO_CHECKCOLLISIONS",
+    "Filters": [
+     "Hidden",
+     "Underground",
+     "DashImmune",
+     "Dragging",
+     "Cloning",
+     "Jumping",
+     "NoHitpointComponent",
+     "Buildings",
+     "Towers",
+     "Flying",
+     "SameObjects"
+    ],
+    "MatchTeamEnemy": true,
+    "MatchTypeCharacters": true
+   }
+  },
+  "normal_pushback_ground_characters_not_same": {
+   "index": 8,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "FilterTags": "NO_CHECKCOLLISIONS",
+    "Filters": [
+     "Hidden",
+     "Underground",
+     "DashImmune",
+     "Dragging",
+     "Cloning",
+     "Jumping",
+     "NoHitpointComponent",
+     "Buildings",
+     "Towers",
+     "Flying",
+     "SameObjects",
+     "PushbackIgnore"
+    ],
+    "MatchTeamEnemy": true,
+    "MatchTypeCharacters": true
+   }
+  },
+  "default_targets_no_towers": {
+   "index": 9,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "FilterDescriptionTID": "TID_TARGETS_AIR_AND_GROUND",
+    "FilterTags": "NO_CHECKAVOIDANCE,NO_CHECKCOLLISIONS,UNTARGETABLE",
+    "Filters": [
+     "Hidden",
+     "Underground",
+     "Cloning",
+     "Invisible",
+     "NoHitpointComponent",
+     "Towers"
+    ],
+    "MatchTeamEnemy": true,
+    "MatchTypeCharacters": true
+   }
+  },
+  "default_targets_no_towers_no_flying": {
+   "index": 10,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "FilterDescriptionTID": "TID_TARGETS_AIR_AND_GROUND",
+    "FilterTags": "NO_CHECKAVOIDANCE,NO_CHECKCOLLISIONS,UNTARGETABLE",
+    "Filters": [
+     "Hidden",
+     "Underground",
+     "Cloning",
+     "Invisible",
+     "Flying",
+     "NoHitpointComponent",
+     "Towers"
+    ],
+    "MatchTeamEnemy": true,
+    "MatchTypeCharacters": true
+   }
+  },
+  "characters_no_buildings_no_deflecting_including_invisible": {
+   "index": 11,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "FilterTags": "NO_CHECKAVOIDANCE,NO_CHECKCOLLISIONS,DEFLECTING_PROJECTILES,WARP,UNTARGETABLE",
+    "Filters": [
+     "Hidden",
+     "Underground",
+     "Buildings",
+     "DashImmune",
+     "Dragging",
+     "Cloning",
+     "NoHitpointComponent"
+    ],
+    "MatchTeamEnemy": true,
+    "MatchTypeCharacters": true
+   }
+  },
+  "characters_no_deflecting_including_invisible": {
+   "index": 12,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "FilterDescriptionTID": "TID_TARGETS_AIR_AND_GROUND",
+    "FilterTags": "NO_CHECKAVOIDANCE,NO_CHECKCOLLISIONS,DEFLECTING_PROJECTILES,WARP",
+    "Filters": [
+     "Hidden",
+     "Underground",
+     "DashImmune",
+     "Dragging",
+     "Cloning",
+     "NoHitpointComponent"
+    ],
+    "MatchTeamEnemy": true,
+    "MatchTypeCharacters": true
+   }
+  },
+  "default_targets_including_invisible": {
+   "index": 13,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "FilterDescriptionTID": "TID_TARGETS_AIR_AND_GROUND",
+    "FilterTags": "NO_CHECKAVOIDANCE,NO_CHECKCOLLISIONS,UNTARGETABLE",
+    "Filters": [
+     "Hidden",
+     "Underground",
+     "Cloning",
+     "NoHitpointComponent"
+    ],
+    "MatchTeamEnemy": true,
+    "MatchTypeCharacters": true
+   }
+  },
+  "default_targets_no_towers_including_invisible": {
+   "index": 14,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "FilterDescriptionTID": "TID_TARGETS_AIR_AND_GROUND",
+    "FilterTags": "NO_CHECKAVOIDANCE,NO_CHECKCOLLISIONS,UNTARGETABLE",
+    "Filters": [
+     "Hidden",
+     "Underground",
+     "Cloning",
+     "NoHitpointComponent",
+     "Towers"
+    ],
+    "MatchTeamEnemy": true,
+    "MatchTypeCharacters": true
+   }
+  },
+  "default_character_targets_no_buildings": {
+   "index": 15,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "FilterTags": "NO_CHECKAVOIDANCE,NO_CHECKCOLLISIONS,UNTARGETABLE",
+    "Filters": [
+     "Hidden",
+     "Underground",
+     "Buildings",
+     "DashImmune",
+     "Dragging",
+     "Cloning",
+     "Jumping",
+     "Invisible",
+     "NoHitpointComponent"
+    ],
+    "MatchTeamEnemy": true,
+    "MatchTypeCharacters": true
+   }
+  },
+  "DefaultCharacterTargetsOwnTeam": {
+   "index": 16,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "FilterDescriptionTID": "TID_TARGETS_AIR_AND_GROUND",
+    "FilterTags": "NO_CHECKAVOIDANCE,NO_CHECKCOLLISIONS",
+    "Filters": [
+     "Hidden",
+     "Underground",
+     "DashImmune",
+     "Dragging",
+     "Cloning",
+     "Jumping",
+     "Invisible",
+     "NoHitpointComponent",
+     "Towers",
+     "Summoner"
+    ],
+    "MatchTeamOwn": true,
+    "MatchTypeCharacters": true
+   }
+  },
+  "friendly_troops_for_chef_giant_buffer": {
+   "index": 17,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "FilterTags": "NO_GIANTBUFFER_CHEF_ENCHANTMENT",
+    "Filters": [
+     "Buildings",
+     "Hidden",
+     "NoHitpointComponent",
+     "Summoner",
+     "PrincessTowers"
+    ],
+    "MatchTeamOwn": true,
+    "MatchTypeCharacters": true
+   }
+  },
+  "friendly_skeletons_can_be_dead": {
+   "index": 18,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "FilterDead": false,
+    "Filters": [
+     "NoHitpointComponent",
+     "Summoner",
+     "PrincessTowers",
+     "Clones"
+    ],
+    "IncludeCharactersWithData": [
+     "Witch_EV1_Healing_Skeleton"
+    ],
+    "MatchTeamOwn": true,
+    "MatchTypeCharacters": true
+   }
+  },
+  "friendly_troop_no_buildings": {
+   "index": 19,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "Filters": [
+     "Buildings",
+     "Summoner",
+     "PrincessTowers"
+    ],
+    "MatchTeamOwn": true,
+    "MatchTypeCharacters": true
+   }
+  },
+  "clone": {
+   "index": 20,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "Filters": [
+     "Buildings",
+     "Summoner",
+     "PrincessTowers",
+     "Clones",
+     "Underground"
+    ],
+    "MatchTeamOwn": true,
+    "MatchTypeCharacters": true
+   }
+  },
+  "friendly_troop": {
+   "index": 21,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "Filters": [
+     "Summoner",
+     "PrincessTowers"
+    ],
+    "MatchTeamOwn": true,
+    "MatchTypeCharacters": true
+   }
+  },
+  "all_friendly_troops": {
+   "index": 22,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "MatchTeamOwn": true,
+    "MatchTypeCharacters": true
+   }
+  },
+  "all_characters_from_both_teams": {
+   "index": 23,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "FilterDescriptionTID": "TID_TARGETS_AIR_AND_GROUND",
+    "FilterTags": "NO_CHECKAVOIDANCE,NO_CHECKCOLLISIONS",
+    "Filters": [
+     "Buildings",
+     "Hidden",
+     "Dragging",
+     "Cloning",
+     "Jumping",
+     "NoHitpointComponent",
+     "Towers",
+     "Summoner"
+    ],
+    "MatchTeamEnemy": true,
+    "MatchTeamOwn": true,
+    "MatchTypeCharacters": true
+   }
+  },
+  "enemy_troops_no_dash": {
+   "index": 24,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "FilterDescriptionTID": "TID_TARGETS_AIR_AND_GROUND",
+    "FilterTags": "NO_CHECKAVOIDANCE,NO_CHECKCOLLISIONS,DASHING",
+    "Filters": [
+     "Buildings",
+     "Summoner",
+     "PrincessTowers",
+     "Underground",
+     "Cloning",
+     "NoHitpointComponent"
+    ],
+    "MatchTeamEnemy": true,
+    "MatchTypeCharacters": true
+   }
+  },
+  "enemy_troops_for_vines": {
+   "index": 25,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "FilterDescriptionTID": "TID_TARGETS_AIR_AND_GROUND",
+    "FilterTags": "NO_CHECKAVOIDANCE,NO_CHECKCOLLISIONS,UNTARGETABLE",
+    "Filters": [
+     "Underground",
+     "NoHitpointComponent",
+     "DashImmune"
+    ],
+    "MatchTeamEnemy": true,
+    "MatchTypeCharacters": true
+   }
+  },
+  "skeleton_army_general": {
+   "index": 26,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "IncludeCharactersWithData": [
+     "SkeletonArmy_EV1_General"
+    ],
+    "MatchTeamEnemy": false,
+    "MatchTeamOwn": true,
+    "MatchTypeCharacters": true
+   }
+  },
+  "skeleton_army_spectral": {
+   "index": 27,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "IncludeCharactersWithData": [
+     "SkeletonArmy_EV1_Spectral"
+    ],
+    "MatchTeamEnemy": false,
+    "MatchTeamOwn": true,
+    "MatchTypeCharacters": true
+   }
+  },
+  "OnlyGoblinDemolisher": {
+   "index": 28,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "IncludeCharactersWithData": [
+     "GoblinDemolisher"
+    ],
+    "MatchTeamEnemy": false,
+    "MatchTeamOwn": true,
+    "MatchTypeCharacters": true
+   }
+  },
+  "Enemy_Characters_No_Buildings_Or_Towers": {
+   "index": 29,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "FilterTags": "NO_CHECKAVOIDANCE,NO_CHECKCOLLISIONS,DASHING,UNTARGETABLE,DISABLE_PHYSICAL_INTERACTIONS_WITH_OBJECTS",
+    "Filters": [
+     "Hidden",
+     "Underground",
+     "Buildings",
+     "DashImmune",
+     "Dragging",
+     "Cloning",
+     "Jumping",
+     "Invisible",
+     "NoHitpointComponent",
+     "Towers"
+    ],
+    "MatchTeamEnemy": true,
+    "MatchTypeCharacters": true
+   }
+  },
+  "GroundCharacterTargets_TeamOwn": {
+   "index": 30,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "FilterTags": "NO_CHECKAVOIDANCE,NO_CHECKCOLLISIONS",
+    "Filters": [
+     "Hidden",
+     "Underground",
+     "DashImmune",
+     "Dragging",
+     "Cloning",
+     "Jumping",
+     "Flying",
+     "Invisible",
+     "NoHitpointComponent"
+    ],
+    "MatchTeamOwn": true,
+    "MatchTypeCharacters": true
+   }
+  },
+  "CommonAreaDamageFilter": {
+   "index": 31,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "FilterDescriptionTID": "TID_TARGETS_AIR_AND_GROUND",
+    "FilterTags": "NO_CHECKAVOIDANCE,NO_CHECKCOLLISIONS",
+    "Filters": [
+     "Hidden",
+     "Underground",
+     "NoHitpointComponent",
+     "DashImmune"
+    ],
+    "MatchTeamEnemy": true,
+    "MatchTypeCharacters": true
+   }
+  },
+  "CommonAreaDamageGround": {
+   "index": 32,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "FilterTags": "NO_CHECKAVOIDANCE,NO_CHECKCOLLISIONS",
+    "Filters": [
+     "Hidden",
+     "Underground",
+     "DashImmune",
+     "Dragging",
+     "Jumping",
+     "Flying",
+     "NoHitpointComponent"
+    ],
+    "MatchTeamEnemy": true,
+    "MatchTypeCharacters": true
+   }
+  },
+  "EnemyTowersOnly": {
+   "index": 33,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "FilterDead": false,
+    "MatchTeamEnemy": true,
+    "MatchTowers": true
+   }
+  },
+  "aeo_enemy_affects_hidden": {
+   "index": 34,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "FilterDescriptionTID": "TID_TARGETS_AIR_AND_GROUND",
+    "FilterTags": "NO_CHECKAVOIDANCE,NO_CHECKCOLLISIONS",
+    "Filters": [
+     "Underground",
+     "NoHitpointComponent",
+     "DashImmune"
+    ],
+    "MatchTeamEnemy": true,
+    "MatchTypeCharacters": true
+   }
+  },
+  "aeo_enemy_ground_affects_hidden": {
+   "index": 35,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "FilterTags": "NO_CHECKAVOIDANCE,NO_CHECKCOLLISIONS",
+    "Filters": [
+     "Flying",
+     "Underground",
+     "NoHitpointComponent"
+    ],
+    "MatchTeamEnemy": true,
+    "MatchTypeCharacters": true
+   }
+  },
+  "aeo_enemy_no_buildings": {
+   "index": 36,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "FilterDescriptionTID": "TID_TARGETS_AIR_AND_GROUND",
+    "FilterTags": "NO_CHECKAVOIDANCE,NO_CHECKCOLLISIONS",
+    "Filters": [
+     "Buildings",
+     "Hidden",
+     "Underground",
+     "NoHitpointComponent"
+    ],
+    "MatchTeamEnemy": true,
+    "MatchTypeCharacters": true
+   }
+  },
+  "aeo_enemy_no_crown_towers": {
+   "index": 37,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "FilterDescriptionTID": "TID_TARGETS_AIR_AND_GROUND",
+    "FilterTags": "NO_CHECKAVOIDANCE,NO_CHECKCOLLISIONS",
+    "Filters": [
+     "PrincessTowers",
+     "Hidden",
+     "Underground",
+     "NoHitpointComponent"
+    ],
+    "MatchTeamEnemy": true,
+    "MatchTypeCharacters": true
+   }
+  },
+  "aeo_enemy_no_buildings_no_crown_towers": {
+   "index": 38,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "FilterTags": "NO_CHECKAVOIDANCE,NO_CHECKCOLLISIONS",
+    "Filters": [
+     "Buildings",
+     "PrincessTowers",
+     "Hidden",
+     "Underground",
+     "NoHitpointComponent"
+    ],
+    "MatchTeamEnemy": true,
+    "MatchTypeCharacters": true
+   }
+  },
+  "aeo_dummy_no_targets": {
+   "index": 39,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "Filters": [
+     "NoHitpointComponent"
+    ]
+   }
+  },
+  "aeo_all_affects_hidden": {
+   "index": 40,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "FilterDescriptionTID": "TID_TARGETS_AIR_AND_GROUND",
+    "FilterTags": "NO_CHECKAVOIDANCE,NO_CHECKCOLLISIONS",
+    "Filters": [
+     "Underground",
+     "NoHitpointComponent"
+    ],
+    "MatchTeamEnemy": true,
+    "MatchTeamOwn": true,
+    "MatchTypeCharacters": true
+   }
+  },
+  "aeo_enemy_no_buildings_affects_hidden": {
+   "index": 41,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "FilterDescriptionTID": "TID_TARGETS_AIR_AND_GROUND",
+    "FilterTags": "NO_CHECKAVOIDANCE,NO_CHECKCOLLISIONS",
+    "Filters": [
+     "Buildings",
+     "Underground",
+     "NoHitpointComponent"
+    ],
+    "MatchTeamEnemy": true,
+    "MatchTypeCharacters": true
+   }
+  },
+  "aeo_own_no_buildings_affects_hidden": {
+   "index": 42,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "FilterDescriptionTID": "TID_TARGETS_AIR_AND_GROUND",
+    "FilterTags": "NO_CHECKAVOIDANCE,NO_CHECKCOLLISIONS",
+    "Filters": [
+     "Buildings",
+     "Underground",
+     "NoHitpointComponent"
+    ],
+    "MatchTeamOwn": true,
+    "MatchTypeCharacters": true
+   }
+  },
+  "aeo_enemy_ground": {
+   "index": 43,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "FilterTags": "NO_CHECKAVOIDANCE,NO_CHECKCOLLISIONS",
+    "Filters": [
+     "Hidden",
+     "Underground",
+     "DashImmune",
+     "NoHitpointComponent",
+     "Flying"
+    ],
+    "MatchTeamEnemy": true,
+    "MatchTypeCharacters": true
+   }
+  },
+  "BarbarianKing_Pull_Filter": {
+   "index": 44,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "FilterTags": "NO_CHECKAVOIDANCE,NO_CHECKCOLLISIONS,UNTARGETABLE,DASHING",
+    "Filters": [
+     "Hidden",
+     "Underground",
+     "NoHitpointComponent",
+     "DashImmune"
+    ],
+    "MatchTeamEnemy": true,
+    "MatchTypeCharacters": true
+   }
+  },
+  "BarbarianKing_Damage_Filter": {
+   "index": 45,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "FilterTags": "NO_CHECKAVOIDANCE,NO_CHECKCOLLISIONS,UNTARGETABLE",
+    "Filters": [
+     "Hidden",
+     "Underground",
+     "NoHitpointComponent",
+     "DashImmune"
+    ],
+    "MatchTeamEnemy": true,
+    "MatchTypeCharacters": true
+   }
+  },
+  "skeletonking_resurrectable": {
+   "index": 46,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "FilterDead": false,
+    "Filters": [
+     "Buildings",
+     "Clones",
+     "IgnoreResurrect"
+    ],
+    "MatchTeamEnemy": true,
+    "MatchTeamOwn": true,
+    "MatchTypeCharacters": true
+   }
+  },
+  "ronin_parry_included": {
+   "index": 47,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "IncludeCharactersWithData": [
+     "ThreeMusketeer_Rework_Character_1",
+     "ThreeMusketeer_Rework_Character_2",
+     "ThreeMusketeer_Rework_Character_3"
+    ],
+    "MatchTeamEnemy": true,
+    "MatchTypeCharacters": true
+   }
+  },
+  "TombstoneHero_tombstone_visual_filter": {
+   "index": 48,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "Filters": [
+     "Summoner",
+     "PrincessTowers",
+     "Clones"
+    ],
+    "IncludeCharactersWithData": [
+     "TombstoneHero_visual_dummy"
+    ],
+    "MatchTeamOwn": true,
+    "MatchTypeCharacters": true
+   }
+  },
+  "Tombstone_hero_either_monster_exists": {
+   "index": 49,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "Filters": [
+     "Summoner",
+     "PrincessTowers",
+     "Clones"
+    ],
+    "IncludeCharactersWithData": [
+     "TombstoneHero_Monster_Active",
+     "TombstoneHero_Monster_Passive"
+    ],
+    "MatchTeamOwn": true,
+    "MatchTypeCharacters": true
+   }
+  },
+  "Tombstone_hero_OnlyPassiveMonster_Filter": {
+   "index": 50,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "Filters": [
+     "Summoner",
+     "PrincessTowers",
+     "Clones"
+    ],
+    "IncludeCharactersWithData": [
+     "TombstoneHero_Monster_Passive"
+    ],
+    "MatchTeamOwn": true,
+    "MatchTypeCharacters": true
+   }
+  },
+  "Tombstone_hero_kill_filter": {
+   "index": 51,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "Filters": [
+     "Summoner",
+     "PrincessTowers",
+     "Clones"
+    ],
+    "IncludeCharactersWithData": [
+     "TombstoneHero_Monster_Active"
+    ],
+    "MatchTeamOwn": true,
+    "MatchTypeCharacters": true
+   }
+  },
+  "Tombstone_hero_tombstone_finder": {
+   "index": 52,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "Filters": [
+     "Summoner",
+     "PrincessTowers",
+     "Clones"
+    ],
+    "IncludeCharactersWithData": [
+     "TombstoneHero"
+    ],
+    "MatchTeamOwn": true,
+    "MatchTypeCharacters": true
+   }
+  },
+  "ArcherQueen_EV1_friendly_troop_no_self": {
+   "index": 53,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "Filters": [
+     "Summoner",
+     "PrincessTowers",
+     "Self"
+    ],
+    "MatchTeamOwn": true,
+    "MatchTypeCharacters": true
+   }
+  },
+  "aeo_all_no_buildings_no_crown_towers": {
+   "index": 54,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "FilterTags": "NO_CHECKAVOIDANCE,NO_CHECKCOLLISIONS",
+    "Filters": [
+     "Buildings",
+     "PrincessTowers",
+     "Hidden",
+     "Underground",
+     "Cloning",
+     "NoHitpointComponent"
+    ],
+    "MatchTeamEnemy": true,
+    "MatchTeamOwn": true,
+    "MatchTypeCharacters": true
+   }
+  },
+  "IceWizardHero_FreezeAeo_filter": {
+   "index": 55,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "Base": "FILTER.aeo_enemy_affects_hidden",
+    "FilterDescriptionTID": "TID_TARGETS_AIR_AND_GROUND",
+    "FilterIfNotBuffed": [
+     "IceWizardHero_FreezeBuff"
+    ],
+    "FilterIfNotBuffedConditions": [
+     "CreatedByChecker"
+    ],
+    "FilterTags": "NO_CHECKAVOIDANCE,NO_CHECKCOLLISIONS",
+    "Filters": [
+     "Underground",
+     "NoHitpointComponent",
+     "DashImmune"
+    ],
+    "MatchTeamEnemy": true,
+    "MatchTypeCharacters": true
+   }
+  },
+  "IceWizardHero_resolver_filter": {
+   "index": 56,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "FilterDescriptionTID": "TID_TARGETS_AIR_AND_GROUND",
+    "FilterIfNotBuffed": [
+     "IceWizardHeroCold",
+     "IceWizardHeroSlow"
+    ],
+    "FilterIfNotBuffedConditions": [
+     "CreatedByChecker"
+    ],
+    "FilterTags": "NO_CHECKAVOIDANCE,NO_CHECKCOLLISIONS",
+    "Filters": [
+     "Hidden",
+     "Underground",
+     "Cloning",
+     "NoHitpointComponent"
+    ],
+    "MatchTeamEnemy": true,
+    "MatchTypeCharacters": true
+   }
+  },
+  "IceWizardHero_cube_death_filter": {
+   "index": 57,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "FilterDead": false,
+    "MatchSelf": true,
+    "MatchTeamOwn": true,
+    "MatchTypeCharacters": true
+   }
+  },
+  "MinionGiant_filter": {
+   "index": 58,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "Filters": [
+     "Hidden",
+     "Invisible",
+     "Underground",
+     "Buildings"
+    ],
+    "IncludeCharactersWithData": [
+     "Minion"
+    ],
+    "MatchTeamOwn": true,
+    "MatchTypeCharacters": true
+   }
+  },
+  "Rocket_2026_buildings": {
+   "index": 59,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "MatchTeamEnemy": true,
+    "MatchTowers": true,
+    "MatchTypeBuildings": true
+   }
+  },
+  "Rocket_2026_morph_troops": {
+   "index": 60,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "Filters": [
+     "Buildings",
+     "Towers"
+    ],
+    "MatchTeamEnemy": true,
+    "MatchTeamOwn": true,
+    "MatchTypeCharacters": true
+   }
+  },
+  "AngryBarbarian_crazy_2_object_filter": {
+   "index": 61,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "IncludeCharactersWithData": [
+     "AngryBarbarians_crazy_2"
+    ],
+    "MatchTeamOwn": true,
+    "MatchTypeCharacters": true
+   }
+  },
+  "iDrag_chaos_1_resolver": {
+   "index": 62,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "Filters": [
+     "Underground",
+     "Invisible",
+     "Self"
+    ],
+    "MatchBuildings": true,
+    "MatchTeamEnemy": true,
+    "MatchTeamOwn": true,
+    "MatchTowers": true,
+    "MatchTypeCharacters": true
+   }
+  },
+  "iDrag_chaos_1_resolver_normal_attack": {
+   "index": 63,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "Filters": [
+     "Underground",
+     "Invisible",
+     "Self"
+    ],
+    "MatchTeamEnemy": true,
+    "MatchTypeCharacters": true
+   }
+  },
+  "ronin_crazy_1_filter": {
+   "index": 64,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "MatchTeamOwn": true,
+    "MatchTypeBuildings": true,
+    "MatchTypeCharacters": true
+   }
+  },
+  "tesla_crazy_3_chain_attack_filter": {
+   "index": 65,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "FilterDescriptionTID": "TID_TARGETS_AIR_AND_GROUND",
+    "FilterTags": "NO_CHECKAVOIDANCE,NO_CHECKCOLLISIONS",
+    "Filters": [
+     "Hidden",
+     "Underground",
+     "Cloning",
+     "Invisible"
+    ],
+    "MatchTeamEnemy": true,
+    "MatchTowers": true,
+    "MatchTypeBuildings": true,
+    "MatchTypeCharacters": true
+   }
+  },
+  "ThreeMusketeers_crazy_2_object_filter": {
+   "index": 66,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "IncludeCharactersWithData": [
+     "ThreeMusketeers_crazy_2_1",
+     "ThreeMusketeers_crazy_2_2",
+     "ThreeMusketeers_crazy_2_3"
+    ],
+    "MatchTeamOwn": true,
+    "MatchTypeCharacters": true
+   }
+  },
+  "zap_crazy_on_attack_action_filter": {
+   "index": 67,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "Filters": [
+     "Towers",
+     "Hidden",
+     "Underground",
+     "DashImmune",
+     "Cloning",
+     "NoHitpointComponent"
+    ],
+    "MatchTeamEnemy": true,
+    "MatchTypeBuildings": true,
+    "MatchTypeCharacters": true
+   }
+  },
+  "friendly_troops_for_rune_giant": {
+   "index": 68,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "ExcludeCharactersWithData": [
+     "Wallbreaker",
+     "Wallbreaker_EV1",
+     "Wallbreaker_mini",
+     "FireSpirits",
+     "IceSpirits",
+     "IceSpirits_EV1",
+     "ElectroSpirit",
+     "HealSpirit",
+     "SkeletonBalloon",
+     "SkeletonBalloon_EV1",
+     "SuspiciousBush",
+     "BattleRam",
+     "GoblinDemolisher_kamikaze_form"
+    ],
+    "FilterTags": "NO_GIANTBUFFER_CHEF_ENCHANTMENT",
+    "Filters": [
+     "Buildings",
+     "Hidden",
+     "NoHitpointComponent",
+     "Summoner",
+     "PrincessTowers"
+    ],
+    "MatchTeamOwn": true,
+    "MatchTypeCharacters": true
+   }
+  },
+  "Balloon_crazy_2_filter": {
+   "index": 69,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "FilterDescriptionTID": "TID_TARGETS_AIR_AND_GROUND",
+    "FilterTags": "NO_CHECKAVOIDANCE,NO_CHECKCOLLISIONS,UNTARGETABLE",
+    "Filters": [
+     "Hidden",
+     "Underground",
+     "Cloning",
+     "Invisible",
+     "Flying",
+     "NoHitpointComponent",
+     "Towers"
+    ],
+    "MatchTeamEnemy": true,
+    "MatchTypeCharacters": true
+   }
+  },
+  "BattleHealer_cannon_cart_filter": {
+   "index": 70,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "Base": "FILTER.BattleHealer_crazy_1_filter",
+    "FilterDead": false,
+    "FilterDescriptionTID": "TID_TARGETS_AIR_AND_GROUND",
+    "FilterTags": "NO_CHECKAVOIDANCE,NO_CHECKCOLLISIONS",
+    "Filters": [
+     "Towers",
+     "Hidden",
+     "Underground",
+     "Cloning",
+     "Invisible",
+     "NoHitpointComponent",
+     "Clones"
+    ],
+    "IncludeCharactersWithData": [
+     "BrokenCannon",
+     "BrokenCannon_crazy_3",
+     "BrokenCannon_crazy_L"
+    ],
+    "MatchTeamEnemy": true,
+    "MatchTeamOwn": true,
+    "MatchTypeCharacters": true
+   }
+  },
+  "BattleHealer_crazy_1_filter": {
+   "index": 71,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "FilterDead": false,
+    "FilterDescriptionTID": "TID_TARGETS_AIR_AND_GROUND",
+    "FilterTags": "NO_CHECKAVOIDANCE,NO_CHECKCOLLISIONS",
+    "Filters": [
+     "Buildings",
+     "Towers",
+     "Hidden",
+     "Underground",
+     "Cloning",
+     "Invisible",
+     "NoHitpointComponent",
+     "Clones"
+    ],
+    "MatchTeamEnemy": true,
+    "MatchTeamOwn": true,
+    "MatchTypeCharacters": true
+   }
+  },
+  "BattleHealer_crazy_2_filter": {
+   "index": 72,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "FilterDescriptionTID": "TID_TARGETS_AIR_AND_GROUND",
+    "FilterTags": "NO_CHECKAVOIDANCE,NO_CHECKCOLLISIONS",
+    "Filters": [
+     "Hidden",
+     "Underground",
+     "Cloning",
+     "Invisible",
+     "NoHitpointComponent"
+    ],
+    "MatchTeamEnemy": false,
+    "MatchTeamOwn": true,
+    "MatchTypeCharacters": true
+   }
+  },
+  "BombTower_crazy_1_filter": {
+   "index": 73,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "FilterDescriptionTID": "TID_TARGETS_AIR_AND_GROUND",
+    "FilterTags": "NO_CHECKAVOIDANCE,NO_CHECKCOLLISIONS",
+    "Filters": [
+     "Flying",
+     "Hidden",
+     "Underground",
+     "Cloning",
+     "Invisible",
+     "NoHitpointComponent"
+    ],
+    "MatchTeamEnemy": true,
+    "MatchTypeBuildings": true,
+    "MatchTypeCharacters": true
+   }
+  },
+  "Bowler_crazy_2_chain_filter": {
+   "index": 74,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "FilterTags": "NO_CHECKAVOIDANCE,NO_CHECKCOLLISIONS,UNTARGETABLE",
+    "Filters": [
+     "Hidden",
+     "Underground",
+     "Cloning",
+     "NoHitpointComponent",
+     "Flying"
+    ],
+    "MatchTeamEnemy": true,
+    "MatchTypeCharacters": true
+   }
+  },
+  "ElectroDragon_crazy_2_filter": {
+   "index": 75,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "FilterDescriptionTID": "TID_TARGETS_AIR_AND_GROUND",
+    "FilterTags": "NO_CHECKAVOIDANCE,NO_CHECKCOLLISIONS",
+    "Filters": [
+     "Hidden",
+     "Underground",
+     "Cloning",
+     "Invisible",
+     "NoHitpointComponent"
+    ],
+    "MatchTeamEnemy": true,
+    "MatchTowers": true,
+    "MatchTypeBuildings": true,
+    "MatchTypeCharacters": true
+   }
+  },
+  "GoblinMachine_crazy_2_filter": {
+   "index": 76,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "FilterDescriptionTID": "TID_TARGETS_AIR_AND_GROUND",
+    "FilterTags": "NO_CHECKAVOIDANCE,NO_CHECKCOLLISIONS",
+    "Filters": [
+     "Hidden",
+     "Underground",
+     "Cloning",
+     "Invisible",
+     "NoHitpointComponent"
+    ],
+    "MatchTeamEnemy": true,
+    "MatchTypeCharacters": true
+   }
+  },
+  "Lightning_crazy3_filter": {
+   "index": 77,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "FilterDescriptionTID": "TID_TARGETS_AIR_AND_GROUND",
+    "FilterIfNotBuffed": [
+     "Lightning_crazy3_register_buff"
+    ],
+    "FilterIfNotBuffedConditions": [
+     "CreatedByChecker"
+    ],
+    "FilterTags": "NO_CHECKAVOIDANCE,NO_CHECKCOLLISIONS",
+    "Filters": [
+     "Hidden",
+     "Underground",
+     "Cloning",
+     "Invisible",
+     "NoHitpointComponent"
+    ],
+    "MatchBuildings": true,
+    "MatchTeamEnemy": true,
+    "MatchTowers": true,
+    "MatchTypeCharacters": true
+   }
+  },
+  "Tornado_crazy1_filter": {
+   "index": 78,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "FilterDescriptionTID": "TID_TARGETS_AIR_AND_GROUND",
+    "FilterTags": "NO_CHECKAVOIDANCE,NO_CHECKCOLLISIONS",
+    "Filters": [
+     "Underground",
+     "Cloning",
+     "Invisible",
+     "NoHitpointComponent"
+    ],
+    "MatchTeamEnemy": true,
+    "MatchTeamOwn": true,
+    "MatchTowers": true,
+    "MatchTypeAoe": true,
+    "MatchTypeBuildings": true,
+    "MatchTypeCharacters": true
+   }
+  },
+  "AngryBarbarian_crazy_L_object_filter": {
+   "index": 79,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "IncludeCharactersWithData": [
+     "AngryBarbarians_crazy_L",
+     "AngryBarbarians_crazy_L_Ev1",
+     "AngryBarbarians_crazy_L_mini"
+    ],
+    "MatchTeamOwn": true,
+    "MatchTypeCharacters": true
+   }
+  },
+  "BattleHealer_crazy_L_buff_filter": {
+   "index": 80,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "FilterDescriptionTID": "TID_TARGETS_AIR_AND_GROUND",
+    "FilterTags": "NO_CHECKAVOIDANCE,NO_CHECKCOLLISIONS",
+    "Filters": [
+     "Hidden",
+     "Underground",
+     "Cloning",
+     "Invisible",
+     "NoHitpointComponent"
+    ],
+    "MatchTeamEnemy": false,
+    "MatchTeamOwn": true,
+    "MatchTypeCharacters": true
+   }
+  },
+  "BattleHealer_crazy_L_clone_filter": {
+   "index": 81,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "FilterDead": false,
+    "FilterDescriptionTID": "TID_TARGETS_AIR_AND_GROUND",
+    "FilterTags": "NO_CHECKAVOIDANCE,NO_CHECKCOLLISIONS",
+    "Filters": [
+     "Buildings",
+     "Towers",
+     "Hidden",
+     "Underground",
+     "Cloning",
+     "Invisible",
+     "NoHitpointComponent",
+     "Clones"
+    ],
+    "MatchTeamEnemy": true,
+    "MatchTeamOwn": true,
+    "MatchTypeCharacters": true
+   }
+  },
+  "BombTower_crazy_L_filter": {
+   "index": 82,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "FilterDescriptionTID": "TID_TARGETS_AIR_AND_GROUND",
+    "FilterTags": "NO_CHECKAVOIDANCE,NO_CHECKCOLLISIONS",
+    "Filters": [
+     "Flying",
+     "Hidden",
+     "Underground",
+     "Cloning",
+     "Invisible",
+     "NoHitpointComponent"
+    ],
+    "MatchTeamEnemy": true,
+    "MatchTypeBuildings": true,
+    "MatchTypeCharacters": true
+   }
+  },
+  "iDrag_chaos_L_resolver": {
+   "index": 83,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "Filters": [
+     "Underground",
+     "Invisible",
+     "Self",
+     "Towers"
+    ],
+    "MatchTeamEnemy": true,
+    "MatchTeamOwn": true,
+    "MatchTypeCharacters": true
+   }
+  },
+  "iDrag_chaos_L_resolver_normal_attack": {
+   "index": 84,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "Filters": [
+     "Underground",
+     "Invisible",
+     "Self"
+    ],
+    "MatchTeamEnemy": true,
+    "MatchTypeCharacters": true
+   }
+  },
+  "LogProjectileRolling_crazy_L_damage_filter": {
+   "index": 85,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "Filters": [
+     "Self"
+    ],
+    "MatchTeamOwn": true,
+    "MatchTypeProjectiles": true
+   }
+  },
+  "ronin_crazy_L_filter": {
+   "index": 86,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "MatchTeamOwn": true,
+    "MatchTypeBuildings": true,
+    "MatchTypeCharacters": true
+   }
+  },
+  "Skeleton_chaos_L_king_filter": {
+   "index": 87,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "Filters": [
+     "PrincessTowers"
+    ],
+    "MatchTeamOwn": true,
+    "MatchTowers": true
+   }
+  },
+  "ThreeMusketeers_crazy_L_object_filter": {
+   "index": 88,
+   "class": "LogicGameObjectFilterData",
+   "columns": {
+    "IncludeCharactersWithData": [
+     "ThreeMusketeers_crazy_L_1",
+     "ThreeMusketeers_crazy_L_2",
+     "ThreeMusketeers_crazy_L_3",
+     "ThreeMusketeers_crazy_L_4"
+    ],
+    "MatchTeamOwn": true,
+    "MatchTypeCharacters": true
+   }
+  }
+ }
+}

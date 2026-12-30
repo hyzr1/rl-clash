@@ -1,0 +1,382 @@
+{
+ "table": "spawn_groups",
+ "id": 158,
+ "version": "17.456.261210",
+ "content_sha": "68fd183ca597b6745fe238f12111055900b92717",
+ "rows": {
+  "King_PrincessTowers": {
+   "index": 0,
+   "class": "LogicGameObjectSpawnGroupData",
+   "columns": {
+    "Objects": [
+     {
+      "Data": "KingTower",
+      "x": 18,
+      "y": 6
+     },
+     {
+      "Data": "PrincessTower",
+      "x": 7,
+      "y": 13
+     },
+     {
+      "Data": "PrincessTower",
+      "x": 29,
+      "y": 13
+     }
+    ]
+   }
+  },
+  "King_PrincessTowers2v2": {
+   "index": 1,
+   "class": "LogicGameObjectSpawnGroupData",
+   "columns": {
+    "Objects": [
+     {
+      "Data": "KingTower",
+      "x": 14,
+      "y": 6
+     },
+     {
+      "Data": "PrincessTower",
+      "x": 7,
+      "y": 13
+     }
+    ]
+   }
+  },
+  "Heist": {
+   "index": 2,
+   "class": "LogicGameObjectSpawnGroupData",
+   "columns": {
+    "Objects": [
+     {
+      "Data": "HeistStorage",
+      "x": 18,
+      "y": 6
+     }
+    ]
+   }
+  },
+  "King_CannonTowers": {
+   "index": 3,
+   "class": "LogicGameObjectSpawnGroupData",
+   "columns": {
+    "Objects": [
+     {
+      "Data": "KingTower",
+      "x": 18,
+      "y": 6
+     },
+     {
+      "Data": "Cannoneer",
+      "x": 7,
+      "y": 13
+     },
+     {
+      "Data": "Cannoneer",
+      "x": 29,
+      "y": 13
+     }
+    ]
+   }
+  },
+  "King_CannonTowers2v2": {
+   "index": 4,
+   "class": "LogicGameObjectSpawnGroupData",
+   "columns": {
+    "Objects": [
+     {
+      "Data": "KingTower",
+      "x": 14,
+      "y": 6
+     },
+     {
+      "Data": "Cannoneer",
+      "x": 7,
+      "y": 13
+     }
+    ]
+   }
+  },
+  "King_KnifeTowers": {
+   "index": 5,
+   "class": "LogicGameObjectSpawnGroupData",
+   "columns": {
+    "Objects": [
+     {
+      "Data": "KingTower",
+      "x": 18,
+      "y": 6
+     },
+     {
+      "Data": "DaggerDuchess",
+      "x": 7,
+      "y": 13
+     },
+     {
+      "Data": "DaggerDuchess",
+      "x": 29,
+      "y": 13
+     }
+    ]
+   }
+  },
+  "King_KnifeTowers2v2": {
+   "index": 6,
+   "class": "LogicGameObjectSpawnGroupData",
+   "columns": {
+    "Objects": [
+     {
+      "Data": "KingTower",
+      "x": 14,
+      "y": 6
+     },
+     {
+      "Data": "DaggerDuchess",
+      "x": 7,
+      "y": 13
+     }
+    ]
+   }
+  },
+  "BattleGround_Spawnblocker": {
+   "index": 7,
+   "class": "LogicGameObjectSpawnGroupData",
+   "columns": {
+    "Objects": [
+     {
+      "Data": "BattleGround_Spawnblocker",
+      "x": 18,
+      "y": 6
+     }
+    ]
+   }
+  },
+  "GoblinQueen_SpawnAbility": {
+   "index": 8,
+   "class": "LogicGameObjectSpawnGroupData",
+   "columns": {
+    "Objects": [
+     {
+      "Data": "GoblinQueenTower",
+      "x": 18,
+      "y": 6
+     },
+     {
+      "Data": "GoblinQueenSecondaryTower",
+      "x": 7,
+      "y": 13
+     },
+     {
+      "Data": "GoblinQueenSecondaryTower",
+      "x": 29,
+      "y": 13
+     }
+    ]
+   }
+  },
+  "GoblinQueen_SpawnAbility2v2": {
+   "index": 9,
+   "class": "LogicGameObjectSpawnGroupData",
+   "columns": {
+    "Objects": [
+     {
+      "Data": "GoblinQueenTower",
+      "x": 14,
+      "y": 6
+     },
+     {
+      "Data": "GoblinQueenSecondaryTower",
+      "x": 7,
+      "y": 13
+     }
+    ]
+   }
+  },
+  "Event_GoblinBush_Spawner": {
+   "index": 10,
+   "class": "LogicGameObjectSpawnGroupData",
+   "columns": {
+    "Objects": [
+     {
+      "Data": "Event_BushSpawner",
+      "x": 18,
+      "y": 6
+     }
+    ]
+   }
+  },
+  "Event_SpawnMelee": {
+   "index": 11,
+   "class": "LogicGameObjectSpawnGroupData",
+   "columns": {
+    "Objects": [
+     {
+      "Data": "KingTower_SpawnMelee",
+      "x": 18,
+      "y": 6
+     },
+     {
+      "Data": "PrincessTower",
+      "x": 7,
+      "y": 13
+     },
+     {
+      "Data": "PrincessTower",
+      "x": 29,
+      "y": 13
+     }
+    ]
+   }
+  },
+  "202410_Event_Spooky_Chess": {
+   "index": 12,
+   "class": "LogicGameObjectSpawnGroupData",
+   "columns": {
+    "Objects": [
+     {
+      "Data": "KingTower_SpookyChess",
+      "x": 21,
+      "y": 4
+     },
+     {
+      "Data": "PrincessTower_SpookyChess",
+      "x": 15,
+      "y": 4
+     },
+     {
+      "Data": "AxeManTower_SpookyChess",
+      "x": 10,
+      "y": 4
+     },
+     {
+      "Data": "AxeManTower_SpookyChess",
+      "x": 26,
+      "y": 4
+     },
+     {
+      "Data": "DarkPrinceTower_SpookyChess",
+      "x": 6,
+      "y": 4
+     },
+     {
+      "Data": "DarkPrinceTower_SpookyChess",
+      "x": 30,
+      "y": 4
+     },
+     {
+      "Data": "BombTower_chess",
+      "x": 2,
+      "y": 4
+     },
+     {
+      "Data": "BombTower_chess",
+      "x": 34,
+      "y": 4
+     }
+    ]
+   }
+  },
+  "Event_Gift_Delivery": {
+   "index": 13,
+   "class": "LogicGameObjectSpawnGroupData",
+   "columns": {
+    "Objects": [
+     {
+      "Data": "KingTower_Gift_Delivery",
+      "x": 18,
+      "y": 6
+     },
+     {
+      "Data": "PrincessTower",
+      "x": 7,
+      "y": 13
+     },
+     {
+      "Data": "PrincessTower",
+      "x": 29,
+      "y": 13
+     }
+    ]
+   }
+  },
+  "AllRandom_SpawnGroup": {
+   "index": 14,
+   "class": "LogicGameObjectSpawnGroupData",
+   "columns": {
+    "Objects": [
+     {
+      "Data": "KingTower_AllRandom",
+      "x": 15,
+      "y": 3
+     }
+    ]
+   }
+  },
+  "King_ChefTowers": {
+   "index": 15,
+   "class": "LogicGameObjectSpawnGroupData",
+   "columns": {
+    "Objects": [
+     {
+      "Data": "KingTower",
+      "x": 18,
+      "y": 6
+     },
+     {
+      "Data": "ChefTower",
+      "x": 7,
+      "y": 13
+     },
+     {
+      "Data": "ChefTower",
+      "x": 29,
+      "y": 13
+     }
+    ]
+   }
+  },
+  "King_ChefTowers2v2": {
+   "index": 16,
+   "class": "LogicGameObjectSpawnGroupData",
+   "columns": {
+    "Objects": [
+     {
+      "Data": "KingTower",
+      "x": 14,
+      "y": 6
+     },
+     {
+      "Data": "ChefTower",
+      "x": 7,
+      "y": 13
+     }
+    ]
+   }
+  },
+  "AllRandom_Princess_SpawnGroup": {
+   "index": 17,
+   "class": "LogicGameObjectSpawnGroupData",
+   "columns": {
+    "Objects": [
+     {
+      "Data": "PrincessTower",
+      "x": 7,
+      "y": 13
+     },
+     {
+      "Data": "PrincessTower",
+      "x": 29,
+      "y": 13
+     },
+     {
+      "Data": "DummyKingTowerAnarchy",
+      "x": 18,
+      "y": 6
+     }
+    ]
+   }
+  }
+ }
+}

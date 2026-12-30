@@ -1,0 +1,274 @@
+{
+ "table": "shapes",
+ "id": 191,
+ "version": "17.456.261210",
+ "content_sha": "68fd183ca597b6745fe238f12111055900b92717",
+ "rows": {
+  "dummy": {
+   "index": 0,
+   "class": "LogicRectangleShapeData",
+   "columns": {
+    "ClassType": "Rectangle"
+   }
+  },
+  "BarbarianKing_Pull_Shape": {
+   "index": 1,
+   "class": "LogicCircleShapeData",
+   "columns": {
+    "ClassType": "Circle",
+    "Radius": 5500,
+    "StatsTags": {
+     "Radius": "pull_radius"
+    }
+   }
+  },
+  "GoldenKnight_Charge_Shape": {
+   "index": 2,
+   "class": "LogicCircleShapeData",
+   "columns": {
+    "ClassType": "Circle",
+    "Radius": 5000
+   }
+  },
+  "BabyDragon_EV1_wind_aeo_shape": {
+   "index": 3,
+   "class": "LogicRectangleShapeData",
+   "columns": {
+    "ClassType": "Rectangle",
+    "Height": 9000,
+    "StatsTags": {
+     "Width": "width",
+     "Height": "height"
+    },
+    "Width": 8000
+   }
+  },
+  "GiantHero_Slap_Shape": {
+   "index": 4,
+   "class": "LogicCircleShapeData",
+   "columns": {
+    "ClassType": "Circle",
+    "Radius": 2500
+   }
+  },
+  "GiantHero_LandingAEO_Shape": {
+   "index": 5,
+   "class": "LogicCircleShapeData",
+   "columns": {
+    "ClassType": "Circle",
+    "Radius": 1000
+   }
+  },
+  "IceGolemiteHero_AEO_Shape": {
+   "index": 6,
+   "class": "LogicCircleShapeData",
+   "columns": {
+    "ClassType": "Circle",
+    "Radius": 4000,
+    "StatsTags": {
+     "Radius": "storm_radius"
+    }
+   }
+  },
+  "MegaMinion_hero_shape": {
+   "index": 7,
+   "class": "LogicGlobalShapeData",
+   "columns": {
+    "ClassType": "Global"
+   }
+  },
+  "BalloonHero_Skeletrooper_Range_Shape": {
+   "index": 8,
+   "class": "LogicCircleShapeData",
+   "columns": {
+    "ClassType": "Circle",
+    "Radius": 6500,
+    "StatsTags": {
+     "Radius": "ability_range"
+    }
+   }
+  },
+  "ValkyrieHero_Charge_Shape": {
+   "index": 9,
+   "class": "LogicCircleShapeData",
+   "columns": {
+    "CheckOrigin": true,
+    "ClassType": "Circle",
+    "Radius": 5000,
+    "StatsTags": {
+     "Radius": "ability_range"
+    }
+   }
+  },
+  "IceWizardHero_resolver_shape": {
+   "index": 10,
+   "class": "LogicGlobalShapeData",
+   "columns": {
+    "ClassType": "Global"
+   }
+  },
+  "MinionGiant_easter_egg_shape": {
+   "index": 11,
+   "class": "LogicConeShapeData",
+   "columns": {
+    "Angle": 83,
+    "AngleOffset": 180,
+    "ClassType": "Cone",
+    "Radius": 2500,
+    "UseGameObjectDirection": true
+   }
+  },
+  "Assassin_crazy_1_shape": {
+   "index": 12,
+   "class": "LogicCircleShapeData",
+   "columns": {
+    "ClassType": "Circle",
+    "Radius": 9000
+   }
+  },
+  "Assassin_crazy_2_shape": {
+   "index": 13,
+   "class": "LogicCircleShapeData",
+   "columns": {
+    "ClassType": "Circle",
+    "Radius": 6000
+   }
+  },
+  "iDrag_chaos_1_shape": {
+   "index": 14,
+   "class": "LogicGlobalShapeData",
+   "columns": {
+    "ClassType": "Global"
+   }
+  },
+  "iDrag_chaos_1_shape_normal_attack": {
+   "index": 15,
+   "class": "LogicCircleShapeData",
+   "columns": {
+    "ClassType": "Circle",
+    "Radius": 3500
+   }
+  },
+  "ronin_crazy_1_shape": {
+   "index": 16,
+   "class": "LogicGlobalShapeData",
+   "columns": {
+    "ClassType": "Global"
+   }
+  },
+  "zap_crazy_on_attack_action_shape": {
+   "index": 17,
+   "class": "LogicCircleShapeData",
+   "columns": {
+    "ClassType": "Circle",
+    "Radius": 2500
+   }
+  },
+  "Balloon_crazy_2_shape": {
+   "index": 18,
+   "class": "LogicGlobalShapeData",
+   "columns": {
+    "ClassType": "Global"
+   }
+  },
+  "BattleHealer_crazy_2_shape": {
+   "index": 19,
+   "class": "LogicCircleShapeData",
+   "columns": {
+    "ClassType": "Circle",
+    "Radius": 2500
+   }
+  },
+  "BombTower_crazy_1_shape": {
+   "index": 20,
+   "class": "LogicCircleShapeData",
+   "columns": {
+    "ClassType": "Circle",
+    "Radius": 15000
+   }
+  },
+  "ElectroDragon_crazy_2_shape": {
+   "index": 21,
+   "class": "LogicCircleShapeData",
+   "columns": {
+    "ClassType": "Circle",
+    "Radius": 6000
+   }
+  },
+  "GoblinMachine_crazy_2_shape": {
+   "index": 22,
+   "class": "LogicCircleShapeData",
+   "columns": {
+    "ClassType": "Circle",
+    "Radius": 5000
+   }
+  },
+  "Lightning_crazy3_shape": {
+   "index": 23,
+   "class": "LogicGlobalShapeData",
+   "columns": {
+    "ClassType": "Global"
+   }
+  },
+  "Tornado_crazy1_shape": {
+   "index": 24,
+   "class": "LogicCircleShapeData",
+   "columns": {
+    "ClassType": "Circle",
+    "Radius": 7000
+   }
+  },
+  "BattleHealer_crazy_L_buff_shape": {
+   "index": 25,
+   "class": "LogicCircleShapeData",
+   "columns": {
+    "ClassType": "Circle",
+    "Radius": 2500
+   }
+  },
+  "BombTower_crazy_L_shape": {
+   "index": 26,
+   "class": "LogicCircleShapeData",
+   "columns": {
+    "ClassType": "Circle",
+    "Radius": 15000
+   }
+  },
+  "iDrag_chaos_L_shape": {
+   "index": 27,
+   "class": "LogicGlobalShapeData",
+   "columns": {
+    "ClassType": "Global"
+   }
+  },
+  "iDrag_chaos_L_shape_normal_attack": {
+   "index": 28,
+   "class": "LogicCircleShapeData",
+   "columns": {
+    "ClassType": "Circle",
+    "Radius": 3500
+   }
+  },
+  "LogProjectileRolling_crazy_L_damage_shape": {
+   "index": 29,
+   "class": "LogicGlobalShapeData",
+   "columns": {
+    "ClassType": "Global"
+   }
+  },
+  "ronin_crazy_L_shape": {
+   "index": 30,
+   "class": "LogicGlobalShapeData",
+   "columns": {
+    "ClassType": "Global"
+   }
+  },
+  "Skeleton_chaos_L_king_shape": {
+   "index": 31,
+   "class": "LogicGlobalShapeData",
+   "columns": {
+    "ClassType": "Global"
+   }
+  }
+ }
+}

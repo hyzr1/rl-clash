@@ -1,0 +1,557 @@
+{
+ "table": "game_tags",
+ "id": "game tags/0",
+ "version": "17.456.261210",
+ "content_sha": "68fd183ca597b6745fe238f12111055900b92717",
+ "rows": {
+  "MOVING": {
+   "index": 0,
+   "class": null,
+   "columns": {
+    "Description": "",
+    "Name": "MOVING",
+    "Note": ""
+   }
+  },
+  "JUMPING": {
+   "index": 1,
+   "class": null,
+   "columns": {
+    "Description": "",
+    "Name": "JUMPING",
+    "Note": ""
+   }
+  },
+  "DASHING": {
+   "index": 2,
+   "class": null,
+   "columns": {
+    "Description": "",
+    "Name": "DASHING",
+    "Note": "Implemented"
+   }
+  },
+  "CHARGING": {
+   "index": 3,
+   "class": null,
+   "columns": {
+    "Description": "",
+    "Name": "CHARGING",
+    "Note": "Implemented"
+   }
+  },
+  "PATHFINDING": {
+   "index": 4,
+   "class": null,
+   "columns": {
+    "Description": "",
+    "Name": "PATHFINDING",
+    "Note": ""
+   }
+  },
+  "ATTACKING": {
+   "index": 5,
+   "class": null,
+   "columns": {
+    "Description": "",
+    "Name": "ATTACKING",
+    "Note": ""
+   }
+  },
+  "NO_MOVE": {
+   "index": 6,
+   "class": null,
+   "columns": {
+    "Description": "",
+    "Name": "NO_MOVE",
+    "Note": "Implemented"
+   }
+  },
+  "NO_JUMP": {
+   "index": 7,
+   "class": null,
+   "columns": {
+    "Description": "",
+    "Name": "NO_JUMP",
+    "Note": ""
+   }
+  },
+  "NO_DASH": {
+   "index": 8,
+   "class": null,
+   "columns": {
+    "Description": "",
+    "Name": "NO_DASH",
+    "Note": ""
+   }
+  },
+  "NO_CHARGE": {
+   "index": 9,
+   "class": null,
+   "columns": {
+    "Description": "",
+    "Name": "NO_CHARGE",
+    "Note": ""
+   }
+  },
+  "NO_ATTACK": {
+   "index": 10,
+   "class": null,
+   "columns": {
+    "Description": "",
+    "Name": "NO_ATTACK",
+    "Note": "Implemented"
+   }
+  },
+  "NO_TARGET": {
+   "index": 11,
+   "class": null,
+   "columns": {
+    "Description": "",
+    "Name": "NO_TARGET",
+    "Note": ""
+   }
+  },
+  "LOCK_TARGET": {
+   "index": 12,
+   "class": null,
+   "columns": {
+    "Description": "",
+    "Name": "LOCK_TARGET",
+    "Note": ""
+   }
+  },
+  "NO_SPAWNTIMER": {
+   "index": 13,
+   "class": null,
+   "columns": {
+    "Description": "Equivalent to ModifySpawnTimer, back compatibility tag, it will be removed",
+    "Name": "NO_SPAWNTIMER",
+    "Note": "Implemented"
+   }
+  },
+  "NO_CHECKCOLLISIONS": {
+   "index": 14,
+   "class": null,
+   "columns": {
+    "Description": "Disable MoveComponent check collisions",
+    "Name": "NO_CHECKCOLLISIONS",
+    "Note": "Implemented"
+   }
+  },
+  "NO_CHECKAVOIDANCE": {
+   "index": 15,
+   "class": null,
+   "columns": {
+    "Description": "Disable MoveComponent check avoidance",
+    "Name": "NO_CHECKAVOIDANCE",
+    "Note": "Implemented"
+   }
+  },
+  "NO_BUFFS": {
+   "index": 16,
+   "class": null,
+   "columns": {
+    "Description": "New buffs are ignored",
+    "Name": "NO_BUFFS",
+    "Note": "Implemented"
+   }
+  },
+  "NO_PUSHED_BY_ENEMY": {
+   "index": 17,
+   "class": null,
+   "columns": {
+    "Description": "Unit is not pushed by enemies (only walking ground units)",
+    "Name": "NO_PUSHED_BY_ENEMY",
+    "Note": "Implemented"
+   }
+  },
+  "NO_SHADOW": {
+   "index": 18,
+   "class": null,
+   "columns": {
+    "Description": "If the tag is active the character will not have a shadow (temp tag?)",
+    "Name": "NO_SHADOW",
+    "Note": "Implemented"
+   }
+  },
+  "STOP_FREEZE": {
+   "index": 19,
+   "class": null,
+   "columns": {
+    "Description": "If the tag is active Global Freeze is disabled (event December 2023)",
+    "Name": "STOP_FREEZE",
+    "Note": ""
+   }
+  },
+  "INACTIVE": {
+   "index": 20,
+   "class": null,
+   "columns": {
+    "Description": "Character is not activated and will not attack, (eg king tower)",
+    "Name": "INACTIVE",
+    "Note": ""
+   }
+  },
+  "ACTIVATING": {
+   "index": 21,
+   "class": null,
+   "columns": {
+    "Description": "Character is in process of activating, will not yet attack but will play activation animation",
+    "Name": "ACTIVATING",
+    "Note": ""
+   }
+  },
+  "HAS_SHIELD": {
+   "index": 22,
+   "class": null,
+   "columns": {
+    "Description": "Character has all or some shield hitpoints left",
+    "Name": "HAS_SHIELD",
+    "Note": "Implemented"
+   }
+  },
+  "TAKING_DAMAGE": {
+   "index": 23,
+   "class": null,
+   "columns": {
+    "Description": "Character did take damage in the previous tick",
+    "Name": "TAKING_DAMAGE",
+    "Note": "Implemented"
+   }
+  },
+  "HIDDEN": {
+   "index": 24,
+   "class": null,
+   "columns": {
+    "Description": "Character is hidden",
+    "Name": "HIDDEN",
+    "Note": "Functional, but not used in all cases. Implemented when character is captured by evo cards"
+   }
+  },
+  "ABILITY_DISABLED": {
+   "index": 25,
+   "class": null,
+   "columns": {
+    "Description": "Executing champion ability is completely disabled and the button is greyed out.",
+    "Name": "ABILITY_DISABLED",
+    "Note": "Functional, but not used in all cases. Implemented when character is captured by evo cards"
+   }
+  },
+  "BUILDING_DEATH_SPAWN_FIND_LOCATION": {
+   "index": 26,
+   "class": null,
+   "columns": {
+    "Description": "If this character has a death spawn, it will need to find a location for itself. Used for better positioning",
+    "Name": "BUILDING_DEATH_SPAWN_FIND_LOCATION",
+    "Note": "Implemented"
+   }
+  },
+  "ABILITY_ACTIVATION": {
+   "index": 27,
+   "class": null,
+   "columns": {
+    "Description": "Play ability activation animation",
+    "Name": "ABILITY_ACTIVATION",
+    "Note": "Implemented"
+   }
+  },
+  "ABILITY_READY": {
+   "index": 28,
+   "class": null,
+   "columns": {
+    "Description": "Play ability ready animation",
+    "Name": "ABILITY_READY",
+    "Note": "Implemented"
+   }
+  },
+  "ABILITY_POSTPONED": {
+   "index": 29,
+   "class": null,
+   "columns": {
+    "Description": "Executing champion ability is currently postponed until the tag is no longer set.",
+    "Name": "ABILITY_POSTPONED",
+    "Note": "Implemented"
+   }
+  },
+  "UNIT_CUSTOM_TAG_1": {
+   "index": 30,
+   "class": null,
+   "columns": {
+    "Description": "Used for very specific and contained cases",
+    "Name": "UNIT_CUSTOM_TAG_1",
+    "Note": "In use by only 1 evo. Should be replaced by blackboard eventually. Used by 1 champion also"
+   }
+  },
+  "NO_SUMMON": {
+   "index": 31,
+   "class": null,
+   "columns": {
+    "Description": "Character can not summon others (does not affect death spawns)",
+    "Name": "NO_SUMMON",
+    "Note": "Implemented for evo cards"
+   }
+  },
+  "SUPERKNIGHT_SHIELD_ON": {
+   "index": 32,
+   "class": null,
+   "columns": {
+    "Description": "Shield AEO is on",
+    "Name": "SUPERKNIGHT_SHIELD_ON",
+    "Note": ""
+   }
+  },
+  "SPAWNED_PEKKA": {
+   "index": 33,
+   "class": null,
+   "columns": {
+    "Description": "Spawn Melee Event, When Pekka is spawned to set tag for Mega knight",
+    "Name": "SPAWNED_PEKKA",
+    "Note": ""
+   }
+  },
+  "SPAWNED_MK": {
+   "index": 34,
+   "class": null,
+   "columns": {
+    "Description": "Spawn Melee Event, When Mega knight is spawned to set tag for Pekka",
+    "Name": "SPAWNED_MK",
+    "Note": ""
+   }
+  },
+  "NO_SPECIAL_ATTACK": {
+   "index": 35,
+   "class": null,
+   "columns": {
+    "Description": "Character is not allowed to use their special attack while this is active",
+    "Name": "NO_SPECIAL_ATTACK",
+    "Note": "Implemented"
+   }
+  },
+  "DEFLECTING_PROJECTILES": {
+   "index": 36,
+   "class": null,
+   "columns": {
+    "Description": "Character is deflecting projectiles",
+    "Name": "DEFLECTING_PROJECTILES",
+    "Note": "Implemented"
+   }
+  },
+  "HAS_CAPTURE": {
+   "index": 37,
+   "class": null,
+   "columns": {
+    "Description": "Character has captured another character",
+    "Name": "HAS_CAPTURE",
+    "Note": "Implemented"
+   }
+  },
+  "COMBAT_DISABLED": {
+   "index": 38,
+   "class": null,
+   "columns": {
+    "Description": "Character's combat component is disabled for any reason",
+    "Name": "COMBAT_DISABLED",
+    "Note": "Implemented"
+   }
+  },
+  "FORCE_IS_GROUND": {
+   "index": 39,
+   "class": null,
+   "columns": {
+    "Description": "Character is forced to be a ground unit for the duration",
+    "Name": "FORCE_IS_GROUND",
+    "Note": "Implemented"
+   }
+  },
+  "NO_PUSHBACK": {
+   "index": 40,
+   "class": null,
+   "columns": {
+    "Description": "No pushbacks are allowed to this unit",
+    "Name": "NO_PUSHBACK",
+    "Note": "Implemented, note: forced pushbacks still go through"
+   }
+  },
+  "NO_DAMAGE": {
+   "index": 41,
+   "class": null,
+   "columns": {
+    "Description": "Game object doesnt suffer any damage",
+    "Name": "NO_DAMAGE",
+    "Note": "Implemented, note: flag returns false on LogicHitpointComponent::takeDamage function"
+   }
+  },
+  "GIANTBUFFER_ENCHANTMENT": {
+   "index": 42,
+   "class": null,
+   "columns": {
+    "Description": "",
+    "Name": "GIANTBUFFER_ENCHANTMENT",
+    "Note": ""
+   }
+  },
+  "NO_GIANTBUFFER_CHEF_ENCHANTMENT": {
+   "index": 43,
+   "class": null,
+   "columns": {
+    "Description": "Used to filter units that can’t be enchanted by GiantBuffer or Chef (maybe generalize later)",
+    "Name": "NO_GIANTBUFFER_CHEF_ENCHANTMENT",
+    "Note": ""
+   }
+  },
+  "FORCE_IS_AIR": {
+   "index": 44,
+   "class": null,
+   "columns": {
+    "Description": "Character is forced to be a air (ie flying) troop for the duration",
+    "Name": "FORCE_IS_AIR",
+    "Note": "Implemented"
+   }
+  },
+  "CAPTURED": {
+   "index": 45,
+   "class": null,
+   "columns": {
+    "Description": "Character is captured by LogicActionCaptureCharacter",
+    "Name": "CAPTURED",
+    "Note": "Implemented"
+   }
+  },
+  "DISABLE_PHYSICAL_INTERACTIONS_WITH_OBJECTS": {
+   "index": 46,
+   "class": null,
+   "columns": {
+    "Description": "Character's collisions and avoidance with other game objects is disabled",
+    "Name": "DISABLE_PHYSICAL_INTERACTIONS_WITH_OBJECTS",
+    "Note": "Implemented"
+   }
+  },
+  "FURNACE_STOP_QUICK_SPAWN": {
+   "index": 47,
+   "class": null,
+   "columns": {
+    "Description": "Used to signal furnace evolution to stop its quick spawn",
+    "Name": "FURNACE_STOP_QUICK_SPAWN",
+    "Note": ""
+   }
+  },
+  "FURNACE_DELAY_NORMAL_SPAWN": {
+   "index": 48,
+   "class": null,
+   "columns": {
+    "Description": "Used to signal furnace evolution to delay its normal spawn",
+    "Name": "FURNACE_DELAY_NORMAL_SPAWN",
+    "Note": ""
+   }
+  },
+  "ABILITY_CASTED": {
+   "index": 49,
+   "class": null,
+   "columns": {
+    "Description": "Set when a champion/hero card cast the ability. Only set on the exact same tick of the cast",
+    "Name": "ABILITY_CASTED",
+    "Note": ""
+   }
+  },
+  "CASTING_ABILITY": {
+   "index": 50,
+   "class": null,
+   "columns": {
+    "Description": "Enabled while character is in ability casting state, ie has started the cast",
+    "Name": "CASTING_ABILITY",
+    "Note": ""
+   }
+  },
+  "UNTARGETABLE": {
+   "index": 51,
+   "class": null,
+   "columns": {
+    "Description": "This is make the object not beeing a valid target to other objects",
+    "Name": "UNTARGETABLE",
+    "Note": ""
+   }
+  },
+  "NO_PUSHED_BY_ALLY": {
+   "index": 52,
+   "class": null,
+   "columns": {
+    "Description": "Unit is not pushed by allies (only walking ground units)",
+    "Name": "NO_PUSHED_BY_ALLY",
+    "Note": "Implemented"
+   }
+  },
+  "AVOIDANCE_AS_OBSTACLE": {
+   "index": 53,
+   "class": null,
+   "columns": {
+    "Description": "Unit behaves in avoidance checks as if it had no movement component, but they can still be pushedback by unchecked pushbacks",
+    "Name": "AVOIDANCE_AS_OBSTACLE",
+    "Note": "Implemented"
+   }
+  },
+  "ABILITY_COOLDOWN_PAUSED": {
+   "index": 54,
+   "class": null,
+   "columns": {
+    "Description": "While active champion ability cooldown is not ticked down / will not progress",
+    "Name": "ABILITY_COOLDOWN_PAUSED",
+    "Note": "Implemented"
+   }
+  },
+  "WARP": {
+   "index": 55,
+   "class": null,
+   "columns": {
+    "Description": "Active while game object is warping at a constant speed.",
+    "Name": "WARP",
+    "Note": "Implemented"
+   }
+  },
+  "NO_CLONE": {
+   "index": 56,
+   "class": null,
+   "columns": {
+    "Description": "While active this object cant be cloned",
+    "Name": "NO_CLONE",
+    "Note": "Implemented"
+   }
+  },
+  "NO_MOVE_ALLOW_ATTRACT": {
+   "index": 57,
+   "class": null,
+   "columns": {
+    "Description": "While unit will not move on it's own but can still be affected by things like tornado",
+    "Name": "NO_MOVE_ALLOW_ATTRACT",
+    "Note": "Implemented"
+   }
+  },
+  "ABILITY_PENDING": {
+   "index": 58,
+   "class": null,
+   "columns": {
+    "Description": "Ability is pending and waiting for manual activation.",
+    "Name": "ABILITY_PENDING",
+    "Note": "Implemented"
+   }
+  },
+  "UNKILLABLE": {
+   "index": 59,
+   "class": null,
+   "columns": {
+    "Description": "Character is not able to be reduced below 1 health",
+    "Name": "UNKILLABLE",
+    "Note": "Implemented"
+   }
+  },
+  "IGNORE_RANGE_EXTENSION_TO_KEEP_TARGET": {
+   "index": 60,
+   "class": null,
+   "columns": {
+    "Description": "LogicCombatComponent will ignore the extra ruberband margin to keep target",
+    "Name": "IGNORE_RANGE_EXTENSION_TO_KEEP_TARGET",
+    "Note": "Implemented"
+   }
+  }
+ }
+}

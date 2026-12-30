@@ -1,0 +1,8041 @@
+{
+ "table": "globals",
+ "id": 3,
+ "version": "17.456.261210",
+ "content_sha": "68fd183ca597b6745fe238f12111055900b92717",
+ "rows": {
+  "ALLIANCE_CREATE_COST": {
+   "index": 0,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "ALLIANCE_CREATE_COST",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 1000,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "STARTING_DIAMONDS": {
+   "index": 1,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "STARTING_DIAMONDS",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 100,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "CLAN_TOURNAMENT_ENABLED": {
+   "index": 2,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "CLAN_TOURNAMENT_ENABLED",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "ACHIEVEMENTS_ENABLED": {
+   "index": 3,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "ACHIEVEMENTS_ENABLED",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "MAX_MANA": {
+   "index": 4,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "MAX_MANA",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 10,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "K_FACTOR": {
+   "index": 5,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "K_FACTOR",
+    "NumberArray": [
+     60
+    ],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "K_FACTOR_THRESHOLDS": {
+   "index": 6,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "K_FACTOR_THRESHOLDS",
+    "NumberArray": [
+     0
+    ],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "K_FACTOR_GAMEROOM": {
+   "index": 7,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "K_FACTOR_GAMEROOM",
+    "NumberArray": [
+     60
+    ],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "K_FACTOR_GAMEROOM_THRESHOLDS": {
+   "index": 8,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "K_FACTOR_GAMEROOM_THRESHOLDS",
+    "NumberArray": [
+     0
+    ],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "MINIMUM_CHANGE_FOR_REAL_BATTLE": {
+   "index": 9,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "MINIMUM_CHANGE_FOR_REAL_BATTLE",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 1,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "TARGET_SCORE": {
+   "index": 10,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "TARGET_SCORE",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 2000,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "MINIMUM_SCORE": {
+   "index": 11,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "MINIMUM_SCORE",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 0,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "DAMAGE_NOTICE_TIME": {
+   "index": 12,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "DAMAGE_NOTICE_TIME",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 2000,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "PROTECTION_CAP_PERCENTAGE": {
+   "index": 13,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "PROTECTION_CAP_PERCENTAGE",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 100,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "PANIC_RUN_MIN_TIME": {
+   "index": 14,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "PANIC_RUN_MIN_TIME",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 1000,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "PANIC_RUN_MAX_TIME": {
+   "index": 15,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "PANIC_RUN_MAX_TIME",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 1500,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "PANIC_SPEED_MULTIPLIER": {
+   "index": 16,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "PANIC_SPEED_MULTIPLIER",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 175,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "MAX_MESSAGE_LENGTH": {
+   "index": 17,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "MAX_MESSAGE_LENGTH",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 256,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "MAX_ALLIANCE_MAIL_LENGTH": {
+   "index": 18,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "MAX_ALLIANCE_MAIL_LENGTH",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 256,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "MAX_TRADE_MESSAGE_LENGTH": {
+   "index": 19,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "MAX_TRADE_MESSAGE_LENGTH",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 40,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "ABILITY_COOLDOWN_MILLISECONDS": {
+   "index": 20,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "ABILITY_COOLDOWN_MILLISECONDS",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 1000,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "SPEED_UP_REQUEST_COST_PER_HOUR": {
+   "index": 21,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "SPEED_UP_REQUEST_COST_PER_HOUR",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 6,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "QUEST_REROLL_SPEED_UP_COST": {
+   "index": 22,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "QUEST_REROLL_SPEED_UP_COST",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 10,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "GAMBLE_PRICE_COOLDOWN_MINUTES": {
+   "index": 23,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "GAMBLE_PRICE_COOLDOWN_MINUTES",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 1380,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "TUTORIAL_MAX_SPELL_CAST_DISTANCE_TILES": {
+   "index": 24,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "TUTORIAL_MAX_SPELL_CAST_DISTANCE_TILES",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 6,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "SPEED_UP_FREE_SECONDS": {
+   "index": 25,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "SPEED_UP_FREE_SECONDS",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 0,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "RESOURCE_DIAMOND_COST_1": {
+   "index": 26,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "RESOURCE_DIAMOND_COST_1",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 1,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "RESOURCE_DIAMOND_COST_10": {
+   "index": 27,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "RESOURCE_DIAMOND_COST_10",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 1,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "RESOURCE_DIAMOND_COST_100": {
+   "index": 28,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "RESOURCE_DIAMOND_COST_100",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 8,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "RESOURCE_DIAMOND_COST_1000": {
+   "index": 29,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "RESOURCE_DIAMOND_COST_1000",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 60,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "RESOURCE_DIAMOND_COST_10000": {
+   "index": 30,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "RESOURCE_DIAMOND_COST_10000",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 500,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "RESOURCE_DIAMOND_COST_100000": {
+   "index": 31,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "RESOURCE_DIAMOND_COST_100000",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 4500,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "RESOURCE_DIAMOND_COST_1000000": {
+   "index": 32,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "RESOURCE_DIAMOND_COST_1000000",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 45000,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "MAX_RESOURCE_PURCHASE_SIZE": {
+   "index": 33,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "MAX_RESOURCE_PURCHASE_SIZE",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 1000000,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "ALLIANCE_SCORE_CONTRIBUTION_PERCENTAGE": {
+   "index": 34,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "ALLIANCE_SCORE_CONTRIBUTION_PERCENTAGE",
+    "NumberArray": [
+     50,
+     25,
+     12,
+     10,
+     3
+    ],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "STARTING_GOLD": {
+   "index": 35,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "STARTING_GOLD",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 100,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "ATTACK_FINISH_TIME_MS": {
+   "index": 36,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "ATTACK_FINISH_TIME_MS",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 250,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "BATTLE_PING_SAMPLE_SECONDS": {
+   "index": 37,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "BATTLE_PING_SAMPLE_SECONDS",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 15,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "EXTRA_BUFF_RADIUS": {
+   "index": 38,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "EXTRA_BUFF_RADIUS",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 2000,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "PVP_UNLOCKED_AT_LEVEL": {
+   "index": 39,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "PVP_UNLOCKED_AT_LEVEL",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 1,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "DAMAGE_INCREASE_PERCENT_PER_SPELL_LEVEL": {
+   "index": 40,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "DAMAGE_INCREASE_PERCENT_PER_SPELL_LEVEL",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 10,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "HITPOINT_INCREASE_PERCENT_PER_SPELL_LEVEL": {
+   "index": 41,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "HITPOINT_INCREASE_PERCENT_PER_SPELL_LEVEL",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 10,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "DAMAGE_INCREASE_PERCENT_PER_KING_LEVEL": {
+   "index": 42,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "DAMAGE_INCREASE_PERCENT_PER_KING_LEVEL",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 8,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "HITPOINT_INCREASE_PERCENT_PER_KING_LEVEL": {
+   "index": 43,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "HITPOINT_INCREASE_PERCENT_PER_KING_LEVEL",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 7,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "DAMAGE_INCREASE_PERCENT_PER_TOWER_LEVEL": {
+   "index": 44,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "DAMAGE_INCREASE_PERCENT_PER_TOWER_LEVEL",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 8,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "HITPOINT_INCREASE_PERCENT_PER_TOWER_LEVEL": {
+   "index": 45,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "HITPOINT_INCREASE_PERCENT_PER_TOWER_LEVEL",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 8,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "DAMAGE_INCREASE_PERCENT_PER_KING_LEVEL_AFTER_TOURNAMENTCAP": {
+   "index": 46,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "DAMAGE_INCREASE_PERCENT_PER_KING_LEVEL_AFTER_TOURNAMENTCAP",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 10,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "HITPOINT_INCREASE_PERCENT_PER_KING_LEVEL_AFTER_TOURNAMENTCAP": {
+   "index": 47,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "HITPOINT_INCREASE_PERCENT_PER_KING_LEVEL_AFTER_TOURNAMENTCAP",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 10,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "DAMAGE_INCREASE_PERCENT_PER_TOWER_LEVEL_AFTER_TOURNAMENTCAP": {
+   "index": 48,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "DAMAGE_INCREASE_PERCENT_PER_TOWER_LEVEL_AFTER_TOURNAMENTCAP",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 10,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "HITPOINT_INCREASE_PERCENT_PER_TOWER_LEVEL_AFTER_TOURNAMENTCAP": {
+   "index": 49,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "HITPOINT_INCREASE_PERCENT_PER_TOWER_LEVEL_AFTER_TOURNAMENTCAP",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 10,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "DAMAGE_INCREASE_PERCENT_PER_KING_LEVEL_AT_TOURNAMENTCAP": {
+   "index": 50,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "DAMAGE_INCREASE_PERCENT_PER_KING_LEVEL_AT_TOURNAMENTCAP",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 10,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "HITPOINT_INCREASE_PERCENT_PER_KING_LEVEL_AT_TOURNAMENTCAP": {
+   "index": 51,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "HITPOINT_INCREASE_PERCENT_PER_KING_LEVEL_AT_TOURNAMENTCAP",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 10,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "DAMAGE_INCREASE_PERCENT_PER_TOWER_LEVEL_AT_TOURNAMENTCAP": {
+   "index": 52,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "DAMAGE_INCREASE_PERCENT_PER_TOWER_LEVEL_AT_TOURNAMENTCAP",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 10,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "HITPOINT_INCREASE_PERCENT_PER_TOWER_LEVEL_AT_TOURNAMENTCAP": {
+   "index": 53,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "HITPOINT_INCREASE_PERCENT_PER_TOWER_LEVEL_AT_TOURNAMENTCAP",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 10,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "DAMAGE_INCREASE_PERCENT_PER_SPELL_LEVEL_AFTER_TOURNAMENTCAP": {
+   "index": 54,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "DAMAGE_INCREASE_PERCENT_PER_SPELL_LEVEL_AFTER_TOURNAMENTCAP",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 10,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "HITPOINT_INCREASE_PERCENT_PER_SPELL_LEVEL_AFTER_TOURNAMENTCAP": {
+   "index": 55,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "HITPOINT_INCREASE_PERCENT_PER_SPELL_LEVEL_AFTER_TOURNAMENTCAP",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 10,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "END_TIMER_ANIM_MS": {
+   "index": 56,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "END_TIMER_ANIM_MS",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 12000,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "MAX_CHEST_COUNT": {
+   "index": 57,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "MAX_CHEST_COUNT",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 4,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "MAX_CHESTS_OPENING": {
+   "index": 58,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "MAX_CHESTS_OPENING",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 1,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "EXTRA_CHEST_ENABLED": {
+   "index": 59,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "EXTRA_CHEST_ENABLED",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "CHEST_AUTO_OPENING": {
+   "index": 60,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "CHEST_AUTO_OPENING",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "RECORD_TOUCH_EVENTS": {
+   "index": 61,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "RECORD_TOUCH_EVENTS",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "RECORD_TOUCH_COORDINATES": {
+   "index": 62,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "RECORD_TOUCH_COORDINATES",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "CROWN_CHEST_COOLDOWN_HOURS": {
+   "index": 63,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "CROWN_CHEST_COOLDOWN_HOURS",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 24,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "CROWN_CHEST_CROWN_COUNT": {
+   "index": 64,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "CROWN_CHEST_CROWN_COUNT",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 10,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "MELEE_RANGE_LIMIT": {
+   "index": 65,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "MELEE_RANGE_LIMIT",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 1900,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "MELEE_RANGE_LIMIT_CLOSE": {
+   "index": 66,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "MELEE_RANGE_LIMIT_CLOSE",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 800,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "MELEE_RANGE_LIMIT_MEDIUM": {
+   "index": 67,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "MELEE_RANGE_LIMIT_MEDIUM",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 1200,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "REQUEST_SPELLS_COOLDOWN_MINUTES": {
+   "index": 68,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "REQUEST_SPELLS_COOLDOWN_MINUTES",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 420,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "EPIC_REQUEST_COUNT_ON_SUNDAY": {
+   "index": 69,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "EPIC_REQUEST_COUNT_ON_SUNDAY",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 1,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "STARTING_ARENA": {
+   "index": 70,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "STARTING_ARENA",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": "TrainingCamp"
+   }
+  },
+  "LEAVE_ALLIANCE_DONATION_COOLDOWN_MINUTES": {
+   "index": 71,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "LEAVE_ALLIANCE_DONATION_COOLDOWN_MINUTES",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 150,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "ALLIANCE_UNLOCK_EXP_LEVEL": {
+   "index": 72,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "ALLIANCE_UNLOCK_EXP_LEVEL",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 1,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "ALLIANCE_DONATION_UNLOCK_EXP_LEVEL": {
+   "index": 73,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "ALLIANCE_DONATION_UNLOCK_EXP_LEVEL",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 3,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "ALLIANCE_TRADE_UNLOCK_EXP_LEVEL": {
+   "index": 74,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "ALLIANCE_TRADE_UNLOCK_EXP_LEVEL",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 16,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "TUTORIAL_ARENA_MATCH_COUNT": {
+   "index": 75,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "TUTORIAL_ARENA_MATCH_COUNT",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 7,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "TUTORIAL_UPGRADE_COUNT": {
+   "index": 76,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "TUTORIAL_UPGRADE_COUNT",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 1,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "PRICE_LEGENDARY": {
+   "index": 77,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "PRICE_LEGENDARY",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 40000,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "PRICE_EPIC": {
+   "index": 78,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "PRICE_EPIC",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 1000,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "PRICE_RARE": {
+   "index": 79,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "PRICE_RARE",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 50,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "PRICE_COMMON": {
+   "index": 80,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "PRICE_COMMON",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 5,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "PRICE_INCREASE_LEGENDARY": {
+   "index": 81,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "PRICE_INCREASE_LEGENDARY",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 40000,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "PRICE_INCREASE_EPIC": {
+   "index": 82,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "PRICE_INCREASE_EPIC",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 1000,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "PRICE_INCREASE_RARE": {
+   "index": 83,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "PRICE_INCREASE_RARE",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 20,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "PRICE_INCREASE_COMMON": {
+   "index": 84,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "PRICE_INCREASE_COMMON",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 2,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "BUY_LIMIT_LEGENDARY": {
+   "index": 85,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "BUY_LIMIT_LEGENDARY",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 3,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "BUY_LIMIT_EPIC": {
+   "index": 86,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "BUY_LIMIT_EPIC",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 10,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "BUY_LIMIT_RARE": {
+   "index": 87,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "BUY_LIMIT_RARE",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 50,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "BUY_LIMIT_COMMON": {
+   "index": 88,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "BUY_LIMIT_COMMON",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 100,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "BIG_LIMIT": {
+   "index": 89,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "BIG_LIMIT",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 1000,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "SUPER_LIMIT": {
+   "index": 90,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "SUPER_LIMIT",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 50000,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "SHARE_REPLAY_COOLDOWN_SECS": {
+   "index": 91,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "SHARE_REPLAY_COOLDOWN_SECS",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 40,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "SHARE_TV_REPLAY_ENABLED": {
+   "index": 92,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "SHARE_TV_REPLAY_ENABLED",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "TEAM_MAIL_COOLDOWN_SECS": {
+   "index": 93,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "TEAM_MAIL_COOLDOWN_SECS",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 43200,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "CHALLENGE_MATCHES_ENABLED": {
+   "index": 94,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "CHALLENGE_MATCHES_ENABLED",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "TV_WEIGHT_TOP3_VS_TOP3": {
+   "index": 95,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "TV_WEIGHT_TOP3_VS_TOP3",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 200,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "TV_WEIGHT_TOP10_VS_TOP10": {
+   "index": 96,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "TV_WEIGHT_TOP10_VS_TOP10",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 150,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "TV_WEIGHT_TOP20_VS_TOP20": {
+   "index": 97,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "TV_WEIGHT_TOP20_VS_TOP20",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 120,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "TV_WEIGHT_TOP50_VS_TOP50": {
+   "index": 98,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "TV_WEIGHT_TOP50_VS_TOP50",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 110,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "TV_WEIGHT_OTHERS": {
+   "index": 99,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "TV_WEIGHT_OTHERS",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 100,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "TV_WEIGTH_NOT_UNDERDOG": {
+   "index": 100,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "TV_WEIGTH_NOT_UNDERDOG",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 70,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "TV_WEIGHT_WINNER_ONE_CROWN_BEHIND": {
+   "index": 101,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "TV_WEIGHT_WINNER_ONE_CROWN_BEHIND",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 90,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "TV_WEIGHT_DECREASE_WINNER_IN_HIGHER_LEVEL": {
+   "index": 102,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "TV_WEIGHT_DECREASE_WINNER_IN_HIGHER_LEVEL",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 20,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "ENABLE_TV_TROLL_CONSTRAINTS": {
+   "index": 103,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "ENABLE_TV_TROLL_CONSTRAINTS",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "TV_MAX_LEVEL_DIFFERENCE": {
+   "index": 104,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "TV_MAX_LEVEL_DIFFERENCE",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 2,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "TV_MAX_HIGH_TROPHY_DISTANCE_FROM_ARENA": {
+   "index": 105,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "TV_MAX_HIGH_TROPHY_DISTANCE_FROM_ARENA",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 600,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "DONATION_CAPACITY_LIMIT_COOLDOWN_HOURS": {
+   "index": 106,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "DONATION_CAPACITY_LIMIT_COOLDOWN_HOURS",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 24,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "DEVICE_LINK_CODE_LENGTH": {
+   "index": 107,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "DEVICE_LINK_CODE_LENGTH",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 12,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "DEVICE_LINK_CODE_VALID_SECONDS": {
+   "index": 108,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "DEVICE_LINK_CODE_VALID_SECONDS",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 120,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "RESET_SPELL_USAGE_COUNTER_MATCHES": {
+   "index": 109,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "RESET_SPELL_USAGE_COUNTER_MATCHES",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 10,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "FREE_CHEST_DIAMONDS": {
+   "index": 110,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "FREE_CHEST_DIAMONDS",
+    "NumberArray": [
+     2,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "CROWN_CHEST_DIAMONDS": {
+   "index": 111,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "CROWN_CHEST_DIAMONDS",
+    "NumberArray": [
+     2,
+     3,
+     2,
+     3,
+     2,
+     4,
+     2,
+     2,
+     2,
+     4,
+     2,
+     2,
+     3,
+     2,
+     2,
+     2,
+     2,
+     3,
+     3,
+     2,
+     3,
+     2,
+     3,
+     3
+    ],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "DISABLE_COMBAT_COMPONENT_ON_DEATH": {
+   "index": 112,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "DISABLE_COMBAT_COMPONENT_ON_DEATH",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "TOURNAMENT_MAX_EXP_LEVEL": {
+   "index": 113,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "TOURNAMENT_MAX_EXP_LEVEL",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 30,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "TOWER_SCALING_START_EXP_LEVEL": {
+   "index": 114,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "TOWER_SCALING_START_EXP_LEVEL",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 9,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "DEVICE_LINK_MAX_LEVEL_FOR_ACCOUNT_OVERRIDE": {
+   "index": 115,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "DEVICE_LINK_MAX_LEVEL_FOR_ACCOUNT_OVERRIDE",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 5,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "SORT_REWARDS_BY_RARITY": {
+   "index": 116,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "SORT_REWARDS_BY_RARITY",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "DAMAGE_FROM_ENABLED": {
+   "index": 117,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "DAMAGE_FROM_ENABLED",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "SUPER_CHEST_CHANCE": {
+   "index": 118,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "SUPER_CHEST_CHANCE",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 500,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "AVOID_WATER_ATTACK_POS": {
+   "index": 119,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "AVOID_WATER_ATTACK_POS",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "ALLOW_AOE_ATTACKS_WITHOUT_TARGET": {
+   "index": 120,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "ALLOW_AOE_ATTACKS_WITHOUT_TARGET",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "EXTRA_SIGHT_RANGE_TO_BUILDING": {
+   "index": 121,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "EXTRA_SIGHT_RANGE_TO_BUILDING",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 0,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "REFRESH_ARENA_IN_LOADING_FINISHED": {
+   "index": 122,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "REFRESH_ARENA_IN_LOADING_FINISHED",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "EXTRA_SIGHT_RANGE_TO_CROWN_TOWERS": {
+   "index": 123,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "EXTRA_SIGHT_RANGE_TO_CROWN_TOWERS",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 2000,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "MULTIPLE_DECKS_ENABLED": {
+   "index": 124,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "MULTIPLE_DECKS_ENABLED",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "MAX_BATTLE_REWARDS_PER_DAY": {
+   "index": 125,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "MAX_BATTLE_REWARDS_PER_DAY",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 20,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "IS_BATTLE_REWARD_COUNT_CAPPED": {
+   "index": 126,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "IS_BATTLE_REWARD_COUNT_CAPPED",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "SPECTATE_ENABLED": {
+   "index": 127,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "SPECTATE_ENABLED",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "ADD_CHARACTER_RANGE_TO_RADIUS": {
+   "index": 128,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "ADD_CHARACTER_RANGE_TO_RADIUS",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "CHEERING_ENABLED": {
+   "index": 129,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "CHEERING_ENABLED",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "SHOP_NEW_CARD_CHANCE": {
+   "index": 130,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "SHOP_NEW_CARD_CHANCE",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "ELDER_KICK_COOLDOWN": {
+   "index": 131,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "ELDER_KICK_COOLDOWN",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 1200,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "HEROES_ENABLED": {
+   "index": 132,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "HEROES_ENABLED",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "HERO_UNLOCK_AVATAR_SCORE": {
+   "index": 133,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "HERO_UNLOCK_AVATAR_SCORE",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 3800,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "GAMEROOM_UNLOCK_ARENA": {
+   "index": 134,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "GAMEROOM_UNLOCK_ARENA",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": "Arena3"
+   }
+  },
+  "MAX_GAME_ROOMS": {
+   "index": 135,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "MAX_GAME_ROOMS",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 1,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "GAME_ROOM_PREPARATION_TIMES": {
+   "index": 136,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "GAME_ROOM_PREPARATION_TIMES",
+    "NumberArray": [
+     3600
+    ],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "GAME_ROOM_DURATIONS": {
+   "index": 137,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "GAME_ROOM_DURATIONS",
+    "NumberArray": [
+     1800,
+     3600,
+     7200,
+     10800,
+     14400
+    ],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "GAMEROOM_JOIN_COOLDOWN_SECONDS": {
+   "index": 138,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "GAMEROOM_JOIN_COOLDOWN_SECONDS",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 86400,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "GAME_ROOM_TROPHY_LIMIT_PER_DURATION": {
+   "index": 139,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "GAME_ROOM_TROPHY_LIMIT_PER_DURATION",
+    "NumberArray": [
+     100,
+     100,
+     150,
+     200,
+     250
+    ],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "GAME_ROOM_CREATE_COST": {
+   "index": 140,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "GAME_ROOM_CREATE_COST",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 10,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "GAME_ROOM_CAPACITIES": {
+   "index": 141,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "GAME_ROOM_CAPACITIES",
+    "NumberArray": [
+     10,
+     50,
+     100,
+     200,
+     500,
+     1000
+    ],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "GAME_ROOM_GAMEMODES": {
+   "index": 142,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "GAME_ROOM_GAMEMODES",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [
+     "Tournament",
+     "DoubleElixir",
+     "TripleElixir_Tournament",
+     "Overtime_Tournament",
+     "DraftMode",
+     "DraftModeInsane",
+     "Draft_Competitive",
+     "Heist_Draft",
+     "RampUpElixirSpawnPigsMode_Tournament",
+     "RampUpElixirRageJacksMode_Tournament",
+     "RampUpElixirSpawnWBsMode_Tournament",
+     "RampUpElixirSpawnGhostMode_Tournament",
+     "ElixirCollectorCapture_Tournament",
+     "CaptureTheEgg_Tournament",
+     "Duel_1v1_Tournament",
+     "PickMode",
+     "Chaos_1v1_MegaDraft_All"
+    ],
+    "TextValue": ""
+   }
+  },
+  "GAME_ROOM_LEVEL_CAPS": {
+   "index": 143,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "GAME_ROOM_LEVEL_CAPS",
+    "NumberArray": [
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "GAME_ROOM_MAX_LOSSES": {
+   "index": 144,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "GAME_ROOM_MAX_LOSSES",
+    "NumberArray": [
+     0,
+     3,
+     4,
+     5
+    ],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "MIN_GAME_ROOM_CHEST_TIME": {
+   "index": 145,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "MIN_GAME_ROOM_CHEST_TIME",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 3,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "CARD_COUNT_FOR_MIN_GAME_ROOM_CHEST_TIME": {
+   "index": 146,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "CARD_COUNT_FOR_MIN_GAME_ROOM_CHEST_TIME",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 4,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "MAX_GAME_ROOM_CHEST_TIME": {
+   "index": 147,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "MAX_GAME_ROOM_CHEST_TIME",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 168,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "CARD_COUNT_FOR_MAX_GAME_ROOM_CHEST_TIME": {
+   "index": 148,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "CARD_COUNT_FOR_MAX_GAME_ROOM_CHEST_TIME",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 15000,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "CHEST_SPEED_UP_COST_PER_HOUR": {
+   "index": 149,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "CHEST_SPEED_UP_COST_PER_HOUR",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 6,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "GAME_ROOM_SPECTATE_ENABLED": {
+   "index": 150,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "GAME_ROOM_SPECTATE_ENABLED",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "GAME_ROOM_SPECTATE_NOT_JOINED_ENABLED": {
+   "index": 151,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "GAME_ROOM_SPECTATE_NOT_JOINED_ENABLED",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "GAME_ROOM_CHEST_AVERAGE_STACK_SIZE": {
+   "index": 152,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "GAME_ROOM_CHEST_AVERAGE_STACK_SIZE",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 50,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "GAME_ROOM_CHEST_MIN_DIFFERENT_CARDS": {
+   "index": 153,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "GAME_ROOM_CHEST_MIN_DIFFERENT_CARDS",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 5,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "GAME_ROOM_CHEST_MAX_DIFFERENT_CARDS": {
+   "index": 154,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "GAME_ROOM_CHEST_MAX_DIFFERENT_CARDS",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 20,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "SURVIVAL_CHEST_AVERAGE_STACK_SIZE": {
+   "index": 155,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "SURVIVAL_CHEST_AVERAGE_STACK_SIZE",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 20,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "SURVIVAL_CHEST_MIN_DIFFERENT_CARDS": {
+   "index": 156,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "SURVIVAL_CHEST_MIN_DIFFERENT_CARDS",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 3,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "SURVIVAL_CHEST_MAX_DIFFERENT_CARDS": {
+   "index": 157,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "SURVIVAL_CHEST_MAX_DIFFERENT_CARDS",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 10,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "SURVIVAL_GIVES_CROWNS": {
+   "index": 158,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "SURVIVAL_GIVES_CROWNS",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "SPECIAL_CHEST_STACK_EQUATION_ENABLED": {
+   "index": 159,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "SPECIAL_CHEST_STACK_EQUATION_ENABLED",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "SPECIAL_CHEST_STACK_EQUATION_DIVIDER": {
+   "index": 160,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "SPECIAL_CHEST_STACK_EQUATION_DIVIDER",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 3,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "SPECIAL_CHEST_STACK_EQUATION_MIN": {
+   "index": 161,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "SPECIAL_CHEST_STACK_EQUATION_MIN",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 3,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "SPECIAL_CHEST_STACK_EQUATION_MAX": {
+   "index": 162,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "SPECIAL_CHEST_STACK_EQUATION_MAX",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 20,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "CAP_SUMMONER_ACCURATE_MANA": {
+   "index": 163,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "CAP_SUMMONER_ACCURATE_MANA",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "MED_GAME_ROOM_CHEST_TIME": {
+   "index": 164,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "MED_GAME_ROOM_CHEST_TIME",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 48,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "CARD_COUNT_FOR_MED_GAME_ROOM_CHEST_TIME": {
+   "index": 165,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "CARD_COUNT_FOR_MED_GAME_ROOM_CHEST_TIME",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 2000,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "ENABLE_STAGGERED_RELEASE_OF_CARDS": {
+   "index": 166,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "ENABLE_STAGGERED_RELEASE_OF_CARDS",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "AUTO_RELEASE_STAGGERED_CARDS": {
+   "index": 167,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "AUTO_RELEASE_STAGGERED_CARDS",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "LOGIC_SPAWN_PATHFIND_REACHED_RADIUS_FROM_SPEED": {
+   "index": 168,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "LOGIC_SPAWN_PATHFIND_REACHED_RADIUS_FROM_SPEED",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "LOGIC_DEFAULT_TARGET_USE_LANE_ID": {
+   "index": 169,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "LOGIC_DEFAULT_TARGET_USE_LANE_ID",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "LOGIC_LANE_ID_BASED_DEPLOY_SEQUENCE": {
+   "index": 170,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "LOGIC_LANE_ID_BASED_DEPLOY_SEQUENCE",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "LOGIC_PATHFIND_BACKWARDS_TRY_KEEP_TARGET": {
+   "index": 171,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "LOGIC_PATHFIND_BACKWARDS_TRY_KEEP_TARGET",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "LOGIC_CHARACTER_CONTINUOUS_DAMAGE_ATTACK_CLOSER": {
+   "index": 172,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "LOGIC_CHARACTER_CONTINUOUS_DAMAGE_ATTACK_CLOSER",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 500,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "LOGIC_CANCEL_HIT_FROM_LONG_DISTANCE": {
+   "index": 173,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "LOGIC_CANCEL_HIT_FROM_LONG_DISTANCE",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "LOGIC_CANCEL_HIT_FROM_LONG_DISTANCE_RANGE": {
+   "index": 174,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "LOGIC_CANCEL_HIT_FROM_LONG_DISTANCE_RANGE",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 1500,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "LOGIC_PRESERVE_TARGET_IF_HIT_STARTED": {
+   "index": 175,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "LOGIC_PRESERVE_TARGET_IF_HIT_STARTED",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "LOGIC_SYMMETRICAL_DEPLOY_SNAP": {
+   "index": 176,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "LOGIC_SYMMETRICAL_DEPLOY_SNAP",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "LOGIC_PENDING_DAMAGE_IGNORE_IF_DURATION_LESS": {
+   "index": 177,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "LOGIC_PENDING_DAMAGE_IGNORE_IF_DURATION_LESS",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 600,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "LOGIC_PRINCESS_TOWERS_ALWAYS_AS DEFAULT_TARGET": {
+   "index": 178,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "LOGIC_PRINCESS_TOWERS_ALWAYS_AS DEFAULT_TARGET",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "LOGIC_LOAD_FIRST_HIT_RESET_TIMER_AFTER_ATTACK": {
+   "index": 179,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "LOGIC_LOAD_FIRST_HIT_RESET_TIMER_AFTER_ATTACK",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "LOGIC_LOAD_FIRST_HIT_RESET_TIMER_WHEN_ZAPPED": {
+   "index": 180,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "LOGIC_LOAD_FIRST_HIT_RESET_TIMER_WHEN_ZAPPED",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "LOGIC_BATTLE_START_COOLDOWN": {
+   "index": 181,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "LOGIC_BATTLE_START_COOLDOWN",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 4500,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "LOGIC_BATTLE_START_COOLDOWN_2V2": {
+   "index": 182,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "LOGIC_BATTLE_START_COOLDOWN_2V2",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 7000,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "LOGIC_XPOS_BASED_TOWER_TARGETING": {
+   "index": 183,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "LOGIC_XPOS_BASED_TOWER_TARGETING",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "LOGIC_INFERNO_RESET_ON_SHIELD_LOST": {
+   "index": 184,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "LOGIC_INFERNO_RESET_ON_SHIELD_LOST",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "LOGIC_PROJECTILE_RESET_TARGET_FOR_MORPH_CHARACTERS": {
+   "index": 185,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "LOGIC_PROJECTILE_RESET_TARGET_FOR_MORPH_CHARACTERS",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "LOGIC_TOUCHDOWN_BUILDING_ON_EDGE_SEPARATE": {
+   "index": 186,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "LOGIC_TOUCHDOWN_BUILDING_ON_EDGE_SEPARATE",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "LOGIC_RANGE_EXTENSION_TO_KEEP_TARGET": {
+   "index": 187,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "LOGIC_RANGE_EXTENSION_TO_KEEP_TARGET",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 25,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "LOGIC_LOAD_FIRST_HIT_KEEP_LOADED_AFTER_DISCARD": {
+   "index": 188,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "LOGIC_LOAD_FIRST_HIT_KEEP_LOADED_AFTER_DISCARD",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "LOGIC_TOUCHDOWN_RESTRICTED_SIDE_MOVEMENT": {
+   "index": 189,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "LOGIC_TOUCHDOWN_RESTRICTED_SIDE_MOVEMENT",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "LOGIC_SYMMETRIC_CLOSEST_BUILDING_ITERATION": {
+   "index": 190,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "LOGIC_SYMMETRIC_CLOSEST_BUILDING_ITERATION",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "LOGIC_DEATH_SPAWN_IMMUNE_FIRST_TICK": {
+   "index": 191,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "LOGIC_DEATH_SPAWN_IMMUNE_FIRST_TICK",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "LOGIC_CHAMPION_CAN_EXECUTE_ABILITY_FROZEN": {
+   "index": 192,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "LOGIC_CHAMPION_CAN_EXECUTE_ABILITY_FROZEN",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "LOGIC_CHAIN_DASH_STOP_AT_TOWER": {
+   "index": 193,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "LOGIC_CHAIN_DASH_STOP_AT_TOWER",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "CROWN_CHEST_OVERFILL": {
+   "index": 194,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "CROWN_CHEST_OVERFILL",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "LEGENDARY_CARD_SHOP_TROPHY_LIMIT": {
+   "index": 195,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "LEGENDARY_CARD_SHOP_TROPHY_LIMIT",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 3400,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "LEGENDARY_CHEST_TROPHY_THRESHOLD": {
+   "index": 196,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "LEGENDARY_CHEST_TROPHY_THRESHOLD",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 3400,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "LEGENDARY_CHEST_CHANCE": {
+   "index": 197,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "LEGENDARY_CHEST_CHANCE",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 500,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "SUPER_CHEST_LEVEL_LIMIT": {
+   "index": 198,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "SUPER_CHEST_LEVEL_LIMIT",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 300,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "MIRROR_LEVEL_OFFSET": {
+   "index": 199,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "MIRROR_LEVEL_OFFSET",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 1,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "CLONE_LEVEL_OFFSET": {
+   "index": 200,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "CLONE_LEVEL_OFFSET",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 0,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "MIRROR_CAP_TO_MAX_LEVEL": {
+   "index": 201,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "MIRROR_CAP_TO_MAX_LEVEL",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "STARTER_PACKS_ENABLED": {
+   "index": 202,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "STARTER_PACKS_ENABLED",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "SPECIAL_OFFER_CHESTS_ENABLED": {
+   "index": 203,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "SPECIAL_OFFER_CHESTS_ENABLED",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "STARTER_PACK_MAX_DELTA_FROM_CURRENT_ARENA": {
+   "index": 204,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "STARTER_PACK_MAX_DELTA_FROM_CURRENT_ARENA",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 2,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "STARTER_PACK_MAX_DELTA_FROM_MAX_ARENA": {
+   "index": 205,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "STARTER_PACK_MAX_DELTA_FROM_MAX_ARENA",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 3,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "STARTER_PACK_USE_DELTA_ARENA_LIMIT": {
+   "index": 206,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "STARTER_PACK_USE_DELTA_ARENA_LIMIT",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "SHOP_NOTIFICATIONS_ENABLED": {
+   "index": 207,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "SHOP_NOTIFICATIONS_ENABLED",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "STARTER_PACK_CHANCE_FOR_LOWER_OFFER": {
+   "index": 208,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "STARTER_PACK_CHANCE_FOR_LOWER_OFFER",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 4,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "STAGGERED_SPELL_RELEASE_TIME_UTC_0": {
+   "index": 209,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "STAGGERED_SPELL_RELEASE_TIME_UTC_0",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": "07:00"
+   }
+  },
+  "EPIC_CHEST_TROPHY_THRESHOLD": {
+   "index": 210,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "EPIC_CHEST_TROPHY_THRESHOLD",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 1600,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "EPIC_CHEST_CHANCE": {
+   "index": 211,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "EPIC_CHEST_CHANCE",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 500,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "TOURNAMENT_ACHIEVEMENT_REFUND": {
+   "index": 212,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "TOURNAMENT_ACHIEVEMENT_REFUND",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "CARD_STAGGERING_EFFECTS_CHEST_PROBABILITIES": {
+   "index": 213,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "CARD_STAGGERING_EFFECTS_CHEST_PROBABILITIES",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "STAGGERED_SPELL_NOTIFICATIONS_ENABLED": {
+   "index": 214,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "STAGGERED_SPELL_NOTIFICATIONS_ENABLED",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "FRIENDLY_BATTLE_UPGRADE_CARDS_TO_TOURNEY_RULES": {
+   "index": 215,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "FRIENDLY_BATTLE_UPGRADE_CARDS_TO_TOURNEY_RULES",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "CLONE_DISTANCE_X": {
+   "index": 216,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "CLONE_DISTANCE_X",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 0,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "CLONE_DISTANCE_Y": {
+   "index": 217,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "CLONE_DISTANCE_Y",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 250,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "CLONE_PRESERVE_SHIELD": {
+   "index": 218,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "CLONE_PRESERVE_SHIELD",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "CLONE_CLONED_UNITS": {
+   "index": 219,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "CLONE_CLONED_UNITS",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "CLONE_MOVE_PARENT": {
+   "index": 220,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "CLONE_MOVE_PARENT",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "CLONE_DEATH_SPAWN_UNITS": {
+   "index": 221,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "CLONE_DEATH_SPAWN_UNITS",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "CLONE_DEATH_SPAWN_BUILDINGS": {
+   "index": 222,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "CLONE_DEATH_SPAWN_BUILDINGS",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "CLONE_RESET_TARGET": {
+   "index": 223,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "CLONE_RESET_TARGET",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "CLONE_RESET_CHARGE": {
+   "index": 224,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "CLONE_RESET_CHARGE",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "CLONE_INHERIT_CHARGE": {
+   "index": 225,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "CLONE_INHERIT_CHARGE",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "RUMBLE_ENABLED": {
+   "index": 226,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "RUMBLE_ENABLED",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "EVENT_NOTIFICATIONS_ENABLED": {
+   "index": 227,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "EVENT_NOTIFICATIONS_ENABLED",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "ALLIANCE_TROPHY_LIMITS": {
+   "index": 228,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "ALLIANCE_TROPHY_LIMITS",
+    "NumberArray": [
+     0,
+     300,
+     600,
+     1000,
+     1300,
+     1600,
+     2000,
+     2300,
+     2600,
+     3000,
+     3300,
+     3600,
+     4000,
+     4300,
+     4600,
+     5000,
+     5500,
+     6000,
+     6500,
+     7000,
+     7500,
+     8000,
+     8500,
+     9000,
+     9500,
+     10000,
+     10500,
+     11000,
+     11500,
+     12000,
+     12500,
+     13000,
+     13500,
+     14000
+    ],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "BUFFER_TIME_FOR_EVENT_PURCHASES_IN_DAYS": {
+   "index": 229,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "BUFFER_TIME_FOR_EVENT_PURCHASES_IN_DAYS",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 7,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "SHOP_RERANDOMIZE_EXPIRED_STACK_OFFER": {
+   "index": 230,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "SHOP_RERANDOMIZE_EXPIRED_STACK_OFFER",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "SPECIAL_OFFERS_DELAY_BASED_ON_EVENTS": {
+   "index": 231,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "SPECIAL_OFFERS_DELAY_BASED_ON_EVENTS",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "SHOP_REFRESH_WITH_BILLING_INFO": {
+   "index": 232,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "SHOP_REFRESH_WITH_BILLING_INFO",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "USE_STAGGERED_ARENAS": {
+   "index": 233,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "USE_STAGGERED_ARENAS",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "CHEST_CATCHUP_CHANCE": {
+   "index": 234,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "CHEST_CATCHUP_CHANCE",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 15,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "CHEST_MAX_LEVEL_UNPRIORITIZE_CHANCE": {
+   "index": 235,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "CHEST_MAX_LEVEL_UNPRIORITIZE_CHANCE",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 0,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "CHEST_MAX_LEVEL_RERANDOMIZE_TIMES": {
+   "index": 236,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "CHEST_MAX_LEVEL_RERANDOMIZE_TIMES",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": -1,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "MERGE_MULTIPLE_SUMMONER_HEALTHS": {
+   "index": 237,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "MERGE_MULTIPLE_SUMMONER_HEALTHS",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "TEAM_VS_TEAM_SUMMONER_HP_INCREASE_PERCENTAGE": {
+   "index": 238,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "TEAM_VS_TEAM_SUMMONER_HP_INCREASE_PERCENTAGE",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 20,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "TEAM_VS_TEAM_PRINCESS_TOWER_HP_INCREASE_PERCENTAGE": {
+   "index": 239,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "TEAM_VS_TEAM_PRINCESS_TOWER_HP_INCREASE_PERCENTAGE",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 0,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "BLOCKING_ON_TRANSACTION_PENDING": {
+   "index": 240,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "BLOCKING_ON_TRANSACTION_PENDING",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "GIVE_VICTORY_GOLD_FROM_TEAM_VS_TEAM": {
+   "index": 241,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "GIVE_VICTORY_GOLD_FROM_TEAM_VS_TEAM",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "SHOW_OPPONENT_LEFT_MATCH_TEXT": {
+   "index": 242,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "SHOW_OPPONENT_LEFT_MATCH_TEXT",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "SHOW_CO_MATE_LEFT_MATCH_TEXT": {
+   "index": 243,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "SHOW_CO_MATE_LEFT_MATCH_TEXT",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "OPTIMIZE_AVATAR_COMMODITIES_IN_BATTLE": {
+   "index": 244,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "OPTIMIZE_AVATAR_COMMODITIES_IN_BATTLE",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "SEASON_STORE_SIZE": {
+   "index": 245,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "SEASON_STORE_SIZE",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 24,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "DRAFT_CHEST_COMBINE_NEW_SPELLS": {
+   "index": 246,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "DRAFT_CHEST_COMBINE_NEW_SPELLS",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "POTENTIAL_COMBINES_CHECK_ENABLED": {
+   "index": 247,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "POTENTIAL_COMBINES_CHECK_ENABLED",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "CHRONOS_MAX_GOLD_FROM_SHOP_OFFER": {
+   "index": 248,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "CHRONOS_MAX_GOLD_FROM_SHOP_OFFER",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 500000,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "CHRONOS_MAX_GEMS_FROM_SHOP_OFFER": {
+   "index": 249,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "CHRONOS_MAX_GEMS_FROM_SHOP_OFFER",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 15400,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "CHRONOS_MAX_VALUE_MULTIPLIER": {
+   "index": 250,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "CHRONOS_MAX_VALUE_MULTIPLIER",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 35,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "CHRONOS_MAX_FREE_VALUE": {
+   "index": 251,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "CHRONOS_MAX_FREE_VALUE",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 15000,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "CHRONOS_MAX_VALUE_MULTIPLIER_FOR_REPEATABLE_OFFER": {
+   "index": 252,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "CHRONOS_MAX_VALUE_MULTIPLIER_FOR_REPEATABLE_OFFER",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 3,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "CHRONOS_MAX_SECONDS_TO_CANCEL_SHOP_OFFERS": {
+   "index": 253,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "CHRONOS_MAX_SECONDS_TO_CANCEL_SHOP_OFFERS",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 300,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "CHRONOS_AUTO_CANCEL_STUCK_SHOP_OFFERS": {
+   "index": 254,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "CHRONOS_AUTO_CANCEL_STUCK_SHOP_OFFERS",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "DECK_SLOTS_UNLOCK_XP_LEVEL": {
+   "index": 255,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "DECK_SLOTS_UNLOCK_XP_LEVEL",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 2,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "SKINS_UNLOCK_XP_LEVEL": {
+   "index": 256,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "SKINS_UNLOCK_XP_LEVEL",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 3,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "ENABLE_KING_TOWERS": {
+   "index": 257,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "ENABLE_KING_TOWERS",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "QUESTS_ENABLED": {
+   "index": 258,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "QUESTS_ENABLED",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "QUEST_DISCARDS_PER_DAY": {
+   "index": 259,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "QUEST_DISCARDS_PER_DAY",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 1,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "QUEST_PENDING_PER_DAY": {
+   "index": 260,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "QUEST_PENDING_PER_DAY",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 1,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "UPDATE_QUESTS_FROM_CSV": {
+   "index": 261,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "UPDATE_QUESTS_FROM_CSV",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "COST_PER_EPIC_IN_EPIC_CHEST_WHEN_CHARGING_GEMS": {
+   "index": 262,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "COST_PER_EPIC_IN_EPIC_CHEST_WHEN_CHARGING_GEMS",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 25,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "ARENA_PACK_IS_STARTER_TROPHY_THRESHOLD": {
+   "index": 263,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "ARENA_PACK_IS_STARTER_TROPHY_THRESHOLD",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 500,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "ARENA_PACK_STARTER_HIDE_ABOVE_TROPHY_THRESHOLD": {
+   "index": 264,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "ARENA_PACK_STARTER_HIDE_ABOVE_TROPHY_THRESHOLD",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 1500,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "SPELL_SHOP_V2": {
+   "index": 265,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "SPELL_SHOP_V2",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "DROP_RATE_CHEST_SUPER_RARE_MULTIPLIER_COMMON": {
+   "index": 266,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "DROP_RATE_CHEST_SUPER_RARE_MULTIPLIER_COMMON",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 150,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "DROP_RATE_CHEST_MAX_MULTIPLIER_COMMON": {
+   "index": 267,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "DROP_RATE_CHEST_MAX_MULTIPLIER_COMMON",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 100,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "DROP_RATE_CHEST_MIN_MULTIPLIER_COMMON": {
+   "index": 268,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "DROP_RATE_CHEST_MIN_MULTIPLIER_COMMON",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 50,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "DROP_RATE_CHEST_SUPER_RARE_MULTIPLIER_RARE": {
+   "index": 269,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "DROP_RATE_CHEST_SUPER_RARE_MULTIPLIER_RARE",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 150,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "DROP_RATE_CHEST_MAX_MULTIPLIER_RARE": {
+   "index": 270,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "DROP_RATE_CHEST_MAX_MULTIPLIER_RARE",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 100,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "DROP_RATE_CHEST_MIN_MULTIPLIER_RARE": {
+   "index": 271,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "DROP_RATE_CHEST_MIN_MULTIPLIER_RARE",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 50,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "DROP_RATE_CHEST_SUPER_RARE_MULTIPLIER_EPIC": {
+   "index": 272,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "DROP_RATE_CHEST_SUPER_RARE_MULTIPLIER_EPIC",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 150,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "DROP_RATE_CHEST_MAX_MULTIPLIER_EPIC": {
+   "index": 273,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "DROP_RATE_CHEST_MAX_MULTIPLIER_EPIC",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 100,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "DROP_RATE_CHEST_MIN_MULTIPLIER_EPIC": {
+   "index": 274,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "DROP_RATE_CHEST_MIN_MULTIPLIER_EPIC",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 50,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "ENABLE_GAME_ROOM_REFUNDS": {
+   "index": 275,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "ENABLE_GAME_ROOM_REFUNDS",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "ENABLE_CHAT_WITH_2V2_FRIENDS": {
+   "index": 276,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "ENABLE_CHAT_WITH_2V2_FRIENDS",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "ENABLE_CHAT_WITH_2V2_CLANMATES": {
+   "index": 277,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "ENABLE_CHAT_WITH_2V2_CLANMATES",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "ENABLE_CHAT_WITH_2V2_RANDOM": {
+   "index": 278,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "ENABLE_CHAT_WITH_2V2_RANDOM",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "ENABLE_REMATCH_WITH_2V2_RANDOM": {
+   "index": 279,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "ENABLE_REMATCH_WITH_2V2_RANDOM",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "BOOST_VICTORY_EXTRA_GOLD": {
+   "index": 280,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "BOOST_VICTORY_EXTRA_GOLD",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 300,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "BOOST_CHEST_SPEED_UP_MULTIPLIER": {
+   "index": 281,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "BOOST_CHEST_SPEED_UP_MULTIPLIER",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 2,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "TOUCHDOWN_INTERVAL_DURATION": {
+   "index": 282,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "TOUCHDOWN_INTERVAL_DURATION",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 2000,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "TOUCHDOWN_REF_APPEAR_DELAY_INITIAL_2V2": {
+   "index": 283,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "TOUCHDOWN_REF_APPEAR_DELAY_INITIAL_2V2",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 8500,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "TOUCHDOWN_REF_APPEAR_DELAY_INITIAL": {
+   "index": 284,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "TOUCHDOWN_REF_APPEAR_DELAY_INITIAL",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 5500,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "TOUCHDOWN_REF_APPEAR_DELAY": {
+   "index": 285,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "TOUCHDOWN_REF_APPEAR_DELAY",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 2000,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "TOUCHDOWN_REF_RUN_DELAY_INITIAL": {
+   "index": 286,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "TOUCHDOWN_REF_RUN_DELAY_INITIAL",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 3500,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "TOUCHDOWN_REF_RUN_DELAY": {
+   "index": 287,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "TOUCHDOWN_REF_RUN_DELAY",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 3500,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "TOUCHDOWN_REF_DEATH_EFFECT": {
+   "index": 288,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "TOUCHDOWN_REF_DEATH_EFFECT",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": "goblin_referee_die"
+   }
+  },
+  "CLASSIC_SURVIAL_EXP_LEVEL": {
+   "index": 289,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "CLASSIC_SURVIAL_EXP_LEVEL",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 0,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "EVENTS_EXP_UNLOCK": {
+   "index": 290,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "EVENTS_EXP_UNLOCK",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 0,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "CHRONOS_PURCHASE_STATE_RESET_ENABLED": {
+   "index": 291,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "CHRONOS_PURCHASE_STATE_RESET_ENABLED",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "CHRONOS_VERIFY_ENABLED": {
+   "index": 292,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "CHRONOS_VERIFY_ENABLED",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "CHRONOS_DEPENDENCY_VERIFY_ENABLED": {
+   "index": 293,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "CHRONOS_DEPENDENCY_VERIFY_ENABLED",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "MAX_GOLD_BOOST_BATTLES_PER_DAY": {
+   "index": 294,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "MAX_GOLD_BOOST_BATTLES_PER_DAY",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 0,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "QUESTS_VERSION_NUMBER": {
+   "index": 295,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "QUESTS_VERSION_NUMBER",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 7,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "QUESTS_CYCLE_VERSION_NUMBER": {
+   "index": 296,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "QUESTS_CYCLE_VERSION_NUMBER",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 5,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "QUESTS_NUM_FORCED_DAILY_TUTORIAL_END": {
+   "index": 297,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "QUESTS_NUM_FORCED_DAILY_TUTORIAL_END",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 1,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "COOP_WARNING_ENABLED": {
+   "index": 298,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "COOP_WARNING_ENABLED",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "TOWER_POSITIONS_SWAPPING_CIRCLE": {
+   "index": 299,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "TOWER_POSITIONS_SWAPPING_CIRCLE",
+    "NumberArray": [
+     8,
+     8,
+     28,
+     8,
+     18,
+     4,
+     8,
+     18,
+     28,
+     18,
+     18,
+     22
+    ],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "MATCHMAKING_DELAY": {
+   "index": 300,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "MATCHMAKING_DELAY",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 1000,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "NEGATIVE_GEM_BALANCE_FREE_STUFF_DISABLE": {
+   "index": 301,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "NEGATIVE_GEM_BALANCE_FREE_STUFF_DISABLE",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "MAX_CHEST_QUEUE_LENGTH": {
+   "index": 302,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "MAX_CHEST_QUEUE_LENGTH",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 200,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "CAN_GET_CARDS_FROM_CHEST_THAT_ARE_HIGHER_ARENA_IF_UNLOCKED_ALREADY": {
+   "index": 303,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "CAN_GET_CARDS_FROM_CHEST_THAT_ARE_HIGHER_ARENA_IF_UNLOCKED_ALREADY",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "LADDER_LEAGUES_OVERTIME_LENGTH": {
+   "index": 304,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "LADDER_LEAGUES_OVERTIME_LENGTH",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 180,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "LIMIT_SINGLE_SPELL_ONCE_PER_DAY": {
+   "index": 305,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "LIMIT_SINGLE_SPELL_ONCE_PER_DAY",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "SEASON_RESET_TROPHY_BASE": {
+   "index": 306,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "SEASON_RESET_TROPHY_BASE",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 100000,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "SEASON_RESET_TROPHY_MAX": {
+   "index": 307,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "SEASON_RESET_TROPHY_MAX",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 6600,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "SEASON_RESET_TROPHY_BONUS_PERCENTAGE_BY_TROPHY": {
+   "index": 308,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "SEASON_RESET_TROPHY_BONUS_PERCENTAGE_BY_TROPHY",
+    "NumberArray": [
+     5000,
+     6000,
+     7000
+    ],
+    "NumberArray2": [
+     50,
+     60,
+     70
+    ],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "MIGRATION_SEASON_RESET_TROPHY_PERCENTAGE": {
+   "index": 309,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "MIGRATION_SEASON_RESET_TROPHY_PERCENTAGE",
+    "NumberArray": [
+     50,
+     60,
+     70
+    ],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "WAR_TOKEN_PITY_TIMER": {
+   "index": 310,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "WAR_TOKEN_PITY_TIMER",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 15,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "WAR_TOKEN_PITY_TIMER_INITIAL_MIN": {
+   "index": 311,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "WAR_TOKEN_PITY_TIMER_INITIAL_MIN",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 10,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "WAR_TOKEN_PITY_TIMER_INITIAL_MAX": {
+   "index": 312,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "WAR_TOKEN_PITY_TIMER_INITIAL_MAX",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 15,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "TRADE_TOKEN_MAX_COUNT": {
+   "index": 313,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "TRADE_TOKEN_MAX_COUNT",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 10,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "TRADE_SPELLS_COOLDOWN_MINUTES": {
+   "index": 314,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "TRADE_SPELLS_COOLDOWN_MINUTES",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 150,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "ACCEPT_TRADE_SPELL_COOLDOWN_MINUTES": {
+   "index": 315,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "ACCEPT_TRADE_SPELL_COOLDOWN_MINUTES",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 0,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "CLAN_WAR_ADDS_CROWN_CHEST": {
+   "index": 316,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "CLAN_WAR_ADDS_CROWN_CHEST",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "ALLOW_CLAN_WAR_2V2_AFTER_BATTLES_SPENT": {
+   "index": 317,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "ALLOW_CLAN_WAR_2V2_AFTER_BATTLES_SPENT",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "NAME_CHANGE_GEM_COST": {
+   "index": 318,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "NAME_CHANGE_GEM_COST",
+    "NumberArray": [
+     0,
+     500,
+     1000,
+     1500,
+     2000,
+     2500,
+     3000,
+     3500,
+     4000,
+     4500,
+     5000,
+     5500,
+     6000,
+     6500,
+     7000,
+     7500,
+     8000,
+     8500,
+     9000,
+     9500,
+     10000
+    ],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "NAME_CHANGE_COOLDOWN_HOURS": {
+   "index": 319,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "NAME_CHANGE_COOLDOWN_HOURS",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 6,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "PRESTIGE_LEVEL_COST": {
+   "index": 320,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "PRESTIGE_LEVEL_COST",
+    "NumberArray": [
+     5000,
+     10000,
+     20000
+    ],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "KING_PRESTIGE_LEVEL_CARD_COUNT": {
+   "index": 321,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "KING_PRESTIGE_LEVEL_CARD_COUNT",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 8,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "TRADE_BOTH_SIDES_NEED_TOKEN": {
+   "index": 322,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "TRADE_BOTH_SIDES_NEED_TOKEN",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "GAME_ROOM_LOSER_SCORE_CHANGE_DISABLED": {
+   "index": 323,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "GAME_ROOM_LOSER_SCORE_CHANGE_DISABLED",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "WAR_CHEST_GEM_CYCLE": {
+   "index": 324,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "WAR_CHEST_GEM_CYCLE",
+    "NumberArray": [
+     10,
+     10,
+     10,
+     10,
+     15,
+     15,
+     15,
+     20,
+     20,
+     50
+    ],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "WAR_CHEST_GEM_COUNT": {
+   "index": 325,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "WAR_CHEST_GEM_COUNT",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 1,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "WAR_CHEST_GOLD_COUNT": {
+   "index": 326,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "WAR_CHEST_GOLD_COUNT",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 5,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "WAR_CHEST_TOKEN_COUNT": {
+   "index": 327,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "WAR_CHEST_TOKEN_COUNT",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 2,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "SKINS_IN_DAILY_VANITY_SHOP_ENABLED": {
+   "index": 328,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "SKINS_IN_DAILY_VANITY_SHOP_ENABLED",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "SKINS_ENABLED": {
+   "index": 329,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "SKINS_ENABLED",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "PRESTIGE_EMOTE_GAINED_ID": {
+   "index": 330,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "PRESTIGE_EMOTE_GAINED_ID",
+    "NumberArray": [
+     18,
+     0
+    ],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "SCID_ASK_TO_JOIN_EXP_LIMIT": {
+   "index": 331,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "SCID_ASK_TO_JOIN_EXP_LIMIT",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 5,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "SCID_ASK_TO_JOIN_TROPHY_LIMIT": {
+   "index": 332,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "SCID_ASK_TO_JOIN_TROPHY_LIMIT",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 0,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "SCID_EMOTE_GAINED_ID": {
+   "index": 333,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "SCID_EMOTE_GAINED_ID",
+    "NumberArray": [
+     46,
+     0
+    ],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "SCID_EMOTE_GAINED_ID_PRODUCTION": {
+   "index": 334,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "SCID_EMOTE_GAINED_ID_PRODUCTION",
+    "NumberArray": [
+     46,
+     0
+    ],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "EMOTE_DAILY_SHOP_ENABLED": {
+   "index": 335,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "EMOTE_DAILY_SHOP_ENABLED",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "EMOTE_DAILY_SHOP_MAX_DISPLAY": {
+   "index": 336,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "EMOTE_DAILY_SHOP_MAX_DISPLAY",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 3,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "EMOTE_DAILY_SHOP_MIN_DISPLAY": {
+   "index": 337,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "EMOTE_DAILY_SHOP_MIN_DISPLAY",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 3,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "MAX_CARDS_TO_TRADE_FOR": {
+   "index": 338,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "MAX_CARDS_TO_TRADE_FOR",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 4,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "ALLOW_ARENA_TROPHY_CAPPING": {
+   "index": 339,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "ALLOW_ARENA_TROPHY_CAPPING",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "SEASON_PASS_UNLOCK_AT_ARENA": {
+   "index": 340,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "SEASON_PASS_UNLOCK_AT_ARENA",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 2,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "SEASON_PASS_PRO_UNLOCK_AT_ARENA": {
+   "index": 341,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "SEASON_PASS_PRO_UNLOCK_AT_ARENA",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 2,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "SEASON_PASS_NO_BUY_PERIOD_SECONDS": {
+   "index": 342,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "SEASON_PASS_NO_BUY_PERIOD_SECONDS",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 60,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "LEGENDARY_CHEST_GEM_VALUE": {
+   "index": 343,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "LEGENDARY_CHEST_GEM_VALUE",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 500,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "SEASON_PASS_MAX_GIFT_CLAIMS": {
+   "index": 344,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "SEASON_PASS_MAX_GIFT_CLAIMS",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 20,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "SEASON_PASS_GIFT_CLAIM_AMOUNT": {
+   "index": 345,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "SEASON_PASS_GIFT_CLAIM_AMOUNT",
+    "NumberArray": [
+     100,
+     150,
+     200,
+     250,
+     300,
+     350,
+     400,
+     450,
+     500,
+     550,
+     600,
+     650,
+     700,
+     750,
+     800,
+     850
+    ],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "SEASON_BANK_EXTRA_TIER_GOLD_AMOUNT": {
+   "index": 346,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "SEASON_BANK_EXTRA_TIER_GOLD_AMOUNT",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 250,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "SEASON_BANK_CROWNS_FOR_EXTRA_TIER": {
+   "index": 347,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "SEASON_BANK_CROWNS_FOR_EXTRA_TIER",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 10,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "IS_SEASON_PASS_REQUIRED_TO_CLAIM_GOLD_BANK": {
+   "index": 348,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "IS_SEASON_PASS_REQUIRED_TO_CLAIM_GOLD_BANK",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "SEASON_PASS_GIFT_ALLOW_TOKENS_ONLY_ABOVE_XP": {
+   "index": 349,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "SEASON_PASS_GIFT_ALLOW_TOKENS_ONLY_ABOVE_XP",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 38,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "SEASON_PASS_GIFT_TOKEN_COMMON_PARTS_IN_POOL": {
+   "index": 350,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "SEASON_PASS_GIFT_TOKEN_COMMON_PARTS_IN_POOL",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 0,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "SEASON_PASS_GIFT_TOKEN_RARE_PARTS_IN_POOL": {
+   "index": 351,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "SEASON_PASS_GIFT_TOKEN_RARE_PARTS_IN_POOL",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 0,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "SEASON_PASS_GIFT_TOKEN_EPIC_PARTS_IN_POOL": {
+   "index": 352,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "SEASON_PASS_GIFT_TOKEN_EPIC_PARTS_IN_POOL",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 0,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "SEASON_PASS_GIFT_TOKEN_LEGENDARY_PARTS_IN_POOL": {
+   "index": 353,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "SEASON_PASS_GIFT_TOKEN_LEGENDARY_PARTS_IN_POOL",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 0,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "SEASON_PASS_GIFT_GOLD_PARTS_IN_POOL": {
+   "index": 354,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "SEASON_PASS_GIFT_GOLD_PARTS_IN_POOL",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 10,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "COMPETITIVE_DRAFT_TIME": {
+   "index": 355,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "COMPETITIVE_DRAFT_TIME",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 75,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "SEASON_CARD_BOOST_MIN_TOWER_LEVEL": {
+   "index": 356,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "SEASON_CARD_BOOST_MIN_TOWER_LEVEL",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 7,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "CONTENT_CREATOR_BOOST_ENABLED": {
+   "index": 357,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "CONTENT_CREATOR_BOOST_ENABLED",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "CONTENT_CREATOR_EXPIRATION_TIME_DAYS": {
+   "index": 358,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "CONTENT_CREATOR_EXPIRATION_TIME_DAYS",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 7,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "DEFAULT_DECK_SUGGESTION_TEMPLATE": {
+   "index": 359,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "DEFAULT_DECK_SUGGESTION_TEMPLATE",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": "Build_A_Deck"
+   }
+  },
+  "DEFAULT_DECK_SUGGESTION_TEMPLATE_CHAMPIONS": {
+   "index": 360,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "DEFAULT_DECK_SUGGESTION_TEMPLATE_CHAMPIONS",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": "Build_A_Deck"
+   }
+  },
+  "MINI_COLLECTION_MAX_SIZE": {
+   "index": 361,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "MINI_COLLECTION_MAX_SIZE",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 40,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "MINI_COLLECTION_NUM_COMMONS": {
+   "index": 362,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "MINI_COLLECTION_NUM_COMMONS",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 12,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "MINI_COLLECTION_NUM_RARE": {
+   "index": 363,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "MINI_COLLECTION_NUM_RARE",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 11,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "MINI_COLLECTION_NUM_EPIC": {
+   "index": 364,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "MINI_COLLECTION_NUM_EPIC",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 11,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "MINI_COLLECTION_NUM_LEGENDARY": {
+   "index": 365,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "MINI_COLLECTION_NUM_LEGENDARY",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 6,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "MINI_COLLECTION_DECK_SPELL_SETS_NAME": {
+   "index": 366,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "MINI_COLLECTION_DECK_SPELL_SETS_NAME",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [
+     "Set_CW_damagespellsArena6",
+     "Set_CW_damagespellsArena6",
+     "Set_CW_allcardsArena6",
+     "Set_CW_allcardsArena6",
+     "Set_CW_tanktowersArena7",
+     "Set_CW_winconsArena7",
+     "Set_CW_antitankArena4",
+     "Set_CW_antiairArena6"
+    ],
+    "TextValue": ""
+   }
+  },
+  "MINI_COLLECTION_ANTI_SPELL_SETS": {
+   "index": 367,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "MINI_COLLECTION_ANTI_SPELL_SETS",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [
+     "Set_CW_Anti_SpicySpells",
+     "Set_CW_Anti_Buldings",
+     "Set_CW_Anti_Expensive"
+    ],
+    "TextValue": ""
+   }
+  },
+  "MINI_COLLECTION_ANTI_SPELL_SETS_MAX": {
+   "index": 368,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "MINI_COLLECTION_ANTI_SPELL_SETS_MAX",
+    "NumberArray": [
+     1,
+     2,
+     2
+    ],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "MINI_COLLECTION_ANTI_SPELL_SETS_INC_PER_X": {
+   "index": 369,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "MINI_COLLECTION_ANTI_SPELL_SETS_INC_PER_X",
+    "NumberArray": [
+     15,
+     15,
+     15
+    ],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "BOAT_PVE_VICTORY_GOLD_FALLBACK": {
+   "index": 370,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "BOAT_PVE_VICTORY_GOLD_FALLBACK",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 100,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "BOAT_PVE_VICTORY_CROWNS": {
+   "index": 371,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "BOAT_PVE_VICTORY_CROWNS",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 3,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "BOAT_PVE_DEFEAT_MAX_GOLD_PERCENT": {
+   "index": 372,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "BOAT_PVE_DEFEAT_MAX_GOLD_PERCENT",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 50,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "BOAT_PVE_MIN_TOWER_HEALTH_PERCENT": {
+   "index": 373,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "BOAT_PVE_MIN_TOWER_HEALTH_PERCENT",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 25,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "DEFAULT_DEFENSE_SUGGESTION_TEMPLATE": {
+   "index": 374,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "DEFAULT_DEFENSE_SUGGESTION_TEMPLATE",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": "Build_A_Defense"
+   }
+  },
+  "NPC_TRADER_REROLL_ENABLED": {
+   "index": 375,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "NPC_TRADER_REROLL_ENABLED",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "NPC_TRADER_MULTIPLE_TRADES_PER_DAY": {
+   "index": 376,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "NPC_TRADER_MULTIPLE_TRADES_PER_DAY",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "CONSUMABLES_UNLOCKED_AT_LEVEL": {
+   "index": 377,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "CONSUMABLES_UNLOCKED_AT_LEVEL",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 5,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "SEASON_PASS_UNLOCKED_AT_LEVEL": {
+   "index": 378,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "SEASON_PASS_UNLOCKED_AT_LEVEL",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 5,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "ORIGINAL_MAX_LEVEL": {
+   "index": 379,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "ORIGINAL_MAX_LEVEL",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 13,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "PRESTIGE_UNLOCKED_AT_LEVEL": {
+   "index": 380,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "PRESTIGE_UNLOCKED_AT_LEVEL",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 9,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "PRESTIGE_LEVEL_UNLOCK": {
+   "index": 381,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "PRESTIGE_LEVEL_UNLOCK",
+    "NumberArray": [
+     7,
+     10,
+     13
+    ],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "PRESTIGE_POINTS_GIVE_AT_TUTORIAL": {
+   "index": 382,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "PRESTIGE_POINTS_GIVE_AT_TUTORIAL",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 25000,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "ROYAL_TOURNAMENTS_UNLOCK_LEVEL": {
+   "index": 383,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "ROYAL_TOURNAMENTS_UNLOCK_LEVEL",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 18,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "NEW_LEVEL_MATERIAL_MIGRATION": {
+   "index": 384,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "NEW_LEVEL_MATERIAL_MIGRATION",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "CHAMPION_RETURN_TO_CYCLE_POSITION": {
+   "index": 385,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "CHAMPION_RETURN_TO_CYCLE_POSITION",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 2,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "CHAMPION_RETURN_TO_CYCLE_POSITION_MEGADECK": {
+   "index": 386,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "CHAMPION_RETURN_TO_CYCLE_POSITION_MEGADECK",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 6,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "CHINA_DAILY_CHEST_CLAIM_LIMIT": {
+   "index": 387,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "CHINA_DAILY_CHEST_CLAIM_LIMIT",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 30,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "DEFAULT_PLAYER_NAME_CN": {
+   "index": 388,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "DEFAULT_PLAYER_NAME_CN",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": "用户"
+   }
+  },
+  "DEFAULT_PLAYER_NAME": {
+   "index": 389,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "DEFAULT_PLAYER_NAME",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": "Player"
+   }
+  },
+  "MASTERY_UNLOCK_LEVEL": {
+   "index": 390,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "MASTERY_UNLOCK_LEVEL",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 14,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "MASTERY_ENABLED": {
+   "index": 391,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "MASTERY_ENABLED",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "PICK_MODE_COMPETITIVE_PATTERN": {
+   "index": 392,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "PICK_MODE_COMPETITIVE_PATTERN",
+    "NumberArray": [
+     0,
+     1,
+     1,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     1,
+     0,
+     1
+    ],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "PICK_MODE_TURN_DURATION": {
+   "index": 393,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "PICK_MODE_TURN_DURATION",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 10000,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "PICK_MODE_RARITY_AMOUNTS": {
+   "index": 394,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "PICK_MODE_RARITY_AMOUNTS",
+    "NumberArray": [
+     12,
+     12,
+     6,
+     6,
+     0
+    ],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "PICK_MODE_USE_RARITY_AMOUNTS": {
+   "index": 395,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "PICK_MODE_USE_RARITY_AMOUNTS",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "PICK_MODE_SORT_BY_ELIXIR": {
+   "index": 396,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "PICK_MODE_SORT_BY_ELIXIR",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "PICK_MODE_CHAMPION_CHANCE": {
+   "index": 397,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "PICK_MODE_CHAMPION_CHANCE",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 50,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "MASTERY_INITIAL_TASK": {
+   "index": 398,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "MASTERY_INITIAL_TASK",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": "WinMatches"
+   }
+  },
+  "TUTORIAL_NETWORK_LAG_FIX_ENABLED": {
+   "index": 399,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "TUTORIAL_NETWORK_LAG_FIX_ENABLED",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "FIX_FISHERMAN_CONTINUE_MOVEMENT_AFTER_TARGET_LOSS": {
+   "index": 400,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "FIX_FISHERMAN_CONTINUE_MOVEMENT_AFTER_TARGET_LOSS",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "QUAD_DECK_UNLOCK_XP_LEVEL": {
+   "index": 401,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "QUAD_DECK_UNLOCK_XP_LEVEL",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 10,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "SHOP_TRADE_UNLOCK_EXP_LEVEL": {
+   "index": 402,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "SHOP_TRADE_UNLOCK_EXP_LEVEL",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 16,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "BANNER_BOX_TOKEN_COST": {
+   "index": 403,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "BANNER_BOX_TOKEN_COST",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 100,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "BANNER_BOX_LOW_CHANCE_WEIGHT": {
+   "index": 404,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "BANNER_BOX_LOW_CHANCE_WEIGHT",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 4,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "BANNER_BOX_MED_CHANCE_WEIGHT": {
+   "index": 405,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "BANNER_BOX_MED_CHANCE_WEIGHT",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 20,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "BANNER_BOX_HIGH_CHANCE_WEIGHT": {
+   "index": 406,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "BANNER_BOX_HIGH_CHANCE_WEIGHT",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 50,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "BANNER_BOX_GEM_PRICES": {
+   "index": 407,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "BANNER_BOX_GEM_PRICES",
+    "NumberArray": [
+     50,
+     100,
+     150,
+     200,
+     250,
+     300,
+     350,
+     400,
+     450,
+     500,
+     550,
+     600,
+     650,
+     700,
+     750
+    ],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "ALLOW_SKIPPING_BATTLE_BANNER_INTRO": {
+   "index": 408,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "ALLOW_SKIPPING_BATTLE_BANNER_INTRO",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "CARD_DISCOUNT_SYSTEM_ENABLED": {
+   "index": 409,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "CARD_DISCOUNT_SYSTEM_ENABLED",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "CARD_DISCOUNT_PURCHASE_EVENT_MARGIN_SECONDS": {
+   "index": 410,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "CARD_DISCOUNT_PURCHASE_EVENT_MARGIN_SECONDS",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 60,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "COSMETIC_TOKENS_TUTORIAL_AMOUNT": {
+   "index": 411,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "COSMETIC_TOKENS_TUTORIAL_AMOUNT",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 100,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "DECK_BAN_TOTAL_TIME_SECONDS": {
+   "index": 412,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "DECK_BAN_TOTAL_TIME_SECONDS",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 40,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "DECK_PICK_TOTAL_TIME_SECONDS": {
+   "index": 413,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "DECK_PICK_TOTAL_TIME_SECONDS",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 15,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "CROWNS_PER_TOWER_STANDING": {
+   "index": 414,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "CROWNS_PER_TOWER_STANDING",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 1,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "MIRROR_IGNORE_CHAMPIONS": {
+   "index": 415,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "MIRROR_IGNORE_CHAMPIONS",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "DEFAULT_TUTORIAL_TEST_GROUP": {
+   "index": 416,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "DEFAULT_TUTORIAL_TEST_GROUP",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 4,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "MONK_DEBUGDRAW_AREAEFFECT": {
+   "index": 417,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "MONK_DEBUGDRAW_AREAEFFECT",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "RANKED_WIN_MULTIPLIER_DECREASE_AMOUNT_WIN": {
+   "index": 418,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "RANKED_WIN_MULTIPLIER_DECREASE_AMOUNT_WIN",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 1,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "RANKED_WIN_MULTIPLIER_DECREASE_AMOUNT_LOSS": {
+   "index": 419,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "RANKED_WIN_MULTIPLIER_DECREASE_AMOUNT_LOSS",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 0,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "RANKED_INITIAL_ELO_FORMULA_BASE_ELO": {
+   "index": 420,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "RANKED_INITIAL_ELO_FORMULA_BASE_ELO",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 1600,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "RANKED_INITIAL_ELO_FORMULA_EXPONENT": {
+   "index": 421,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "RANKED_INITIAL_ELO_FORMULA_EXPONENT",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 2,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "RANKED_INITIAL_ELO_FORMULA_DECREASE_FACTOR": {
+   "index": 422,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "RANKED_INITIAL_ELO_FORMULA_DECREASE_FACTOR",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 25,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "DAILY_TASK_UNLOCK_LEVEL": {
+   "index": 423,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "DAILY_TASK_UNLOCK_LEVEL",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 6,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "DEFLECTED_PRJ_TOWERS_DMG_MUL": {
+   "index": 424,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "DEFLECTED_PRJ_TOWERS_DMG_MUL",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 25,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "DEFLECTED_PRJ_UNITS_DMG_MUL": {
+   "index": 425,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "DEFLECTED_PRJ_UNITS_DMG_MUL",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 100,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "DEFLECTED_SPELL_TOWERS_DMG_MUL": {
+   "index": 426,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "DEFLECTED_SPELL_TOWERS_DMG_MUL",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 100,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "DEFLECT_ARROWS_AS_WHOLE": {
+   "index": 427,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "DEFLECT_ARROWS_AS_WHOLE",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "DOUBLEDEFLECT_SPELL_MIN_DISTANCE": {
+   "index": 428,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "DOUBLEDEFLECT_SPELL_MIN_DISTANCE",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 2000,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "K_FACTOR_GATED": {
+   "index": 429,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "K_FACTOR_GATED",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 10,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "PARTY_MODE_UNLOCK_EXP_LEVEL": {
+   "index": 430,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "PARTY_MODE_UNLOCK_EXP_LEVEL",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 6,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "NPC_TRADER_GET_MAXED_CARD_AT_KL": {
+   "index": 431,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "NPC_TRADER_GET_MAXED_CARD_AT_KL",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 16,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "TROPHY_ROAD_TROPHY_CAP": {
+   "index": 432,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "TROPHY_ROAD_TROPHY_CAP",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 14000,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "MAX_DEFLECTION_TIMES": {
+   "index": 433,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "MAX_DEFLECTION_TIMES",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 2,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "BUF_SWITCH_TEAM_KINGTOWER": {
+   "index": 434,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "BUF_SWITCH_TEAM_KINGTOWER",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "BUF_SWITCH_TEAM_PRINCESSTOWER": {
+   "index": 435,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "BUF_SWITCH_TEAM_PRINCESSTOWER",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "BUF_SWITCH_TEAM_CHANGEVISUAL": {
+   "index": 436,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "BUF_SWITCH_TEAM_CHANGEVISUAL",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "GOLDEN_KNIGTH_ONLY_DASH_FORWARD": {
+   "index": 437,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "GOLDEN_KNIGTH_ONLY_DASH_FORWARD",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "CURRENT_TARGET_IGNORES_PENDING_DAMAGE": {
+   "index": 438,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "CURRENT_TARGET_IGNORES_PENDING_DAMAGE",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "TUTORIAL_MANAGER_NEW_ENABLED": {
+   "index": 439,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "TUTORIAL_MANAGER_NEW_ENABLED",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "SEASON_PASS_20_ENABLED": {
+   "index": 440,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "SEASON_PASS_20_ENABLED",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "USE_ONLY_DEFAULT_SEASONAL_TOKEN_TO_GOLD_CONVERSION": {
+   "index": 441,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "USE_ONLY_DEFAULT_SEASONAL_TOKEN_TO_GOLD_CONVERSION",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "DEFAULT_SEASONAL_TOKEN_PER_GOLD_CONVERSION": {
+   "index": 442,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "DEFAULT_SEASONAL_TOKEN_PER_GOLD_CONVERSION",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 10,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "SEASON_PASS_PREMIUM_GIFT_CLAIM_AMOUNT": {
+   "index": 443,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "SEASON_PASS_PREMIUM_GIFT_CLAIM_AMOUNT",
+    "NumberArray": [
+     200,
+     300,
+     400,
+     500,
+     600,
+     700,
+     800,
+     900,
+     1000,
+     1100,
+     1200,
+     1300,
+     1400,
+     1500,
+     1600,
+     1700
+    ],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "SEASON_PASS_PREMIUM_GIFT_TOKEN_COMMON_PARTS_IN_POOL": {
+   "index": 444,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "SEASON_PASS_PREMIUM_GIFT_TOKEN_COMMON_PARTS_IN_POOL",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 0,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "SEASON_PASS_PREMIUM_GIFT_TOKEN_RARE_PARTS_IN_POOL": {
+   "index": 445,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "SEASON_PASS_PREMIUM_GIFT_TOKEN_RARE_PARTS_IN_POOL",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 0,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "SEASON_PASS_PREMIUM_GIFT_TOKEN_EPIC_PARTS_IN_POOL": {
+   "index": 446,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "SEASON_PASS_PREMIUM_GIFT_TOKEN_EPIC_PARTS_IN_POOL",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 0,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "SEASON_PASS_PREMIUM_GIFT_TOKEN_LEGENDARY_PARTS_IN_POOL": {
+   "index": 447,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "SEASON_PASS_PREMIUM_GIFT_TOKEN_LEGENDARY_PARTS_IN_POOL",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 0,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "SEASON_PASS_PREMIUM_GIFT_GOLD_PARTS_IN_POOL": {
+   "index": 448,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "SEASON_PASS_PREMIUM_GIFT_GOLD_PARTS_IN_POOL",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 10,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "SEASON_PASS_PREMIUM_ADD_CROWNS_ON_PURCHASE": {
+   "index": 449,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "SEASON_PASS_PREMIUM_ADD_CROWNS_ON_PURCHASE",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 0,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "SEASON_PASS_20_AUTO_CLAIM_REWARDS_ON_SEASON_CHANGE": {
+   "index": 450,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "SEASON_PASS_20_AUTO_CLAIM_REWARDS_ON_SEASON_CHANGE",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "BATTLE_BUTTON_NEVER_WARN_OF_FULL_CHESTS": {
+   "index": 451,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "BATTLE_BUTTON_NEVER_WARN_OF_FULL_CHESTS",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "SEASON_PASS_20_UNLOCK_AT_KING_LEVEL": {
+   "index": 452,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "SEASON_PASS_20_UNLOCK_AT_KING_LEVEL",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 7,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "SEASON_PASS_20_UNLOCK_AT_ARENA": {
+   "index": 453,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "SEASON_PASS_20_UNLOCK_AT_ARENA",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 2,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "SEASONAL_VERIFY_DECKS_ENABLED": {
+   "index": 454,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "SEASONAL_VERIFY_DECKS_ENABLED",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "TUTORIAL_REGEN_MANA_WHILE_COMBAT_HUD_HIDDEN": {
+   "index": 455,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "TUTORIAL_REGEN_MANA_WHILE_COMBAT_HUD_HIDDEN",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "MAX_MATERIAL_NUMBER_SHOWN_IN_UI": {
+   "index": 456,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "MAX_MATERIAL_NUMBER_SHOWN_IN_UI",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 9999999,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "SEASONAL_BATTLE_GIVES_CROWNS": {
+   "index": 457,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "SEASONAL_BATTLE_GIVES_CROWNS",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "SEASONAL_BATTLE_GIVES_CHESTS": {
+   "index": 458,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "SEASONAL_BATTLE_GIVES_CHESTS",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "CHARACTER_SHADER_FX_ENABLED": {
+   "index": 459,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "CHARACTER_SHADER_FX_ENABLED",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "MASTERY_TUTORIALS_ENABLED": {
+   "index": 460,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "MASTERY_TUTORIALS_ENABLED",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "STAR_POINTS_TUTORIALS_ENABLED": {
+   "index": 461,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "STAR_POINTS_TUTORIALS_ENABLED",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "SEASON_SHOP_TUTORIALS_ENABLED": {
+   "index": 462,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "SEASON_SHOP_TUTORIALS_ENABLED",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "GUI_POPUP_QUEUE_ENABLED": {
+   "index": 463,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "GUI_POPUP_QUEUE_ENABLED",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "SEASON_CARD_BOOST_POPUPS_ENABLED": {
+   "index": 464,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "SEASON_CARD_BOOST_POPUPS_ENABLED",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "CLAN_SHARE_DECK_COPY_REQUIRES_CARDS_OWNED": {
+   "index": 465,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "CLAN_SHARE_DECK_COPY_REQUIRES_CARDS_OWNED",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "TUTORIAL_MANAGER_OLD_ENABLED": {
+   "index": 466,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "TUTORIAL_MANAGER_OLD_ENABLED",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "TUTORIAL_BATTLE_PREFER_OLD_TUTORIALS": {
+   "index": 467,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "TUTORIAL_BATTLE_PREFER_OLD_TUTORIALS",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "TUTORIAL_MANAGER_NEW_REFRESH_INTERVAL_HOME": {
+   "index": 468,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "TUTORIAL_MANAGER_NEW_REFRESH_INTERVAL_HOME",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 500,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "TUTORIAL_MANAGER_NEW_REFRESH_INTERVAL_BATTLE": {
+   "index": 469,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "TUTORIAL_MANAGER_NEW_REFRESH_INTERVAL_BATTLE",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 100,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "LOGIN_CALENDAR_REACTIVATION_THRESHOLD_DAYS": {
+   "index": 470,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "LOGIN_CALENDAR_REACTIVATION_THRESHOLD_DAYS",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 30,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "COMBAT_CMP_USE_HIT_STARTED": {
+   "index": 471,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "COMBAT_CMP_USE_HIT_STARTED",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "BOOST_POTION_FOR_SUPPORT_CARDS_ENABLED": {
+   "index": 472,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "BOOST_POTION_FOR_SUPPORT_CARDS_ENABLED",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "TICK_ALL_COMPONENTS_ON_OBJECT_CREATION": {
+   "index": 473,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "TICK_ALL_COMPONENTS_ON_OBJECT_CREATION",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "WAR_BATTLE_GIVES_CHESTS": {
+   "index": 474,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "WAR_BATTLE_GIVES_CHESTS",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "DISABLE_PATH_LINEID": {
+   "index": 475,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "DISABLE_PATH_LINEID",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "MYSTERY_BOX_CARD_CATCHUP_THRESHOLD": {
+   "index": 476,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "MYSTERY_BOX_CARD_CATCHUP_THRESHOLD",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 2,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "DAILY_TASK_DEFAULT_SETUP": {
+   "index": 477,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "DAILY_TASK_DEFAULT_SETUP",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [
+     "BattleRewardsTestR2Variant3"
+    ],
+    "TextValue": ""
+   }
+  },
+  "CURRENT_TOS_VERSION": {
+   "index": 478,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "CURRENT_TOS_VERSION",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 20241106,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "DAILY_TASK_NOTIFICATIONS_ENABLED": {
+   "index": 479,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "DAILY_TASK_NOTIFICATIONS_ENABLED",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "NEW_PATHFINDING_CODE": {
+   "index": 480,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "NEW_PATHFINDING_CODE",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "PATHFINDING_DYNAMIC_OCCLUSIONS": {
+   "index": 481,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "PATHFINDING_DYNAMIC_OCCLUSIONS",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "PATHFINDING_DEFAULT_COST": {
+   "index": 482,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "PATHFINDING_DEFAULT_COST",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 8,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "PATHFINDING_ROAD_COST": {
+   "index": 483,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "PATHFINDING_ROAD_COST",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 5,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "PATHFINDING_MATCHINGROAD_COST": {
+   "index": 484,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "PATHFINDING_MATCHINGROAD_COST",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 5,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "PATHFINDING_BLOCKED_COST": {
+   "index": 485,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "PATHFINDING_BLOCKED_COST",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 50,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "PATHFINDING_BUILDING_COST": {
+   "index": 486,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "PATHFINDING_BUILDING_COST",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 50,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "PATHFINDING_WATER_COST": {
+   "index": 487,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "PATHFINDING_WATER_COST",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 7,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "PATHFINDING_DEFAULTHEURISTIC_COST": {
+   "index": 488,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "PATHFINDING_DEFAULTHEURISTIC_COST",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 5,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "PATHFINDING_REFRESH_OPENNODES": {
+   "index": 489,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "PATHFINDING_REFRESH_OPENNODES",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "PATHFINDING_REOPEN_CLOSEDNODES": {
+   "index": 490,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "PATHFINDING_REOPEN_CLOSEDNODES",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "PATHFINDING_HEURISTIC_METHOD": {
+   "index": 491,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "PATHFINDING_HEURISTIC_METHOD",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 1,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "LADDER_TOURNAMENT_REWARD_FIX": {
+   "index": 492,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "LADDER_TOURNAMENT_REWARD_FIX",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "RANKED_LEAGUE_INDEX_UNLOCK": {
+   "index": 493,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "RANKED_LEAGUE_INDEX_UNLOCK",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 3,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "TRAIL_DECKS_EXCLUDED_FROM_CLEANUP": {
+   "index": 494,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "TRAIL_DECKS_EXCLUDED_FROM_CLEANUP",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [
+     "Royals",
+     "PathOfLegends",
+     "AutoChess",
+     "Royals_2v2",
+     "AutoChess_2025_Oct"
+    ],
+    "TextValue": ""
+   }
+  },
+  "RANKED_LEAGUE_STR_BADGE_INDEX": {
+   "index": 495,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "RANKED_LEAGUE_STR_BADGE_INDEX",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 6,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "RANKED_SEASONAL_UNLOCK_KILL_SWITCH": {
+   "index": 496,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "RANKED_SEASONAL_UNLOCK_KILL_SWITCH",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "LOADOUT_ANALYTICS_ENABLED": {
+   "index": 497,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "LOADOUT_ANALYTICS_ENABLED",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "LOADOUT_ANALYTICS_THRESHOLD_SECONDS": {
+   "index": 498,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "LOADOUT_ANALYTICS_THRESHOLD_SECONDS",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 2,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "PATHFINDING_SAMEPATH_EPSILON": {
+   "index": 499,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "PATHFINDING_SAMEPATH_EPSILON",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 3,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "PATHFINDING_FRIENDLYONLY_OCCLUSIONS": {
+   "index": 500,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "PATHFINDING_FRIENDLYONLY_OCCLUSIONS",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "FRIENDLY_1V1_BATTLE_ENABLED": {
+   "index": 501,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "FRIENDLY_1V1_BATTLE_ENABLED",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "FRIENDLY_2V2_BATTLE_ENABLED": {
+   "index": 502,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "FRIENDLY_2V2_BATTLE_ENABLED",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "2V2_ALLOW_FRIEND_ON_NOT_UNLOCKED_TRAIL": {
+   "index": 503,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "2V2_ALLOW_FRIEND_ON_NOT_UNLOCKED_TRAIL",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "STR_AUTO_CLAIM_ENABLED": {
+   "index": 504,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "STR_AUTO_CLAIM_ENABLED",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "KS_POS_TO_TARGET_FLYING_NO_WATER": {
+   "index": 505,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "KS_POS_TO_TARGET_FLYING_NO_WATER",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "SHOP_DIAMOND_USE_CHRONOS_OFFERS": {
+   "index": 506,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "SHOP_DIAMOND_USE_CHRONOS_OFFERS",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "SHOP_SEASON_PASS_USE_CHRONOS_OFFER": {
+   "index": 507,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "SHOP_SEASON_PASS_USE_CHRONOS_OFFER",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "SHARED_CHAMPION_COOLDOWNS": {
+   "index": 508,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "SHARED_CHAMPION_COOLDOWNS",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "MAX_CHAMPIONS_IN_MEGADRAFT": {
+   "index": 509,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "MAX_CHAMPIONS_IN_MEGADRAFT",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 1,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "MAX_PUSHBACK_LENGTH": {
+   "index": 510,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "MAX_PUSHBACK_LENGTH",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 40000,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "EWC_TO_GEM_COMPENSATION_PPTT": {
+   "index": 511,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "EWC_TO_GEM_COMPENSATION_PPTT",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 500,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "CONSUMABLES_UNLOCKED_AT_ARENA_INDEX": {
+   "index": 512,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "CONSUMABLES_UNLOCKED_AT_ARENA_INDEX",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 2,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "HERO_FORM_COST_TOKENS": {
+   "index": 513,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "HERO_FORM_COST_TOKENS",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 200,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "SUMMONER_CHAMPION_ABILITY_ACTION": {
+   "index": 514,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "SUMMONER_CHAMPION_ABILITY_ACTION",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": "KingTower_ChampionAbility"
+   }
+  },
+  "HERO_FORM_POOLS": {
+   "index": 515,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "HERO_FORM_POOLS",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [
+     "StarterHeroPool",
+     "RegularHeroPool"
+    ],
+    "TextValue": ""
+   }
+  },
+  "ALWAYS_DASH_GOLDENKNIGHT": {
+   "index": 516,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "ALWAYS_DASH_GOLDENKNIGHT",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "KS_POS_TO_TARGET_GROUND_AVOID_BUILDINGS": {
+   "index": 517,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "KS_POS_TO_TARGET_GROUND_AVOID_BUILDINGS",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "QR_CREATE_FRIENDS_ENABLED": {
+   "index": 518,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "QR_CREATE_FRIENDS_ENABLED",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "QR_CHALLENGES_ENABLED": {
+   "index": 519,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "QR_CHALLENGES_ENABLED",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "AUTOCHESS_PLAY_WITH_FRIENDS_ENABLED": {
+   "index": 520,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "AUTOCHESS_PLAY_WITH_FRIENDS_ENABLED",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "USE_TARGET_QUEUEING": {
+   "index": 521,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "USE_TARGET_QUEUEING",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "SNIPPET_NO_ALBUM_EVENT_CONVERSION_MYSTERY_BOX": {
+   "index": 522,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "SNIPPET_NO_ALBUM_EVENT_CONVERSION_MYSTERY_BOX",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "SNIPPET_NO_ALBUM_EVENT_CONVERSION_RESOURCE": {
+   "index": 523,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "SNIPPET_NO_ALBUM_EVENT_CONVERSION_RESOURCE",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": "Diamonds"
+   }
+  },
+  "SNIPPET_NO_ALBUM_EVENT_CONVERSION_CONSUMABLE": {
+   "index": 524,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "SNIPPET_NO_ALBUM_EVENT_CONVERSION_CONSUMABLE",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "SNIPPET_NO_ALBUM_EVENT_CONVERSION_AMOUNT": {
+   "index": 525,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "SNIPPET_NO_ALBUM_EVENT_CONVERSION_AMOUNT",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 10,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "MAX_CLAIMED_FORCED_REWARD_EVENT_IDS": {
+   "index": 526,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "MAX_CLAIMED_FORCED_REWARD_EVENT_IDS",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 32,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "REQUIRED_CARDS_KING_TOWER_LEVEL": {
+   "index": 527,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "REQUIRED_CARDS_KING_TOWER_LEVEL",
+    "NumberArray": [
+     9,
+     9,
+     9,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     11,
+     11,
+     12,
+     13,
+     14
+    ],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "ALLIANCE_UNLOCK_ARENA": {
+   "index": 528,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "ALLIANCE_UNLOCK_ARENA",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": "Arena1"
+   }
+  },
+  "ALLIANCE_DONATION_UNLOCK_ARENA": {
+   "index": 529,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "ALLIANCE_DONATION_UNLOCK_ARENA",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": "Arena2"
+   }
+  },
+  "ALLIANCE_TRADE_UNLOCK_ARENA": {
+   "index": 530,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "ALLIANCE_TRADE_UNLOCK_ARENA",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": "Arena3"
+   }
+  },
+  "MASTERY_UNLOCK_ARENA": {
+   "index": 531,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "MASTERY_UNLOCK_ARENA",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": "Arena4"
+   }
+  },
+  "DECK_SLOTS_UNLOCK_ARENA": {
+   "index": 532,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "DECK_SLOTS_UNLOCK_ARENA",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": "Arena1"
+   }
+  },
+  "PRESTIGE_UNLOCKED_ARENA": {
+   "index": 533,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "PRESTIGE_UNLOCKED_ARENA",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": "Arena5"
+   }
+  },
+  "QUAD_DECK_UNLOCK_ARENA": {
+   "index": 534,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "QUAD_DECK_UNLOCK_ARENA",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": "Arena3"
+   }
+  },
+  "KING_TOWER_LEVELUP_SUPPORT_CARD_REWARD": {
+   "index": 535,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "KING_TOWER_LEVELUP_SUPPORT_CARD_REWARD",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": "King_PrincessTowers"
+   }
+  },
+  "COLLECTION_LEVEL_CONTRIBUTION_EVO": {
+   "index": 536,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "COLLECTION_LEVEL_CONTRIBUTION_EVO",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 5,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "COLLECTION_LEVEL_CONTRIBUTION_HERO": {
+   "index": 537,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "COLLECTION_LEVEL_CONTRIBUTION_HERO",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 5,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "COLLECTION_LEVEL_CLAIMABLE_REWARDS_MIGRATION": {
+   "index": 538,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "COLLECTION_LEVEL_CLAIMABLE_REWARDS_MIGRATION",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 5,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "AI_DECK_WIZARD_ENABLED": {
+   "index": 539,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "AI_DECK_WIZARD_ENABLED",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "V15_CLAN_DONATION_XP_REWARD_DISABLE": {
+   "index": 540,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "V15_CLAN_DONATION_XP_REWARD_DISABLE",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "V15_JULY_MAINTENANCE_FIXES_ENABLE": {
+   "index": 541,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "V15_JULY_MAINTENANCE_FIXES_ENABLE",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "RANKED_DRAW_SCORE_PENALTY_PERCENT": {
+   "index": 542,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "RANKED_DRAW_SCORE_PENALTY_PERCENT",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 50,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "DRAFT_PICK_GRACE_MS": {
+   "index": 543,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "DRAFT_PICK_GRACE_MS",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 2000,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "MIRROR_EVO_LEVEL_OFFSET": {
+   "index": 544,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "MIRROR_EVO_LEVEL_OFFSET",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 1,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "MAX_PLAYER_MARKS": {
+   "index": 545,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "MAX_PLAYER_MARKS",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": 64,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "SHOP_TRADE_UNLOCK_ARENA": {
+   "index": 546,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": false,
+    "FloatValue": 0.0,
+    "Name": "SHOP_TRADE_UNLOCK_ARENA",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": "Arena3"
+   }
+  },
+  "EVO_CHAMPION_SLOT_TRANSFORM_ENABLED": {
+   "index": 547,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "EVO_CHAMPION_SLOT_TRANSFORM_ENABLED",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  },
+  "BATTLE_REWARDS_AUTO_CLAIM": {
+   "index": 548,
+   "class": "LogicData",
+   "columns": {
+    "BooleanValue": true,
+    "FloatValue": 0.0,
+    "Name": "BATTLE_REWARDS_AUTO_CLAIM",
+    "NumberArray": [],
+    "NumberArray2": [],
+    "NumberValue": null,
+    "StringArray": [],
+    "TextValue": ""
+   }
+  }
+ }
+}

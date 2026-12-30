@@ -1,0 +1,116 @@
+{
+ "table": "support_cards",
+ "id": 159,
+ "version": "17.456.261210",
+ "content_sha": "68fd183ca597b6745fe238f12111055900b92717",
+ "rows": {
+  "King_PrincessTowers": {
+   "index": 0,
+   "class": "LogicSupportCardData",
+   "columns": {
+    "HighresImage": "image/chr_support_cards/support_card_hires_princess",
+    "IconExportName": "support_card_princess",
+    "IconSWF": "sc/ui_support_card_princess.sc",
+    "NotInUse": false,
+    "NotVisible": false,
+    "Rarity": "Common",
+    "SpawnGroup": "King_PrincessTowers",
+    "SpawnGroup2v2": "King_PrincessTowers2v2",
+    "StatCharacter": "PrincessTower",
+    "TID": "TID_SUPPORT_CARD_PRINCESS_TOWERS",
+    "TID_INFO": "TID_SUPPORT_CARD_INFO_PRINCESS_TOWERS",
+    "TowerSkinUIExportName": "tower_troop_princess",
+    "UnlockArena": "TrainingCamp"
+   }
+  },
+  "King_CannonTowers": {
+   "index": 1,
+   "class": "LogicSupportCardData",
+   "columns": {
+    "HighresImage": "image/chr_support_cards/support_card_hires_cannoneer",
+    "IconExportName": "support_card_cannoneer",
+    "IconSWF": "sc/ui_support_card_cannoneer.sc",
+    "NotInUse": false,
+    "NotVisible": false,
+    "Rarity": "Epic",
+    "SpawnGroup": "King_CannonTowers",
+    "SpawnGroup2v2": "King_CannonTowers2v2",
+    "StatCharacter": "Cannoneer",
+    "TID": "TID_SUPPORT_CARD_CANNONEER",
+    "TID_INFO": "TID_SUPPORT_CARD_INFO_CANNONEER",
+    "TowerSkinUIExportName": "tower_troop_cannoneer",
+    "UnlockArena": "Arena8"
+   }
+  },
+  "King_KnifeTowers": {
+   "index": 2,
+   "class": "LogicSupportCardData",
+   "columns": {
+    "HighresImage": "image/chr_support_cards/support_card_hires_knives_thrower",
+    "IconExportName": "support_card_knife_thrower",
+    "IconSWF": "sc/ui_support_card_knife_thrower.sc",
+    "NotInUse": false,
+    "NotVisible": false,
+    "Rarity": "Legendary",
+    "SpawnGroup": "King_KnifeTowers",
+    "SpawnGroup2v2": "King_KnifeTowers2v2",
+    "StatCharacter": "DaggerDuchess",
+    "Stats": "dagger_duchess",
+    "TID": "TID_SUPPORT_CARD_KNIFE_THROWER",
+    "TID_INFO": "TID_SUPPORT_CARD_INFO_KNIFE_THROWER",
+    "TowerSkinUIExportName": "tower_troop_duchess",
+    "UnlockArena": "Arena_Electric"
+   }
+  },
+  "GoblinQueen_SpawnAbility": {
+   "index": 3,
+   "class": "LogicSupportCardData",
+   "columns": {
+    "AbilityActivationRule": "GoblinQueen_AbilityActivator",
+    "AbilityContainerExportName": "support_card_type_goblin_ability",
+    "AbilityContainerFilename": "sc/ui.sc",
+    "AbilityIconExportName": "icon_goblin_queen_ability_baby",
+    "AbilityIconFilename": "sc/ui_spells.sc",
+    "AbilityInfoTID": "TID_SUPPORT_CARD_SPAWN_ABILITY_INFO",
+    "AbilityStatCharacterSpawnCount": 8,
+    "AbilityStats": "goblin_queen_ability",
+    "AbilityTID": "TID_SUPPORT_CARD_SPAWN_ABILITY",
+    "HighresImage": "image/chr_support_cards/support_card_hires_baby_spawn",
+    "HighresImageIncludesTower": true,
+    "IconExportName": "support_card_baby_spawn",
+    "IconSWF": "sc/ui_support_card_baby_spawn.sc",
+    "NotInUse": true,
+    "NotVisible": true,
+    "Rarity": "Common",
+    "SpawnGroup": "GoblinQueen_SpawnAbility",
+    "SpawnGroup2v2": "GoblinQueen_SpawnAbility2v2",
+    "StatCharacter": "GoblinQueenSecondaryTower",
+    "Stats": "baby_goblin",
+    "TID": "TID_SUPPPORT_CARD_GOBLIN_QUEEN_SPAWN",
+    "TID_INFO": "TID_SUPPPORT_CARD_INFO_GOBLIN_QUEEN_SPAWN",
+    "UnlockArena": "GoblinArena1"
+   }
+  },
+  "King_ChefTowers": {
+   "index": 4,
+   "class": "LogicSupportCardData",
+   "columns": {
+    "HighresImage": "image/chr_support_cards/support_card_hires_royal_chef",
+    "IconExportName": "support_card_royal_chef",
+    "IconSWF": "sc/ui_support_card_royal_chef.sc",
+    "NotInUse": false,
+    "NotVisible": false,
+    "Rarity": "Legendary",
+    "SpawnGroup": "King_ChefTowers",
+    "SpawnGroup2v2": "King_ChefTowers2v2",
+    "StatCharacter": "ChefTower",
+    "Stats": "chef_tower",
+    "SummonerAction": "ChefTower_CookingAction",
+    "TID": "TID_SUPPORT_CARD_CHEF",
+    "TID_INFO": "TID_SUPPORT_CARD_INFO_CHEF",
+    "TowerSkinUIExportName": "tower_troop_chef",
+    "UnlockArena": "Arena13"
+   }
+  }
+ }
+}

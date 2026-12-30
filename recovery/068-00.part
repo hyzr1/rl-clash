@@ -1,0 +1,323 @@
+{
+ "table": "target_resolvers",
+ "id": 205,
+ "version": "17.456.261210",
+ "content_sha": "68fd183ca597b6745fe238f12111055900b92717",
+ "rows": {
+  "dummy_target_resolver": {
+   "index": 0,
+   "class": "LogicGameObjectResolverData",
+   "columns": {}
+  },
+  "BarbarianKing_Pull_Resolver": {
+   "index": 1,
+   "class": "LogicGameObjectResolverData",
+   "columns": {
+    "Filter": "BarbarianKing_Pull_Filter",
+    "Shape": "BarbarianKing_Pull_Shape",
+    "StrategyList": [
+     "RESOLVER_STRATEGY_CLOSEST_TARGET"
+    ]
+   }
+  },
+  "GoldenKnight_Charge_Target_Resolver": {
+   "index": 2,
+   "class": "LogicGameObjectResolverData",
+   "columns": {
+    "Filter": "GroundCharacterTargets",
+    "Shape": "GoldenKnight_Charge_Shape",
+    "StrategyList": [
+     "RESOLVER_STRATEGY_CLOSEST_TARGET"
+    ]
+   }
+  },
+  "MegaMinion_hero_target_resolver": {
+   "index": 3,
+   "class": "LogicGameObjectResolverData",
+   "columns": {
+    "Filter": "default_targets_no_towers",
+    "Shape": "MegaMinion_hero_shape",
+    "StrategyList": [
+     "RESOLVER_STRATEGY_LOWEST_MAX_HP",
+     "RESOLVER_STRATEGY_FURTHEST_TARGET"
+    ]
+   }
+  },
+  "BalloonHero_Skeletrooper_Spawn_Target_Resolver": {
+   "index": 4,
+   "class": "LogicGameObjectResolverData",
+   "columns": {
+    "Filter": "default_targets_no_towers_no_flying",
+    "Shape": "BalloonHero_Skeletrooper_Range_Shape",
+    "StrategyList": [
+     "RESOLVER_STRATEGY_CLOSEST_TARGET",
+     "RESOLVER_STRATEGY_HIGHEST_CURR_HP"
+    ]
+   }
+  },
+  "ValkyrieHero_Charge_Target_Resolver": {
+   "index": 5,
+   "class": "LogicGameObjectResolverData",
+   "columns": {
+    "Filter": "GroundCharacterTargetsNoInactive",
+    "Shape": "ValkyrieHero_Charge_Shape",
+    "StrategyList": [
+     "RESOLVER_STRATEGY_CLOSEST_TARGET"
+    ]
+   }
+  },
+  "IceWizardHero_FreezeAeo_resolver": {
+   "index": 6,
+   "class": "LogicGameObjectResolverData",
+   "columns": {
+    "Filter": "IceWizardHero_FreezeAeo_filter",
+    "Shape": "IceWizardHero_resolver_shape",
+    "StrategyList": [
+     "RESOLVER_STRATEGY_CLOSEST_TARGET"
+    ]
+   }
+  },
+  "IceWizardHero_target_resolver": {
+   "index": 7,
+   "class": "LogicGameObjectResolverData",
+   "columns": {
+    "Filter": "IceWizardHero_resolver_filter",
+    "Shape": "IceWizardHero_resolver_shape",
+    "StrategyList": [
+     "RESOLVER_STRATEGY_CLOSEST_TARGET"
+    ]
+   }
+  },
+  "MinionGiant_easter_egg_resolver": {
+   "index": 8,
+   "class": "LogicGameObjectResolverData",
+   "columns": {
+    "Filter": "MinionGiant_filter",
+    "Shape": "MinionGiant_easter_egg_shape",
+    "StrategyList": [
+     "RESOLVER_STRATEGY_CLOSEST_TARGET"
+    ]
+   }
+  },
+  "Assassin_crazy_1_target_resolver": {
+   "index": 9,
+   "class": "LogicGameObjectResolverData",
+   "columns": {
+    "Filter": "GroundCharacterTargets",
+    "Shape": "Assassin_crazy_1_shape",
+    "StrategyList": [
+     "RESOLVER_STRATEGY_CLOSEST_TARGET"
+    ]
+   }
+  },
+  "Assassin_crazy_2_target_resolver": {
+   "index": 10,
+   "class": "LogicGameObjectResolverData",
+   "columns": {
+    "Filter": "GroundCharacterTargets",
+    "Shape": "Assassin_crazy_2_shape",
+    "StrategyList": [
+     "RESOLVER_STRATEGY_CLOSEST_TARGET"
+    ]
+   }
+  },
+  "iDrag_chaos_1_resolver": {
+   "index": 11,
+   "class": "LogicGameObjectResolverData",
+   "columns": {
+    "Filter": "iDrag_chaos_1_resolver",
+    "Shape": "iDrag_chaos_1_shape",
+    "StrategyList": [
+     "RESOLVER_STRATEGY_CLOSEST_TARGET"
+    ]
+   }
+  },
+  "iDrag_chaos_1_resolver_normal_attack": {
+   "index": 12,
+   "class": "LogicGameObjectResolverData",
+   "columns": {
+    "Filter": "iDrag_chaos_1_resolver_normal_attack",
+    "Shape": "iDrag_chaos_1_shape_normal_attack",
+    "StrategyList": [
+     "RESOLVER_STRATEGY_CURRENT_TARGET"
+    ]
+   }
+  },
+  "ronin_crazy_1_target_resolver": {
+   "index": 13,
+   "class": "LogicGameObjectResolverData",
+   "columns": {
+    "Filter": "ronin_crazy_1_filter",
+    "Shape": "ronin_crazy_1_shape",
+    "StrategyList": [
+     "RESOLVER_STRATEGY_CLOSEST_TARGET"
+    ]
+   }
+  },
+  "zap_crazy_on_attack_action_resolver": {
+   "index": 14,
+   "class": "LogicGameObjectResolverData",
+   "columns": {
+    "Filter": "zap_crazy_on_attack_action_filter",
+    "Shape": "zap_crazy_on_attack_action_shape",
+    "StrategyList": [
+     "RESOLVER_STRATEGY_CLOSEST_TARGET"
+    ]
+   }
+  },
+  "Balloon_crazy_2_resolver": {
+   "index": 15,
+   "class": "LogicGameObjectResolverData",
+   "columns": {
+    "Filter": "Balloon_crazy_2_filter",
+    "Shape": "Balloon_crazy_2_shape",
+    "StrategyList": [
+     "RESOLVER_STRATEGY_CLOSEST_TARGET"
+    ]
+   }
+  },
+  "BattleHealer_crazy_2_resolver": {
+   "index": 16,
+   "class": "LogicGameObjectResolverData",
+   "columns": {
+    "Filter": "BattleHealer_crazy_2_filter",
+    "Shape": "BattleHealer_crazy_2_shape",
+    "StrategyList": [
+     "RESOLVER_STRATEGY_CLOSEST_TARGET"
+    ]
+   }
+  },
+  "BombTower_crazy_1_resolver": {
+   "index": 17,
+   "class": "LogicGameObjectResolverData",
+   "columns": {
+    "Filter": "BombTower_crazy_1_filter",
+    "Shape": "BombTower_crazy_1_shape",
+    "StrategyList": [
+     "RESOLVER_STRATEGY_CLOSEST_TARGET"
+    ]
+   }
+  },
+  "ElectroDragon_crazy_2_resolver": {
+   "index": 18,
+   "class": "LogicGameObjectResolverData",
+   "columns": {
+    "Filter": "ElectroDragon_crazy_2_filter",
+    "Shape": "ElectroDragon_crazy_2_shape",
+    "StrategyList": [
+     "RESOLVER_STRATEGY_CLOSEST_TARGET"
+    ]
+   }
+  },
+  "GoblinMachine_crazy_2_resolver": {
+   "index": 19,
+   "class": "LogicGameObjectResolverData",
+   "columns": {
+    "Filter": "GoblinMachine_crazy_2_filter",
+    "Shape": "GoblinMachine_crazy_2_shape",
+    "StrategyList": [
+     "RESOLVER_STRATEGY_CURRENT_TARGET"
+    ]
+   }
+  },
+  "Lightning_crazy3_resolver": {
+   "index": 20,
+   "class": "LogicGameObjectResolverData",
+   "columns": {
+    "Filter": "Lightning_crazy3_filter",
+    "Shape": "Lightning_crazy3_shape",
+    "StrategyList": [
+     "RESOLVER_STRATEGY_CLOSEST_TARGET"
+    ]
+   }
+  },
+  "Tornado_crazy1_resolver": {
+   "index": 21,
+   "class": "LogicGameObjectResolverData",
+   "columns": {
+    "Filter": "Tornado_crazy1_filter",
+    "Shape": "Tornado_crazy1_shape",
+    "StrategyList": [
+     "RESOLVER_STRATEGY_FURTHEST_TARGET"
+    ]
+   }
+  },
+  "BattleHealer_crazy_L_buff_resolver": {
+   "index": 22,
+   "class": "LogicGameObjectResolverData",
+   "columns": {
+    "Filter": "BattleHealer_crazy_L_buff_filter",
+    "Shape": "BattleHealer_crazy_L_buff_shape",
+    "StrategyList": [
+     "RESOLVER_STRATEGY_CLOSEST_TARGET"
+    ]
+   }
+  },
+  "BombTower_crazy_L_resolver": {
+   "index": 23,
+   "class": "LogicGameObjectResolverData",
+   "columns": {
+    "Filter": "BombTower_crazy_L_filter",
+    "Shape": "BombTower_crazy_L_shape",
+    "StrategyList": [
+     "RESOLVER_STRATEGY_CLOSEST_TARGET"
+    ]
+   }
+  },
+  "iDrag_chaos_L_resolver": {
+   "index": 24,
+   "class": "LogicGameObjectResolverData",
+   "columns": {
+    "Filter": "iDrag_chaos_L_resolver",
+    "Shape": "iDrag_chaos_L_shape",
+    "StrategyList": [
+     "RESOLVER_STRATEGY_CLOSEST_TARGET"
+    ]
+   }
+  },
+  "iDrag_chaos_L_resolver_normal_attack": {
+   "index": 25,
+   "class": "LogicGameObjectResolverData",
+   "columns": {
+    "Filter": "iDrag_chaos_L_resolver_normal_attack",
+    "Shape": "iDrag_chaos_L_shape_normal_attack",
+    "StrategyList": [
+     "RESOLVER_STRATEGY_CURRENT_TARGET"
+    ]
+   }
+  },
+  "LogProjectileRolling_crazy_L_damage_resolver": {
+   "index": 26,
+   "class": "LogicGameObjectResolverData",
+   "columns": {
+    "Filter": "LogProjectileRolling_crazy_L_damage_filter",
+    "Shape": "LogProjectileRolling_crazy_L_damage_shape",
+    "StrategyList": [
+     "RESOLVER_STRATEGY_CLOSEST_TARGET"
+    ]
+   }
+  },
+  "ronin_crazy_L_target_resolver": {
+   "index": 27,
+   "class": "LogicGameObjectResolverData",
+   "columns": {
+    "Filter": "ronin_crazy_L_filter",
+    "Shape": "ronin_crazy_L_shape",
+    "StrategyList": [
+     "RESOLVER_STRATEGY_CLOSEST_TARGET"
+    ]
+   }
+  },
+  "Skeleton_chaos_L_king_resolver": {
+   "index": 28,
+   "class": "LogicGameObjectResolverData",
+   "columns": {
+    "Filter": "Skeleton_chaos_L_king_filter",
+    "Shape": "Skeleton_chaos_L_king_shape",
+    "StrategyList": [
+     "RESOLVER_STRATEGY_CLOSEST_TARGET"
+    ]
+   }
+  }
+ }
+}
