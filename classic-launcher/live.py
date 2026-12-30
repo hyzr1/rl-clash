@@ -162,7 +162,7 @@ def local_runner(barrel_placement=False, gameplay=None, training_checkpoint=None
             raise ValueError("The checkpoint failed its Free manifest verification.")
     crforge_rl = None
     if full_checkpoint:
-        if full_checkpoint in ('hogs-20096', 'mk-night', 'hogs-10112', 'hogs-5120', 'aq-9856', 'aq-trio', 'drill3', 'hogs-best', 'hogs-3200', 'dual-50048', 'dual-40064', 'dual-10112', 'dual-champion', 'uc-60288', 'crforge-rl', 'kaggle-rl', 'kaggle-g3', 'uc-rl-1344', 'bait-rl-1472', 'bait-rl-2496', 'bait-rl-3904', 'mirror-rl-8128', 'mirror-rl-10048', 'mirror-rl-14144', 'uc-fp32-1536', 'uc-fp32-14592', 'bait-rl-16960'):
+        if full_checkpoint in ('hogs-20096', 'mk-night', 'hogs-10112', 'hogs-5120', 'aq-9856', 'aq-trio', 'drill3', 'miner-wb', 'hogs-best', 'hogs-3200', 'dual-50048', 'dual-40064', 'dual-10112', 'dual-champion', 'uc-60288', 'crforge-rl', 'kaggle-rl', 'kaggle-g3', 'uc-rl-1344', 'bait-rl-1472', 'bait-rl-2496', 'bait-rl-3904', 'mirror-rl-8128', 'mirror-rl-10048', 'mirror-rl-14144', 'uc-fp32-1536', 'uc-fp32-14592', 'bait-rl-16960'):
             base_file, rl_file, name = {
                 'crforge-rl': ('free-full-000040806.pt', 'latest.pt', 'Log Bait CRForge RL'),
                 'kaggle-rl': ('free-full-000040806.pt', 'kaggle_latest.pt', 'Log Bait Kaggle G1'),
@@ -179,6 +179,7 @@ def local_runner(barrel_placement=False, gameplay=None, training_checkpoint=None
                 'aq-9856': ('free-full-000040806.pt', ROOT / 'work' / 'runs' / 'aq-trio' / 'manual-9856' / 'learner.pt', 'AQ Piggies Fireball Trio 9,856'),
                 'aq-trio': ('free-full-000040806.pt', ROOT / 'work' / 'runs' / 'aq-trio' / 'hyper-champion.pt', 'AQ Piggies Fireball Trio champion'),
                 'drill3': ('free-full-000040806.pt', ROOT / 'work' / 'runs' / 'drill3' / 'live.pt', 'AQ Drill Champion'),
+                'miner-wb': ('free-full-000040806.pt', ROOT / 'work/runs/miner-wb/live.pt', 'Miner Wall Breakers Champion'),
                 'hogs-best': ('free-full-000040806.pt', ROOT / 'work' / 'runs' / 'hogs-wide' / 'hyper-champion.pt', 'Royal Hogs AQ best tested'),
                 'hogs-3200': ('free-full-000040806.pt', ROOT / 'work' / 'runs' / 'hogs-50048' / 'early-3200' / 'specialist.pt', 'Royal Hogs AQ 3,200'),
                 'dual-50048': ('free-full-000040806.pt', ROOT / 'work' / 'runs' / 'dual-60288' / 'hyper-00050048.pt', 'Hyper Dual League 50,048'),
@@ -369,6 +370,8 @@ def live(args, stop, repeat_control):
         refresh = ChampionRefresh(ROOT / 'work/runs/mk-night/live.pt', make_runner)
     if args.full_checkpoint == "aq-trio":
         refresh = ChampionRefresh(ROOT / "work/runs/aq-trio/hyper-champion.pt", make_runner)
+    if args.full_checkpoint == "miner-wb":
+        refresh = ChampionRefresh(ROOT / "work/runs/miner-wb/live.pt", make_runner)
     runner = make_runner()
     def mk_status(stage):
         if args.full_checkpoint == "mk-night" and args.device == 0:
@@ -534,7 +537,7 @@ if __name__ == "__main__":
     model_options.add_argument("--gameplay", choices=tuple(GAMEPLAY_PRESETS))
     model_options.add_argument("--training-checkpoint")
     model_options.add_argument("--graveyard-checkpoint")
-    model_options.add_argument("--full-checkpoint", choices=('hogs-20096', 'mk-night', 'hogs-10112', 'hogs-5120', 'aq-9856', 'aq-trio', 'drill3', 'hogs-best', 'hogs-3200', 'dual-50048', 'dual-40064', 'dual-10112', 'dual-champion', 'uc-60288', '25796', '34428', '9091', '16233', '24412', '32650', '40806', '18517', '83742', '135523', 'crforge-rl', 'kaggle-rl', 'kaggle-g3', 'uc-rl-1344', 'bait-rl-1472', 'bait-rl-2496', 'bait-rl-3904', 'mirror-rl-8128', 'mirror-rl-10048', 'mirror-rl-14144', 'uc-fp32-1536', 'uc-fp32-14592', 'bait-rl-16960'))
+    model_options.add_argument("--full-checkpoint", choices=('hogs-20096', 'mk-night', 'hogs-10112', 'hogs-5120', 'aq-9856', 'aq-trio', 'drill3', 'miner-wb', 'hogs-best', 'hogs-3200', 'dual-50048', 'dual-40064', 'dual-10112', 'dual-champion', 'uc-60288', '25796', '34428', '9091', '16233', '24412', '32650', '40806', '18517', '83742', '135523', 'crforge-rl', 'kaggle-rl', 'kaggle-g3', 'uc-rl-1344', 'bait-rl-1472', 'bait-rl-2496', 'bait-rl-3904', 'mirror-rl-8128', 'mirror-rl-10048', 'mirror-rl-14144', 'uc-fp32-1536', 'uc-fp32-14592', 'bait-rl-16960'))
     args = cli.parse_args()
     if args.list_devices:
         try:

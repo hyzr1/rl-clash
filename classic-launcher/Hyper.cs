@@ -13,7 +13,7 @@ internal static class Hyper
     [DllImport("kernel32.dll")] private static extern bool SetConsoleMode(IntPtr handle, uint mode);
 
     private static readonly string Folder = AppDomain.CurrentDomain.BaseDirectory;
-    private static readonly string[] Models = { "mk-night", "drill3", "aq-trio", "bait-rl-16960" };
+    private static readonly string[] Models = { "mk-night", "drill3", "aq-trio", "bait-rl-16960", "miner-wb" };
     private static int selected = Array.IndexOf(Models, "aq-trio");
     private static bool color;
     private static int? device;
@@ -133,7 +133,7 @@ internal static class Hyper
 
     private static void Setting(string key, string label, string value)
     {
-        Console.WriteLine("  " + Paint(key, 101, 193, 255) + "  " + label.PadRight(18) + value);
+        Console.WriteLine("  " + Paint(key, 101, 193, 255) + "  " + label.PadRight(22) + value);
     }
 
     private static int Cycle(int value, int[] presets, bool back)
@@ -165,18 +165,19 @@ internal static class Hyper
         Setting("2", "AQ Drill", "Champion" + (selected == 1 ? "  ◀" : ""));
         Setting("3", "AQ Piggies FB", "Trio Champion" + (selected == 2 ? "  ◀" : ""));
         Setting("4", "Log Bait", "League 16,960" + (selected == 3 ? "  ◀" : ""));
+        Setting("5", "Miner Wall Breakers", "Champion" + (selected == 4 ? "  ◀" : ""));
         Console.WriteLine();
         Setting("D", "MuMu device", DeviceName);
         Setting("P", "Mode", watch ? "Watch" : "Play");
         Setting("F", "Reaction", fast ? "Fast" : "Standard");
         Setting("R", "Repeat", Repeats[repeat] + (watch ? " (paused in Watch)" : ""));
         if (repeat == 1 || repeat == 2) Setting("T", "Match target", target.ToString());
-        Setting("C", "Challenge", Challenges[challenge]);
+        Setting("C", "Challenge", Models[selected] == "miner-wb" ? "stop (Miner)" : Challenges[challenge]);
         Setting("G", "Gem limit", gems.ToString());
         Setting("W", "Discord alerts", String.IsNullOrEmpty(webhook) ? "Off" : "On");
         Setting("X", "Diagnostics", diagnostics ? "On" : "Off");
         Console.WriteLine();
-        Console.WriteLine("  Enter start · 1–4 start model · M select next · Q quit");
+        Console.WriteLine("  Enter start · 1–5 start model · M select next · Q quit");
         Console.WriteLine("  Shift reverses R/T/C/G · Alt+T or Alt+G enters a custom value");
     }
 
@@ -184,7 +185,7 @@ internal static class Hyper
     {
         string args = "--full-checkpoint " + model + " --reaction " + (fast ? "fast" : "standard")
             + " --repeat " + (watch ? "off" : Repeats[repeat]) + ((repeat == 1 || repeat == 2) ? " --target " + target : "")
-            + " --challenge " + Challenges[challenge] + " --gems " + gems
+            + " --challenge " + (model == "miner-wb" ? "stop" : Challenges[challenge]) + " --gems " + gems
             + (diagnostics ? " --diagnostics" : "")
             + (device.HasValue ? " --device " + device.Value : "") + (watch ? " --watch" : "");
         var info = Backend(args);
