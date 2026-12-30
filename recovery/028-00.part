@@ -1,0 +1,724 @@
+{
+  "decks": [
+    {
+      "rank": 1,
+      "cards": [
+        "barbarian-barrel",
+        "bats-ev1",
+        "cannon-ev1",
+        "ice-wizard-hero",
+        "knight",
+        "lightning",
+        "minion-giant",
+        "skeletons"
+      ],
+      "usage": 39,
+      "group": "Cycle",
+      "rank2400": 1,
+      "rank2000": 1
+    },
+    {
+      "rank": 10,
+      "cards": [
+        "archers-ev1",
+        "bats",
+        "goblin-gang",
+        "knight-ev1",
+        "mortar",
+        "rocket",
+        "skeleton-king",
+        "the-log"
+      ],
+      "usage": 44,
+      "group": "Cycle",
+      "rank2400": 10
+    },
+    {
+      "rank": 5,
+      "cards": [
+        "archer-queen-ev1",
+        "cannon",
+        "earthquake",
+        "ice-spirit",
+        "royal-delivery",
+        "royal-hogs-ev1",
+        "skeletons",
+        "the-log"
+      ],
+      "usage": 118,
+      "group": "Cycle",
+      "rank2400": 5,
+      "rank2000": 11
+    },
+    {
+      "rank": 6,
+      "cards": [
+        "bomb-tower",
+        "bomber",
+        "fire-spirit",
+        "giant-snowball-ev1",
+        "goblin-drill-ev1",
+        "knight-hero",
+        "skeletons",
+        "void"
+      ],
+      "usage": 16,
+      "group": "Cycle",
+      "rank2400": 6,
+      "rank2000": 9
+    },
+    {
+      "cards": [
+        "balloon-hero",
+        "barbarian-barrel",
+        "bomb-tower",
+        "giant-snowball",
+        "ice-golem",
+        "miner",
+        "musketeer-ev1",
+        "skeletons-ev1"
+      ],
+      "rank": 106,
+      "group": "Cycle",
+      "rank2000": 6
+    },
+    {
+      "cards": [
+        "arrows",
+        "elixir-golem",
+        "goblin-curse",
+        "night-witch",
+        "skeleton-army-ev1",
+        "skeleton-king",
+        "void",
+        "witch-ev1"
+      ],
+      "rank": 112,
+      "group": "Beatdown",
+      "rank2000": 12
+    },
+    {
+      "rank": 27,
+      "cards": [
+        "inferno-dragon-ev1",
+        "lava-hound",
+        "minion-giant",
+        "skeleton-dragons",
+        "tombstone",
+        "valkyrie-hero",
+        "void",
+        "zap-ev1"
+      ],
+      "usage": 19,
+      "group": "Beatdown",
+      "rank2400": 27,
+      "rank2000": 18
+    },
+    {
+      "rank": 8,
+      "cards": [
+        "baby-dragon-ev1",
+        "barbarian-barrel",
+        "bomber-ev1",
+        "dark-prince-hero",
+        "golem",
+        "lightning",
+        "mega-minion",
+        "night-witch"
+      ],
+      "usage": 23,
+      "group": "Beatdown",
+      "rank2400": 8
+    },
+    {
+      "rank": 3,
+      "cards": [
+        "archer-queen-ev1",
+        "bandit",
+        "heal-spirit",
+        "mega-knight-ev1",
+        "rage",
+        "ram-rider",
+        "royal-ghost",
+        "void"
+      ],
+      "usage": 16,
+      "group": "Bridge spam",
+      "rank2400": 3,
+      "rank2000": 7
+    },
+    {
+      "cards": [
+        "bandit",
+        "battle-ram-ev1",
+        "dark-prince-hero",
+        "mother-witch",
+        "pekka-ev1",
+        "royal-ghost",
+        "void",
+        "zap"
+      ],
+      "rank": 122,
+      "group": "Bridge spam",
+      "rank2000": 22
+    },
+    {
+      "cards": [
+        "arrows",
+        "dart-goblin",
+        "goblin-gang",
+        "goblins",
+        "mighty-miner",
+        "royal-recruits",
+        "skeleton-barrel-ev1",
+        "wall-breakers-ev1"
+      ],
+      "rank": 124,
+      "group": "Cycle",
+      "rank2000": 24
+    },
+    {
+      "rank": 14,
+      "cards": [
+        "bomb-tower",
+        "goblin-barrel-ev1",
+        "ice-spirit",
+        "knight-hero",
+        "princess",
+        "rocket",
+        "skeleton-army-ev1",
+        "the-log"
+      ],
+      "usage": 28,
+      "group": "Cycle",
+      "rank2400": 14
+    },
+    {
+      "cards": [
+        "archers-ev1",
+        "electro-spirit",
+        "fireball",
+        "knight-hero",
+        "skeletons",
+        "tesla-ev1",
+        "the-log",
+        "x-bow"
+      ],
+      "rank": 123,
+      "group": "Cycle",
+      "rank2000": 23
+    },
+    {
+      "cards": [
+        "cannon-ev1",
+        "fireball",
+        "hog-rider",
+        "ice-golem",
+        "ice-spirit",
+        "musketeer-hero",
+        "skeletons-ev1",
+        "the-log"
+      ],
+      "rank": 130,
+      "group": "Cycle",
+      "rank2000": 30
+    },
+    {
+      "rank": 7,
+      "cards": [
+        "archer-queen-ev1",
+        "barbarian-barrel",
+        "electro-spirit",
+        "fireball",
+        "goblin-hut",
+        "knight",
+        "royal-hogs-ev1",
+        "skeletons"
+      ],
+      "usage": 160,
+      "group": "Cycle",
+      "rank2400": 7,
+      "rank2000": 8
+    },
+    {
+      "rank": 19,
+      "cards": [
+        "barbarian-barrel",
+        "furnace-ev1",
+        "goblin-hut",
+        "graveyard",
+        "ice-wizard-hero",
+        "knight-ev1",
+        "poison",
+        "skeletons"
+      ],
+      "usage": 72,
+      "group": "Cycle",
+      "rank2400": 19,
+      "rank2000": 17
+    },
+    {
+      "cards": [
+        "arrows",
+        "bowler-hero",
+        "giant",
+        "giant-snowball-ev1",
+        "graveyard",
+        "musketeer-ev1",
+        "night-witch",
+        "zappies"
+      ],
+      "rank": 121,
+      "group": "Beatdown",
+      "rank2000": 21
+    },
+    {
+      "rank": 24,
+      "cards": [
+        "barbarian-barrel",
+        "electro-spirit",
+        "fireball",
+        "fisherman",
+        "hunter-ev1",
+        "monk",
+        "royal-giant-ev1",
+        "skeletons"
+      ],
+      "usage": 16,
+      "group": "Beatdown",
+      "rank2400": 24
+    },
+    {
+      "rank": 23,
+      "cards": [
+        "archer-queen-ev1",
+        "arrows",
+        "bandit",
+        "barbarians",
+        "battle-ram-ev1",
+        "elixir-collector",
+        "heal-spirit",
+        "royal-ghost"
+      ],
+      "usage": 28,
+      "group": "Bridge spam",
+      "rank2400": 23,
+      "rank2000": 14
+    },
+    {
+      "rank": 21,
+      "cards": [
+        "bandit",
+        "barbarian-barrel",
+        "barbarian-king",
+        "ram-rider",
+        "royal-ghost",
+        "void",
+        "wizard-ev1",
+        "zap-ev1"
+      ],
+      "usage": 27,
+      "group": "Bridge spam",
+      "rank2400": 21
+    },
+    {
+      "rank": 9,
+      "cards": [
+        "archer-queen-ev1",
+        "baby-dragon",
+        "goblin-hut",
+        "ice-spirit",
+        "lightning",
+        "mega-knight-ev1",
+        "skeletons",
+        "the-log"
+      ],
+      "usage": 46,
+      "group": "Cycle",
+      "rank2400": 9
+    },
+    {
+      "rank": 20,
+      "cards": [
+        "archer-queen-ev1",
+        "barbarian-barrel",
+        "fire-spirit",
+        "goblin-hut",
+        "knight",
+        "minion-giant",
+        "skeletons-ev1",
+        "void"
+      ],
+      "usage": 21,
+      "group": "Cycle",
+      "rank2400": 20
+    },
+    {
+      "rank": 22,
+      "cards": [
+        "barbarian-barrel",
+        "fireball",
+        "ice-spirit",
+        "ice-wizard-hero",
+        "knight-ev1",
+        "minion-giant",
+        "skeletons",
+        "tesla-ev1"
+      ],
+      "usage": 30,
+      "group": "Cycle",
+      "rank2400": 22
+    },
+    {
+      "rank": 25,
+      "cards": [
+        "archer-queen-ev1",
+        "bomb-tower",
+        "earthquake",
+        "fire-spirit",
+        "hog-rider",
+        "monk",
+        "skeletons",
+        "the-log"
+      ],
+      "usage": 24,
+      "group": "Cycle",
+      "rank2400": 25
+    },
+    {
+      "rank": 2,
+      "cards": [
+        "archer-queen-ev1",
+        "bomb-tower",
+        "fire-spirit",
+        "giant-snowball",
+        "goblin-drill-ev1",
+        "knight",
+        "skeletons",
+        "void"
+      ],
+      "usage": 27,
+      "group": "Cycle",
+      "rank2400": 2,
+      "rank2000": 4
+    },
+    {
+      "cards": [
+        "goblin-barrel-ev1",
+        "goblin-gang",
+        "ice-spirit",
+        "inferno-tower",
+        "knight-hero",
+        "princess-ev1",
+        "rocket",
+        "the-log"
+      ],
+      "rank": 125,
+      "group": "Cycle",
+      "rank2000": 25
+    },
+    {
+      "cards": [
+        "archer-queen-ev1",
+        "cannon",
+        "electro-spirit",
+        "fireball",
+        "knight-ev1",
+        "skeletons",
+        "the-log",
+        "x-bow"
+      ],
+      "rank": 127,
+      "group": "Cycle",
+      "rank2000": 27
+    },
+    {
+      "cards": [
+        "barbarians-ev1",
+        "elixir-golem",
+        "goblin-curse",
+        "musketeer-ev1",
+        "night-witch",
+        "rage",
+        "skeleton-king",
+        "void"
+      ],
+      "rank": 128,
+      "group": "Beatdown",
+      "rank2000": 28
+    },
+    {
+      "cards": [
+        "bandit",
+        "dark-prince-hero",
+        "mother-witch",
+        "pekka-ev1",
+        "rage",
+        "ram-rider",
+        "royal-ghost-ev1",
+        "void"
+      ],
+      "rank": 103,
+      "group": "Bridge spam",
+      "rank2000": 3
+    },
+    {
+      "rank": 4,
+      "cards": [
+        "archer-queen-ev1",
+        "bandit",
+        "electro-spirit",
+        "giant-snowball",
+        "mega-knight-ev1",
+        "ram-rider",
+        "royal-ghost",
+        "void"
+      ],
+      "usage": 28,
+      "group": "Bridge spam",
+      "rank2400": 4,
+      "rank2000": 10
+    },
+    {
+      "cards": [
+        "archer-queen-ev1",
+        "barbarian-barrel",
+        "bomb-tower",
+        "electro-spirit",
+        "fireball",
+        "minion-giant",
+        "monk",
+        "skeletons"
+      ],
+      "rank": 129,
+      "group": "Cycle",
+      "rank2000": 29
+    },
+    {
+      "rank": 12,
+      "cards": [
+        "archer-queen-ev1",
+        "barbarians",
+        "earthquake",
+        "fire-spirit",
+        "royal-delivery",
+        "royal-hogs-ev1",
+        "skeletons",
+        "the-log"
+      ],
+      "usage": 21,
+      "group": "Cycle",
+      "rank2400": 12
+    },
+    {
+      "cards": [
+        "archer-queen-ev1",
+        "electro-spirit",
+        "fireball",
+        "knight",
+        "skeletons",
+        "tesla-ev1",
+        "the-log",
+        "x-bow"
+      ],
+      "rank": 116,
+      "group": "Cycle",
+      "rank2000": 16
+    },
+    {
+      "rank": 18,
+      "cards": [
+        "archer-queen-ev1",
+        "barbarian-barrel",
+        "fireball",
+        "goblin-hut",
+        "ice-spirit",
+        "royal-hogs-ev1",
+        "skeletons",
+        "valkyrie"
+      ],
+      "usage": 82,
+      "group": "Cycle",
+      "rank2400": 18
+    },
+    {
+      "rank": 28,
+      "cards": [
+        "archer-queen",
+        "berserker",
+        "bomb-tower",
+        "fire-spirit",
+        "giant-snowball-ev1",
+        "goblin-drill-ev1",
+        "skeletons",
+        "void"
+      ],
+      "usage": 16,
+      "group": "Cycle",
+      "rank2400": 28
+    },
+    {
+      "rank": 29,
+      "cards": [
+        "archer-queen-ev1",
+        "barbarian-barrel",
+        "cannon",
+        "fireball",
+        "ice-spirit",
+        "knight",
+        "royal-hogs-ev1",
+        "skeletons"
+      ],
+      "usage": 18,
+      "group": "Cycle",
+      "rank2400": 29
+    },
+    {
+      "rank": 16,
+      "cards": [
+        "archer-queen-ev1",
+        "barbarian-barrel",
+        "fireball",
+        "goblin-hut",
+        "ice-spirit",
+        "knight",
+        "royal-hogs-ev1",
+        "skeletons"
+      ],
+      "usage": 35,
+      "group": "Cycle",
+      "rank2400": 16,
+      "rank2000": 2
+    },
+    {
+      "rank": 13,
+      "cards": [
+        "archer-queen-ev1",
+        "earthquake",
+        "goblin-hut",
+        "ice-spirit",
+        "royal-delivery",
+        "royal-hogs-ev1",
+        "skeletons",
+        "the-log"
+      ],
+      "usage": 58,
+      "group": "Cycle",
+      "rank2400": 13,
+      "rank2000": 15
+    },
+    {
+      "rank": 17,
+      "cards": [
+        "archer-queen-ev1",
+        "bomb-tower",
+        "earthquake",
+        "fire-spirit",
+        "royal-delivery",
+        "royal-hogs-ev1",
+        "skeletons",
+        "the-log"
+      ],
+      "usage": 51,
+      "group": "Cycle",
+      "rank2400": 17,
+      "rank2000": 20
+    },
+    {
+      "cards": [
+        "archer-queen-ev1",
+        "cannon",
+        "earthquake",
+        "fire-spirit",
+        "royal-delivery",
+        "royal-hogs-ev1",
+        "skeletons",
+        "the-log"
+      ],
+      "rank": 126,
+      "group": "Cycle",
+      "rank2000": 26
+    },
+    {
+      "rank": 30,
+      "cards": [
+        "archer-queen-ev1",
+        "barbarian-barrel",
+        "electro-spirit",
+        "goblin-hut",
+        "knight",
+        "royal-hogs-ev1",
+        "skeletons",
+        "void"
+      ],
+      "usage": 22,
+      "group": "Cycle",
+      "rank2400": 30
+    },
+    {
+      "rank": 26,
+      "cards": [
+        "elixir-golem",
+        "goblin-curse",
+        "night-witch",
+        "rage",
+        "skeleton-army-ev1",
+        "skeleton-king",
+        "void",
+        "witch-ev1"
+      ],
+      "usage": 43,
+      "group": "Beatdown",
+      "rank2400": 26,
+      "rank2000": 13
+    },
+    {
+      "rank": 15,
+      "cards": [
+        "arrows",
+        "elixir-golem",
+        "goblin-curse",
+        "night-witch",
+        "skeleton-army-ev1",
+        "skeleton-king",
+        "void",
+        "wizard-ev1"
+      ],
+      "usage": 45,
+      "group": "Beatdown",
+      "rank2400": 15
+    },
+    {
+      "cards": [
+        "archer-queen-ev1",
+        "bandit",
+        "barbarian-barrel",
+        "pekka",
+        "ram-rider",
+        "royal-ghost",
+        "void",
+        "zap-ev1"
+      ],
+      "rank": 119,
+      "group": "Bridge spam",
+      "rank2000": 19
+    },
+    {
+      "rank": 11,
+      "cards": [
+        "archer-queen-ev1",
+        "bandit",
+        "electro-spirit",
+        "mega-knight-ev1",
+        "rage",
+        "ram-rider",
+        "royal-ghost",
+        "void"
+      ],
+      "usage": 40,
+      "group": "Bridge spam",
+      "rank2400": 11,
+      "rank2000": 5
+    }
+  ]
+}

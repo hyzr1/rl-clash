@@ -1,0 +1,5158 @@
+{
+ "table": "area_effect_objects",
+ "id": 22,
+ "version": "17.456.261210",
+ "content_sha": "68fd183ca597b6745fe238f12111055900b92717",
+ "rows": {
+  "LoveBuffAOE": {
+   "index": 0,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Buff": "LoveCharm",
+    "BuffTime": 4000,
+    "Filter": "aeo_enemy_no_crown_towers",
+    "FollowBehaviour": "FollowParent",
+    "HitEffect": "Love_Buff_AOE_hit",
+    "HitSpeed": 3000,
+    "HitSpeedOffset": 2500,
+    "LifeDuration": 15000,
+    "Radius": 3000,
+    "Rarity": "Epic"
+   }
+  },
+  "Event_Global_Lightning_Setup": {
+   "index": 1,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "LifeDuration": 1000,
+    "LoopingEffect": "GlobalLightning_Charging2",
+    "OnStartingAction": "GlobalLightning_Action",
+    "Rarity": "Epic"
+   }
+  },
+  "Event_Global_Rage_Setup": {
+   "index": 2,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "LifeDuration": 500,
+    "LoopingEffect": "Spell_rage_effect_small",
+    "OnStartingAction": "GlobalRage_Action",
+    "Rarity": "Epic"
+   }
+  },
+  "Event_Global_Heal_Setup": {
+   "index": 3,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "LifeDuration": 500,
+    "LoopingEffect": "Global_Healing_Setup",
+    "OnStartingAction": "GlobalHeal_Action",
+    "Rarity": "Epic"
+   }
+  },
+  "Event_Global_Freeze_Setup": {
+   "index": 4,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "LifeDuration": 500,
+    "LoopingEffect": "Global_Freeze_Setup",
+    "OnStartingAction": "GlobalFreeze_Action",
+    "Rarity": "Epic"
+   }
+  },
+  "Event_Global_Invisibility_Setup": {
+   "index": 5,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "LifeDuration": 500,
+    "OnStartingAction": "GlobalInvisibility_Action",
+    "Rarity": "Epic",
+    "ScaledEffect": "Invisibilty_Fog_Setup"
+   }
+  },
+  "Event_Global_Clone_Setup": {
+   "index": 6,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "LifeDuration": 500,
+    "OnStartingAction": "GlobalClone_Action",
+    "Rarity": "Epic",
+    "ScaledEffect": "Global_Clone_Setup"
+   }
+  },
+  "Event_Global_Rage": {
+   "index": 7,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Buff": "SuperRage",
+    "BuffTime": 500,
+    "CapBuffTimeToAreaEffectTime": true,
+    "Filter": "friendly_troop",
+    "HitSpeed": 50,
+    "LifeDuration": 8000,
+    "LoopingEffect": "GlobalRage_mode",
+    "Radius": 40000,
+    "Rarity": "Epic"
+   }
+  },
+  "Event_Global_Heal": {
+   "index": 8,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Buff": "Heal",
+    "BuffTime": 500,
+    "CapBuffTimeToAreaEffectTime": true,
+    "Filter": "friendly_troop_no_buildings",
+    "HitSpeed": 50,
+    "LifeDuration": 8000,
+    "LoopingEffect": "Global_Healing",
+    "Radius": 40000,
+    "Rarity": "Epic"
+   }
+  },
+  "Event_Global_Freeze": {
+   "index": 9,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Buff": "Freeze",
+    "BuffTime": 500,
+    "CapBuffTimeToAreaEffectTime": true,
+    "Filter": "CommonAreaDamageFilter",
+    "HitSpeed": 50,
+    "LifeDuration": 6000,
+    "LoopingEffect": "Global_Freeze_blizzard",
+    "Radius": 40000,
+    "Rarity": "Epic"
+   }
+  },
+  "Event_Global_Invisibility": {
+   "index": 10,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Buff": "Invisibility",
+    "BuffTime": 500,
+    "CapBuffTimeToAreaEffectTime": true,
+    "Filter": "friendly_troop_no_buildings",
+    "HitSpeed": 50,
+    "LifeDuration": 6000,
+    "LoopingEffect": "Invisibilty_Fog",
+    "Radius": 40000,
+    "Rarity": "Epic"
+   }
+  },
+  "Graveyard": {
+   "index": 11,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "CapBuffTimeToAreaEffectTime": true,
+    "Filter": "friendly_troop",
+    "LifeDuration": 9000,
+    "Radius": 4000,
+    "Rarity": "Common",
+    "ScaledEffect": "Spell_graveyard_ground",
+    "SpawnCharacter": "Skeleton",
+    "SpawnDeployBaseAnim": "filter_deploy_unit_skeleton",
+    "SpawnEffect": "Graveyard_appear",
+    "SpawnInitialDelay": 2200,
+    "SpawnInterval": 500,
+    "SpawnMinRadius": 3000,
+    "SpawnRandomizeSequence": true,
+    "SpawnTime": 400
+   }
+  },
+  "SuperWitchCurse": {
+   "index": 12,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Buff": "VoodooCurse",
+    "BuffTime": 5000,
+    "Damage": {
+     "BaseDamage": 50
+    },
+    "Filter": "aeo_enemy_no_buildings",
+    "HitSpeed": 0,
+    "LifeDuration": 1000,
+    "Radius": 2500,
+    "Rarity": "Legendary",
+    "ScaledEffect": "HealSpirit_burst_blue"
+   }
+  },
+  "GoldenKnightShield": {
+   "index": 13,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Buff": "ShieldBoost",
+    "BuffTime": 45000,
+    "Filter": "friendly_troop_no_buildings",
+    "LifeDuration": 1,
+    "Radius": 4000,
+    "Rarity": "Champion"
+   }
+  },
+  "GraveyardOrb": {
+   "index": 14,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "CapBuffTimeToAreaEffectTime": true,
+    "Filter": "friendly_troop",
+    "LifeDuration": 180000,
+    "Radius": 4000,
+    "Rarity": "Legendary",
+    "ScaledEffect": "Spell_graveyard_ground",
+    "SpawnCharacter": "Skeleton",
+    "SpawnDeployBaseAnim": "filter_deploy_unit_skeleton",
+    "SpawnEffect": "Graveyard_appear",
+    "SpawnInitialDelay": 2000,
+    "SpawnInterval": 500,
+    "SpawnMinRadius": 3000,
+    "SpawnRandomizeSequence": true,
+    "SpawnTime": 400
+   }
+  },
+  "ShieldArea": {
+   "index": 15,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Buff": "ShieldBoost",
+    "BuffTime": 45000,
+    "Filter": "friendly_troop_no_buildings",
+    "LifeDuration": 1000,
+    "Radius": 3000,
+    "Rarity": "Epic",
+    "ScaledEffect": "spell_clone_ground",
+    "SpawnDeployBaseAnim": "filter_hologram"
+   }
+  },
+  "Morph_SkeletonsFriend_AOE": {
+   "index": 16,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Buff": "SkeletonCurseFriend",
+    "BuffTime": 2000,
+    "Filter": "aeo_own_no_buildings_affects_hidden",
+    "LifeDuration": 1000,
+    "Radius": 3000,
+    "Rarity": "Epic",
+    "SpawnAreaEffectObject": "Morph_SkeletonsFoe_AOE"
+   }
+  },
+  "Morph_SkeletonsFoe_AOE": {
+   "index": 17,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Buff": "SkeletonCurseFoe",
+    "BuffTime": 2000,
+    "Filter": "aeo_enemy_no_buildings_affects_hidden",
+    "LifeDuration": 1000,
+    "Radius": 3000,
+    "Rarity": "Epic",
+    "SpawnAreaEffectObject": "Morph_SkeletonsDamage_AOE"
+   }
+  },
+  "Morph_SkeletonsDamage_AOE": {
+   "index": 18,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Damage": {
+     "BaseDamage": 9999,
+     "TowerDamage": 0
+    },
+    "Filter": "aeo_all_affects_hidden",
+    "LifeDuration": 1,
+    "Radius": 3000,
+    "Rarity": "Epic"
+   }
+  },
+  "SuperRage_AOE": {
+   "index": 19,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Buff": "SuperRage",
+    "BuffTime": 2000,
+    "CapBuffTimeToAreaEffectTime": true,
+    "Filter": "friendly_troop",
+    "HitSpeed": 300,
+    "LifeDuration": 6000,
+    "LoopingEffect": "Spell_rage_loop",
+    "OneShotEffect": "Spell_rage_effect",
+    "Radius": 3000,
+    "Rarity": "Epic",
+    "ScaledEffect": "Spell_rage_ground"
+   }
+  },
+  "MagicBombExplosion": {
+   "index": 20,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Damage": {
+     "BaseDamage": 160
+    },
+    "Filter": "CommonAreaDamageFilter",
+    "Radius": 1500,
+    "Rarity": "Legendary"
+   }
+  },
+  "CommonBombExplosion": {
+   "index": 21,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Damage": {
+     "BaseDamage": 90
+    },
+    "Filter": "CommonAreaDamageFilter",
+    "Pushback": 1500,
+    "Radius": 3000,
+    "Rarity": "Common"
+   }
+  },
+  "ThrownBombExplosion": {
+   "index": 22,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Damage": {
+     "BaseDamage": 90
+    },
+    "Filter": "CommonAreaDamageFilter",
+    "Pushback": 1000,
+    "Radius": 2500,
+    "Rarity": "Common"
+   }
+  },
+  "RoyalDelivery": {
+   "index": 23,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Damage": {
+     "BaseDamage": 150
+    },
+    "Filter": "CommonAreaDamageFilter",
+    "Radius": 3000,
+    "Rarity": "Common"
+   }
+  },
+  "ClanWarsTowerBombArea": {
+   "index": 24,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Damage": {
+     "BaseDamage": 10000
+    },
+    "Filter": "CommonAreaDamageFilter",
+    "Pushback": 1800,
+    "Radius": 10000,
+    "Rarity": "Common"
+   }
+  },
+  "BoostAOE_Event_LoveBuff": {
+   "index": 25,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Buff": "Event_LoveBuff",
+    "BuffTime": 15000,
+    "ExpireOnTrigger": true,
+    "Filter": "all_characters_from_both_teams",
+    "HitSpeed": 300,
+    "LifeDuration": 15000,
+    "Radius": 1000,
+    "Rarity": "Epic",
+    "ScaledEffect": "Boost_Object_LoveBuff"
+   }
+  },
+  "BoostLevelUp": {
+   "index": 26,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Buff": "LevelUp",
+    "BuffTime": 60000,
+    "ExpireOnTrigger": true,
+    "Filter": "friendly_troop",
+    "HitSpeed": 300,
+    "LifeDuration": 10000,
+    "Radius": 1000,
+    "Rarity": "Epic",
+    "ScaledEffect": "boost_levelup_continuous"
+   }
+  },
+  "BoostRageBottle": {
+   "index": 27,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "ExpireOnTrigger": true,
+    "Filter": "friendly_troop",
+    "HitSpeed": 300,
+    "LifeDuration": 10000,
+    "OnHitAction": "BoostSpawnRage",
+    "Radius": 1000,
+    "Rarity": "Epic",
+    "ScaledEffect": "boost_rage_continous"
+   }
+  },
+  "BoostRageBottle_Battleground": {
+   "index": 28,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "ExpireOnTrigger": true,
+    "Filter": "friendly_troop",
+    "HitSpeed": 300,
+    "LifeDuration": 25000,
+    "OnHitAction": "BoostSpawnRage",
+    "Radius": 1000,
+    "Rarity": "Epic",
+    "ScaledEffect": "boost_rage_continous"
+   }
+  },
+  "BoostCloneBottle": {
+   "index": 29,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "ExpireOnTrigger": true,
+    "Filter": "friendly_troop",
+    "HitSpeed": 300,
+    "LifeDuration": 10000,
+    "OnHitAction": "BoostSpawnClone",
+    "Radius": 1000,
+    "Rarity": "Epic",
+    "ScaledEffect": "boost_clone_continuous"
+   }
+  },
+  "BoostCloneBottle_Battleground": {
+   "index": 30,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "ExpireOnTrigger": true,
+    "Filter": "friendly_troop",
+    "HitSpeed": 300,
+    "LifeDuration": 25000,
+    "OnHitAction": "BoostSpawnClone",
+    "Radius": 1000,
+    "Rarity": "Epic",
+    "ScaledEffect": "boost_clone_continuous"
+   }
+  },
+  "BoostHealBottle": {
+   "index": 31,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "ExpireOnTrigger": true,
+    "Filter": "friendly_troop",
+    "HitSpeed": 300,
+    "LifeDuration": 10000,
+    "OnHitAction": "BoostSpawnHeal",
+    "Radius": 1000,
+    "Rarity": "Epic",
+    "ScaledEffect": "boost_heal_continuous"
+   }
+  },
+  "BoostHealBottle_Battleground": {
+   "index": 32,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "ExpireOnTrigger": true,
+    "Filter": "friendly_troop",
+    "HitSpeed": 300,
+    "LifeDuration": 25000,
+    "OnHitAction": "BoostSpawnHeal",
+    "Radius": 1000,
+    "Rarity": "Epic",
+    "ScaledEffect": "boost_heal_continuous"
+   }
+  },
+  "BoostShieldBottle": {
+   "index": 33,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "ExpireOnTrigger": true,
+    "Filter": "friendly_troop",
+    "HitSpeed": 300,
+    "LifeDuration": 10000,
+    "OnHitAction": "BoostSpawnShield",
+    "Radius": 1000,
+    "Rarity": "Epic",
+    "ScaledEffect": "boost_shield_continuous"
+   }
+  },
+  "BoostInvisibilityBottle_Battleground": {
+   "index": 34,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "ExpireOnTrigger": true,
+    "Filter": "friendly_troop",
+    "HitSpeed": 300,
+    "LifeDuration": 25000,
+    "OnHitAction": "BoostSpawnInvisibility",
+    "Radius": 1000,
+    "Rarity": "Epic",
+    "ScaledEffect": "boost_invisibility_continuous"
+   }
+  },
+  "BoostAOE_TrickOrTreat_Pekka": {
+   "index": 35,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "ExpireOnTrigger": true,
+    "Filter": "friendly_troop",
+    "HitSpeed": 300,
+    "LifeDuration": 22000,
+    "OnHitSelfAction": "BoostSpawnPekka",
+    "Radius": 1000,
+    "Rarity": "Epic",
+    "ScaledEffect": "pumpkin_idle"
+   }
+  },
+  "BoostAOE_TrickOrTreat_Bomb": {
+   "index": 36,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "ExpireOnTrigger": true,
+    "Filter": "friendly_troop",
+    "HitSpeed": 300,
+    "LifeDuration": 22000,
+    "OnHitSelfAction": "BoostSpawnBomb",
+    "Radius": 1000,
+    "Rarity": "Epic",
+    "ScaledEffect": "pumpkin_idle"
+   }
+  },
+  "BoostAOE_TrickOrTreat_Clone": {
+   "index": 37,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "ExpireOnTrigger": true,
+    "Filter": "friendly_troop",
+    "HitSpeed": 300,
+    "LifeDuration": 22000,
+    "OnHitSelfAction": "BoostSpawnClone",
+    "Radius": 1000,
+    "Rarity": "Epic",
+    "ScaledEffect": "pumpkin_idle"
+   }
+  },
+  "BoostAOE_TrickOrTreat_Elixir": {
+   "index": 38,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "ExpireOnTrigger": true,
+    "Filter": "friendly_troop",
+    "HitSpeed": 300,
+    "LifeDuration": 22000,
+    "OnHitSelfAction": "BoostSpawnElixir",
+    "Radius": 1000,
+    "Rarity": "Epic",
+    "ScaledEffect": "pumpkin_idle"
+   }
+  },
+  "BoostAOE_TrickOrTreat_Skeletons": {
+   "index": 39,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "ExpireOnTrigger": true,
+    "Filter": "friendly_troop",
+    "HitSpeed": 300,
+    "LifeDuration": 22000,
+    "OnHitSelfAction": "BoostSpawnSkeletons",
+    "Radius": 1000,
+    "Rarity": "Epic",
+    "ScaledEffect": "pumpkin_idle"
+   }
+  },
+  "BoostAOE_TrickOrTreat_SuperRage": {
+   "index": 40,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "ExpireOnTrigger": true,
+    "Filter": "friendly_troop",
+    "HitSpeed": 300,
+    "LifeDuration": 22000,
+    "OnHitSelfAction": "BoostSpawnSuperRage",
+    "Radius": 1000,
+    "Rarity": "Epic",
+    "ScaledEffect": "pumpkin_idle"
+   }
+  },
+  "TrickOrTreat_Bomb_AOE": {
+   "index": 41,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Damage": {
+     "BaseDamage": 400
+    },
+    "Filter": "aeo_enemy_affects_hidden",
+    "LifeDuration": 1,
+    "Pushback": 2000,
+    "PushbackAll": true,
+    "Radius": 3000,
+    "Rarity": "Epic",
+    "ScaledEffect": "Fireball_explosion"
+   }
+  },
+  "MightyMinerExplosion": {
+   "index": 42,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Damage": {
+     "BaseDamage": 130
+    },
+    "Filter": "CommonAreaDamageFilter",
+    "Pushback": 1800,
+    "Radius": 3000,
+    "Rarity": "Common",
+    "StatsTags": {
+     "Damage": "bomb_damage"
+    }
+   }
+  },
+  "DummySpawnLittlePrinceGuard": {
+   "index": 43,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "HitSpeed": 0,
+    "LifeDuration": 1000,
+    "Name": "DummySpawnLittlePrinceGuard",
+    "OnStartingAction": "Spawn_ChampionGuardCharge",
+    "Rarity": "Common"
+   }
+  },
+  "ChampionGuardCleave": {
+   "index": 44,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "ContinuousPushback": true,
+    "Damage": {
+     "BaseDamage": 125
+    },
+    "Filter": "PassiveForcedHitGroundCharacters",
+    "FollowBehaviour": "FollowParent",
+    "HitSpeed": 50,
+    "LifeDuration": 99999,
+    "OneHitPerTarget": true,
+    "Pushback": 2500,
+    "PushbackAll": true,
+    "Radius": 2500,
+    "Rarity": "Common",
+    "RelativePushback": true,
+    "StatsTags": {
+     "Damage": "charge_damage"
+    },
+    "Tags": "NO_AOE_PUSHBACK_VFX"
+   }
+  },
+  "SuspiciousBush_DummyAEO": {
+   "index": 45,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "HitSpeed": -1,
+    "LifeDuration": 1000,
+    "OnStartingAction": "SuspiciousBush_SpawnBushGoblin",
+    "Rarity": "Common"
+   }
+  },
+  "CancelTauntAEO": {
+   "index": 46,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Filter": "OnlyGoblinDemolisher",
+    "FollowBehaviour": "FollowParent",
+    "HitSpeed": 50,
+    "HitSpeedOffset": 0,
+    "LifeDuration": 50,
+    "OnHitAction": "ResetTauntEffect",
+    "OneHitPerTarget": true,
+    "Radius": 1,
+    "Rarity": "Common"
+   }
+  },
+  "goblin_machine_rocket_target_signal": {
+   "index": 47,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "LifeDuration": 9999,
+    "OnStartingAction": "goblin_machine_signal_set",
+    "Rarity": "Common"
+   }
+  },
+  "GoblinCurse": {
+   "index": 48,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Filter": "aeo_dummy_no_targets",
+    "HitSpeed": -1,
+    "LifeDuration": 6000,
+    "OnStartingAction": "GoblinCurseSet",
+    "Radius": 3000,
+    "Rarity": "Common"
+   }
+  },
+  "GoblinCurseBase": {
+   "index": 49,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Filter": "CommonAreaDamageFilter",
+    "HitSpeed": 50,
+    "LifeDuration": 6000,
+    "OnHitAction": "GoblinCurseCreateBuffs",
+    "Radius": 3000,
+    "Rarity": "Common",
+    "ScaledEffect": "spell_goblin_curse",
+    "StatsTags": {
+     "LifeDuration": "duration",
+     "Radius": "radius"
+    }
+   }
+  },
+  "DarkMagicAOE": {
+   "index": 50,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Filter": "ForcedCharacterTargets",
+    "HitSpeed": -1,
+    "LifeDuration": 4000,
+    "Name": "DarkMagicAOE",
+    "OnLifeTimeEndAction": {
+     "ClassType": "ActionPlayEffect",
+     "Effect": "PaoloFirstEffectEverOutro"
+    },
+    "OnStartingAction": {
+     "ClassType": "ActionGroup",
+     "SubActionsDelay": [
+      0,
+      500
+     ],
+     "SubActions": [
+      {
+       "ClassType": "ActionPlayEffect",
+       "Effect": "PaoloFirstEffectEverIntro"
+      },
+      {
+       "ClassType": "ActionLaserBall",
+       "DetectionRadius": 2500,
+       "FirstHitDelay": 800,
+       "HitFrequency": 1000,
+       "MaxUnitPerActionList": [
+        1,
+        4
+       ],
+       "MainEffectList": [
+        "PaoloFirstEffectEver"
+       ],
+       "HitFilter": "ForcedCharacterTargets",
+       "StatsTags": {
+        "MinUnits_2": "targets_mid_lower",
+        "MaxUnits_2": "targets_mid_upper",
+        "MinUnits_3": "targets_more_lower"
+       },
+       "OnDetectedUnitActionList": [
+        {
+         "ClassType": "ActionSpawn",
+         "SpawnType": "BuffType",
+         "SpawnTime": 100,
+         "NextAction": {
+          "ClassType": "ActionPlayEffect",
+          "Effect": "Paolo_zap_effect3"
+         },
+         "SpawnData": {
+          "Name": "DarkMagicAOE_Damage_lv3",
+          "Rarity": "Common",
+          "HitFrequency": 100,
+          "AddAsIndividualBuff": true,
+          "Damage": {
+           "BaseDamage": 272,
+           "TowerDamage": 38,
+           "Effect": "PaoloFirstEffectEverStrong"
+          },
+          "StatsTags": {
+           "Damage": "damage_first_target",
+           "CrownTowerDamage": "damage_first_tower_target"
+          }
+         }
+        },
+        {
+         "ClassType": "ActionSpawn",
+         "SpawnType": "BuffType",
+         "SpawnTime": 100,
+         "NextAction": {
+          "ClassType": "ActionPlayEffect",
+          "Effect": "Paolo_zap_effect2"
+         },
+         "SpawnData": {
+          "Name": "DarkMagicAOE_Damage_lv2",
+          "Rarity": "Common",
+          "HitFrequency": 100,
+          "AddAsIndividualBuff": true,
+          "Damage": {
+           "BaseDamage": 131,
+           "TowerDamage": 20,
+           "Effect": "PaoloFirstEffectEverMedium"
+          },
+          "StatsTags": {
+           "Damage": "damage_mid_targets",
+           "CrownTowerDamage": "damage_mid_tower_targets"
+          }
+         }
+        },
+        {
+         "ClassType": "ActionSpawn",
+         "SpawnType": "BuffType",
+         "SpawnTime": 100,
+         "NextAction": {
+          "ClassType": "ActionPlayEffect",
+          "Effect": "Paolo_zap_effect"
+         },
+         "SpawnData": {
+          "Name": "DarkMagicAOE_Damage_lv1",
+          "Rarity": "Common",
+          "HitFrequency": 100,
+          "AddAsIndividualBuff": true,
+          "Damage": {
+           "BaseDamage": 66,
+           "TowerDamage": 14,
+           "Effect": "PaoloFirstEffectEverLow"
+          },
+          "StatsTags": {
+           "Damage": "damage_more_targets",
+           "CrownTowerDamage": "damage_more_tower_targets"
+          }
+         }
+        }
+       ]
+      }
+     ]
+    },
+    "Radius": 2500,
+    "Rarity": "Common",
+    "ScaledEffect": "Spell_Darkmagic_Deploy",
+    "StatsTags": {
+     "LifeDuration": "duration",
+     "Radius": "radius"
+    }
+   }
+  },
+  "Clone": {
+   "index": 51,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Clone": true,
+    "Filter": "clone",
+    "LifeDuration": 1000,
+    "Name": "Clone",
+    "OnHitAction": "CloneAction",
+    "Radius": 3000,
+    "Rarity": "Common",
+    "ScaledEffect": "spell_clone_ground",
+    "SpawnDeployBaseAnim": "filter_hologram",
+    "StatsTags": {
+     "Level": "clone_level",
+     "Radius": "radius"
+    }
+   }
+  },
+  "dead_goblinstein": {
+   "index": 52,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "HitSpeed": -1,
+    "LifeDuration": 999999,
+    "OnStartingAction": {
+     "ClassType": "ActionPlayEffect",
+     "Effect": "Goblinstein_Monster_antenna_static",
+     "EffectFlags": "LinkLifeToActionLife, Looping",
+     "ActionDelay": 750
+    },
+    "Rarity": "Common"
+   }
+  },
+  "AOE_goblinstein_ability": {
+   "index": 53,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "FollowBehaviour": "FollowParent",
+    "HitSpeed": -1,
+    "LifeDuration": 999999,
+    "OnStartingAction": "goblinstein_ability_action",
+    "Rarity": "Common"
+   }
+  },
+  "BarbarianKing_Pull_AeO": {
+   "index": 54,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "LifeDuration": 2000,
+    "OnStartingAction": "BarbarianKing_Pull_AeO_Start_Group",
+    "Radius": 5500,
+    "Rarity": "Common"
+   }
+  },
+  "BarbarianKing_Damage_AeO": {
+   "index": 55,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Damage": {
+     "BaseDamage": 220,
+     "Effect": "vfx_barbarianking_slash_hit",
+     "TowerDamage": 164
+    },
+    "Filter": "BarbarianKing_Damage_Filter",
+    "HitSpeed": 999999,
+    "HitSpeedOffset": 550,
+    "LifeDuration": 2000,
+    "Radius": 2000,
+    "Rarity": "Common",
+    "StatsTags": {
+     "Damage": "pull_damage"
+    }
+   }
+  },
+  "RageBarbarianDummyForSpawn": {
+   "index": 56,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "LifeDuration": 50,
+    "OnStartingAction": "rage_barbarian_spawn_bottle",
+    "Rarity": "Common"
+   }
+  },
+  "BarbarianRage": {
+   "index": 57,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Buff": "Rage",
+    "BuffTime": 1000,
+    "CapBuffTimeToAreaEffectTime": true,
+    "Filter": "all_friendly_troops",
+    "HitSpeed": 300,
+    "LifeDuration": 5500,
+    "LoopingEffect": "Spell_rage_loop",
+    "Name": "BarbarianRage",
+    "OneShotEffect": "Spell_rage_effect",
+    "Radius": 3000,
+    "Rarity": "Common",
+    "ScaledEffect": "Spell_rage_ground",
+    "SpawnAreaEffectObject": "BarbarianRageDamage"
+   }
+  },
+  "BarbarianRageDamage": {
+   "index": 58,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Damage": "RageDamage",
+    "Filter": "aeo_enemy_affects_hidden",
+    "LifeDuration": 1,
+    "Name": "BarbarianRageDamage",
+    "Radius": 3000,
+    "Rarity": "Common"
+   }
+  },
+  "SkeletonKingGraveyard": {
+   "index": 59,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "CapBuffTimeToAreaEffectTime": true,
+    "Filter": "friendly_troop",
+    "FollowBehaviour": "FollowParent",
+    "LifeDuration": 10000,
+    "Name": "SkeletonKingGraveyard",
+    "Radius": 3500,
+    "Rarity": "Common",
+    "ScaledEffect": "Spell_skeleton_king_graveyard",
+    "ScaledEffectFollowAeO": true,
+    "SpawnCharacter": "SkeletonKingSkeleton",
+    "SpawnClones": true,
+    "SpawnDeployBaseAnim": "filter_deploy_unit_skeleton",
+    "SpawnEffect": "Graveyard_appear",
+    "SpawnInitialDelay": 250,
+    "SpawnInterval": 250,
+    "SpawnMinRadius": 2500,
+    "SpawnRandomizeSequence": true,
+    "SpawnTime": 400,
+    "StayAfterParentDies": true
+   }
+  },
+  "BattleHealerSpawnHealArea": {
+   "index": 60,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Buff": "BattleHealerSpawnBuff",
+    "BuffTime": 1000,
+    "Filter": "friendly_troop_no_buildings",
+    "LifeDuration": 1000,
+    "LinkToInstigatorLife": true,
+    "Radius": 3000,
+    "Rarity": "Common",
+    "ScaledEffect": "HealSpirit_burst_blue",
+    "StatsTags": {
+     "BuffTime": "spawnduration"
+    }
+   }
+  },
+  "BattleHealerHeal": {
+   "index": 61,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Buff": "BattleHealerAll",
+    "BuffTime": 1000,
+    "Filter": "friendly_troop_no_buildings",
+    "LifeDuration": 1000,
+    "Radius": 3000,
+    "Rarity": "Common",
+    "ScaledEffect": "Healing_Burst_blue",
+    "StatsTags": {
+     "BuffTime": "attackduration"
+    }
+   }
+  },
+  "Tornado": {
+   "index": 62,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Buff": "Tornado",
+    "BuffTime": 500,
+    "ControlsBuff": true,
+    "Filter": "CommonAreaDamageFilter",
+    "HitSpeed": 50,
+    "HitSpeedOffset": 50,
+    "LifeDuration": 1050,
+    "Name": "Tornado",
+    "Radius": 5500,
+    "Rarity": "Common",
+    "ScaledEffect": "Spell_tornado_deploy",
+    "StatsTags": {
+     "LifeDuration": "duration",
+     "Radius": "radius"
+    }
+   }
+  },
+  "IceWizardCold": {
+   "index": 63,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Buff": "IceWizardCold",
+    "BuffTime": 2500,
+    "Damage": "IceWizCold",
+    "Filter": "CommonAreaDamageFilter",
+    "LifeDuration": 1,
+    "Name": "IceWizardCold",
+    "OneShotEffect": "spell_ice_effect",
+    "Radius": 3000,
+    "Rarity": "Common",
+    "StatsTags": {
+     "Damage": "spawn_damage",
+     "BuffTime": "slow_duration"
+    }
+   }
+  },
+  "Deflect": {
+   "index": 64,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "DeflectProjectilesEnabled": true,
+    "DeflectedProjectileEffect": "monk_deflect",
+    "DeflectionFBEffect": "Monk_ability_reflection_",
+    "Filter": "aeo_enemy_no_buildings",
+    "FollowBehaviour": "FollowParent",
+    "LifeDuration": 4000,
+    "Name": "Deflect",
+    "Radius": 1500,
+    "Rarity": "Common",
+    "SpawnDeployBaseAnim": "filter_hologram"
+   }
+  },
+  "Cannon_EV1_barrage_aeo_slow": {
+   "index": 65,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "LifeDuration": 2050,
+    "OnStartingAction": "Cannon_EV1_prepare_barrage_slow",
+    "Radius": 1000,
+    "Rarity": "Common"
+   }
+  },
+  "Cannon_EV1_barrage_flight_aeo_slow": {
+   "index": 66,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "LifeDuration": 1300,
+    "OnStartingAction": "Cannon_EV1_spawn_projectile_slow",
+    "Radius": 1000,
+    "Rarity": "Common"
+   }
+  },
+  "Cannon_EV1_barrage_visualizer_slow": {
+   "index": 67,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "ExportName": "evo_cannon_crosshair",
+    "FileName": "sc/effects_evolution.sc",
+    "LifeDuration": 2050,
+    "Radius": 1000,
+    "Rarity": "Common"
+   }
+  },
+  "Cannon_EV1_barrage_aeo_fast": {
+   "index": 68,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "LifeDuration": 1850,
+    "OnStartingAction": "Cannon_EV1_prepare_barrage_fast",
+    "Radius": 1000,
+    "Rarity": "Common"
+   }
+  },
+  "Cannon_EV1_barrage_flight_aeo_fast": {
+   "index": 69,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "LifeDuration": 1100,
+    "OnStartingAction": "Cannon_EV1_spawn_projectile_fast",
+    "Radius": 1000,
+    "Rarity": "Common"
+   }
+  },
+  "Cannon_EV1_barrage_visualizer_fast": {
+   "index": 70,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "ExportName": "evo_cannon_crosshair",
+    "FileName": "sc/effects_evolution.sc",
+    "LifeDuration": 1850,
+    "Radius": 1000,
+    "Rarity": "Common"
+   }
+  },
+  "Cannon_EV1_barrage_aeo_JULIO": {
+   "index": 71,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "LifeDuration": 1950,
+    "OnStartingAction": "Cannon_EV1_prepare_barrage_JULIO",
+    "Radius": 1000,
+    "Rarity": "Common"
+   }
+  },
+  "Cannon_EV1_barrage_flight_aeo_JULIO": {
+   "index": 72,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "LifeDuration": 1200,
+    "OnStartingAction": "Cannon_EV1_spawn_projectile_JULIO",
+    "Radius": 1000,
+    "Rarity": "Common"
+   }
+  },
+  "Cannon_EV1_barrage_visualizer_JULIO": {
+   "index": 73,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "ExportName": "evo_cannon_crosshair",
+    "FileName": "sc/effects_evolution.sc",
+    "LifeDuration": 1950,
+    "Radius": 1000,
+    "Rarity": "Common"
+   }
+  },
+  "BlowDartPoisonAeO_midDamage": {
+   "index": 74,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.BlowDartPoisonAeO_baseDamage",
+    "Buff": "BlowdartPoisonBuff",
+    "BuffTime": 1000,
+    "Filter": "CommonAreaDamageFilter",
+    "HitSpeed": 250,
+    "HitSpeedOffset": 250,
+    "LifeDuration": 1000,
+    "LoopingEffect": "evo_blowdartgoblin_poison_smoke_aoe_02",
+    "OnHitAction": "blowdart_aeo_evo_poison",
+    "Radius": 1500,
+    "Rarity": "Common",
+    "StatsTags": {
+     "Radius": "poison_radius",
+     "LifeDuration": "poison_duration"
+    }
+   }
+  },
+  "BlowDartPoisonAeO_fullDamage": {
+   "index": 75,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.BlowDartPoisonAeO_baseDamage",
+    "Buff": "BlowdartPoisonBuff",
+    "BuffTime": 1000,
+    "Filter": "CommonAreaDamageFilter",
+    "HitSpeed": 250,
+    "HitSpeedOffset": 250,
+    "LifeDuration": 1000,
+    "LoopingEffect": "evo_blowdartgoblin_poison_smoke_aoe_03",
+    "OnHitAction": "blowdart_aeo_evo_poison",
+    "Radius": 1500,
+    "Rarity": "Common",
+    "StatsTags": {
+     "Radius": "poison_radius",
+     "LifeDuration": "poison_duration"
+    }
+   }
+  },
+  "BlowDartPoisonAeO_baseDamage": {
+   "index": 76,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Buff": "BlowdartPoisonBuff",
+    "BuffTime": 1000,
+    "Filter": "CommonAreaDamageFilter",
+    "HitSpeed": 250,
+    "HitSpeedOffset": 250,
+    "LifeDuration": 1000,
+    "LoopingEffect": "evo_blowdartgoblin_poison_smoke_aoe_04",
+    "OnHitAction": "blowdart_aeo_evo_poison",
+    "Radius": 1500,
+    "Rarity": "Common",
+    "StatsTags": {
+     "Radius": "poison_radius",
+     "LifeDuration": "poison_duration"
+    }
+   }
+  },
+  "BarbarianRageEvoAeO": {
+   "index": 77,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.BarbarianRage",
+    "Buff": "Rage",
+    "BuffTime": 1000,
+    "CapBuffTimeToAreaEffectTime": true,
+    "Filter": "all_friendly_troops",
+    "HitSpeed": 300,
+    "LifeDuration": 5500,
+    "LoopingEffect": "Spell_rage_loop",
+    "Name": "BarbarianRage",
+    "OnStartingAction": "rage_barbarian_evo_spawn_ghost",
+    "OneShotEffect": "Spell_rage_effect",
+    "Radius": 3000,
+    "Rarity": "Common",
+    "ScaledEffect": "Spell_rage_ground",
+    "SpawnAreaEffectObject": "BarbarianRageDamage"
+   }
+  },
+  "RageBarbarianEvoDummyForSpawn": {
+   "index": 78,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "LifeDuration": 50,
+    "OnStartingAction": "rage_barbarian_evo_spawn_bottle",
+    "Rarity": "Common"
+   }
+  },
+  "BushStatic": {
+   "index": 79,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Buff": "DummyCollisionBoostEpic",
+    "BuffTime": 500,
+    "Filter": "all_characters_from_both_teams",
+    "HitSpeed": 300,
+    "LifeDuration": 25000,
+    "OneShotEffect": "Event_Goblin_Bush_Spawn",
+    "Radius": 1000,
+    "Rarity": "Common",
+    "ScaledEffect": "BushStatic_idle"
+   }
+  },
+  "BushStatic_Middle": {
+   "index": 80,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Buff": "DummyCollisionBoostEpic",
+    "BuffTime": 500,
+    "Filter": "all_characters_from_both_teams",
+    "HitSpeed": 300,
+    "LifeDuration": 25000,
+    "OneShotEffect": "Event_Goblin_Bush_Spawn",
+    "Radius": 1000,
+    "Rarity": "Common",
+    "ScaledEffect": "BushStatic_idle"
+   }
+  },
+  "Event_Rage": {
+   "index": 81,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Buff": "Rage",
+    "BuffTime": 2000,
+    "CapBuffTimeToAreaEffectTime": true,
+    "Filter": "friendly_troop",
+    "HitSpeed": 300,
+    "LifeDuration": 5000,
+    "LoopingEffect": "Spell_rage_loop",
+    "Radius": 3000,
+    "Rarity": "Common",
+    "ScaledEffect": "Spell_rage_ground"
+   }
+  },
+  "Event_Heal": {
+   "index": 82,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Buff": "Heal",
+    "BuffTime": 2000,
+    "CapBuffTimeToAreaEffectTime": true,
+    "Filter": "friendly_troop_no_buildings",
+    "HitSpeed": 50,
+    "LifeDuration": 5000,
+    "Radius": 3000,
+    "Rarity": "Common",
+    "ScaledEffect": "Healing_3Radius"
+   }
+  },
+  "Event_Invisibility": {
+   "index": 83,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Buff": "Invisibility",
+    "BuffTime": 5000,
+    "Filter": "friendly_troop_no_buildings",
+    "LifeDuration": 1000,
+    "Radius": 3000,
+    "Rarity": "Epic",
+    "ScaledEffect": "spell_clone_ground"
+   }
+  },
+  "SuperKnight_ShieldAEO": {
+   "index": 84,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Buff": "SuperKnight_ShieldBuff_other",
+    "BuffTime": 1000,
+    "CapBuffTimeToAreaEffectTime": true,
+    "Filter": "friendly_troop",
+    "FollowBehaviour": "FollowParent",
+    "HitSpeed": 50,
+    "LifeDuration": 80,
+    "Radius": 8000,
+    "Rarity": "Common"
+   }
+  },
+  "Gift_Delivery_AEO": {
+   "index": 85,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Filter": "aeo_enemy_no_buildings",
+    "HitSpeedOffset": 2000,
+    "LifeDuration": 2000,
+    "OneShotEffect": "Royale_Delivery_spawn",
+    "Projectile": "Gift_Delivery_Projectile",
+    "Radius": 3000,
+    "Rarity": "Common",
+    "SpawnInitialDelay": 2050,
+    "SpawnTime": 250
+   }
+  },
+  "Event_HolidayFeast_AEO": {
+   "index": 86,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Buff": "Event_increase_level_buff",
+    "BuffTime": 800,
+    "CapBuffTimeToAreaEffectTime": true,
+    "Filter": "friendly_troop",
+    "HitSpeed": 500,
+    "LifeDuration": 800,
+    "LoopingEffect": "Global_Healing",
+    "Radius": 40000,
+    "Rarity": "Common"
+   }
+  },
+  "ElixirDrop": {
+   "index": 87,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Buff": "DummyCollisionBoostEpic",
+    "BuffTime": 500,
+    "Filter": "friendly_troop_no_buildings",
+    "HitSpeed": 300,
+    "LifeDuration": 999999,
+    "LoopingEffect": "elixir_continuous",
+    "Name": "ElixirDrop",
+    "Radius": 1000,
+    "Rarity": "Common"
+   }
+  },
+  "SkeletonBalloonEvoDummyAeO_DEATH": {
+   "index": 88,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.SkeletonBalloonEvoDummyAeO",
+    "Damage": {
+     "BaseDamage": 64
+    },
+    "Filter": "CommonAreaDamageFilter",
+    "HitEffect": "evo_skeleton_balloon_fall_hit_floor",
+    "HitSpeedOffset": 600,
+    "LifeDuration": 600,
+    "OnLifeTimeEndAction": "SkeletonBalloonDeathSpawn",
+    "OnStartingAction": "skeleton_balloon_evo_pop_balloon_effect",
+    "Pushback": 1000,
+    "Radius": 2000,
+    "Rarity": "Common",
+    "StatsTags": {
+     "Damage": "death_barrel_death_damage",
+     "Level": "death_barrel_level"
+    }
+   }
+  },
+  "SkeletonBalloonEvoDummyAeO_EXTRA": {
+   "index": 89,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.SkeletonBalloonEvoDummyAeO",
+    "Damage": {
+     "BaseDamage": 64
+    },
+    "Filter": "CommonAreaDamageFilter",
+    "HitEffect": "evo_skeleton_balloon_fall_hit_floor",
+    "HitSpeedOffset": 600,
+    "LifeDuration": 600,
+    "OnLifeTimeEndAction": "SkeletonBalloonDeathSpawn",
+    "OnStartingAction": "skeleton_balloon_evo_pop_balloon_effect",
+    "Pushback": 1000,
+    "Radius": 2000,
+    "Rarity": "Common",
+    "StatsTags": {
+     "Damage": "barrel_one_death_damage",
+     "Level": "barrel_one_level"
+    }
+   }
+  },
+  "SkeletonBalloonEvoDummyAeO": {
+   "index": 90,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Damage": {
+     "BaseDamage": 64
+    },
+    "Filter": "CommonAreaDamageFilter",
+    "HitEffect": "evo_skeleton_balloon_fall_hit_floor",
+    "HitSpeedOffset": 600,
+    "LifeDuration": 600,
+    "OnStartingAction": "skeleton_balloon_evo_pop_balloon_effect",
+    "Pushback": 1000,
+    "Radius": 2000,
+    "Rarity": "Common"
+   }
+  },
+  "SkeletonBalloonExplosion": {
+   "index": 91,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Damage": {
+     "BaseDamage": 64
+    },
+    "Filter": "CommonAreaDamageFilter",
+    "Pushback": 1000,
+    "Radius": 2000,
+    "Rarity": "Common",
+    "StatsTags": {
+     "Damage": "death_damage"
+    }
+   }
+  },
+  "Vines_AeO": {
+   "index": 92,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Filter": "enemy_troops_for_vines",
+    "HitBiggestTargets": true,
+    "HitSpeed": 250,
+    "HitSpeedOffset": 900,
+    "LifeDuration": 1400,
+    "MaximumTargets": 1,
+    "OnHitAction": "Vines_Action_Group",
+    "OneHitPerTarget": true,
+    "Radius": 2500,
+    "Rarity": "Common",
+    "ScaledEffect": "vines_spell_radius",
+    "StatsTags": {
+     "Radius": "vines_radius",
+     "HitCount": "total_hit_count"
+    }
+   }
+  },
+  "BabyDragon_EV1_wind_aeo": {
+   "index": 93,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Filter": "all_characters_from_both_teams",
+    "FollowBehaviour": "FollowParent",
+    "HitSpeed": 50,
+    "LifeDuration": 6000,
+    "LoopingEffect": "",
+    "OnHitAction": "BabyDragon_EV1_AEO_select_buff",
+    "OnStartingAction": "baby_dragon_evo_wind_start_actions",
+    "OneShotEffect": "",
+    "Rarity": "Common",
+    "ScaledEffect": "",
+    "Shape": "BabyDragon_EV1_wind_aeo_shape",
+    "StayAfterParentDies": true
+   }
+  },
+  "ElectroWizardZap": {
+   "index": 94,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Buff": "ZapFreeze",
+    "BuffTime": 500,
+    "Damage": "ElectroWizZap",
+    "Filter": "CommonAreaDamageFilter",
+    "LifeDuration": 1,
+    "Name": "ElectroWizardZap",
+    "OneShotEffect": "Spell_zap_effect",
+    "Radius": 3000,
+    "Rarity": "Common",
+    "StatsTags": {
+     "Damage": "spawn_damage",
+     "BuffTime": "stun_duration"
+    }
+   }
+  },
+  "RoyalHog_EV1_Landing_Damage_Area": {
+   "index": 95,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Damage": {
+     "BaseDamage": 17
+    },
+    "Filter": "GroundCharacterTargets",
+    "HitSpeed": 0,
+    "LifeDuration": 100,
+    "OneShotEffect": "vfx_royal_hog_evo_landing",
+    "Radius": 2000,
+    "Rarity": "Common",
+    "StatsTags": {
+     "Damage": "fall_damage"
+    }
+   }
+  },
+  "Ghost_EV1_Summon_Spawn_Area": {
+   "index": 96,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Filter": "aeo_dummy_no_targets",
+    "HitSpeed": 0,
+    "LifeDuration": 1100,
+    "Radius": 500,
+    "Rarity": "Common"
+   }
+  },
+  "Ghost_EV1_Summon_Damage_Area": {
+   "index": 97,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Damage": {
+     "BaseDamage": 32
+    },
+    "Filter": "CommonAreaDamageGround",
+    "HitSpeedOffset": 150,
+    "LifeDuration": 250,
+    "OneShotEffect": "vfx_royalghost_evo_summon_deploy",
+    "Radius": 1000,
+    "Rarity": "Common",
+    "StatsTags": {
+     "Damage": "spawn_damage"
+    }
+   }
+  },
+  "Knight_hero_TauntAEO": {
+   "index": 98,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Filter": "CommonAreaDamageFilter",
+    "FollowBehaviour": "FollowParent",
+    "HitSpeed": 0,
+    "LifeDuration": 1100,
+    "OnHitAction": "Knight_hero_ApplyTauntEffectGroup",
+    "OnStartingAction": "Knight_hero_ShowEffectRadius",
+    "OneHitPerTarget": true,
+    "Radius": 6500,
+    "Rarity": "Common",
+    "StatsTags": {
+     "Radius": "taunt_radius"
+    }
+   }
+  },
+  "GiantHero_LandingAEO": {
+   "index": 99,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Damage": {
+     "BaseDamage": 53,
+     "Effect": "vfx_giant_hero_ground_hit"
+    },
+    "Filter": "CommonAreaDamageGround",
+    "HitSpeed": 0,
+    "LifeDuration": 1,
+    "Rarity": "Common",
+    "Shape": "GiantHero_LandingAEO_Shape",
+    "StatsTags": {
+     "Damage": "landingdamage"
+    }
+   }
+  },
+  "IceGolemiteHero_Death_Aeo": {
+   "index": 100,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.FreezeIceGolemite",
+    "Buff": "IceWizardSlowDown",
+    "BuffTime": 2500,
+    "Filter": "aeo_enemy_affects_hidden",
+    "LifeDuration": 1000,
+    "Name": "FreezeIceGolemite",
+    "OneShotEffect": "vfx_icegolem_hero_die",
+    "Radius": 2000,
+    "Rarity": "Common",
+    "ScaledEffect": "IceGolem_slow_ground"
+   }
+  },
+  "IceGolemiteHero_Damage_AEO": {
+   "index": 101,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Damage": "IceGolemiteHero_AEO_Damage",
+    "Filter": "CommonAreaDamageFilter",
+    "FollowBehaviour": "FollowParent",
+    "HitSpeed": 1500,
+    "LifeDuration": 3000,
+    "OnStartingAction": "IceGolemiteHero_VFX_Interval",
+    "ParentLoopingEffectToSelf": true,
+    "Radius": 4000,
+    "Rarity": "Common",
+    "Shape": "IceGolemiteHero_AEO_Shape",
+    "StatsTags": {
+     "Damage": "damageperhit",
+     "LifeDuration": "slow_duration"
+    },
+    "StayAfterParentDies": true
+   }
+  },
+  "IceGolemiteHero_Slow_AEO": {
+   "index": 102,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Filter": "CommonAreaDamageFilter",
+    "FollowBehaviour": "FollowParent",
+    "HitSpeed": 50,
+    "LifeDuration": 3000,
+    "OnHitAction": "IceGolemiteHero_Select_Slow_Buff",
+    "ParentLoopingEffectToSelf": true,
+    "Rarity": "Common",
+    "Shape": "IceGolemiteHero_AEO_Shape",
+    "StayAfterParentDies": true
+   }
+  },
+  "WizardHero_DamageAEO": {
+   "index": 103,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Damage": {
+     "BaseDamage": 17
+    },
+    "Filter": "CommonAreaDamageFilter",
+    "LifeDuration": 1,
+    "Radius": 4000,
+    "Rarity": "Common",
+    "StatsTags": {
+     "Damage": "tornado_damage"
+    }
+   }
+  },
+  "WizardHero_MiniTornadoAEO": {
+   "index": 104,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Buff": "WizardHero_MiniTornadoBuff",
+    "BuffTime": 500,
+    "ControlsBuff": true,
+    "Filter": "CommonAreaDamageFilter",
+    "HitSpeed": 50,
+    "LifeDuration": 500,
+    "Radius": 4000,
+    "Rarity": "Common",
+    "ScaledEffect": "vfx_wizard_hero_tornado_TEMP",
+    "StatsTags": {
+     "Radius": "tornado_radius"
+    },
+    "StayAfterParentDies": true
+   }
+  },
+  "Graveyard_rework": {
+   "index": 105,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "LifeDuration": 9000,
+    "OnStartingAction": "Graveyard_rework_Group",
+    "Radius": 4000,
+    "Rarity": "Common",
+    "ScaledEffect": "Spell_graveyard_ground",
+    "StatsTags": {
+     "LifeDuration": "duration",
+     "Radius": "radius",
+     "Level": "level"
+    }
+   }
+  },
+  "BalloonHeroBombExplosion": {
+   "index": 106,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.BalloonBombExplosion",
+    "Damage": {
+     "BaseDamage": 94
+    },
+    "Filter": "CommonAreaDamageFilter",
+    "Radius": 3000,
+    "Rarity": "Common",
+    "StatsTags": {
+     "Damage": "death_damage"
+    }
+   }
+  },
+  "SkeletonTrooper_Landing_AEO": {
+   "index": 107,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Damage": {
+     "BaseDamage": 90,
+     "TowerDamage": 10
+    },
+    "Filter": "CommonAreaDamageGround",
+    "HitSpeed": 50,
+    "LifeDuration": 0,
+    "Radius": 2000,
+    "Rarity": "Common",
+    "StatsTags": {
+     "Damage": "fall_damage",
+     "CrownTowerDamage": "tower_damage"
+    }
+   }
+  },
+  "TombstoneHero_Monster_Death_AEO": {
+   "index": 108,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "LifeDuration": 2000,
+    "OnStartingAction": "TombstoneHero_Monster_DeathSpawn_Group",
+    "Rarity": "Common"
+   }
+  },
+  "ValkyrieHero_AEO": {
+   "index": 109,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Damage": {
+     "BaseDamage": 34,
+     "TowerDamage": 16,
+     "Effect": "vfx_valkyrie_hero_ability_hit"
+    },
+    "Filter": "aeo_enemy_ground",
+    "LifeDuration": 350,
+    "Radius": 2500,
+    "Rarity": "Common",
+    "ScaledEffect": "vfx_valkyrie_hero_ability_slash",
+    "StatsTags": {
+     "Damage": "ability_damage",
+     "CrownTowerDamage": "ability_crown_damage",
+     "Radius": "ability_radius"
+    }
+   }
+  },
+  "ElectroWizardHeroZap": {
+   "index": 110,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Buff": "ZapFreeze",
+    "BuffTime": 500,
+    "Damage": {
+     "BaseDamage": 75,
+     "TowerDamage": 0
+    },
+    "Filter": "CommonAreaDamageFilter",
+    "LifeDuration": 1,
+    "Name": "ElectroWizardHeroZap",
+    "OneShotEffect": "vfx_electrowizard_hero_deploy",
+    "Radius": 3000,
+    "Rarity": "Common",
+    "StatsTags": {
+     "Damage": "spawn_damage",
+     "BuffTime": "stun_duration",
+     "CharacterCrownTowerDamagePercent": "tower_damage"
+    }
+   }
+  },
+  "ElectroGiant_EV1_Pulse_AEO": {
+   "index": 111,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Filter": "CommonAreaDamageFilter",
+    "FollowBehaviour": "FollowParent",
+    "HitSpeed": 50,
+    "LifeDuration": 550,
+    "MaxRadius": 6000,
+    "OnHitAction": "ElectroGiant_EV1_Pulse_Hit_Group",
+    "OneHitPerTarget": true,
+    "Radius": 1,
+    "Rarity": "Common",
+    "StatsTags": {
+     "MaxRadius": "pulse_radius"
+    },
+    "StayAfterParentDies": true
+   }
+  },
+  "Princess_EV1_projectile_aeo": {
+   "index": 112,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.Princess_EV1_DeathFreeze",
+    "Buff": "IceWizardSlowDown",
+    "BuffTime": 1000,
+    "CapBuffTimeToAreaEffectTime": true,
+    "Filter": "CommonAreaDamageFilter",
+    "HitSpeed": 300,
+    "LifeDuration": 5500,
+    "Radius": 3000,
+    "Rarity": "Common",
+    "ScaledEffect": "vfx_princess_evo_ability",
+    "SpawnAreaEffectObject": "",
+    "StatsTags": {
+     "LifeDuration": "slow_duration",
+     "Radius": "slow_radius"
+    }
+   }
+  },
+  "Princess_EV1_DeathFreeze_Damage": {
+   "index": 113,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.Princess_EV1_DeathFreeze",
+    "Buff": "",
+    "BuffTime": 0,
+    "CapBuffTimeToAreaEffectTime": true,
+    "Damage": {
+     "BaseDamage": 66
+    },
+    "Filter": "CommonAreaDamageFilter",
+    "HitSpeed": 0,
+    "LifeDuration": 1,
+    "OnStartingAction": "",
+    "Radius": 3000,
+    "Rarity": "Common",
+    "ScaledEffect": "vfx_princess_evo_ability",
+    "SpawnAreaEffectObject": "",
+    "StatsTags": {
+     "Damage": "death_damage"
+    }
+   }
+  },
+  "Princess_EV1_DeathFreeze": {
+   "index": 114,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Buff": "IceWizardSlowDown",
+    "BuffTime": 1000,
+    "CapBuffTimeToAreaEffectTime": true,
+    "Filter": "CommonAreaDamageFilter",
+    "HitSpeed": 300,
+    "LifeDuration": 3500,
+    "Radius": 3000,
+    "Rarity": "Common",
+    "ScaledEffect": "vfx_princess_evo_ability",
+    "SpawnAreaEffectObject": "Princess_EV1_DeathFreeze_Damage"
+   }
+  },
+  "AngryBarbarian_EV1_RageAEO": {
+   "index": 115,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.Rage",
+    "Buff": "Rage",
+    "BuffTime": 1000,
+    "CapBuffTimeToAreaEffectTime": true,
+    "Filter": "all_friendly_troops",
+    "HitSpeed": 300,
+    "LifeDuration": 2000,
+    "LoopingEffect": "",
+    "Name": "Rage",
+    "OnStartingAction": "AngryBarbarian_EV1_RageEffect",
+    "OneShotEffect": "",
+    "Radius": 1000,
+    "Rarity": "Common",
+    "ScaledEffect": "",
+    "SpawnAreaEffectObject": "",
+    "StatsTags": {
+     "LifeDuration": "rage_duration"
+    }
+   }
+  },
+  "GolemDeathExplosion": {
+   "index": 116,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Damage": {
+     "BaseDamage": 88
+    },
+    "Filter": "CommonAreaDamageFilter",
+    "Pushback": 1800,
+    "Radius": 2000,
+    "Rarity": "Common",
+    "StatsTags": {
+     "Damage": "death_damage"
+    }
+   }
+  },
+  "GolemiteDeathExplosion": {
+   "index": 117,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Damage": {
+     "BaseDamage": 39
+    },
+    "Filter": "CommonAreaDamageFilter",
+    "Pushback": 900,
+    "Radius": 2000,
+    "Rarity": "Common",
+    "StatsTags": {
+     "Damage": "golemite_death_damage"
+    }
+   }
+  },
+  "GiantSkeletonExplosion": {
+   "index": 118,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Damage": {
+     "BaseDamage": 269
+    },
+    "Filter": "CommonAreaDamageFilter",
+    "Pushback": 1800,
+    "Radius": 3000,
+    "Rarity": "Common",
+    "StatsTags": {
+     "Damage": "death_damage"
+    }
+   }
+  },
+  "SuperMiniPekkaPancakesHeal": {
+   "index": 119,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Buff": "SuperMiniPekkaPancakesHeal",
+    "BuffTime": 1000,
+    "Filter": "friendly_troop_no_buildings",
+    "HitSpeed": 0,
+    "LifeDuration": 1000,
+    "Name": "SuperMiniPekkaPancakesHeal",
+    "Radius": 2500,
+    "Rarity": "Rare",
+    "ScaledEffect": "HealSpirit_burst_blue"
+   }
+  },
+  "BalloonBombExplosion": {
+   "index": 120,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Damage": {
+     "BaseDamage": 94
+    },
+    "Filter": "CommonAreaDamageFilter",
+    "Radius": 3000,
+    "Rarity": "Common",
+    "StatsTags": {
+     "Damage": "death_damage"
+    }
+   }
+  },
+  "FreezeIceGolemite": {
+   "index": 121,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Buff": "IceWizardSlowDown",
+    "BuffTime": 2500,
+    "Filter": "aeo_enemy_affects_hidden",
+    "LifeDuration": 1000,
+    "Name": "FreezeIceGolemite",
+    "OneShotEffect": "IceGolem_slow_loop",
+    "Radius": 2000,
+    "Rarity": "Common",
+    "ScaledEffect": "IceGolem_slow_ground"
+   }
+  },
+  "IceGolemiteDeathArea": {
+   "index": 122,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Damage": {
+     "BaseDamage": 33
+    },
+    "Filter": "CommonAreaDamageFilter",
+    "Radius": 2000,
+    "Rarity": "Common",
+    "StatsTags": {
+     "Damage": "death_damage"
+    }
+   }
+  },
+  "BombTowerExplosion": {
+   "index": 123,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Damage": {
+     "BaseDamage": 87
+    },
+    "Filter": "CommonAreaDamageFilter",
+    "Radius": 3000,
+    "Rarity": "Common",
+    "StatsTags": {
+     "Damage": "death_damage"
+    }
+   }
+  },
+  "GoblinDrillDamageArea": {
+   "index": 124,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Damage": {
+     "BaseDamage": 33,
+     "TowerDamage": 8
+    },
+    "Filter": "CommonAreaDamageGround",
+    "LifeDuration": 1,
+    "LinkToInstigatorLife": true,
+    "Pushback": 1000,
+    "Radius": 2000,
+    "Rarity": "Common",
+    "StatsTags": {
+     "Damage": "area_damage",
+     "CrownTowerDamage": "tower_damage"
+    }
+   }
+  },
+  "DarkElixirAOE": {
+   "index": 125,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Buff": "DarkElixirBuff",
+    "BuffTime": 1000,
+    "Filter": "all_characters_from_both_teams",
+    "HitSpeed": 1000,
+    "HitSpeedOffset": 1000,
+    "LifeDuration": 12000,
+    "LoopingEffect": "Spell_DarkElixir_loop",
+    "Name": "DarkElixirAOE",
+    "OneShotEffect": "Spell_DarkElixir_effect",
+    "Radius": 3500,
+    "Rarity": "Champion",
+    "ScaledEffect": "Spell_DarkElixir_ground"
+   }
+  },
+  "Rage": {
+   "index": 126,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Buff": "Rage",
+    "BuffTime": 1000,
+    "CapBuffTimeToAreaEffectTime": true,
+    "Filter": "all_friendly_troops",
+    "HitSpeed": 300,
+    "LifeDuration": 4500,
+    "LoopingEffect": "Spell_rage_loop",
+    "Name": "Rage",
+    "OneShotEffect": "Spell_rage_effect",
+    "Radius": 3000,
+    "Rarity": "Common",
+    "ScaledEffect": "Spell_rage_ground",
+    "SpawnAreaEffectObject": "RageDamage"
+   }
+  },
+  "RageDamage": {
+   "index": 127,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Damage": "RageDamage",
+    "Filter": "aeo_enemy_affects_hidden",
+    "LifeDuration": 1,
+    "Name": "RageDamage",
+    "Radius": 3000,
+    "Rarity": "Common"
+   }
+  },
+  "Freeze": {
+   "index": 128,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Buff": "Freeze",
+    "BuffTime": 3500,
+    "Damage": {
+     "BaseDamage": 58,
+     "TowerDamage": 15
+    },
+    "Filter": "aeo_enemy_affects_hidden",
+    "LifeDuration": 3500,
+    "LoopingEffect": "Spell_freeze_loop",
+    "Name": "Freeze",
+    "Radius": 3000,
+    "Rarity": "Common",
+    "ScaledEffect": "Spell_freeze_ground"
+   }
+  },
+  "Lightning": {
+   "index": 129,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Filter": "CommonAreaDamageFilter",
+    "HitBiggestTargets": true,
+    "HitSpeed": 500,
+    "HitSpeedOffset": 500,
+    "LifeDuration": 1500,
+    "MaximumTargets": 1,
+    "Name": "Lightning",
+    "OneHitPerTarget": true,
+    "Projectile": "LighningSpell",
+    "ProjectileStartHeight": 10,
+    "Radius": 3500,
+    "Rarity": "Common"
+   }
+  },
+  "Zap": {
+   "index": 130,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Buff": "ZapFreeze",
+    "BuffTime": 500,
+    "Damage": {
+     "BaseDamage": 75,
+     "TowerDamage": 19
+    },
+    "Filter": "CommonAreaDamageFilter",
+    "LifeDuration": 1,
+    "Name": "Zap",
+    "OneShotEffect": "vfx_zap_polish",
+    "Radius": 2500,
+    "Rarity": "Common"
+   }
+  },
+  "Poison": {
+   "index": 131,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Buff": "Poison",
+    "BuffTime": 1000,
+    "Filter": "CommonAreaDamageFilter",
+    "HitSpeed": 250,
+    "HitSpeedOffset": 250,
+    "LifeDuration": 8000,
+    "LoopingEffect": "Spell_poison_loop",
+    "Name": "Poison",
+    "OneShotEffect": "Spell_poison_effect",
+    "Radius": 3500,
+    "Rarity": "Common",
+    "ScaledEffect": "Spell_poison_ground",
+    "StatsTags": {
+     "LifeDuration": "duration",
+     "Radius": "poison_radius"
+    }
+   }
+  },
+  "Earthquake": {
+   "index": 132,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Buff": "Earthquake",
+    "BuffTime": 1000,
+    "CapBuffTimeToAreaEffectTime": true,
+    "Filter": "aeo_enemy_ground_affects_hidden",
+    "HitSpeed": 100,
+    "LifeDuration": 3000,
+    "LoopingEffect": "Spell_earthquake_loop",
+    "Name": "Earthquake",
+    "OneShotEffect": "Spell_earthquake_effect",
+    "Radius": 3500,
+    "Rarity": "Common",
+    "StatsTags": {
+     "LifeDuration": "duration",
+     "Radius": "earthquake_radius"
+    }
+   }
+  },
+  "HealSpirit": {
+   "index": 133,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Buff": "HealSpiritBuff",
+    "BuffTime": 1000,
+    "Filter": "friendly_troop_no_buildings",
+    "LifeDuration": 1000,
+    "Name": "HealSpirit",
+    "Radius": 2500,
+    "Rarity": "Common",
+    "ScaledEffect": "HealSpirit_burst_blue",
+    "StatsTags": {
+     "BuffTime": "heal_duration"
+    }
+   }
+  },
+  "RoyalDeliveryArea": {
+   "index": 134,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Filter": "aeo_enemy_no_buildings",
+    "HitSpeedOffset": 2000,
+    "LifeDuration": 2000,
+    "Name": "RoyalDeliveryArea",
+    "OneShotEffect": "Royale_Delivery_spawn",
+    "Projectile": "RoyalDeliveryProjectile",
+    "Radius": 3000,
+    "Rarity": "Common",
+    "SpawnInitialDelay": 2050,
+    "SpawnTime": 250,
+    "TargetProjectiles": false
+   }
+  },
+  "GlobalClone": {
+   "index": 135,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Buff": "Clone",
+    "BuffTime": 500,
+    "Clone": true,
+    "Filter": "friendly_troop_no_buildings",
+    "LifeDuration": 1000,
+    "Name": "GlobalClone",
+    "OnHitAction": "CloneAction",
+    "Radius": 30000,
+    "Rarity": "Epic",
+    "SpawnDeployBaseAnim": "filter_hologram"
+   }
+  },
+  "GoblinMorphAOEFriend": {
+   "index": 136,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Buff": "GoblinCurseFriend",
+    "BuffTime": 2000,
+    "Filter": "aeo_own_no_buildings_affects_hidden",
+    "LifeDuration": 1000,
+    "Name": "GoblinMorphAOEFriend",
+    "Radius": 4000,
+    "Rarity": "Legendary",
+    "SpawnAreaEffectObject": "GoblinMorphAOEFoe"
+   }
+  },
+  "GoblinMorphAOEFoe": {
+   "index": 137,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Buff": "GoblinCurseFoe",
+    "BuffTime": 2000,
+    "Filter": "aeo_enemy_no_buildings_affects_hidden",
+    "LifeDuration": 1000,
+    "Name": "GoblinMorphAOEFoe",
+    "Radius": 4000,
+    "Rarity": "Legendary",
+    "SpawnAreaEffectObject": "GoblinMorphAOEDamage"
+   }
+  },
+  "GoblinMorphAOEDamage": {
+   "index": 138,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Damage": {
+     "BaseDamage": 9999,
+     "TowerDamage": 0
+    },
+    "Filter": "aeo_all_affects_hidden",
+    "LifeDuration": 1,
+    "Name": "GoblinMorphAOEDamage",
+    "Radius": 4000,
+    "Rarity": "Legendary"
+   }
+  },
+  "WarmAOE": {
+   "index": 139,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Buff": "WarmUp",
+    "BuffTime": 1000,
+    "Filter": "friendly_troop",
+    "HitSpeed": 500,
+    "HitSpeedOffset": 500,
+    "LifeDuration": 1000,
+    "Name": "WarmAOE",
+    "Radius": 4000,
+    "Rarity": "Common",
+    "ScaledEffect": "WarmUp_Effect"
+   }
+  },
+  "Event_Global_Lightning_Charge1": {
+   "index": 140,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Filter": "aeo_dummy_no_targets",
+    "LifeDuration": 100,
+    "Name": "Event_Global_Lightning_Charge1",
+    "OnStartingAction": "GlobalLightning_SpawnAtCenter",
+    "Rarity": "Epic"
+   }
+  },
+  "Event_Global_Lightning": {
+   "index": 141,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Filter": "aeo_enemy_no_buildings_no_crown_towers",
+    "HitBiggestTargets": true,
+    "HitSpeed": 1000,
+    "HitSpeedOffset": 1000,
+    "LifeDuration": 3000,
+    "LoopingEffect": "GlobalLightning_deploy",
+    "Name": "Event_Global_Lightning",
+    "Projectile": "LighningSpell",
+    "ProjectileStartHeight": 10,
+    "Radius": 40000,
+    "Rarity": "Epic"
+   }
+  },
+  "Event_Global_Lightning_Strike": {
+   "index": 142,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.Lightning",
+    "Filter": "aeo_all_no_buildings_no_crown_towers",
+    "HitBiggestTargets": true,
+    "HitSpeed": 500,
+    "HitSpeedOffset": 12000,
+    "LifeDuration": 13000,
+    "MaximumTargets": 1,
+    "Name": "Lightning",
+    "OnStartingAction": "GlobalLightning_Stages",
+    "OneHitPerTarget": true,
+    "Projectile": "Event_Global_Lightning_Projectile",
+    "ProjectileStartHeight": 10,
+    "Radius": 40000,
+    "Rarity": "Common"
+   }
+  },
+  "IceWizardColdHero": {
+   "index": 143,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.IceWizardCold",
+    "Buff": "IceWizardHeroCold",
+    "BuffTime": 2500,
+    "Damage": "IceWizCold",
+    "Filter": "CommonAreaDamageFilter",
+    "LifeDuration": 1,
+    "Name": "IceWizardCold",
+    "OneShotEffect": "vfx_icewizard_hero_deploy",
+    "Radius": 3000,
+    "Rarity": "Common",
+    "StatsTags": {
+     "Damage": "spawn_damage"
+    }
+   }
+  },
+  "IceWizardHero_FreezeAeo_Dummy": {
+   "index": 144,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.IceWizardHero_FreezeAeo",
+    "Buff": "IceWizardHero_FreezeBuff_dummy",
+    "BuffTime": 150,
+    "Damage": {
+     "BaseDamage": 0,
+     "TowerDamage": 0
+    },
+    "Filter": "aeo_enemy_affects_hidden",
+    "LifeDuration": 50,
+    "LinkToInstigatorLife": true,
+    "LoopingEffect": "",
+    "OnLifeTimeEndAction": "IceWizardHero_spawn_cube_character",
+    "Radius": 2500,
+    "Rarity": "Common",
+    "ScaledEffect": "",
+    "StatsTags": {
+     "Damage": "fake_tag"
+    }
+   }
+  },
+  "IceWizardHero_FreezeAeo": {
+   "index": 145,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Buff": "IceWizardHero_FreezeBuff",
+    "BuffTime": 999999,
+    "Damage": {
+     "BaseDamage": 18,
+     "TowerDamage": 15
+    },
+    "Filter": "aeo_enemy_affects_hidden",
+    "LifeDuration": 999999,
+    "LinkToInstigatorLife": true,
+    "LoopingEffect": "",
+    "Radius": 2500,
+    "Rarity": "Common",
+    "ScaledEffect": "",
+    "StatsTags": {
+     "Radius": "freeze_radius",
+     "Damage": "freeze_damage"
+    }
+   }
+  },
+  "BoostInvisibilityBottle": {
+   "index": 146,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Buff": "DummyCollisionBoostEpic",
+    "BuffTime": 500,
+    "Filter": "friendly_troop",
+    "HitSpeed": 300,
+    "LifeDuration": 10000,
+    "Name": "BoostInvisibilityBottle",
+    "Radius": 1000,
+    "Rarity": "Epic",
+    "ScaledEffect": "boost_invisibility_continuous"
+   }
+  },
+  "InvisibilityArea": {
+   "index": 147,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Buff": "InvisibilityTemp",
+    "BuffTime": 3000,
+    "Filter": "friendly_troop_no_buildings",
+    "LifeDuration": 1000,
+    "Name": "InvisibilityArea",
+    "Radius": 3000,
+    "Rarity": "Epic",
+    "ScaledEffect": "spell_clone_ground",
+    "SpawnDeployBaseAnim": "filter_hologram"
+   }
+  },
+  "SantaPresentBoostClone": {
+   "index": 148,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Buff": "DummyCollisionBoostEpic",
+    "BuffTime": 500,
+    "Filter": "friendly_troop",
+    "HitSpeed": 300,
+    "LifeDuration": 10000,
+    "LoopingEffect": "santa_present",
+    "Name": "SantaPresentBoostClone",
+    "Radius": 1000,
+    "Rarity": "Epic"
+   }
+  },
+  "SantaPresentBoostHeal": {
+   "index": 149,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Buff": "DummyCollisionBoostEpic",
+    "BuffTime": 500,
+    "Filter": "friendly_troop",
+    "HitSpeed": 300,
+    "LifeDuration": 10000,
+    "LoopingEffect": "santa_present",
+    "Name": "SantaPresentBoostHeal",
+    "Radius": 1000,
+    "Rarity": "Epic"
+   }
+  },
+  "Heal": {
+   "index": 150,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Buff": "Heal",
+    "BuffTime": 500,
+    "Filter": "friendly_troop_no_buildings",
+    "HitSpeed": 50,
+    "LifeDuration": 2000,
+    "Name": "Heal",
+    "Radius": 4000,
+    "Rarity": "Rare",
+    "ScaledEffect": "Healing"
+   }
+  },
+  "SantaPresentBoostInvisibility": {
+   "index": 151,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Buff": "DummyCollisionBoostEpic",
+    "BuffTime": 500,
+    "Filter": "friendly_troop",
+    "HitSpeed": 300,
+    "LifeDuration": 10000,
+    "LoopingEffect": "santa_present",
+    "Name": "SantaPresentBoostInvisibility",
+    "Radius": 1000,
+    "Rarity": "Epic"
+   }
+  },
+  "SantaPresentBoostRage": {
+   "index": 152,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Buff": "DummyCollisionBoostEpic",
+    "BuffTime": 500,
+    "Filter": "friendly_troop",
+    "HitSpeed": 300,
+    "LifeDuration": 10000,
+    "LoopingEffect": "santa_present",
+    "Name": "SantaPresentBoostRage",
+    "Radius": 1000,
+    "Rarity": "Epic"
+   }
+  },
+  "SuperFreezeIceGolemite": {
+   "index": 153,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Buff": "Freeze",
+    "BuffTime": 4000,
+    "Damage": {
+     "BaseDamage": 72,
+     "TowerDamage": 22
+    },
+    "Filter": "aeo_enemy_affects_hidden",
+    "LifeDuration": 4000,
+    "LoopingEffect": "Spell_freeze_loop",
+    "Name": "SuperFreezeIceGolemite",
+    "Radius": 40000,
+    "Rarity": "Legendary",
+    "ScaledEffect": "Spell_freeze_ground"
+   }
+  },
+  "SuperIceGolemiteDeathArea": {
+   "index": 154,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Damage": {
+     "BaseDamage": 40
+    },
+    "Filter": "CommonAreaDamageFilter",
+    "Radius": 2000,
+    "Rarity": "Common"
+   }
+  },
+  "SuperArcherChargePull": {
+   "index": 155,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Buff": "SuperArcherTornado",
+    "BuffTime": 500,
+    "ControlsBuff": true,
+    "Filter": "CommonAreaDamageFilter",
+    "FollowBehaviour": "FollowParent",
+    "HitSpeed": 50,
+    "LifeDuration": 1050,
+    "Name": "SuperArcherChargePull",
+    "Radius": 3000,
+    "Rarity": "Legendary",
+    "ScaledEffect": "SuperArcher_Spell_tornado_deploy",
+    "StayAfterParentDies": true
+   }
+  },
+  "MegaDeflect": {
+   "index": 156,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "DeflectProjectilesEnabled": true,
+    "DeflectedProjectileEffect": "monk_deflect",
+    "DeflectionFBEffect": "Monk_ability_reflection_",
+    "Filter": "aeo_enemy_no_buildings",
+    "FollowBehaviour": "FollowParent",
+    "LifeDuration": 4000,
+    "Name": "MegaDeflect",
+    "Radius": 4000,
+    "Rarity": "Champion",
+    "ScaledEffect": "Healing",
+    "SpawnAreaEffectObject": "MegaDeflectBuff",
+    "SpawnDeployBaseAnim": "filter_hologram"
+   }
+  },
+  "MegaDeflectBuff": {
+   "index": 157,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Buff": "ShieldBoostMonk",
+    "BuffTime": 4000,
+    "Filter": "friendly_troop",
+    "FollowBehaviour": "FollowParent",
+    "LifeDuration": 4000,
+    "Name": "MegaDeflectBuff",
+    "Radius": 4000,
+    "Rarity": "Champion"
+   }
+  },
+  "EvoRoyalGiantPush_EV1": {
+   "index": 158,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Damage": {
+     "BaseDamage": 32,
+     "TowerDamage": 0
+    },
+    "Filter": "GroundCharacterTargets",
+    "LifeDuration": 1,
+    "OneShotEffect": "royal_giant_evo_push_back",
+    "Pushback": 1000,
+    "Radius": 3000,
+    "Rarity": "Common",
+    "Tags": "NO_AOE_PUSHBACK_VFX"
+   }
+  },
+  "Zap_EV1": {
+   "index": 159,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.Zap",
+    "Buff": "ZapFreeze",
+    "BuffTime": 500,
+    "Damage": {
+     "BaseDamage": 75,
+     "TowerDamage": 19
+    },
+    "Filter": "CommonAreaDamageFilter",
+    "HitSpeed": 0,
+    "LifeDuration": 5000,
+    "Name": "Zap",
+    "OnStartingAction": "Zap_EV1_AfterStun_V2",
+    "OneShotEffect": "Spell_zap_evo_effect",
+    "Radius": 2500,
+    "Rarity": "Common"
+   }
+  },
+  "Zap_EV1_SpawnAOE_medium": {
+   "index": 160,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.Zap",
+    "Buff": "ZapFreeze",
+    "BuffTime": 500,
+    "Damage": {
+     "BaseDamage": 75,
+     "TowerDamage": 19
+    },
+    "Filter": "CommonAreaDamageFilter",
+    "LifeDuration": 400,
+    "Name": "Zap",
+    "OneShotEffect": "Spell_zap_evo_effect",
+    "Radius": 3000,
+    "Rarity": "Common"
+   }
+  },
+  "DummyZap_EV1_Visual": {
+   "index": 161,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "HitSpeed": 0,
+    "LifeDuration": 1500,
+    "OneShotEffect": "Spell_zap_evo_effect",
+    "Rarity": "Common",
+    "ScaledEffect": "Zap_Evolution_Area_Storm_01"
+   }
+  },
+  "Tesla_EV1_AppearStun": {
+   "index": 162,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Filter": "CommonAreaDamageFilter",
+    "HitSpeed": 50,
+    "LifeDuration": 1500,
+    "MaxRadius": 6000,
+    "OnHitAction": "Tesla_EV1_SpawnBuff",
+    "OneHitPerTarget": true,
+    "Radius": 1,
+    "Rarity": "Common"
+   }
+  },
+  "FirecrackerFireworksBig_EV1": {
+   "index": 163,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Buff": "FirecrackerFireworks_EV1",
+    "BuffTime": 400,
+    "Filter": "CommonAreaDamageFilter",
+    "HitSpeed": 250,
+    "HitSpeedOffset": 250,
+    "LifeDuration": 3000,
+    "LoopingEffect": "Evo_fireworks_loop",
+    "OneShotEffect": "Evo_fireworks_effect",
+    "Radius": 2500,
+    "Rarity": "Common",
+    "ScaledEffect": "Evo_fireworks_ground"
+   }
+  },
+  "FirecrackerFireworksSmall_EV1": {
+   "index": 164,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Buff": "FirecrackerFireworks_EV1",
+    "BuffTime": 400,
+    "Filter": "CommonAreaDamageFilter",
+    "HitSpeed": 250,
+    "HitSpeedOffset": 250,
+    "LifeDuration": 2500,
+    "LoopingEffect": "Evo_fireworks_small_loop",
+    "OneShotEffect": "Evo_fireworks_small_effect",
+    "Radius": 1200,
+    "Rarity": "Common",
+    "ScaledEffect": "Evo_fireworks_small_ground"
+   }
+  },
+  "IceSpiritsAOE_EV1": {
+   "index": 165,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Buff": "Freeze",
+    "BuffTime": 1100,
+    "Damage": {
+     "BaseDamage": 43
+    },
+    "Filter": "aeo_enemy_affects_hidden",
+    "FollowBehaviour": "FollowTarget",
+    "HitEffect": "Evo_icespirit_projectile_hit",
+    "HitSpeedOffset": 3000,
+    "LifeDuration": 3000,
+    "NoFollowObjectEffect": "Evolution_Ice_Spirit_Crystal_Ground",
+    "Radius": 2000,
+    "Rarity": "Common",
+    "StatsTags": {
+     "BuffTime": "stun_duration"
+    },
+    "StayAfterParentDies": true
+   }
+  },
+  "Valkyrie_MiniTornado_EV1": {
+   "index": 166,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.Tornado",
+    "Buff": "Valkyrie_MiniTornado_EV1_BUFF",
+    "BuffTime": 500,
+    "ControlsBuff": true,
+    "Filter": "CommonAreaDamageFilter",
+    "FollowBehaviour": "FollowParent",
+    "HitSpeed": 50,
+    "HitSpeedOffset": 50,
+    "LifeDuration": 500,
+    "Name": "Tornado",
+    "Radius": 5000,
+    "Rarity": "Common",
+    "ScaledEffect": "Spell_evo_valk_tornado_deploy",
+    "StatsTags": {
+     "LifeDuration": "duration",
+     "Radius": "radius"
+    }
+   }
+  },
+  "Wizard_EV1_ShieldLostExplosion": {
+   "index": 167,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Damage": {
+     "BaseDamage": 110
+    },
+    "Filter": "CommonAreaDamageFilter",
+    "HitEffect": "vfx_wizard_evo_shield_explosion",
+    "LifeDuration": 1,
+    "Pushback": 3000,
+    "Radius": 3000,
+    "Rarity": "Common"
+   }
+  },
+  "TriWizardSpawn": {
+   "index": 168,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "LifeDuration": 500,
+    "Name": "TriWizardSpawn",
+    "OnStartingAction": "TriWizardSpawn",
+    "Radius": 1000,
+    "Rarity": "Common",
+    "SpawnCharacter": "TriWizard",
+    "SpawnInterval": 300,
+    "SpawnTime": 100
+   }
+  },
+  "GiantEvoRageBase": {
+   "index": 169,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.Rage",
+    "Buff": "Rage",
+    "BuffTime": 1000,
+    "CapBuffTimeToAreaEffectTime": true,
+    "Filter": "all_friendly_troops",
+    "HitSpeed": 300,
+    "LifeDuration": 1500,
+    "LoopingEffect": "",
+    "Name": "Rage",
+    "OneShotEffect": "",
+    "Radius": 3000,
+    "Rarity": "Common",
+    "ScaledEffect": "",
+    "SpawnAreaEffectObject": "",
+    "StatsTags": {
+     "LifeDuration": "rage_duration"
+    }
+   }
+  },
+  "GiantEvoRage1": {
+   "index": 170,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.GiantEvoRageBase",
+    "Buff": "Rage",
+    "BuffTime": 1000,
+    "CapBuffTimeToAreaEffectTime": true,
+    "Filter": "all_friendly_troops",
+    "HitSpeed": 300,
+    "LifeDuration": 1500,
+    "LoopingEffect": "",
+    "Name": "Rage",
+    "OnLifeTimeEndAction": "vfx_giant_evo_outro_1",
+    "OneShotEffect": "",
+    "Radius": 2000,
+    "Rarity": "Common",
+    "ScaledEffect": "vfx_giant_evo_rage_aoe_01",
+    "SpawnAreaEffectObject": "",
+    "StatsTags": {
+     "Radius": "rage_radius_min"
+    }
+   }
+  },
+  "GiantEvoRage2": {
+   "index": 171,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.GiantEvoRageBase",
+    "Buff": "Rage",
+    "BuffTime": 1000,
+    "CapBuffTimeToAreaEffectTime": true,
+    "Filter": "all_friendly_troops",
+    "HitSpeed": 300,
+    "LifeDuration": 1500,
+    "LoopingEffect": "",
+    "Name": "Rage",
+    "OnLifeTimeEndAction": "vfx_giant_evo_outro_2",
+    "OneShotEffect": "",
+    "Radius": 2500,
+    "Rarity": "Common",
+    "ScaledEffect": "vfx_giant_evo_rage_aoe_02",
+    "SpawnAreaEffectObject": "",
+    "StatsTags": {
+     "LifeDuration": "rage_duration"
+    }
+   }
+  },
+  "GiantEvoRage3": {
+   "index": 172,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.GiantEvoRageBase",
+    "Buff": "Rage",
+    "BuffTime": 1000,
+    "CapBuffTimeToAreaEffectTime": true,
+    "Filter": "all_friendly_troops",
+    "HitSpeed": 300,
+    "LifeDuration": 1500,
+    "LoopingEffect": "",
+    "Name": "Rage",
+    "OnLifeTimeEndAction": "vfx_giant_evo_outro_3",
+    "OneShotEffect": "",
+    "Radius": 3000,
+    "Rarity": "Common",
+    "ScaledEffect": "vfx_giant_evo_rage_aoe_03",
+    "SpawnAreaEffectObject": "",
+    "StatsTags": {
+     "LifeDuration": "rage_duration"
+    }
+   }
+  },
+  "GiantEvoRage4": {
+   "index": 173,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.GiantEvoRageBase",
+    "Buff": "Rage",
+    "BuffTime": 1000,
+    "CapBuffTimeToAreaEffectTime": true,
+    "Filter": "all_friendly_troops",
+    "HitSpeed": 300,
+    "LifeDuration": 1500,
+    "LoopingEffect": "",
+    "Name": "Rage",
+    "OnLifeTimeEndAction": "vfx_giant_evo_outro_4",
+    "OneShotEffect": "",
+    "Radius": 3500,
+    "Rarity": "Common",
+    "ScaledEffect": "vfx_giant_evo_rage_aoe_04",
+    "SpawnAreaEffectObject": "",
+    "StatsTags": {
+     "Radius": "rage_radius_max"
+    }
+   }
+  },
+  "AxeMan_crazy_1_tornado": {
+   "index": 174,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Buff": "AxeMan_crazy_1_tornado",
+    "BuffTime": 500,
+    "ControlsBuff": true,
+    "Filter": "CommonAreaDamageFilter",
+    "FollowBehaviour": "FollowParent",
+    "HitSpeed": 50,
+    "LifeDuration": 650,
+    "Radius": 4000,
+    "Rarity": "Legendary",
+    "ScaledEffect": "SuperArcher_Spell_tornado_deploy",
+    "StayAfterParentDies": true
+   }
+  },
+  "BabyDragon_crazy_1_Spawn_dummy_AEO": {
+   "index": 175,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "HitSpeed": -1,
+    "LifeDuration": 1000,
+    "OnStartingAction": "BabyDragon_crazy_1_SpawnGroup",
+    "Rarity": "Common"
+   }
+  },
+  "DarkWitch_crazy_1_GlobalBats": {
+   "index": 176,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "CapBuffTimeToAreaEffectTime": true,
+    "Filter": "friendly_troop",
+    "FollowBehaviour": "FollowParent",
+    "LifeDuration": 999999,
+    "Radius": 15000,
+    "Rarity": "Common",
+    "SpawnCharacter": "Bat",
+    "SpawnEffect": "bat_deploy",
+    "SpawnInitialDelay": 1000,
+    "SpawnInterval": 200,
+    "SpawnMinRadius": 5000,
+    "SpawnRandomizeSequence": true,
+    "SpawnTime": 400
+   }
+  },
+  "ElectroWizardZap_crazy_1": {
+   "index": 177,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.ElectroWizardZap",
+    "Buff": "ZapFreeze",
+    "BuffTime": 500,
+    "Damage": "ElectroWizZap",
+    "Filter": "CommonAreaDamageFilter",
+    "LifeDuration": 1,
+    "Name": "ElectroWizardZap",
+    "OnStartingAction": "ElectroWizard_crazy_1_spawn",
+    "OneShotEffect": "Spell_zap_effect",
+    "Radius": 3000,
+    "Rarity": "Common",
+    "StatsTags": {
+     "Damage": "spawn_damage",
+     "BuffTime": "stun_duration"
+    }
+   }
+  },
+  "ElectroWizardZap_crazy_2": {
+   "index": 178,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Buff": "ZapFreeze",
+    "BuffTime": 500,
+    "Damage": "ElectroWizZap",
+    "Filter": "CommonAreaDamageFilter",
+    "LifeDuration": 1000,
+    "OnStartingAction": "ElectroWizardZap_crazy2_spawn",
+    "OneShotEffect": "Spell_zap_effect",
+    "Radius": 3000,
+    "Rarity": "Common",
+    "StatsTags": {
+     "Damage": "spawn_damage",
+     "BuffTime": "stun_duration"
+    }
+   }
+  },
+  "ElectroWizardZap_crazy_3": {
+   "index": 179,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Buff": "ZapFreeze",
+    "BuffTime": 500,
+    "Damage": "ElectroWizZap",
+    "Filter": "CommonAreaDamageFilter",
+    "LifeDuration": 1000,
+    "OnStartingAction": "ElectroWizardZap_crazy3_spawn",
+    "OneShotEffect": "Spell_zap_effect",
+    "Radius": 3000,
+    "Rarity": "Common",
+    "StatsTags": {
+     "Damage": "spawn_damage",
+     "BuffTime": "stun_duration"
+    }
+   }
+  },
+  "FireballSpell_crazy3_AEO": {
+   "index": 180,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Buff": "Poison",
+    "BuffTime": 1000,
+    "Filter": "CommonAreaDamageFilter",
+    "HitSpeed": 250,
+    "LifeDuration": 4000,
+    "LoopingEffect": "fireball_crazy3_continuos",
+    "Radius": 2500,
+    "Rarity": "Common",
+    "ScaledEffect": "Spell_fireball_ground_small"
+   }
+  },
+  "CancelTauntAEO_1": {
+   "index": 181,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Filter": "OnlyGoblinDemolisher",
+    "FollowBehaviour": "FollowParent",
+    "HitSpeed": 50,
+    "HitSpeedOffset": 0,
+    "LifeDuration": 50,
+    "OnHitAction": "ResetTauntEffect_1",
+    "OneHitPerTarget": true,
+    "Radius": 1,
+    "Rarity": "Common"
+   }
+  },
+  "GoblinDemolisher_2026_explosion": {
+   "index": 182,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Damage": {
+     "BaseDamage": 158
+    },
+    "Filter": "CommonAreaDamageFilter",
+    "HitSpeed": 0,
+    "LifeDuration": 100,
+    "OneShotEffect": "Goblin_Demolisher_Explode",
+    "Radius": 1500,
+    "Rarity": "Common"
+   }
+  },
+  "CancelTauntAEO_2": {
+   "index": 183,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Filter": "OnlyGoblinDemolisher",
+    "FollowBehaviour": "FollowParent",
+    "HitSpeed": 50,
+    "HitSpeedOffset": 0,
+    "LifeDuration": 50,
+    "OnHitAction": "ResetTauntEffect_2",
+    "OneHitPerTarget": true,
+    "Radius": 1,
+    "Rarity": "Common"
+   }
+  },
+  "Golem_crazy_1_deflect_aeo": {
+   "index": 184,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.Deflect",
+    "DeflectProjectilesEnabled": true,
+    "DeflectedProjectileEffect": "monk_deflect",
+    "DeflectionFBEffect": "Monk_ability_reflection_",
+    "Filter": "aeo_enemy_no_buildings",
+    "FollowBehaviour": "FollowParent",
+    "LifeDuration": 3000,
+    "Name": "Deflect",
+    "Radius": 2000,
+    "Rarity": "Common",
+    "SpawnDeployBaseAnim": "filter_hologram",
+    "StopOnDeflect": true
+   }
+  },
+  "Graveyard_crazy_1": {
+   "index": 185,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "CapBuffTimeToAreaEffectTime": true,
+    "Filter": "friendly_troop",
+    "LifeDuration": 9000,
+    "Radius": 4000,
+    "Rarity": "Common",
+    "ScaledEffect": "Spell_graveyard_ground",
+    "SpawnCharacter": "Graveyard_crazy_1",
+    "SpawnDeployBaseAnim": "filter_deploy_unit_skeleton",
+    "SpawnEffect": "Graveyard_appear",
+    "SpawnInitialDelay": 2200,
+    "SpawnInterval": 800,
+    "SpawnMinRadius": 3000,
+    "SpawnRandomizeSequence": true,
+    "SpawnTime": 400
+   }
+  },
+  "Graveyard_crazy_2": {
+   "index": 186,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "CapBuffTimeToAreaEffectTime": true,
+    "Filter": "friendly_troop",
+    "LifeDuration": 9000,
+    "Radius": 4000,
+    "Rarity": "Common",
+    "ScaledEffect": "Spell_graveyard_ground",
+    "SpawnCharacter": "SkeletonWarrior",
+    "SpawnDeployBaseAnim": "filter_deploy_unit_skeleton",
+    "SpawnEffect": "Graveyard_appear",
+    "SpawnInitialDelay": 2200,
+    "SpawnInterval": 800,
+    "SpawnMinRadius": 3000,
+    "SpawnRandomizeSequence": true,
+    "SpawnTime": 400
+   }
+  },
+  "Graveyard_crazy_3": {
+   "index": 187,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "CapBuffTimeToAreaEffectTime": true,
+    "Filter": "friendly_troop",
+    "LifeDuration": 9000,
+    "Radius": 4000,
+    "Rarity": "Common",
+    "ScaledEffect": "Spell_graveyard_ground",
+    "SpawnCharacter": "Skeleton",
+    "SpawnDeployBaseAnim": "filter_deploy_unit_skeleton",
+    "SpawnEffect": "Graveyard_appear",
+    "SpawnInitialDelay": 2400,
+    "SpawnInterval": 250,
+    "SpawnMinRadius": 3000,
+    "SpawnRandomizeSequence": true,
+    "SpawnTime": 400
+   }
+  },
+  "IceWizardCold_crazy_1": {
+   "index": 188,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Buff": "IceWizardCold",
+    "BuffTime": 1000,
+    "Damage": "IceWizCold",
+    "Filter": "CommonAreaDamageFilter",
+    "LifeDuration": 1000,
+    "OnStartingAction": "IceWizardCold_crazy1_spawn",
+    "OneShotEffect": "spell_ice_effect",
+    "Radius": 3000,
+    "Rarity": "Common"
+   }
+  },
+  "IceWizardCold_crazy_2": {
+   "index": 189,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Buff": "IceWizardCold",
+    "BuffTime": 99999,
+    "Damage": "IceWizCold",
+    "Filter": "CommonAreaDamageFilter",
+    "LifeDuration": 1000,
+    "OnStartingAction": "IceWizardCold_crazy2_spawn",
+    "OneShotEffect": "spell_ice_effect",
+    "Radius": 3000,
+    "Rarity": "Common",
+    "StatsTags": {
+     "Damage": "spawn_damage",
+     "BuffTime": "slow_duration"
+    }
+   }
+  },
+  "IceWizard_2026_ring2": {
+   "index": 190,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.IceWizardCold",
+    "Buff": "IceWizardCold",
+    "BuffTime": 2500,
+    "Damage": {
+     "BaseDamage": 66,
+     "TowerDamage": 0
+    },
+    "Filter": "CommonAreaDamageFilter",
+    "LifeDuration": 1,
+    "Name": "IceWizardCold",
+    "OneShotEffect": "spell_ice_effect",
+    "Radius": 6000,
+    "Rarity": "Common",
+    "StatsTags": {
+     "Damage": "spawn_damage",
+     "BuffTime": "slow_duration"
+    }
+   }
+  },
+  "IceWizard_2026_ring3": {
+   "index": 191,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.IceWizardCold",
+    "Buff": "IceWizardCold",
+    "BuffTime": 2500,
+    "Damage": {
+     "BaseDamage": 99,
+     "TowerDamage": 0
+    },
+    "Filter": "CommonAreaDamageFilter",
+    "LifeDuration": 1,
+    "Name": "IceWizardCold",
+    "OneShotEffect": "spell_ice_effect",
+    "Radius": 9000,
+    "Rarity": "Common",
+    "StatsTags": {
+     "Damage": "spawn_damage",
+     "BuffTime": "slow_duration"
+    }
+   }
+  },
+  "IceWizardCold_crazy_3": {
+   "index": 192,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Buff": "IceWizardCold",
+    "BuffTime": 1000,
+    "Damage": {
+     "BaseDamage": 33,
+     "TowerDamage": 33
+    },
+    "Filter": "CommonAreaDamageFilter",
+    "LifeDuration": 1200,
+    "OnStartingAction": "IceWizard_2026_deploy_group",
+    "OneShotEffect": "spell_ice_effect_crazy3",
+    "Radius": 3000,
+    "Rarity": "Common"
+   }
+  },
+  "LogicProjectileRolling_crazy_1_dummy": {
+   "index": 193,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "LifeDuration": 50,
+    "OnStartingAction": "LogicProjectileRolling_crazy_1_SpawnLumberjack",
+    "Rarity": "Common"
+   }
+  },
+  "LogicProjectileRolling_crazy_3_dummy": {
+   "index": 194,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "LifeDuration": 50,
+    "OnStartingAction": "LogicProjectileRolling_crazy_3_SpawnBackwardsLog",
+    "Rarity": "Common"
+   }
+  },
+  "VoodooHog_crazy_2_aeo": {
+   "index": 195,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Buff": "VoodooCurse",
+    "BuffTime": 999999,
+    "Filter": "aeo_enemy_no_buildings",
+    "LifeDuration": 500,
+    "Radius": 1500,
+    "Rarity": "Common",
+    "ScaledEffect": "Spell_MotherWitch_Crazy_ground"
+   }
+  },
+  "Poison_crazy1": {
+   "index": 196,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.Poison",
+    "Buff": "Poison",
+    "BuffTime": 1000,
+    "Filter": "CommonAreaDamageFilter",
+    "HitSpeed": 250,
+    "HitSpeedOffset": 250,
+    "LifeDuration": 999999,
+    "LoopingEffect": "Spell_poison_loop",
+    "Name": "Poison",
+    "OnStartingAction": "Poison_crazy1_start_group",
+    "OneShotEffect": "Spell_poison_effect",
+    "Radius": 3500,
+    "Rarity": "Common",
+    "ScaledEffect": "",
+    "StatsTags": {
+     "LifeDuration": "duration",
+     "Radius": "poison_radius"
+    }
+   }
+  },
+  "Poison_crazy2": {
+   "index": 197,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.Poison",
+    "Buff": "Poison",
+    "BuffTime": 1000,
+    "Filter": "CommonAreaDamageFilter",
+    "HitSpeed": 250,
+    "HitSpeedOffset": 250,
+    "LifeDuration": 1000,
+    "LoopingEffect": "",
+    "Name": "Poison",
+    "OnLifeTimeEndAction": "Poison_crazy2_expand_1",
+    "OnStartingAction": "Poison_crazy2_effect_1",
+    "OneShotEffect": "Spell_poison_effect",
+    "Radius": 3500,
+    "Rarity": "Common",
+    "ScaledEffect": "",
+    "StatsTags": {
+     "LifeDuration": "duration",
+     "Radius": "poison_radius"
+    }
+   }
+  },
+  "Poison_crazy2_2": {
+   "index": 198,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.Poison",
+    "Buff": "Poison_buff_crazy2_2",
+    "BuffTime": 1000,
+    "Filter": "CommonAreaDamageFilter",
+    "HitSpeed": 250,
+    "HitSpeedOffset": 250,
+    "LifeDuration": 1000,
+    "LoopingEffect": "",
+    "Name": "Poison",
+    "OnLifeTimeEndAction": "Poison_crazy2_expand_2",
+    "OnStartingAction": "Poison_crazy2_effect_2",
+    "OneShotEffect": "Spell_poison_effect",
+    "Radius": 4000,
+    "Rarity": "Common",
+    "ScaledEffect": "",
+    "StatsTags": {
+     "LifeDuration": "duration",
+     "Radius": "poison_radius"
+    }
+   }
+  },
+  "Poison_crazy2_3": {
+   "index": 199,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.Poison",
+    "Buff": "Poison_buff_crazy2_3",
+    "BuffTime": 1000,
+    "Filter": "CommonAreaDamageFilter",
+    "HitSpeed": 250,
+    "HitSpeedOffset": 250,
+    "LifeDuration": 1000,
+    "LoopingEffect": "",
+    "Name": "Poison",
+    "OnLifeTimeEndAction": "Poison_crazy2_expand_3",
+    "OnStartingAction": "Poison_crazy2_effect_3",
+    "OneShotEffect": "Spell_poison_effect",
+    "Radius": 4500,
+    "Rarity": "Common",
+    "ScaledEffect": "",
+    "StatsTags": {
+     "LifeDuration": "duration",
+     "Radius": "poison_radius"
+    }
+   }
+  },
+  "Poison_crazy2_4": {
+   "index": 200,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.Poison",
+    "Buff": "Poison_buff_crazy2_4",
+    "BuffTime": 1000,
+    "Filter": "CommonAreaDamageFilter",
+    "HitSpeed": 250,
+    "HitSpeedOffset": 250,
+    "LifeDuration": 1000,
+    "LoopingEffect": "",
+    "Name": "Poison",
+    "OnLifeTimeEndAction": "Poison_crazy2_expand_4",
+    "OnStartingAction": "Poison_crazy2_effect_4",
+    "OneShotEffect": "Spell_poison_effect",
+    "Radius": 5000,
+    "Rarity": "Common",
+    "ScaledEffect": "",
+    "StatsTags": {
+     "LifeDuration": "duration",
+     "Radius": "poison_radius"
+    }
+   }
+  },
+  "Poison_crazy2_5": {
+   "index": 201,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.Poison",
+    "Buff": "Poison_buff_crazy2_5",
+    "BuffTime": 1000,
+    "Filter": "CommonAreaDamageFilter",
+    "HitSpeed": 250,
+    "HitSpeedOffset": 250,
+    "LifeDuration": 1000,
+    "LoopingEffect": "",
+    "Name": "Poison",
+    "OnLifeTimeEndAction": "Poison_crazy2_expand_5",
+    "OnStartingAction": "Poison_crazy2_effect_5",
+    "OneShotEffect": "Spell_poison_effect",
+    "Radius": 5500,
+    "Rarity": "Common",
+    "ScaledEffect": "",
+    "StatsTags": {
+     "LifeDuration": "duration",
+     "Radius": "poison_radius"
+    }
+   }
+  },
+  "Poison_crazy2_6": {
+   "index": 202,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.Poison",
+    "Buff": "Poison_buff_crazy2_6",
+    "BuffTime": 1000,
+    "Filter": "CommonAreaDamageFilter",
+    "HitSpeed": 250,
+    "HitSpeedOffset": 250,
+    "LifeDuration": 1000,
+    "LoopingEffect": "",
+    "Name": "Poison",
+    "OnLifeTimeEndAction": "Poison_crazy2_expand_6",
+    "OnStartingAction": "Poison_crazy2_effect_6",
+    "OneShotEffect": "Spell_poison_effect",
+    "Radius": 6000,
+    "Rarity": "Common",
+    "ScaledEffect": "",
+    "StatsTags": {
+     "LifeDuration": "duration",
+     "Radius": "poison_radius"
+    }
+   }
+  },
+  "Poison_crazy2_7": {
+   "index": 203,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.Poison",
+    "Buff": "Poison_buff_crazy2_7",
+    "BuffTime": 1000,
+    "Filter": "CommonAreaDamageFilter",
+    "HitSpeed": 250,
+    "HitSpeedOffset": 250,
+    "LifeDuration": 1000,
+    "LoopingEffect": "",
+    "Name": "Poison",
+    "OnLifeTimeEndAction": "Poison_crazy2_expand_7",
+    "OnStartingAction": "Poison_crazy2_effect_7",
+    "OneShotEffect": "Spell_poison_effect",
+    "Radius": 6500,
+    "Rarity": "Common",
+    "ScaledEffect": "",
+    "StatsTags": {
+     "LifeDuration": "duration",
+     "Radius": "poison_radius"
+    }
+   }
+  },
+  "Poison_crazy2_8": {
+   "index": 204,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.Poison",
+    "Buff": "Poison_buff_crazy2_8",
+    "BuffTime": 1000,
+    "Filter": "CommonAreaDamageFilter",
+    "HitSpeed": 250,
+    "HitSpeedOffset": 250,
+    "LifeDuration": 1000,
+    "LoopingEffect": "",
+    "Name": "Poison",
+    "OnStartingAction": "Poison_crazy2_effect_8",
+    "OneShotEffect": "Spell_poison_effect",
+    "Radius": 6500,
+    "Rarity": "Common",
+    "ScaledEffect": "",
+    "StatsTags": {
+     "LifeDuration": "duration",
+     "Radius": "poison_radius"
+    }
+   }
+  },
+  "Poison_crazy3": {
+   "index": 205,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.Poison",
+    "Buff": "Poison_buff_crazy3",
+    "BuffTime": 1000,
+    "Filter": "CommonAreaDamageFilter",
+    "HitSpeed": 250,
+    "HitSpeedOffset": 250,
+    "LifeDuration": 8000,
+    "LoopingEffect": "Spell_poison_loop",
+    "Name": "Poison",
+    "OneShotEffect": "Spell_poison_effect",
+    "Radius": 3500,
+    "Rarity": "Common",
+    "ScaledEffect": "Spell_poison_ground",
+    "StatsTags": {
+     "LifeDuration": "duration",
+     "Radius": "poison_radius"
+    }
+   }
+  },
+  "RageDamage_crazy_1": {
+   "index": 206,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.RageDamage",
+    "Damage": "RageDamage",
+    "Filter": "aeo_enemy_affects_hidden",
+    "LifeDuration": 1,
+    "Name": "RageDamage",
+    "Radius": 3000,
+    "Rarity": "Common"
+   }
+  },
+  "Rage_crazy_1": {
+   "index": 207,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Buff": "Rage",
+    "BuffTime": 1000,
+    "Filter": "all_friendly_troops",
+    "HitSpeed": 300,
+    "LifeDuration": 999999,
+    "LoopingEffect": "Spell_rage_loop",
+    "OneShotEffect": "Spell_rage_effect",
+    "Radius": 3000,
+    "Rarity": "Common",
+    "ScaledEffect": "Spell_rage_ground",
+    "SpawnAreaEffectObject": "RageDamage_crazy_1"
+   }
+  },
+  "RageDamage_crazy_2": {
+   "index": 208,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.RageDamage",
+    "Damage": {
+     "BaseDamage": 210,
+     "TowerDamage": 54
+    },
+    "Filter": "aeo_enemy_affects_hidden",
+    "LifeDuration": 1,
+    "Name": "RageDamage",
+    "Radius": 3000,
+    "Rarity": "Common"
+   }
+  },
+  "Rage_crazy_2": {
+   "index": 209,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Buff": "SuperRage",
+    "BuffTime": 1000,
+    "CapBuffTimeToAreaEffectTime": true,
+    "Filter": "all_friendly_troops",
+    "HitSpeed": 300,
+    "LifeDuration": 4500,
+    "LoopingEffect": "Spell_rage_loop",
+    "OneShotEffect": "Spell_rage_effect",
+    "Radius": 3000,
+    "Rarity": "Common",
+    "ScaledEffect": "Spell_rage_ground",
+    "SpawnAreaEffectObject": "RageDamage_crazy_2"
+   }
+  },
+  "RageDamage_crazy_3": {
+   "index": 210,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.RageDamage",
+    "Damage": "RageDamage",
+    "Filter": "aeo_enemy_affects_hidden",
+    "LifeDuration": 1,
+    "Name": "RageDamage",
+    "Radius": 9000,
+    "Rarity": "Common"
+   }
+  },
+  "Rage_crazy_3": {
+   "index": 211,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Buff": "Rage",
+    "BuffTime": 1000,
+    "CapBuffTimeToAreaEffectTime": true,
+    "Filter": "all_friendly_troops",
+    "HitSpeed": 300,
+    "LifeDuration": 4500,
+    "LoopingEffect": "Spell_rage_loop_crazy_3",
+    "OneShotEffect": "Spell_rage_effect",
+    "Radius": 9000,
+    "Rarity": "Common",
+    "ScaledEffect": "Spell_rage_ground_crazy_3",
+    "SpawnAreaEffectObject": "RageDamage_crazy_3"
+   }
+  },
+  "Rocket_2026_morph_friend": {
+   "index": 212,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.GoblinMorphAOEFriend",
+    "Buff": "GoblinCurseFriend",
+    "BuffTime": 2000,
+    "Filter": "aeo_own_no_buildings_affects_hidden",
+    "LifeDuration": 1000,
+    "Name": "GoblinMorphAOEFriend",
+    "Radius": 4000,
+    "Rarity": "Legendary",
+    "SpawnAreaEffectObject": "Rocket_2026_morph_foe"
+   }
+  },
+  "Rocket_2026_morph_foe": {
+   "index": 213,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.GoblinMorphAOEFoe",
+    "Buff": "GoblinCurseFoe",
+    "BuffTime": 2000,
+    "Filter": "aeo_enemy_no_buildings_affects_hidden",
+    "LifeDuration": 1000,
+    "Name": "GoblinMorphAOEFoe",
+    "Radius": 4000,
+    "Rarity": "Legendary",
+    "SpawnAreaEffectObject": "Rocket_2026_morph_troops"
+   }
+  },
+  "Rocket_2026_morph_troops": {
+   "index": 214,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.GoblinMorphAOEDamage",
+    "Damage": {
+     "BaseDamage": 9999,
+     "TowerDamage": 0
+    },
+    "Filter": "Rocket_2026_morph_troops",
+    "LifeDuration": 1,
+    "Name": "GoblinMorphAOEDamage",
+    "Radius": 4000,
+    "Rarity": "Legendary"
+   }
+  },
+  "Rocket_2026_area": {
+   "index": 215,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "LifeDuration": 2500,
+    "OnStartingAction": "Rocket_2026_split_group",
+    "Rarity": "Common"
+   }
+  },
+  "Rocket_2026_building_area": {
+   "index": 216,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Damage": {
+     "BaseDamage": 700,
+     "TowerDamage": 210
+    },
+    "Filter": "Rocket_2026_buildings",
+    "HitSpeed": 0,
+    "LifeDuration": 100,
+    "Radius": 2000,
+    "Rarity": "Common"
+   }
+  },
+  "RoyalDeliveryArea_crazy_1": {
+   "index": 217,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.RoyalDeliveryArea",
+    "Filter": "aeo_enemy_no_buildings",
+    "HitSpeedOffset": 2000,
+    "LifeDuration": 2000,
+    "Name": "RoyalDeliveryArea",
+    "OneShotEffect": "Royale_Delivery_spawn",
+    "Projectile": "RoyalDeliveryProjectile_crazy_1",
+    "Radius": 3000,
+    "Rarity": "Common",
+    "SpawnInitialDelay": 2050,
+    "SpawnTime": 250,
+    "TargetProjectiles": false
+   }
+  },
+  "RoyalDeliveryArea_crazy_2": {
+   "index": 218,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.RoyalDeliveryArea",
+    "Filter": "aeo_enemy_no_buildings",
+    "HitSpeedOffset": 2000,
+    "LifeDuration": 2000,
+    "Name": "RoyalDeliveryArea",
+    "OneShotEffect": "Royale_Delivery_spawn",
+    "Projectile": "RoyalDeliveryProjectile",
+    "Radius": 3000,
+    "Rarity": "Common",
+    "SpawnInitialDelay": 2050,
+    "SpawnTime": 250,
+    "TargetProjectiles": false
+   }
+  },
+  "RoyalDeliveryArea_crazy_3": {
+   "index": 219,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.RoyalDeliveryArea",
+    "Filter": "aeo_enemy_no_buildings",
+    "HitSpeedOffset": 2000,
+    "LifeDuration": 2000,
+    "Name": "RoyalDeliveryArea",
+    "OnStartingAction": "RoyalDelivery_2026_second",
+    "OneShotEffect": "Royale_Delivery_spawn",
+    "Projectile": "RoyalDeliveryProjectile_crazy_3",
+    "Radius": 3000,
+    "Rarity": "Common",
+    "SpawnInitialDelay": 2050,
+    "SpawnTime": 250,
+    "TargetProjectiles": false
+   }
+  },
+  "RoyalGiant_2026_explosion": {
+   "index": 220,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.BalloonBombExplosion",
+    "Damage": {
+     "BaseDamage": 100,
+     "TowerDamage": 100
+    },
+    "Filter": "CommonAreaDamageFilter",
+    "Radius": 2500,
+    "Rarity": "Common",
+    "StatsTags": {
+     "Damage": "death_damage"
+    }
+   }
+  },
+  "SuspiciousBush_DummyAEO_Crazy1": {
+   "index": 221,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.SuspiciousBush_DummyAEO",
+    "HitSpeed": -1,
+    "LifeDuration": 1000,
+    "OnStartingAction": "SuspiciousBush_Crazy1_OnDeath",
+    "Rarity": "Common"
+   }
+  },
+  "SuspiciousBush_DummyAEO_Crazy2": {
+   "index": 222,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.SuspiciousBush_DummyAEO",
+    "HitSpeed": -1,
+    "LifeDuration": 1000,
+    "OnStartingAction": "SuspiciousBush_Crazy2_OnDeath",
+    "Rarity": "Common"
+   }
+  },
+  "SuspiciousBush_DummyAEO_Crazy3": {
+   "index": 223,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.SuspiciousBush_DummyAEO",
+    "HitSpeed": -1,
+    "LifeDuration": 1000,
+    "OnStartingAction": "SuspiciousBush_Crazy3_OnDeath",
+    "Rarity": "Common"
+   }
+  },
+  "Dummy_Vines_AeO_crazy_1": {
+   "index": 224,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "LifeDuration": 2147483645,
+    "LoopingEffect": "vines_spell_radius_continuos",
+    "OnStartingAction": "Vines_AeO_crazy_1_SpawnGroup",
+    "Rarity": "Common"
+   }
+  },
+  "Vines_AeO_crazy_1": {
+   "index": 225,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Filter": "enemy_troops_for_vines",
+    "HitBiggestTargets": true,
+    "HitSpeed": 250,
+    "HitSpeedOffset": 900,
+    "LifeDuration": 1400,
+    "MaximumTargets": 1,
+    "OnHitAction": "Vines_Action_Group_1",
+    "OneHitPerTarget": true,
+    "Radius": 2500,
+    "Rarity": "Common",
+    "ScaledEffect": "vines_spell_radius",
+    "StatsTags": {
+     "Radius": "vines_radius",
+     "HitCount": "total_hit_count"
+    }
+   }
+  },
+  "Vines_AeO_crazy_2": {
+   "index": 226,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Filter": "enemy_troops_for_vines",
+    "HitBiggestTargets": true,
+    "HitSpeed": 250,
+    "HitSpeedOffset": 900,
+    "LifeDuration": 1400,
+    "MaximumTargets": 1,
+    "OnHitAction": "Vines_Action_Group_2",
+    "OnStartingAction": "Vines_2_Spawn_Bush1",
+    "OneHitPerTarget": true,
+    "Radius": 2500,
+    "Rarity": "Common",
+    "ScaledEffect": "vines_spell_radius",
+    "StatsTags": {
+     "Radius": "vines_radius",
+     "HitCount": "total_hit_count"
+    }
+   }
+  },
+  "Vines_AeO_crazy_3": {
+   "index": 227,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Filter": "enemy_troops_for_vines",
+    "HitBiggestTargets": true,
+    "HitSpeed": 250,
+    "HitSpeedOffset": 900,
+    "LifeDuration": 1400,
+    "MaximumTargets": 2,
+    "OnHitAction": "Vines_Action_Group_3",
+    "OneHitPerTarget": true,
+    "Radius": 5000,
+    "Rarity": "Common",
+    "ScaledEffect": "vines_spell_radius_double",
+    "StatsTags": {
+     "Radius": "vines_radius",
+     "HitCount": "total_hit_count"
+    }
+   }
+  },
+  "Wizard_2026_burn": {
+   "index": 228,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Damage": {
+     "BaseDamage": 35
+    },
+    "Filter": "CommonAreaDamageFilter",
+    "HitSpeed": 1000,
+    "LifeDuration": 3000,
+    "Radius": 1500,
+    "Rarity": "Common",
+    "ScaledEffect": "Spell_poison_ground"
+   }
+  },
+  "ArrowsSpell_crazy2_dummy_aeo": {
+   "index": 229,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "FollowBehaviour": "FollowParent",
+    "LifeDuration": 999999,
+    "Radius": 1000,
+    "Rarity": "Common",
+    "StayAfterParentDies": false
+   }
+  },
+  "BarbLogProjectile_crazy2_controller_aeo": {
+   "index": 230,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "LifeDuration": 2000,
+    "OnStartingAction": {
+     "ClassType": "ActionInterval",
+     "Interval": 1000,
+     "StartCounterAt": 1000,
+     "ActionToExecute": "BarbLogProjectile_crazy2_spawn"
+    },
+    "Radius": 1000,
+    "Rarity": "Common"
+   }
+  },
+  "HealSpiritProjectile_1_dummy_aeo": {
+   "index": 231,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "LifeDuration": 3500,
+    "OnStartingAction": "HealSpiritProjectile_1_dummy_aeo_OnStartingAction",
+    "Radius": 2500,
+    "Rarity": "Common",
+    "ScaledEffect": "HealSpirit_burst_blue"
+   }
+  },
+  "HealSpirit_Aeo_2": {
+   "index": 232,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.HealSpirit",
+    "Buff": "HealSpiritBuff",
+    "BuffTime": 1000,
+    "Filter": "friendly_troop_no_buildings",
+    "LifeDuration": 1000,
+    "Name": "HealSpirit",
+    "Radius": 2500,
+    "Rarity": "Common",
+    "ScaledEffect": "HealSpirit_burst_blue",
+    "StatsTags": {
+     "BuffTime": "heal_duration"
+    }
+   }
+  },
+  "HealSpirit_Aeo_2_enemy_damage": {
+   "index": 233,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.HealSpirit",
+    "BuffTime": 1000,
+    "Damage": {
+     "BaseDamage": 150
+    },
+    "Filter": "aeo_enemy_no_buildings",
+    "HitSpeed": 0,
+    "LifeDuration": 1000,
+    "Name": "HealSpirit",
+    "Radius": 2500,
+    "Rarity": "Common"
+   }
+  },
+  "ronin_crazy_2_deflect_aeo": {
+   "index": 234,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "AliveIfTrue": "true",
+    "Base": "AEO.Deflect",
+    "DeflectProjectilesEnabled": true,
+    "DeflectedProjectileEffect": "monk_deflect",
+    "DeflectionFBEffect": "Monk_ability_reflection_",
+    "Filter": "aeo_enemy_no_buildings",
+    "FollowBehaviour": "FollowParent",
+    "LifeDuration": 5000,
+    "Name": "Deflect",
+    "Radius": 2000,
+    "Rarity": "Common",
+    "SpawnDeployBaseAnim": "filter_hologram"
+   }
+  },
+  "Skeleton_chaos_1_aeo_controller": {
+   "index": 235,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "LifeDuration": 9999999,
+    "OnStartingAction": {
+     "ClassType": "ActionGroup",
+     "SubActions": [
+      "Skeleton_chaos_1_aeo_controller_interval_spawner_vfx",
+      "Skeleton_chaos_1_aeo_controller_interval",
+      "Skeleton_chaos_1_aeo_controller_check_for_new_deploy"
+     ],
+     "SubActionsDelay": [
+      0,
+      0
+     ]
+    },
+    "Radius": 2000,
+    "Rarity": "Common"
+   }
+  },
+  "SkeletonBalloon_chaos_1_controler": {
+   "index": 236,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "LifeDuration": 5000,
+    "OnStartingAction": {
+     "ClassType": "ActionInterval",
+     "Interval": 1000,
+     "ActionToExecute": "SkeletonBalloon_chaos_1_controler_spawner_group",
+     "ForceStopIfTrue": "SkeletonBalloon_chaos_1_counter >= SkeletonBalloon_chaos_1_counter_max"
+    },
+    "Rarity": "Common"
+   }
+  },
+  "Zap_crazy1": {
+   "index": 237,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.Zap",
+    "Buff": "ZapFreeze",
+    "BuffTime": 500,
+    "Damage": {
+     "BaseDamage": 75,
+     "TowerDamage": 19
+    },
+    "Filter": "CommonAreaDamageFilter",
+    "LifeDuration": 1,
+    "Name": "Zap",
+    "OnStartingAction": "zap_crazy_on_attack_action",
+    "OneShotEffect": "vfx_zap_polish",
+    "Radius": 2500,
+    "Rarity": "Common"
+   }
+  },
+  "Zap_crazy1_dummy_troops_aeo": {
+   "index": 238,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.Zap_crazy1_dummy",
+    "LifeDuration": 1000,
+    "Rarity": "Common"
+   }
+  },
+  "Zap_crazy1_dummy_crown_tower_aeo": {
+   "index": 239,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.Zap_crazy1_dummy",
+    "LifeDuration": 1000,
+    "OnLifeTimeEndAction": "Zap_crazy1_OnHitAction_spawn_on_crown_tower",
+    "Rarity": "Common"
+   }
+  },
+  "Zap_crazy1_copy": {
+   "index": 240,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.Zap_crazy1",
+    "Buff": "ZapFreeze",
+    "BuffTime": 500,
+    "Damage": {
+     "BaseDamage": 75,
+     "TowerDamage": 19
+    },
+    "Filter": "CommonAreaDamageFilter",
+    "LifeDuration": 1,
+    "Name": "Zap",
+    "OnStartingAction": "",
+    "OneShotEffect": "vfx_zap_polish",
+    "Radius": 2500,
+    "Rarity": "Common"
+   }
+  },
+  "Zap_crazy1_dummy": {
+   "index": 241,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "LifeDuration": 1000,
+    "Rarity": "Common"
+   }
+  },
+  "Zap_crazy2": {
+   "index": 242,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.Zap",
+    "Buff": "ZapFreeze",
+    "BuffTime": 500,
+    "Damage": {
+     "BaseDamage": 75,
+     "TowerDamage": 19
+    },
+    "Filter": "CommonAreaDamageFilter",
+    "LifeDuration": 1000,
+    "Name": "Zap",
+    "OnStartingAction": "Zap_2026_second",
+    "OneShotEffect": "vfx_zap_polish",
+    "Radius": 2500,
+    "Rarity": "Common",
+    "SpawnAreaEffectObject": "Zap_crazy2_Lighning"
+   }
+  },
+  "Zap_crazy2_Lighning": {
+   "index": 243,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.Lightning",
+    "Filter": "CommonAreaDamageFilter",
+    "HitBiggestTargets": true,
+    "HitSpeed": 500,
+    "HitSpeedOffset": 250,
+    "LifeDuration": 250,
+    "MaximumTargets": 1,
+    "Name": "Lightning",
+    "OneHitPerTarget": true,
+    "Projectile": "LighningSpell",
+    "ProjectileStartHeight": 10,
+    "Radius": 2500,
+    "Rarity": "Common"
+   }
+  },
+  "Zap_crazy3": {
+   "index": 244,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.Zap",
+    "Buff": "ZapFreeze",
+    "BuffTime": 500,
+    "Damage": {
+     "BaseDamage": 75,
+     "TowerDamage": 19
+    },
+    "Filter": "CommonAreaDamageFilter",
+    "LifeDuration": 1,
+    "Name": "Zap",
+    "OnHitAction": "Zap_crazy3_OnHitTargetAction",
+    "OneShotEffect": "vfx_zap_polish",
+    "Radius": 2500,
+    "Rarity": "Common"
+   }
+  },
+  "BattleHealer_crazy_1_dummy_aeo": {
+   "index": 245,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "LifeDuration": 500,
+    "Radius": 50,
+    "Rarity": "Common"
+   }
+  },
+  "BattleHealerSpawnHeal_chaos_3": {
+   "index": 246,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.BattleHealerSpawnHealArea",
+    "Buff": "BattleHealerSpawnBuff_2026",
+    "BuffTime": 1000,
+    "Filter": "friendly_troop_no_buildings",
+    "LifeDuration": 1000,
+    "LinkToInstigatorLife": true,
+    "Radius": 6000,
+    "Rarity": "Common",
+    "ScaledEffect": "Healing_Burst_blue_chaos_3",
+    "StatsTags": {
+     "BuffTime": "spawnduration"
+    }
+   }
+  },
+  "BattleHealerHeal_chaos_3": {
+   "index": 247,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.BattleHealerHeal",
+    "Buff": "BattleHealerAll_2026",
+    "BuffTime": 1000,
+    "Filter": "friendly_troop_no_buildings",
+    "LifeDuration": 1000,
+    "Radius": 6000,
+    "Rarity": "Common",
+    "ScaledEffect": "Healing_Burst_blue_chaos_3",
+    "StatsTags": {
+     "BuffTime": "attackduration"
+    }
+   }
+  },
+  "Cannon_crazy_2_fiery_aeo": {
+   "index": 248,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Damage": {
+     "BaseDamage": 79
+    },
+    "Filter": "CommonAreaDamageFilter",
+    "HitSpeed": 0,
+    "HitSpeedOffset": 0,
+    "LifeDuration": 100,
+    "Name": "Poison",
+    "OneShotEffect": "Fireball_explosion",
+    "Radius": 2000,
+    "Rarity": "Common"
+   }
+  },
+  "Earthquake_crazy1_spawner": {
+   "index": 249,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "LifeDuration": 5000,
+    "OnStartingAction": "Earthquake_2026_spiral",
+    "Rarity": "Common"
+   }
+  },
+  "Earthquake_crazy2": {
+   "index": 250,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.Earthquake",
+    "Buff": "Earthquake_crazy2_Earthquake_buff",
+    "BuffTime": 1000,
+    "CapBuffTimeToAreaEffectTime": true,
+    "Filter": "aeo_enemy_ground_affects_hidden",
+    "HitSpeed": 100,
+    "LifeDuration": 3000,
+    "LoopingEffect": "Spell_earthquake_loop",
+    "Name": "Earthquake",
+    "OnHitAction": "Earthquake_2026_tick_push",
+    "OnStartingAction": "",
+    "OneShotEffect": "Spell_earthquake_effect",
+    "Radius": 3500,
+    "Rarity": "Common",
+    "StatsTags": {
+     "LifeDuration": "duration",
+     "Radius": "earthquake_radius"
+    }
+   }
+  },
+  "Earthquake_crazy2_tornado_aeo": {
+   "index": 251,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Buff": "Tornado",
+    "BuffTime": 1000,
+    "ControlsBuff": true,
+    "Filter": "CommonAreaDamageFilter",
+    "HitSpeed": 50,
+    "LifeDuration": 3000,
+    "Name": "Tornado",
+    "Radius": 5500,
+    "Rarity": "Common",
+    "ScaledEffect": ""
+   }
+  },
+  "Earthquake_crazy3": {
+   "index": 252,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.Earthquake",
+    "Buff": "Earthquake_crazy3_buff",
+    "BuffTime": 1000,
+    "CapBuffTimeToAreaEffectTime": true,
+    "Filter": "aeo_enemy_ground_affects_hidden",
+    "HitSpeed": 100,
+    "LifeDuration": 3000,
+    "LoopingEffect": "Spell_earthquake_loop",
+    "Name": "Earthquake",
+    "OnStartingAction": "Earthquake_crazy3_create_tornado",
+    "OneShotEffect": "Spell_earthquake_effect",
+    "Radius": 3500,
+    "Rarity": "Common",
+    "StatsTags": {
+     "LifeDuration": "duration",
+     "Radius": "earthquake_radius"
+    }
+   }
+  },
+  "Earthquake_crazy3_tornado_aeo": {
+   "index": 253,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.Earthquake",
+    "Buff": "Earthquake_crazy3_tornado_buff",
+    "BuffTime": 1000,
+    "CapBuffTimeToAreaEffectTime": true,
+    "Filter": "aeo_enemy_ground_affects_hidden",
+    "HitSpeed": 100,
+    "LifeDuration": 3000,
+    "LoopingEffect": "",
+    "Name": "Earthquake",
+    "OneShotEffect": "",
+    "Radius": 3500,
+    "Rarity": "Common",
+    "StatsTags": {
+     "LifeDuration": "duration",
+     "Radius": "earthquake_radius"
+    }
+   }
+  },
+  "ElectroGiant_crazy_1_tornado": {
+   "index": 254,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.Tornado",
+    "Buff": "ElectroGiant_crazy_1_tornado_buff",
+    "BuffTime": 500,
+    "ControlsBuff": true,
+    "Filter": "CommonAreaDamageFilter",
+    "FollowBehaviour": "FollowParent",
+    "HitSpeed": 50,
+    "HitSpeedOffset": 50,
+    "LifeDuration": 999999,
+    "LoopingEffect": "Spell_tornado_egiant_chaos_1",
+    "Name": "Tornado",
+    "Radius": 2000,
+    "Rarity": "Common",
+    "ScaledEffect": "",
+    "StatsTags": {
+     "LifeDuration": "duration",
+     "Radius": "radius"
+    }
+   }
+  },
+  "Collector_2026_explosion": {
+   "index": 255,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.BalloonBombExplosion",
+    "Damage": {
+     "BaseDamage": 500,
+     "TowerDamage": 150
+    },
+    "Filter": "CommonAreaDamageFilter",
+    "Radius": 3000,
+    "Rarity": "Common",
+    "StatsTags": {
+     "Damage": "death_damage"
+    }
+   }
+  },
+  "Lightning_crazy1": {
+   "index": 256,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.Lightning",
+    "Filter": "CommonAreaDamageFilter",
+    "HitBiggestTargets": true,
+    "HitSpeed": 500,
+    "HitSpeedOffset": 500,
+    "LifeDuration": 99999,
+    "LoopingEffect": "spell_lightning_deploy_continuos",
+    "MaximumTargets": 1,
+    "Name": "Lightning",
+    "OneHitPerTarget": true,
+    "Projectile": "Lightning_crazy1_projectile",
+    "ProjectileStartHeight": 10,
+    "Radius": 3500,
+    "Rarity": "Common"
+   }
+  },
+  "Lightning_crazy2": {
+   "index": 257,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.Lightning",
+    "Filter": "CommonAreaDamageFilter",
+    "HitBiggestTargets": true,
+    "HitSpeed": 500,
+    "HitSpeedOffset": 500,
+    "LifeDuration": 1500,
+    "MaximumTargets": 1,
+    "Name": "Lightning",
+    "OneHitPerTarget": true,
+    "Projectile": "Lightning_crazy2_projectile",
+    "ProjectileStartHeight": 10,
+    "Radius": 3500,
+    "Rarity": "Common"
+   }
+  },
+  "Lightning_crazy2_aeo": {
+   "index": 258,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Damage": {
+     "BaseDamage": 47
+    },
+    "Filter": "CommonAreaDamageFilter",
+    "HitSpeed": 800,
+    "LifeDuration": 5000,
+    "LoopingEffect": "ElectroGiantZapAreaEffect",
+    "OnHitAction": "Lightning_crazy2_aeo_spawn",
+    "Radius": 3500,
+    "Rarity": "Common"
+   }
+  },
+  "Lightning_crazy3": {
+   "index": 259,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.Lightning",
+    "Filter": "CommonAreaDamageFilter",
+    "HitBiggestTargets": true,
+    "HitSpeed": 500,
+    "HitSpeedOffset": 500,
+    "LifeDuration": 1950,
+    "MaximumTargets": 1,
+    "Name": "Lightning",
+    "OnLifeTimeEndAction": "",
+    "OneHitPerTarget": true,
+    "Projectile": "Lightning_crazy3_projectile",
+    "ProjectileStartHeight": 10,
+    "Radius": 3500,
+    "Rarity": "Common"
+   }
+  },
+  "Lightning_2026_splash": {
+   "index": 260,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.Zap",
+    "Buff": "ZapFreeze",
+    "BuffTime": 500,
+    "Damage": {
+     "BaseDamage": 206,
+     "TowerDamage": 51
+    },
+    "Filter": "CommonAreaDamageFilter",
+    "LifeDuration": 1,
+    "Name": "Zap",
+    "OneShotEffect": "vfx_zap_polish",
+    "Radius": 2500,
+    "Rarity": "Common"
+   }
+  },
+  "Miner_crazy_1_aeo": {
+   "index": 261,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Damage": {
+     "BaseDamage": 70
+    },
+    "Filter": "aeo_enemy_no_buildings",
+    "HitSpeed": 50,
+    "LifeDuration": 5000,
+    "LoopingEffect": "miner_travel_effect_chaos",
+    "OnHitAction": "Miner_crazy_1_aeo_pushback",
+    "Radius": 500,
+    "Rarity": "Common"
+   }
+  },
+  "Tornado_crazy1": {
+   "index": 262,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.Tornado",
+    "Buff": "Tornado",
+    "BuffTime": 5000,
+    "ControlsBuff": true,
+    "Filter": "CommonAreaDamageFilter",
+    "HitSpeed": 50,
+    "HitSpeedOffset": 50,
+    "LifeDuration": 5000,
+    "Name": "Tornado",
+    "OnStartingAction": "Tornado_crazy1_starting_actions",
+    "Radius": 5500,
+    "Rarity": "Common",
+    "ScaledEffect": "",
+    "StatsTags": {
+     "LifeDuration": "duration",
+     "Radius": "radius"
+    }
+   }
+  },
+  "Tornado_crazy1_zap": {
+   "index": 263,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.Zap",
+    "Buff": "ZapFreeze",
+    "BuffTime": 500,
+    "Damage": {
+     "BaseDamage": 75,
+     "TowerDamage": 19
+    },
+    "Filter": "CommonAreaDamageFilter",
+    "LifeDuration": 1,
+    "Name": "Zap",
+    "OneShotEffect": "vfx_zap_polish",
+    "Radius": 2500,
+    "Rarity": "Common"
+   }
+  },
+  "Tornado_crazy2": {
+   "index": 264,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.Tornado",
+    "Buff": "Tornado_crazy2_buff",
+    "BuffTime": 1500,
+    "ControlsBuff": true,
+    "Filter": "CommonAreaDamageFilter",
+    "HitSpeed": 50,
+    "HitSpeedOffset": 50,
+    "LifeDuration": 3150,
+    "Name": "Tornado",
+    "Radius": 16500,
+    "Rarity": "Common",
+    "ScaledEffect": "Spell_tornado_deploy_chaos2",
+    "StatsTags": {
+     "LifeDuration": "duration",
+     "Radius": "radius"
+    }
+   }
+  },
+  "Tornado_crazy3": {
+   "index": 265,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.Tornado",
+    "Buff": "Tornado",
+    "BuffTime": 2000,
+    "ControlsBuff": true,
+    "Filter": "CommonAreaDamageFilter",
+    "HitSpeed": 50,
+    "HitSpeedOffset": 50,
+    "LifeDuration": 4200,
+    "Name": "Tornado",
+    "Radius": 5500,
+    "Rarity": "Common",
+    "ScaledEffect": "Spell_tornado_deploy",
+    "StatsTags": {
+     "LifeDuration": "duration",
+     "Radius": "radius"
+    }
+   }
+  },
+  "Archer_crazy_L_charge_pull": {
+   "index": 266,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.SuperArcherChargePull",
+    "Buff": "Archer_crazy_L_tornado",
+    "BuffTime": 500,
+    "ControlsBuff": true,
+    "Filter": "CommonAreaDamageFilter",
+    "FollowBehaviour": "FollowParent",
+    "HitSpeed": 50,
+    "LifeDuration": 1050,
+    "Name": "SuperArcherChargePull",
+    "Radius": 3000,
+    "Rarity": "Legendary",
+    "ScaledEffect": "SuperArcher_Spell_tornado_deploy",
+    "StayAfterParentDies": true
+   }
+  },
+  "BattleHealerSpawnHeal_chaos_L": {
+   "index": 267,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.BattleHealerSpawnHealArea",
+    "Buff": "BattleHealerSpawnBuff",
+    "BuffTime": 1000,
+    "Filter": "friendly_troop_no_buildings",
+    "LifeDuration": 1000,
+    "LinkToInstigatorLife": true,
+    "Radius": 6000,
+    "Rarity": "Common",
+    "ScaledEffect": "Healing_Burst_blue_chaos_3",
+    "StatsTags": {
+     "BuffTime": "spawnduration"
+    }
+   }
+  },
+  "BattleHealerHeal_chaos_L": {
+   "index": 268,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.BattleHealerHeal",
+    "Buff": "BattleHealerAll",
+    "BuffTime": 1000,
+    "Filter": "friendly_troop_no_buildings",
+    "LifeDuration": 1000,
+    "Radius": 6000,
+    "Rarity": "Common",
+    "ScaledEffect": "Healing_Burst_blue_chaos_3",
+    "StatsTags": {
+     "BuffTime": "attackduration"
+    }
+   }
+  },
+  "Earthquake_crazy_L_spawner": {
+   "index": 269,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "LifeDuration": 1,
+    "OnStartingAction": "Earthquake_crazy_L_spawn_miner_dummy",
+    "Rarity": "Common"
+   }
+  },
+  "Earthquake_crazy_L_tornado_aeo": {
+   "index": 270,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Buff": "Tornado",
+    "BuffTime": 500,
+    "ControlsBuff": true,
+    "Filter": "aeo_enemy_no_buildings",
+    "HitSpeed": 50,
+    "LifeDuration": 1000,
+    "Name": "Tornado",
+    "Radius": 5500,
+    "Rarity": "Common",
+    "ScaledEffect": ""
+   }
+  },
+  "Earthquake_crazy_L_path": {
+   "index": 271,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.Earthquake",
+    "Buff": "Earthquake_crazy_L_buff",
+    "BuffTime": 1000,
+    "CapBuffTimeToAreaEffectTime": true,
+    "Filter": "aeo_enemy_ground_affects_hidden",
+    "HitSpeed": 100,
+    "LifeDuration": 3000,
+    "LoopingEffect": "Spell_earthquake_loop_chaos_1",
+    "Name": "Earthquake",
+    "OnStartingAction": "Earthquake_crazy_L_spawn_tornado",
+    "OneShotEffect": "",
+    "Radius": 3500,
+    "Rarity": "Common",
+    "StatsTags": {
+     "LifeDuration": "duration",
+     "Radius": "earthquake_radius"
+    }
+   }
+  },
+  "ESpirit_Lightning": {
+   "index": 272,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.Lightning",
+    "Filter": "CommonAreaDamageFilter",
+    "HitBiggestTargets": true,
+    "HitSpeed": 500,
+    "HitSpeedOffset": 500,
+    "LifeDuration": 1500,
+    "MaximumTargets": 1,
+    "Name": "Lightning",
+    "OneHitPerTarget": true,
+    "OneShotEffect": "spell_lightning_deploy",
+    "Projectile": "LighningSpell",
+    "ProjectileStartHeight": 10,
+    "Radius": 3500,
+    "Rarity": "Common"
+   }
+  },
+  "ElectroWizardZap_crazy_L": {
+   "index": 273,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.ElectroWizardZap",
+    "Buff": "ZapFreeze",
+    "BuffTime": 500,
+    "Damage": "ElectroWizZap",
+    "Filter": "CommonAreaDamageFilter",
+    "LifeDuration": 1,
+    "Name": "ElectroWizardZap",
+    "OnStartingAction": "ElectroWizardZap_crazyL_spawn",
+    "OneShotEffect": "Spell_zap_effect",
+    "Radius": 3000,
+    "Rarity": "Common",
+    "StatsTags": {
+     "Damage": "spawn_damage",
+     "BuffTime": "stun_duration"
+    }
+   }
+  },
+  "FireballSpell_chaos_L_AEO_Dummy": {
+   "index": 274,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "LifeDuration": 500,
+    "OnLifeTimeEndAction": "FireballSpell_chaos_L_AEO_Spawn",
+    "Rarity": "Common"
+   }
+  },
+  "FireballSpell_chaos_L_AEO": {
+   "index": 275,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Buff": "Poison",
+    "BuffTime": 1000,
+    "Filter": "CommonAreaDamageFilter",
+    "HitSpeed": 250,
+    "LifeDuration": 4000,
+    "LoopingEffect": "fireball_crazy3_continuos_chaosL",
+    "Radius": 6000,
+    "Rarity": "Common",
+    "ScaledEffect": "Spell_fireball_ground_small_chaosL"
+   }
+  },
+  "Graveyard_crazy_L": {
+   "index": 276,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "CapBuffTimeToAreaEffectTime": true,
+    "Filter": "friendly_troop",
+    "LifeDuration": 9000,
+    "Radius": 4000,
+    "Rarity": "Common",
+    "ScaledEffect": "Spell_graveyard_ground",
+    "SpawnCharacter": "Graveyard_crazy_L",
+    "SpawnDeployBaseAnim": "filter_deploy_unit_skeleton",
+    "SpawnEffect": "Graveyard_appear",
+    "SpawnInitialDelay": 2200,
+    "SpawnInterval": 350,
+    "SpawnMinRadius": 3000,
+    "SpawnRandomizeSequence": true,
+    "SpawnTime": 400
+   }
+  },
+  "HealSpirit_Aeo_L": {
+   "index": 277,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.HealSpirit",
+    "Buff": "HealSpiritBuff",
+    "BuffTime": 1000,
+    "Filter": "friendly_troop_no_buildings",
+    "LifeDuration": 1000,
+    "Name": "HealSpirit",
+    "Radius": 2500,
+    "Rarity": "Common",
+    "ScaledEffect": "HealSpirit_burst_blue",
+    "StatsTags": {
+     "BuffTime": "heal_duration"
+    }
+   }
+  },
+  "HealSpirit_Aeo_L_enemy_damage": {
+   "index": 278,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.HealSpirit",
+    "BuffTime": 1000,
+    "Damage": {
+     "BaseDamage": 75
+    },
+    "Filter": "aeo_enemy_no_buildings",
+    "HitSpeed": 0,
+    "LifeDuration": 1000,
+    "Name": "HealSpirit",
+    "Radius": 2500,
+    "Rarity": "Common"
+   }
+  },
+  "HealSpiritProjectile_L_dummy_aeo": {
+   "index": 279,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "LifeDuration": 1200,
+    "OnStartingAction": "HealSpiritProjectile_L_dummy_aeo_OnStartingAction",
+    "Radius": 2500,
+    "Rarity": "Common",
+    "ScaledEffect": "HealSpirit_burst_blue"
+   }
+  },
+  "IceWizardCold_crazy_L": {
+   "index": 280,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Buff": "IceWizardCold",
+    "BuffTime": 99999,
+    "Damage": {
+     "BaseDamage": 33,
+     "TowerDamage": 33
+    },
+    "Filter": "CommonAreaDamageFilter",
+    "LifeDuration": 1000,
+    "OnStartingAction": "IceWizardCold_crazyL_spawn",
+    "OneShotEffect": "spell_ice_effect_crazy3",
+    "Radius": 9000,
+    "Rarity": "Common"
+   }
+  },
+  "Lightning_crazy_L": {
+   "index": 281,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.Lightning",
+    "Filter": "CommonAreaDamageFilter",
+    "HitBiggestTargets": true,
+    "HitSpeed": 500,
+    "HitSpeedOffset": 500,
+    "LifeDuration": 99999,
+    "LoopingEffect": "spell_lightning_deploy_continuos",
+    "MaximumTargets": 1,
+    "Name": "Lightning",
+    "OnStartingAction": "Lightning_crazy_L_spawn_electric_aeo",
+    "OneHitPerTarget": true,
+    "Projectile": "Lightning_crazy_L_projectile",
+    "ProjectileStartHeight": 10,
+    "Radius": 3500,
+    "Rarity": "Common"
+   }
+  },
+  "Lightning_crazy_L_aeo": {
+   "index": 282,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Damage": {
+     "BaseDamage": 47
+    },
+    "Filter": "CommonAreaDamageFilter",
+    "FollowBehaviour": "FollowParent",
+    "HitSpeed": 800,
+    "LifeDuration": 99999,
+    "LoopingEffect": "ElectroGiantZapAreaEffect",
+    "OnHitAction": "Lightning_crazy_L_aeo_spawn",
+    "Radius": 3500,
+    "Rarity": "Common",
+    "StayAfterParentDies": false
+   }
+  },
+  "Poison_crazy_L": {
+   "index": 283,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.Poison",
+    "Buff": "Poison_buff_crazy_L",
+    "BuffTime": 1000,
+    "Filter": "CommonAreaDamageFilter",
+    "HitSpeed": 250,
+    "HitSpeedOffset": 250,
+    "LifeDuration": 1000,
+    "LoopingEffect": "",
+    "Name": "Poison",
+    "OnLifeTimeEndAction": "Poison_crazy_L_expand_1",
+    "OnStartingAction": "Poison_crazy_L_start_1",
+    "OneShotEffect": "Spell_poison_effect",
+    "Radius": 3500,
+    "Rarity": "Common",
+    "ScaledEffect": "",
+    "StatsTags": {
+     "LifeDuration": "duration",
+     "Radius": "poison_radius"
+    }
+   }
+  },
+  "Poison_crazy_L_2": {
+   "index": 284,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.Poison",
+    "Buff": "Poison_buff_crazy_L_2",
+    "BuffTime": 1000,
+    "Filter": "CommonAreaDamageFilter",
+    "HitSpeed": 250,
+    "HitSpeedOffset": 250,
+    "LifeDuration": 1000,
+    "LoopingEffect": "",
+    "Name": "Poison",
+    "OnLifeTimeEndAction": "Poison_crazy_L_expand_2",
+    "OnStartingAction": "Poison_crazy_L_start_2",
+    "OneShotEffect": "Spell_poison_effect",
+    "Radius": 4000,
+    "Rarity": "Common",
+    "ScaledEffect": "",
+    "StatsTags": {
+     "LifeDuration": "duration",
+     "Radius": "poison_radius"
+    }
+   }
+  },
+  "Poison_crazy_L_3": {
+   "index": 285,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.Poison",
+    "Buff": "Poison_buff_crazy_L_3",
+    "BuffTime": 1000,
+    "Filter": "CommonAreaDamageFilter",
+    "HitSpeed": 250,
+    "HitSpeedOffset": 250,
+    "LifeDuration": 1000,
+    "LoopingEffect": "",
+    "Name": "Poison",
+    "OnLifeTimeEndAction": "Poison_crazy_L_expand_3",
+    "OnStartingAction": "Poison_crazy_L_start_3",
+    "OneShotEffect": "Spell_poison_effect",
+    "Radius": 4500,
+    "Rarity": "Common",
+    "ScaledEffect": "",
+    "StatsTags": {
+     "LifeDuration": "duration",
+     "Radius": "poison_radius"
+    }
+   }
+  },
+  "Poison_crazy_L_4": {
+   "index": 286,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.Poison",
+    "Buff": "Poison_buff_crazy_L_4",
+    "BuffTime": 1000,
+    "Filter": "CommonAreaDamageFilter",
+    "HitSpeed": 250,
+    "HitSpeedOffset": 250,
+    "LifeDuration": 1000,
+    "LoopingEffect": "",
+    "Name": "Poison",
+    "OnLifeTimeEndAction": "Poison_crazy_L_expand_4",
+    "OnStartingAction": "Poison_crazy_L_start_4",
+    "OneShotEffect": "Spell_poison_effect",
+    "Radius": 5000,
+    "Rarity": "Common",
+    "ScaledEffect": "",
+    "StatsTags": {
+     "LifeDuration": "duration",
+     "Radius": "poison_radius"
+    }
+   }
+  },
+  "Poison_crazy_L_5": {
+   "index": 287,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.Poison",
+    "Buff": "Poison_buff_crazy_L_5",
+    "BuffTime": 1000,
+    "Filter": "CommonAreaDamageFilter",
+    "HitSpeed": 250,
+    "HitSpeedOffset": 250,
+    "LifeDuration": 1000,
+    "LoopingEffect": "",
+    "Name": "Poison",
+    "OnLifeTimeEndAction": "Poison_crazy_L_expand_5",
+    "OnStartingAction": "Poison_crazy_L_start_5",
+    "OneShotEffect": "Spell_poison_effect",
+    "Radius": 5500,
+    "Rarity": "Common",
+    "ScaledEffect": "",
+    "StatsTags": {
+     "LifeDuration": "duration",
+     "Radius": "poison_radius"
+    }
+   }
+  },
+  "Poison_crazy_L_6": {
+   "index": 288,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.Poison",
+    "Buff": "Poison_buff_crazy_L_6",
+    "BuffTime": 1000,
+    "Filter": "CommonAreaDamageFilter",
+    "HitSpeed": 250,
+    "HitSpeedOffset": 250,
+    "LifeDuration": 1000,
+    "LoopingEffect": "",
+    "Name": "Poison",
+    "OnLifeTimeEndAction": "Poison_crazy_L_expand_6",
+    "OnStartingAction": "Poison_crazy_L_start_6",
+    "OneShotEffect": "Spell_poison_effect",
+    "Radius": 6000,
+    "Rarity": "Common",
+    "ScaledEffect": "",
+    "StatsTags": {
+     "LifeDuration": "duration",
+     "Radius": "poison_radius"
+    }
+   }
+  },
+  "Poison_crazy_L_7": {
+   "index": 289,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.Poison",
+    "Buff": "Poison_buff_crazy_L_7",
+    "BuffTime": 1000,
+    "Filter": "CommonAreaDamageFilter",
+    "HitSpeed": 250,
+    "HitSpeedOffset": 250,
+    "LifeDuration": 1000,
+    "LoopingEffect": "",
+    "Name": "Poison",
+    "OnLifeTimeEndAction": "Poison_crazy_L_expand_7",
+    "OnStartingAction": "Poison_crazy_L_start_7",
+    "OneShotEffect": "Spell_poison_effect",
+    "Radius": 6500,
+    "Rarity": "Common",
+    "ScaledEffect": "",
+    "StatsTags": {
+     "LifeDuration": "duration",
+     "Radius": "poison_radius"
+    }
+   }
+  },
+  "Poison_crazy_L_8": {
+   "index": 290,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.Poison",
+    "Buff": "Poison_buff_crazy_L_8",
+    "BuffTime": 1000,
+    "Filter": "CommonAreaDamageFilter",
+    "HitSpeed": 250,
+    "HitSpeedOffset": 250,
+    "LifeDuration": 1000,
+    "LoopingEffect": "",
+    "Name": "Poison",
+    "OnLifeTimeEndAction": "Poison_crazy_L_expand_8",
+    "OnStartingAction": "Poison_crazy_L_start_8",
+    "OneShotEffect": "Spell_poison_effect",
+    "Radius": 6500,
+    "Rarity": "Common",
+    "ScaledEffect": "",
+    "StatsTags": {
+     "LifeDuration": "duration",
+     "Radius": "poison_radius"
+    }
+   }
+  },
+  "ronin_crazy_L_deflect_aeo": {
+   "index": 291,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "AliveIfTrue": "!UNIT_CUSTOM_TAG_1",
+    "Base": "AEO.Deflect",
+    "DeflectProjectilesEnabled": true,
+    "DeflectedProjectileEffect": "monk_deflect",
+    "DeflectionFBEffect": "Monk_ability_reflection_",
+    "Filter": "aeo_enemy_no_buildings",
+    "FollowBehaviour": "FollowParent",
+    "LifeDuration": 100,
+    "Name": "Deflect",
+    "Radius": 2000,
+    "Rarity": "Common",
+    "SpawnDeployBaseAnim": "filter_hologram"
+   }
+  },
+  "RoyalDeliveryArea_crazy_L": {
+   "index": 292,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Filter": "aeo_enemy_no_buildings",
+    "HitSpeedOffset": 2000,
+    "LifeDuration": 2000,
+    "Name": "RoyalDeliveryArea",
+    "OneShotEffect": "Royale_Delivery_spawn",
+    "Projectile": "RoyalDeliveryProjectile_crazy_L",
+    "Radius": 3000,
+    "Rarity": "Common",
+    "SpawnInitialDelay": 2050,
+    "SpawnTime": 250,
+    "TargetProjectiles": false
+   }
+  },
+  "Skeleton_chaos_L_aeo_controller": {
+   "index": 293,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "LifeDuration": 9999999,
+    "OnStartingAction": "Skeleton_chaos_L_aeo_start",
+    "Radius": 3000,
+    "Rarity": "Common"
+   }
+  },
+  "Tornado_crazy_L": {
+   "index": 294,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.Tornado",
+    "Buff": "Tornado_crazy_L_buff",
+    "BuffTime": 5000,
+    "ControlsBuff": true,
+    "Filter": "all_characters_from_both_teams",
+    "HitSpeed": 50,
+    "HitSpeedOffset": 50,
+    "LifeDuration": 5000,
+    "Name": "Tornado",
+    "OnStartingAction": "Tornado_crazy_L_starting_actions",
+    "Radius": 11000,
+    "Rarity": "Common",
+    "ScaledEffect": "",
+    "StatsTags": {
+     "LifeDuration": "duration",
+     "Radius": "radius"
+    }
+   }
+  },
+  "Tornado_crazy_L_zap": {
+   "index": 295,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.Zap",
+    "Buff": "ZapFreeze",
+    "BuffTime": 500,
+    "Damage": {
+     "BaseDamage": 75,
+     "TowerDamage": 19
+    },
+    "Filter": "all_characters_from_both_teams",
+    "LifeDuration": 1,
+    "Name": "Zap",
+    "OneShotEffect": "vfx_zap_polish",
+    "Radius": 2500,
+    "Rarity": "Common"
+   }
+  },
+  "Vines_crazy_L": {
+   "index": 296,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.Vines_AeO",
+    "Filter": "enemy_troops_for_vines",
+    "HitBiggestTargets": true,
+    "HitSpeed": 250,
+    "HitSpeedOffset": 900,
+    "LifeDuration": 1400,
+    "MaximumTargets": 1,
+    "OnHitAction": "Vines_Action_Group",
+    "OneHitPerTarget": true,
+    "Radius": 2500,
+    "Rarity": "Common",
+    "ScaledEffect": "vines_spell_radius",
+    "StatsTags": {
+     "Radius": "vines_radius",
+     "HitCount": "total_hit_count"
+    }
+   }
+  },
+  "Wizard_crazy_L": {
+   "index": 297,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.TriWizardSpawn",
+    "LifeDuration": 500,
+    "Name": "TriWizardSpawn",
+    "OnStartingAction": "TriWizardSpawn_ChaosL",
+    "Radius": 1000,
+    "Rarity": "Common",
+    "SpawnCharacter": "TriWizard_ChaosL",
+    "SpawnInterval": 300,
+    "SpawnTime": 100
+   }
+  },
+  "Zap_crazy_L": {
+   "index": 298,
+   "class": "LogicAreaEffectObjectData",
+   "columns": {
+    "Base": "AEO.Zap",
+    "Buff": "ZapFreeze",
+    "BuffTime": 500,
+    "Damage": {
+     "BaseDamage": 75,
+     "TowerDamage": 19
+    },
+    "Filter": "CommonAreaDamageFilter",
+    "LifeDuration": 1,
+    "Name": "Zap",
+    "OnHitAction": "Zap_crazy3_OnHitTargetAction",
+    "OneShotEffect": "vfx_zap_polish",
+    "Radius": 2500,
+    "Rarity": "Common",
+    "SpawnAreaEffectObject": "Zap_crazy2_Lighning"
+   }
+  }
+ }
+}

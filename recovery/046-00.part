@@ -1,0 +1,502 @@
+{
+ "table": "card_groups",
+ "id": 173,
+ "version": "17.456.261210",
+ "content_sha": "68fd183ca597b6745fe238f12111055900b92717",
+ "rows": {
+  "Royals": {
+   "index": 0,
+   "class": "LogicCardGroupData",
+   "columns": {
+    "SupportCards": [
+     "King_PrincessTowers",
+     "King_CannonTowers",
+     "King_KnifeTowers",
+     "King_ChefTowers"
+    ]
+   }
+  },
+  "Goblins": {
+   "index": 1,
+   "class": "LogicCardGroupData",
+   "columns": {
+    "PlayableCards": [
+     "Goblins",
+     "SpearGoblins",
+     "BlowdartGoblin",
+     "GoblinGang",
+     "GoblinGiant",
+     "GoblinDemolisher",
+     "GoblinHut",
+     "GoblinCage",
+     "GoblinDrill",
+     "GoblinBarrel",
+     "SuspiciousBush",
+     "GoblinCurse",
+     "GoblinMachine",
+     "Goblinstein"
+    ],
+    "SupportCards": []
+   }
+  },
+  "UnavailableInPractice": {
+   "index": 2,
+   "class": "LogicCardGroupData",
+   "columns": {
+    "PlayableCards": [],
+    "SupportCards": []
+   }
+  },
+  "Event_Melee": {
+   "index": 3,
+   "class": "LogicCardGroupData",
+   "columns": {
+    "PlayableCards": [
+     "Knight",
+     "Goblins",
+     "Giant",
+     "Pekka",
+     "Minions",
+     "Balloon",
+     "Barbarians",
+     "Golem",
+     "Skeletons",
+     "Valkyrie",
+     "SkeletonArmy",
+     "Prince",
+     "MiniPekka",
+     "GiantSkeleton",
+     "HogRider",
+     "MinionHorde",
+     "SkeletonWarriors",
+     "DarkPrince",
+     "Miner",
+     "RageBarbarian",
+     "BattleRam",
+     "IceGolemite",
+     "MegaMinion",
+     "GoblinGang",
+     "AngryBarbarians",
+     "Assassin",
+     "RoyalRecruits",
+     "DarkWitch",
+     "Bats",
+     "Ghost",
+     "Rascals",
+     "MegaKnight",
+     "Wallbreakers",
+     "RoyalHogs",
+     "GoblinGiant",
+     "Fisherman",
+     "MightyMiner",
+     "ElixirGolem",
+     "BattleHealer",
+     "SkeletonKing",
+     "GoldenKnight",
+     "Monk",
+     "ElectroGiant",
+     "Phoenix",
+     "GoblinMachine"
+    ],
+    "SupportCards": []
+   }
+  },
+  "Support_Cards_No_Goblins": {
+   "index": 4,
+   "class": "LogicCardGroupData",
+   "columns": {
+    "PlayableCards": [
+     "Knight",
+     "Archer",
+     "Goblins",
+     "Giant",
+     "Pekka",
+     "Minions",
+     "Balloon",
+     "Witch",
+     "Barbarians",
+     "Golem",
+     "Skeletons",
+     "Valkyrie",
+     "SkeletonArmy",
+     "Bomber",
+     "Musketeer",
+     "BabyDragon",
+     "Prince",
+     "Wizard",
+     "MiniPekka",
+     "SpearGoblins",
+     "GiantSkeleton",
+     "HogRider",
+     "MinionHorde",
+     "IceWizard",
+     "RoyalGiant",
+     "SkeletonWarriors",
+     "Princess",
+     "DarkPrince",
+     "ThreeMusketeers",
+     "LavaHound",
+     "IceSpirits",
+     "FireSpirits",
+     "Miner",
+     "ZapMachine",
+     "Bowler",
+     "RageBarbarian",
+     "BattleRam",
+     "InfernoDragon",
+     "IceGolemite",
+     "MegaMinion",
+     "BlowdartGoblin",
+     "GoblinGang",
+     "ElectroWizard",
+     "AngryBarbarians",
+     "Hunter",
+     "AxeMan",
+     "Assassin",
+     "RoyalRecruits",
+     "DarkWitch",
+     "Bats",
+     "Ghost",
+     "RamRider",
+     "MiniSparkys",
+     "Rascals",
+     "MovingCannon",
+     "MegaKnight",
+     "SkeletonBalloon",
+     "DartBarrell",
+     "Wallbreakers",
+     "RoyalHogs",
+     "GoblinGiant",
+     "Fisherman",
+     "EliteArcher",
+     "ElectroDragon",
+     "Firecracker",
+     "MightyMiner",
+     "ElixirGolem",
+     "BattleHealer",
+     "SkeletonKing",
+     "ArcherQueen",
+     "GoldenKnight",
+     "Monk",
+     "SkeletonDragons",
+     "WitchMother",
+     "ElectroSpirit",
+     "ElectroGiant",
+     "Phoenix",
+     "LittlePrince",
+     "GoblinDemolisher",
+     "GoblinMachine",
+     "SuspiciousBush",
+     "Goblinstein",
+     "Cannon",
+     "GoblinHut",
+     "Mortar",
+     "InfernoTower",
+     "BombTower",
+     "BarbarianHut",
+     "Tesla",
+     "Elixir Collector",
+     "Xbow",
+     "Tombstone",
+     "FirespiritHut",
+     "GoblinCage",
+     "GoblinDrill",
+     "Fireball",
+     "Arrows",
+     "Rage",
+     "Rocket",
+     "GoblinBarrel",
+     "Freeze",
+     "Mirror",
+     "Lightning",
+     "Zap",
+     "Poison",
+     "Graveyard",
+     "Log",
+     "Tornado",
+     "Clone",
+     "Earthquake",
+     "BarbLog",
+     "Heal",
+     "Snowball",
+     "RoyalDelivery",
+     "DarkMagic",
+     "GoblinCurse"
+    ],
+    "SupportCards": [
+     "King_PrincessTowers",
+     "King_CannonTowers",
+     "King_KnifeTowers",
+     "King_ChefTowers"
+    ]
+   }
+  },
+  "Event_Troop": {
+   "index": 5,
+   "class": "LogicCardGroupData",
+   "columns": {
+    "PlayableCards": [
+     "Golem",
+     "ElectroGiant",
+     "MegaKnight",
+     "Pekka",
+     "RoyalRecruits",
+     "AngryBarbarians",
+     "GiantSkeleton",
+     "Balloon",
+     "Barbarians",
+     "Giant",
+     "MinionHorde",
+     "Monk",
+     "Prince",
+     "RoyalHogs",
+     "BattleHealer",
+     "BattleRam",
+     "DarkPrince",
+     "DarkWitch",
+     "GoldenKnight",
+     "HogRider",
+     "MightyMiner",
+     "MiniPekka",
+     "Phoenix",
+     "RageBarbarian",
+     "SkeletonKing",
+     "Valkyrie",
+     "Assassin",
+     "ElixirGolem",
+     "Fisherman",
+     "Ghost",
+     "Knight",
+     "MegaMinion",
+     "Miner",
+     "Minions",
+     "SkeletonArmy",
+     "SkeletonWarriors",
+     "Bats",
+     "Goblins",
+     "IceGolemite",
+     "SuspiciousBush",
+     "Wallbreakers",
+     "Skeletons",
+     "GoblinGiant",
+     "GoblinMachine",
+     "Goblinstein",
+     "Rascals",
+     "GoblinGang",
+     "ThreeMusketeers",
+     "LavaHound",
+     "RoyalGiant",
+     "ZapMachine",
+     "ArcherQueen",
+     "AxeMan",
+     "Bowler",
+     "ElectroDragon",
+     "MovingCannon",
+     "RamRider",
+     "Witch",
+     "Wizard",
+     "BabyDragon",
+     "DartBarrell",
+     "ElectroWizard",
+     "EliteArcher",
+     "GoblinDemolisher",
+     "Hunter",
+     "InfernoDragon",
+     "MiniSparkys",
+     "Musketeer",
+     "SkeletonDragons",
+     "WitchMother",
+     "Archer",
+     "BlowdartGoblin",
+     "Firecracker",
+     "IceWizard",
+     "LittlePrince",
+     "Princess",
+     "Bomber",
+     "SpearGoblins",
+     "ElectroSpirit",
+     "FireSpirits",
+     "Heal",
+     "IceSpirits",
+     "SkeletonBalloon"
+    ],
+    "SupportCards": []
+   }
+  },
+  "Goblinstein": {
+   "index": 6,
+   "class": "LogicCardGroupData",
+   "columns": {
+    "Heroes": [],
+    "PlayableCards": [
+     "Goblinstein"
+    ],
+    "SupportCards": []
+   }
+  },
+  "WizardHero": {
+   "index": 7,
+   "class": "LogicCardGroupData",
+   "columns": {
+    "Heroes": [
+     "Wizard_hero"
+    ],
+    "PlayableCards": [
+     "Wizard"
+    ],
+    "SupportCards": []
+   }
+  },
+  "GoblinsHero": {
+   "index": 8,
+   "class": "LogicCardGroupData",
+   "columns": {
+    "Heroes": [
+     "Goblins_hero"
+    ],
+    "PlayableCards": [
+     "Goblins"
+    ],
+    "SupportCards": []
+   }
+  },
+  "BarbLogHeroGroup": {
+   "index": 9,
+   "class": "LogicCardGroupData",
+   "columns": {
+    "Heroes": [
+     "BarbLog_hero"
+    ],
+    "PlayableCards": [
+     "BarbLog"
+    ],
+    "SupportCards": []
+   }
+  },
+  "DarkPrince": {
+   "index": 10,
+   "class": "LogicCardGroupData",
+   "columns": {
+    "ActionDelay": 50,
+    "AffectInvisible": true,
+    "ClassType": "ActionDamagingPushBack",
+    "ContinuosPushBack": true,
+    "DistanceProportinalPush": false,
+    "ForceStopIfTrue": "CHARGING() == false",
+    "FullPushBackCollisionCheck": true,
+    "GameObjectFilter": "passive_hit_ground_characters_not_same",
+    "Heroes": [
+     "DarkPrince_hero"
+    ],
+    "PlayableCards": [
+     "DarkPrince"
+    ],
+    "PushBackDamage": 90,
+    "PushBackRadius": 2000,
+    "PushBackStrength": 1000,
+    "PushFilter": "normal_pushback_ground_characters_not_same",
+    "PushRadiusDirectionalOffset": -250,
+    "PushToSide": true,
+    "SupportCards": [],
+    "UpdatePhase": "PostComponentTick"
+   }
+  },
+  "TombstoneHero": {
+   "index": 11,
+   "class": "LogicCardGroupData",
+   "columns": {
+    "Heroes": [
+     "Tombstone_hero"
+    ],
+    "PlayableCards": [
+     "Tombstone"
+    ],
+    "SupportCards": []
+   }
+  },
+  "Poison_Group": {
+   "index": 12,
+   "class": "LogicCardGroupData",
+   "columns": {
+    "Augments": [
+     "Poison1",
+     "Poison2",
+     "Poison3",
+     "PoisonL"
+    ],
+    "Heroes": [],
+    "PlayableCards": [
+     "Poison"
+    ],
+    "SupportCards": []
+   }
+  },
+  "Vines_Group": {
+   "index": 13,
+   "class": "LogicCardGroupData",
+   "columns": {
+    "Augments": [
+     "Vines1",
+     "Vines2",
+     "Vines3"
+    ],
+    "Heroes": [],
+    "PlayableCards": [
+     "Vines"
+    ],
+    "SupportCards": []
+   }
+  },
+  "SkeletonArmy_chaos_3_Group": {
+   "index": 14,
+   "class": "LogicCardGroupData",
+   "columns": {
+    "Augments": [
+     "SkeletonArmy1",
+     "SkeletonArmy2",
+     "SkeletonArmy3",
+     "SkeletonArmyL"
+    ],
+    "Heroes": [],
+    "PlayableCards": [
+     "SkeletonArmy"
+    ],
+    "SupportCards": []
+   }
+  },
+  "Tornado_Chaos_Group": {
+   "index": 15,
+   "class": "LogicCardGroupData",
+   "columns": {
+    "Augments": [
+     "Tornado1",
+     "Tornado2",
+     "Tornado3",
+     "TornadoL"
+    ],
+    "Heroes": [],
+    "PlayableCards": [
+     "Tornado"
+    ],
+    "SupportCards": []
+   }
+  },
+  "SkeletonArmy_chaos_L_Group": {
+   "index": 16,
+   "class": "LogicCardGroupData",
+   "columns": {
+    "Augments": [
+     "SkeletonArmy1",
+     "SkeletonArmy2",
+     "SkeletonArmy3",
+     "SkeletonArmyL"
+    ],
+    "Heroes": [],
+    "PlayableCards": [
+     "SkeletonArmy"
+    ],
+    "SupportCards": []
+   }
+  }
+ }
+}

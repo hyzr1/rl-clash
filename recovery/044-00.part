@@ -1,0 +1,1501 @@
+{
+ "table": "battle_timelines",
+ "id": 108,
+ "version": "17.456.261210",
+ "content_sha": "68fd183ca597b6745fe238f12111055900b92717",
+ "rows": {
+  "Default": {
+   "index": 0,
+   "class": "LogicBattleTimelineData",
+   "columns": {
+    "ElixirFullBarMS": [
+     28000,
+     14000,
+     9300
+    ],
+    "ElixirNotifyChange": [
+     true,
+     true,
+     true
+    ],
+    "ElixirRateLength": [
+     120,
+     120,
+     60
+    ],
+    "ElixirRateVisible": [
+     10,
+     20,
+     30
+    ],
+    "EventIntParameter1": [],
+    "EventStringParameter1": [],
+    "EventTime": [],
+    "EventType": [],
+    "Name": "Default",
+    "NextSpellCooldownLength": [
+     120,
+     120,
+     60
+    ],
+    "NextSpellCooldownMS": [
+     1000,
+     500,
+     350
+    ],
+    "SectionFlags": [],
+    "SectionLength": [
+     180,
+     120
+    ],
+    "SectionType": [
+     "Normal",
+     "Overtime"
+    ],
+    "StartingElixir": 6
+   }
+  },
+  "RampUp": {
+   "index": 1,
+   "class": "LogicBattleTimelineData",
+   "columns": {
+    "ElixirFullBarMS": [
+     28000,
+     14000,
+     9300,
+     7000,
+     5600
+    ],
+    "ElixirNotifyChange": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "ElixirRateLength": [
+     60,
+     60,
+     60,
+     60,
+     60
+    ],
+    "ElixirRateVisible": [
+     10,
+     20,
+     30,
+     40,
+     50
+    ],
+    "EventIntParameter1": [],
+    "EventStringParameter1": [
+     "soundbanks/ui_battle_general/ui_battle_general_60s_warn",
+     "soundbanks/ui_battle_general/ui_battle_general_60s_warn",
+     "soundbanks/ui_battle_general/ui_battle_general_60s_warn",
+     "soundbanks/ui_battle_general/ui_battle_general_60s_warn"
+    ],
+    "EventTime": [
+     60,
+     120,
+     180,
+     240
+    ],
+    "EventType": [
+     "PlaySound",
+     "PlaySound",
+     "PlaySound",
+     "PlaySound"
+    ],
+    "Name": "RampUp",
+    "NextSpellCooldownLength": [
+     60,
+     60,
+     60,
+     60,
+     60
+    ],
+    "NextSpellCooldownMS": [
+     1000,
+     500,
+     350,
+     250,
+     200
+    ],
+    "SectionFlags": [],
+    "SectionLength": [
+     180,
+     120
+    ],
+    "SectionType": [
+     "Normal",
+     "Overtime"
+    ],
+    "StartingElixir": 3
+   }
+  },
+  "DoubleElixir": {
+   "index": 2,
+   "class": "LogicBattleTimelineData",
+   "columns": {
+    "ElixirFullBarMS": [
+     14000
+    ],
+    "ElixirNotifyChange": [
+     true
+    ],
+    "ElixirRateLength": [
+     300
+    ],
+    "ElixirRateVisible": [
+     20
+    ],
+    "EventIntParameter1": [],
+    "EventStringParameter1": [],
+    "EventTime": [],
+    "EventType": [],
+    "Name": "DoubleElixir",
+    "NextSpellCooldownLength": [
+     300
+    ],
+    "NextSpellCooldownMS": [
+     500
+    ],
+    "SectionFlags": [],
+    "SectionLength": [
+     180,
+     120
+    ],
+    "SectionType": [
+     "Normal",
+     "Overtime"
+    ],
+    "StartingElixir": 0
+   }
+  },
+  "TripleElixir": {
+   "index": 3,
+   "class": "LogicBattleTimelineData",
+   "columns": {
+    "ElixirFullBarMS": [
+     9300
+    ],
+    "ElixirNotifyChange": [
+     true
+    ],
+    "ElixirRateLength": [
+     300
+    ],
+    "ElixirRateVisible": [
+     30
+    ],
+    "EventIntParameter1": [],
+    "EventStringParameter1": [],
+    "EventTime": [],
+    "EventType": [],
+    "Name": "TripleElixir",
+    "NextSpellCooldownLength": [
+     300
+    ],
+    "NextSpellCooldownMS": [
+     350
+    ],
+    "SectionFlags": [],
+    "SectionLength": [
+     180,
+     120
+    ],
+    "SectionType": [
+     "Normal",
+     "Overtime"
+    ],
+    "StartingElixir": 0
+   }
+  },
+  "TeamVsTeam": {
+   "index": 4,
+   "class": "LogicBattleTimelineData",
+   "columns": {
+    "ElixirFullBarMS": [
+     40000,
+     20000,
+     13300
+    ],
+    "ElixirNotifyChange": [
+     true,
+     true,
+     true
+    ],
+    "ElixirRateLength": [
+     120,
+     120,
+     60
+    ],
+    "ElixirRateVisible": [
+     10,
+     20,
+     30
+    ],
+    "EventIntParameter1": [],
+    "EventStringParameter1": [],
+    "EventTime": [],
+    "EventType": [],
+    "Name": "TeamVsTeam",
+    "NextSpellCooldownLength": [
+     120,
+     120,
+     60
+    ],
+    "NextSpellCooldownMS": [
+     1000,
+     500,
+     350
+    ],
+    "SectionFlags": [],
+    "SectionLength": [
+     180,
+     120
+    ],
+    "SectionType": [
+     "Normal",
+     "Overtime"
+    ],
+    "StartingElixir": 6
+   }
+  },
+  "TeamVsTeam_DoubleElixir": {
+   "index": 5,
+   "class": "LogicBattleTimelineData",
+   "columns": {
+    "ElixirFullBarMS": [
+     20000
+    ],
+    "ElixirNotifyChange": [
+     true
+    ],
+    "ElixirRateLength": [
+     300
+    ],
+    "ElixirRateVisible": [
+     20
+    ],
+    "EventIntParameter1": [],
+    "EventStringParameter1": [],
+    "EventTime": [],
+    "EventType": [],
+    "Name": "TeamVsTeam_DoubleElixir",
+    "NextSpellCooldownLength": [
+     300
+    ],
+    "NextSpellCooldownMS": [
+     500
+    ],
+    "SectionFlags": [],
+    "SectionLength": [
+     180,
+     120
+    ],
+    "SectionType": [
+     "Normal",
+     "Overtime"
+    ],
+    "StartingElixir": 0
+   }
+  },
+  "TeamVsTeam_TripleElixir": {
+   "index": 6,
+   "class": "LogicBattleTimelineData",
+   "columns": {
+    "ElixirFullBarMS": [
+     13300
+    ],
+    "ElixirNotifyChange": [
+     true
+    ],
+    "ElixirRateLength": [
+     300
+    ],
+    "ElixirRateVisible": [
+     30
+    ],
+    "EventIntParameter1": [],
+    "EventStringParameter1": [],
+    "EventTime": [],
+    "EventType": [],
+    "Name": "TeamVsTeam_TripleElixir",
+    "NextSpellCooldownLength": [
+     300
+    ],
+    "NextSpellCooldownMS": [
+     350
+    ],
+    "SectionFlags": [],
+    "SectionLength": [
+     180,
+     120
+    ],
+    "SectionType": [
+     "Normal",
+     "Overtime"
+    ],
+    "StartingElixir": 0
+   }
+  },
+  "TeamVsTeam_RampUp": {
+   "index": 7,
+   "class": "LogicBattleTimelineData",
+   "columns": {
+    "ElixirFullBarMS": [
+     40000,
+     20000,
+     13300,
+     10000,
+     8000
+    ],
+    "ElixirNotifyChange": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "ElixirRateLength": [
+     60,
+     60,
+     60,
+     60,
+     60
+    ],
+    "ElixirRateVisible": [
+     10,
+     20,
+     30,
+     40,
+     50
+    ],
+    "EventIntParameter1": [],
+    "EventStringParameter1": [
+     "soundbanks/ui_battle_general/ui_battle_general_60s_warn",
+     "soundbanks/ui_battle_general/ui_battle_general_60s_warn",
+     "soundbanks/ui_battle_general/ui_battle_general_60s_warn",
+     "soundbanks/ui_battle_general/ui_battle_general_60s_warn"
+    ],
+    "EventTime": [
+     60,
+     120,
+     180,
+     240
+    ],
+    "EventType": [
+     "PlaySound",
+     "PlaySound",
+     "PlaySound",
+     "PlaySound"
+    ],
+    "Name": "TeamVsTeam_RampUp",
+    "NextSpellCooldownLength": [
+     60,
+     60,
+     60,
+     60,
+     60
+    ],
+    "NextSpellCooldownMS": [
+     1000,
+     500,
+     350,
+     250,
+     200
+    ],
+    "SectionFlags": [],
+    "SectionLength": [
+     180,
+     120
+    ],
+    "SectionType": [
+     "Normal",
+     "Overtime"
+    ],
+    "StartingElixir": 3
+   }
+  },
+  "SuddenDeath": {
+   "index": 8,
+   "class": "LogicBattleTimelineData",
+   "columns": {
+    "ElixirFullBarMS": [
+     14000,
+     9300
+    ],
+    "ElixirNotifyChange": [
+     true,
+     true
+    ],
+    "ElixirRateLength": [
+     120,
+     180
+    ],
+    "ElixirRateVisible": [
+     20,
+     30
+    ],
+    "EventIntParameter1": [],
+    "EventStringParameter1": [],
+    "EventTime": [],
+    "EventType": [],
+    "Name": "SuddenDeath",
+    "NextSpellCooldownLength": [
+     120,
+     180
+    ],
+    "NextSpellCooldownMS": [
+     500,
+     350
+    ],
+    "SectionFlags": [],
+    "SectionLength": [
+     300
+    ],
+    "SectionType": [
+     "Overtime"
+    ],
+    "StartingElixir": 6
+   }
+  },
+  "RageMode": {
+   "index": 9,
+   "class": "LogicBattleTimelineData",
+   "columns": {
+    "ElixirFullBarMS": [
+     20750,
+     10550,
+     7000
+    ],
+    "ElixirNotifyChange": [
+     true,
+     true,
+     true
+    ],
+    "ElixirRateLength": [
+     120,
+     120,
+     60
+    ],
+    "ElixirRateVisible": [
+     13,
+     27,
+     40
+    ],
+    "EventIntParameter1": [],
+    "EventStringParameter1": [],
+    "EventTime": [],
+    "EventType": [],
+    "Name": "RageMode",
+    "NextSpellCooldownLength": [
+     120,
+     120,
+     60
+    ],
+    "NextSpellCooldownMS": [
+     1000,
+     500,
+     350
+    ],
+    "SectionFlags": [],
+    "SectionLength": [
+     180,
+     120
+    ],
+    "SectionType": [
+     "Normal",
+     "Overtime"
+    ],
+    "StartingElixir": 6
+   }
+  },
+  "Tutorial": {
+   "index": 10,
+   "class": "LogicBattleTimelineData",
+   "columns": {
+    "ElixirFullBarMS": [
+     28000
+    ],
+    "ElixirNotifyChange": [
+     true
+    ],
+    "ElixirRateLength": [
+     0
+    ],
+    "ElixirRateVisible": [
+     10
+    ],
+    "EventIntParameter1": [],
+    "EventStringParameter1": [],
+    "EventTime": [],
+    "EventType": [],
+    "Name": "Tutorial",
+    "NextSpellCooldownLength": [
+     0
+    ],
+    "NextSpellCooldownMS": [
+     2000
+    ],
+    "SectionFlags": [],
+    "SectionLength": [
+     0
+    ],
+    "SectionType": [
+     "Normal"
+    ],
+    "StartingElixir": 6
+   }
+  },
+  "Spawning": {
+   "index": 11,
+   "class": "LogicBattleTimelineData",
+   "columns": {
+    "ElixirFullBarMS": [
+     28000,
+     14000,
+     9300
+    ],
+    "ElixirNotifyChange": [
+     true,
+     true,
+     true
+    ],
+    "ElixirRateLength": [
+     60,
+     120,
+     120
+    ],
+    "ElixirRateVisible": [
+     10,
+     20,
+     30
+    ],
+    "EventIntParameter1": [],
+    "EventStringParameter1": [],
+    "EventTime": [],
+    "EventType": [],
+    "Name": "Spawning",
+    "NextSpellCooldownLength": [
+     60,
+     120,
+     120
+    ],
+    "NextSpellCooldownMS": [
+     1000,
+     500,
+     350
+    ],
+    "SectionFlags": [],
+    "SectionLength": [
+     180,
+     120
+    ],
+    "SectionType": [
+     "Normal",
+     "Overtime"
+    ],
+    "StartingElixir": 3
+   }
+  },
+  "TeamVsTeam_Spawning": {
+   "index": 12,
+   "class": "LogicBattleTimelineData",
+   "columns": {
+    "ElixirFullBarMS": [
+     40000,
+     20000,
+     13300
+    ],
+    "ElixirNotifyChange": [
+     true,
+     true,
+     true
+    ],
+    "ElixirRateLength": [
+     60,
+     120,
+     120
+    ],
+    "ElixirRateVisible": [
+     10,
+     20,
+     30
+    ],
+    "EventIntParameter1": [],
+    "EventStringParameter1": [],
+    "EventTime": [],
+    "EventType": [],
+    "Name": "TeamVsTeam_Spawning",
+    "NextSpellCooldownLength": [
+     60,
+     120,
+     120
+    ],
+    "NextSpellCooldownMS": [
+     1000,
+     500,
+     350
+    ],
+    "SectionFlags": [],
+    "SectionLength": [
+     180,
+     120
+    ],
+    "SectionType": [
+     "Normal",
+     "Overtime"
+    ],
+    "StartingElixir": 3
+   }
+  },
+  "Pve": {
+   "index": 13,
+   "class": "LogicBattleTimelineData",
+   "columns": {
+    "ElixirFullBarMS": [
+     14000
+    ],
+    "ElixirNotifyChange": [
+     true
+    ],
+    "ElixirRateLength": [
+     0
+    ],
+    "ElixirRateVisible": [
+     20
+    ],
+    "EventIntParameter1": [],
+    "EventStringParameter1": [],
+    "EventTime": [],
+    "EventType": [],
+    "Name": "Pve",
+    "NextSpellCooldownLength": [
+     0
+    ],
+    "NextSpellCooldownMS": [
+     1000
+    ],
+    "SectionFlags": [],
+    "SectionLength": [
+     0
+    ],
+    "SectionType": [
+     "Normal"
+    ],
+    "StartingElixir": 6
+   }
+  },
+  "7xElixir": {
+   "index": 14,
+   "class": "LogicBattleTimelineData",
+   "columns": {
+    "ElixirFullBarMS": [
+     4000
+    ],
+    "ElixirNotifyChange": [
+     true
+    ],
+    "ElixirRateLength": [
+     300
+    ],
+    "ElixirRateVisible": [
+     70
+    ],
+    "EventIntParameter1": [],
+    "EventStringParameter1": [],
+    "EventTime": [],
+    "EventType": [],
+    "Name": "7xElixir",
+    "NextSpellCooldownLength": [
+     300
+    ],
+    "NextSpellCooldownMS": [
+     50
+    ],
+    "SectionFlags": [],
+    "SectionLength": [
+     180,
+     120
+    ],
+    "SectionType": [
+     "Normal",
+     "Overtime"
+    ],
+    "StartingElixir": 0
+   }
+  },
+  "ClanWar_BoatBattle": {
+   "index": 15,
+   "class": "LogicBattleTimelineData",
+   "columns": {
+    "ElixirFullBarMS": [
+     21000,
+     10550,
+     9300
+    ],
+    "ElixirNotifyChange": [
+     true,
+     true,
+     true
+    ],
+    "ElixirRateLength": [
+     0,
+     0,
+     0
+    ],
+    "ElixirRateVisible": [
+     15,
+     27,
+     30
+    ],
+    "EventIntParameter1": [],
+    "EventStringParameter1": [],
+    "EventTime": [],
+    "EventType": [],
+    "Name": "ClanWar_BoatBattle",
+    "NextSpellCooldownLength": [
+     0
+    ],
+    "NextSpellCooldownMS": [
+     1000
+    ],
+    "SectionFlags": [
+     "",
+     "No60sWarning"
+    ],
+    "SectionLength": [
+     120,
+     60
+    ],
+    "SectionType": [
+     "Normal",
+     "BonusTime"
+    ],
+    "StartingElixir": 6
+   }
+  },
+  "DoubleToTripleElixir": {
+   "index": 16,
+   "class": "LogicBattleTimelineData",
+   "columns": {
+    "ElixirFullBarMS": [
+     14000,
+     9300
+    ],
+    "ElixirNotifyChange": [
+     true,
+     true
+    ],
+    "ElixirRateLength": [
+     180,
+     120
+    ],
+    "ElixirRateVisible": [
+     20,
+     30
+    ],
+    "EventIntParameter1": [],
+    "EventStringParameter1": [],
+    "EventTime": [],
+    "EventType": [],
+    "Name": "DoubleToTripleElixir",
+    "NextSpellCooldownLength": [
+     300,
+     300
+    ],
+    "NextSpellCooldownMS": [
+     500,
+     350
+    ],
+    "SectionFlags": [],
+    "SectionLength": [
+     180,
+     120
+    ],
+    "SectionType": [
+     "Normal",
+     "Overtime"
+    ],
+    "StartingElixir": 3
+   }
+  },
+  "ElixirBarrel": {
+   "index": 17,
+   "class": "LogicBattleTimelineData",
+   "columns": {
+    "ElixirFullBarMS": [
+     150000,
+     150000,
+     150000
+    ],
+    "ElixirNotifyChange": [
+     true,
+     true,
+     true
+    ],
+    "ElixirRateLength": [
+     120,
+     120,
+     60
+    ],
+    "ElixirRateVisible": [
+     10,
+     20,
+     30
+    ],
+    "EventIntParameter1": [],
+    "EventStringParameter1": [],
+    "EventTime": [],
+    "EventType": [],
+    "Name": "ElixirBarrel",
+    "NextSpellCooldownLength": [
+     120,
+     120,
+     60
+    ],
+    "NextSpellCooldownMS": [
+     1000,
+     500,
+     350
+    ],
+    "SectionFlags": [],
+    "SectionLength": [
+     180,
+     120
+    ],
+    "SectionType": [
+     "Normal",
+     "Overtime"
+    ],
+    "StartingElixir": 3
+   }
+  },
+  "Default_short": {
+   "index": 18,
+   "class": "LogicBattleTimelineData",
+   "columns": {
+    "ElixirFullBarMS": [
+     28000,
+     14000,
+     9300
+    ],
+    "ElixirNotifyChange": [
+     true,
+     true,
+     true
+    ],
+    "ElixirRateLength": [
+     30,
+     120,
+     30
+    ],
+    "ElixirRateVisible": [
+     10,
+     20,
+     30
+    ],
+    "EventIntParameter1": [],
+    "EventStringParameter1": [
+     "soundbanks/ui_battle_general/ui_battle_general_2x_elixir_jingle",
+     "soundbanks/ui_battle_general/ui_battle_general_3x_elixir_jingle"
+    ],
+    "EventTime": [
+     30,
+     150
+    ],
+    "EventType": [
+     "PlaySound",
+     "PlaySound"
+    ],
+    "Name": "Default_short",
+    "NextSpellCooldownLength": [
+     30,
+     120,
+     30
+    ],
+    "NextSpellCooldownMS": [
+     800,
+     500,
+     350
+    ],
+    "SectionFlags": [],
+    "SectionLength": [
+     120,
+     60
+    ],
+    "SectionType": [
+     "Normal",
+     "Overtime"
+    ],
+    "StartingElixir": 6
+   }
+  },
+  "TeamVsTeam_Default_short": {
+   "index": 19,
+   "class": "LogicBattleTimelineData",
+   "columns": {
+    "ElixirFullBarMS": [
+     40000,
+     20000,
+     13300
+    ],
+    "ElixirNotifyChange": [
+     true,
+     true,
+     true
+    ],
+    "ElixirRateLength": [
+     30,
+     120,
+     30
+    ],
+    "ElixirRateVisible": [
+     10,
+     20,
+     30
+    ],
+    "EventIntParameter1": [],
+    "EventStringParameter1": [
+     "soundbanks/ui_battle_general/ui_battle_general_2x_elixir_jingle",
+     "soundbanks/ui_battle_general/ui_battle_general_3x_elixir_jingle"
+    ],
+    "EventTime": [
+     30,
+     150
+    ],
+    "EventType": [
+     "PlaySound",
+     "PlaySound"
+    ],
+    "Name": "TeamVsTeam_Default_short",
+    "NextSpellCooldownLength": [
+     30,
+     120,
+     30
+    ],
+    "NextSpellCooldownMS": [
+     800,
+     500,
+     350
+    ],
+    "SectionFlags": [],
+    "SectionLength": [
+     120,
+     60
+    ],
+    "SectionType": [
+     "Normal",
+     "Overtime"
+    ],
+    "StartingElixir": 6
+   }
+  },
+  "Default_UltimateClash": {
+   "index": 20,
+   "class": "LogicBattleTimelineData",
+   "columns": {
+    "ElixirFullBarMS": [
+     28000,
+     14000,
+     9300
+    ],
+    "ElixirNotifyChange": [
+     true,
+     true,
+     true
+    ],
+    "ElixirRateLength": [
+     120,
+     120,
+     60
+    ],
+    "ElixirRateVisible": [
+     10,
+     20,
+     30
+    ],
+    "EventIntParameter1": [],
+    "EventStringParameter1": [
+     "soundbanks/ui_battle_general/ui_battle_general_2x_elixir_jingle",
+     "soundbanks/ui_battle_general/ui_battle_general_3x_elixir_jingle"
+    ],
+    "EventTime": [
+     120,
+     240
+    ],
+    "EventType": [
+     "PlaySound",
+     "PlaySound"
+    ],
+    "Name": "Default_UltimateClash",
+    "NextSpellCooldownLength": [
+     120,
+     120,
+     60
+    ],
+    "NextSpellCooldownMS": [
+     1000,
+     500,
+     350
+    ],
+    "SectionFlags": [],
+    "SectionLength": [
+     180,
+     120
+    ],
+    "SectionType": [
+     "Normal",
+     "Overtime"
+    ],
+    "StartingElixir": 6
+   }
+  },
+  "TeamVsTeam_UltimateClash": {
+   "index": 21,
+   "class": "LogicBattleTimelineData",
+   "columns": {
+    "ElixirFullBarMS": [
+     40000,
+     20000,
+     13300
+    ],
+    "ElixirNotifyChange": [
+     true,
+     true,
+     true
+    ],
+    "ElixirRateLength": [
+     120,
+     120,
+     60
+    ],
+    "ElixirRateVisible": [
+     10,
+     20,
+     30
+    ],
+    "EventIntParameter1": [],
+    "EventStringParameter1": [
+     "soundbanks/ui_battle_general/ui_battle_general_2x_elixir_jingle",
+     "soundbanks/ui_battle_general/ui_battle_general_3x_elixir_jingle"
+    ],
+    "EventTime": [
+     120,
+     240
+    ],
+    "EventType": [
+     "PlaySound",
+     "PlaySound"
+    ],
+    "Name": "TeamVsTeam_UltimateClash",
+    "NextSpellCooldownLength": [
+     120,
+     120,
+     60
+    ],
+    "NextSpellCooldownMS": [
+     1000,
+     500,
+     350
+    ],
+    "SectionFlags": [],
+    "SectionLength": [
+     180,
+     120
+    ],
+    "SectionType": [
+     "Normal",
+     "Overtime"
+    ],
+    "StartingElixir": 6
+   }
+  },
+  "Crazy_Arena": {
+   "index": 22,
+   "class": "LogicBattleTimelineData",
+   "columns": {
+    "ElixirFullBarMS": [
+     18666,
+     9333,
+     6200
+    ],
+    "ElixirNotifyChange": [
+     true,
+     true,
+     true
+    ],
+    "ElixirRateLength": [
+     120,
+     120,
+     60
+    ],
+    "ElixirRateVisible": [
+     10,
+     20,
+     30
+    ],
+    "EventIntParameter1": [],
+    "EventStringParameter1": [],
+    "EventTime": [],
+    "EventType": [],
+    "Name": "Crazy_Arena",
+    "NextSpellCooldownLength": [
+     120,
+     120,
+     60
+    ],
+    "NextSpellCooldownMS": [
+     1000,
+     500,
+     350
+    ],
+    "SectionFlags": [],
+    "SectionLength": [
+     180,
+     120
+    ],
+    "SectionType": [
+     "Normal",
+     "Overtime"
+    ],
+    "StartingElixir": 6
+   }
+  },
+  "AllRandom": {
+   "index": 23,
+   "class": "LogicBattleTimelineData",
+   "columns": {
+    "ElixirFullBarMS": [
+     28000,
+     14000,
+     9300
+    ],
+    "ElixirNotifyChange": [
+     true,
+     true,
+     true
+    ],
+    "ElixirRateLength": [
+     60,
+     90,
+     30
+    ],
+    "ElixirRateVisible": [
+     10,
+     20,
+     30
+    ],
+    "EventIntParameter1": [],
+    "EventStringParameter1": [
+     "ActivateEvolutionsInDeck"
+    ],
+    "EventTime": [
+     1
+    ],
+    "EventType": [
+     "ActionSummoners"
+    ],
+    "Name": "AllRandom",
+    "NextSpellCooldownLength": [
+     120,
+     120,
+     60
+    ],
+    "NextSpellCooldownMS": [
+     1000,
+     500,
+     350
+    ],
+    "SectionFlags": [],
+    "SectionLength": [
+     180
+    ],
+    "SectionType": [
+     "Overtime"
+    ],
+    "StartingElixir": 4
+   }
+  },
+  "Crazy_Arena_InfiniteElixir": {
+   "index": 24,
+   "class": "LogicBattleTimelineData",
+   "columns": {
+    "ElixirFullBarMS": [
+     4000,
+     50,
+     50
+    ],
+    "ElixirNotifyChange": [
+     true,
+     true,
+     true
+    ],
+    "ElixirRateLength": [
+     300,
+     120,
+     60
+    ],
+    "ElixirRateVisible": [
+     70,
+     100,
+     100
+    ],
+    "EventIntParameter1": [],
+    "EventStringParameter1": [],
+    "EventTime": [],
+    "EventType": [],
+    "Name": "Crazy_Arena_InfiniteElixir",
+    "NextSpellCooldownLength": [
+     300,
+     120,
+     60
+    ],
+    "NextSpellCooldownMS": [
+     50,
+     50,
+     50
+    ],
+    "SectionFlags": [],
+    "SectionLength": [
+     180,
+     120
+    ],
+    "SectionType": [
+     "Normal",
+     "Overtime"
+    ],
+    "StartingElixir": 0
+   }
+  },
+  "Crazy_Arena_SuddenDeath": {
+   "index": 25,
+   "class": "LogicBattleTimelineData",
+   "columns": {
+    "ElixirFullBarMS": [
+     14000
+    ],
+    "ElixirNotifyChange": [
+     true
+    ],
+    "ElixirRateLength": [
+     120
+    ],
+    "ElixirRateVisible": [
+     20
+    ],
+    "EventIntParameter1": [],
+    "EventStringParameter1": [],
+    "EventTime": [],
+    "EventType": [],
+    "Name": "Crazy_Arena_SuddenDeath",
+    "NextSpellCooldownLength": [
+     120
+    ],
+    "NextSpellCooldownMS": [
+     500
+    ],
+    "SectionFlags": [],
+    "SectionLength": [
+     300
+    ],
+    "SectionType": [
+     "Overtime"
+    ],
+    "StartingElixir": 6
+   }
+  },
+  "Default_DeckPreview": {
+   "index": 26,
+   "class": "LogicBattleTimelineData",
+   "columns": {
+    "ElixirFullBarMS": [
+     28000,
+     14000,
+     9300
+    ],
+    "ElixirNotifyChange": [
+     true,
+     true,
+     true
+    ],
+    "ElixirRateLength": [
+     120,
+     120,
+     60
+    ],
+    "ElixirRateVisible": [
+     10,
+     20,
+     30
+    ],
+    "EventIntParameter1": [],
+    "EventStringParameter1": [],
+    "EventTime": [],
+    "EventType": [],
+    "Name": "Default_DeckPreview",
+    "NextSpellCooldownLength": [
+     120,
+     120,
+     60
+    ],
+    "NextSpellCooldownMS": [
+     1000,
+     500,
+     350
+    ],
+    "SectionFlags": [],
+    "SectionLength": [
+     180,
+     120
+    ],
+    "SectionType": [
+     "Normal",
+     "Overtime"
+    ],
+    "StartingElixir": 4
+   }
+  },
+  "RageMode_DeckPreview": {
+   "index": 27,
+   "class": "LogicBattleTimelineData",
+   "columns": {
+    "ElixirFullBarMS": [
+     20750,
+     10550,
+     7000
+    ],
+    "ElixirNotifyChange": [
+     true,
+     true,
+     true
+    ],
+    "ElixirRateLength": [
+     120,
+     120,
+     60
+    ],
+    "ElixirRateVisible": [
+     13,
+     27,
+     40
+    ],
+    "EventIntParameter1": [],
+    "EventStringParameter1": [],
+    "EventTime": [],
+    "EventType": [],
+    "Name": "RageMode_DeckPreview",
+    "NextSpellCooldownLength": [
+     120,
+     120,
+     60
+    ],
+    "NextSpellCooldownMS": [
+     1000,
+     500,
+     350
+    ],
+    "SectionFlags": [],
+    "SectionLength": [
+     180,
+     120
+    ],
+    "SectionType": [
+     "Normal",
+     "Overtime"
+    ],
+    "StartingElixir": 4
+   }
+  },
+  "SuddenDeath_DeckPreview": {
+   "index": 28,
+   "class": "LogicBattleTimelineData",
+   "columns": {
+    "ElixirFullBarMS": [
+     14000,
+     9300
+    ],
+    "ElixirNotifyChange": [
+     true,
+     true
+    ],
+    "ElixirRateLength": [
+     120,
+     180
+    ],
+    "ElixirRateVisible": [
+     20,
+     30
+    ],
+    "EventIntParameter1": [],
+    "EventStringParameter1": [],
+    "EventTime": [],
+    "EventType": [],
+    "Name": "SuddenDeath_DeckPreview",
+    "NextSpellCooldownLength": [
+     120,
+     180
+    ],
+    "NextSpellCooldownMS": [
+     500,
+     350
+    ],
+    "SectionFlags": [],
+    "SectionLength": [
+     300
+    ],
+    "SectionType": [
+     "Overtime"
+    ],
+    "StartingElixir": 4
+   }
+  },
+  "Puzzle": {
+   "index": 29,
+   "class": "LogicBattleTimelineData",
+   "columns": {
+    "ElixirFullBarMS": [
+     28000,
+     14000,
+     9300
+    ],
+    "ElixirNotifyChange": [
+     true,
+     true,
+     true
+    ],
+    "ElixirRateLength": [
+     0,
+     0,
+     0
+    ],
+    "ElixirRateVisible": [
+     10,
+     20,
+     30
+    ],
+    "EventIntParameter1": [],
+    "EventStringParameter1": [],
+    "EventTime": [],
+    "EventType": [],
+    "Name": "Puzzle",
+    "NextSpellCooldownLength": [
+     0
+    ],
+    "NextSpellCooldownMS": [
+     1000
+    ],
+    "SectionFlags": [],
+    "SectionLength": [
+     0
+    ],
+    "SectionType": [
+     "Normal"
+    ],
+    "StartingElixir": 0
+   }
+  }
+ }
+}

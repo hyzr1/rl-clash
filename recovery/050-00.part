@@ -1,0 +1,47 @@
+{
+ "table": "damage_types",
+ "id": 189,
+ "version": "17.456.261210",
+ "content_sha": "68fd183ca597b6745fe238f12111055900b92717",
+ "rows": {
+  "IceWizCold": {
+   "index": 0,
+   "class": "LogicDamageTypeData",
+   "columns": {
+    "BaseDamage": 33,
+    "TowerDamage": 0
+   }
+  },
+  "ElectroWizZap": {
+   "index": 1,
+   "class": "LogicDamageTypeData",
+   "columns": {
+    "BaseDamage": 75,
+    "TowerDamage": 0
+   }
+  },
+  "IceGolemiteHero_AEO_Damage": {
+   "index": 2,
+   "class": "LogicDamageTypeData",
+   "columns": {
+    "BaseDamage": 27,
+    "TowerDamage": 2
+   }
+  },
+  "RageDamage": {
+   "index": 3,
+   "class": "LogicDamageTypeData",
+   "columns": {
+    "BaseDamage": 70,
+    "TowerDamage": 18
+   }
+  },
+  "GlobalLightning": {
+   "index": 4,
+   "class": "LogicDamageTypeData",
+   "columns": {
+    "BaseDamage": 10
+   }
+  }
+ }
+}

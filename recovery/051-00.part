@@ -1,0 +1,1808 @@
+{
+ "table": "exp_levels",
+ "id": 46,
+ "version": "17.456.261210",
+ "content_sha": "68fd183ca597b6745fe238f12111055900b92717",
+ "rows": {
+  "1": {
+   "index": 0,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 400,
+    "BookToWcCommon": 100,
+    "BookToWcEpic": 10,
+    "BookToWcLegendary": 4,
+    "BookToWcRare": 20,
+    "DiamondReward": null,
+    "ExpToNextLevel": 20,
+    "GoldCoinConversion": 8000,
+    "LevelUpChest": "",
+    "Name": "1",
+    "OriginalExpToNextLevel": 20,
+    "SummonerLevel": 1,
+    "TowerLevel": 1,
+    "TroopLevel": 1
+   }
+  },
+  "2": {
+   "index": 1,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 400,
+    "BookToWcCommon": 100,
+    "BookToWcEpic": 10,
+    "BookToWcLegendary": 4,
+    "BookToWcRare": 20,
+    "DiamondReward": null,
+    "ExpToNextLevel": 50,
+    "GoldCoinConversion": 8000,
+    "LevelUpChest": "LevelUpChest_KL2",
+    "Name": "2",
+    "OriginalExpToNextLevel": 50,
+    "SummonerLevel": 2,
+    "TowerLevel": 2,
+    "TroopLevel": 2
+   }
+  },
+  "3": {
+   "index": 2,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 400,
+    "BookToWcCommon": 100,
+    "BookToWcEpic": 10,
+    "BookToWcLegendary": 4,
+    "BookToWcRare": 20,
+    "DiamondReward": null,
+    "ExpToNextLevel": 50,
+    "GoldCoinConversion": 8000,
+    "LevelUpChest": "LevelUpChest_KL3",
+    "Name": "3",
+    "OriginalExpToNextLevel": 100,
+    "SummonerLevel": 3,
+    "TowerLevel": 3,
+    "TroopLevel": 3
+   }
+  },
+  "4": {
+   "index": 3,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 400,
+    "BookToWcCommon": 100,
+    "BookToWcEpic": 10,
+    "BookToWcLegendary": 4,
+    "BookToWcRare": 20,
+    "DiamondReward": null,
+    "ExpToNextLevel": 50,
+    "GoldCoinConversion": 8000,
+    "LevelUpChest": "LevelUpChest_KL4",
+    "Name": "4",
+    "OriginalExpToNextLevel": 200,
+    "SummonerLevel": 3,
+    "TowerLevel": 3,
+    "TroopLevel": 3
+   }
+  },
+  "5": {
+   "index": 4,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 400,
+    "BookToWcCommon": 100,
+    "BookToWcEpic": 10,
+    "BookToWcLegendary": 4,
+    "BookToWcRare": 20,
+    "DiamondReward": null,
+    "ExpToNextLevel": 80,
+    "GoldCoinConversion": 8000,
+    "LevelUpChest": "LevelUpChest_KL5",
+    "Name": "5",
+    "OriginalExpToNextLevel": 400,
+    "SummonerLevel": 4,
+    "TowerLevel": 4,
+    "TroopLevel": 4
+   }
+  },
+  "6": {
+   "index": 5,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 400,
+    "BookToWcCommon": 100,
+    "BookToWcEpic": 10,
+    "BookToWcLegendary": 4,
+    "BookToWcRare": 20,
+    "DiamondReward": null,
+    "ExpToNextLevel": 120,
+    "GoldCoinConversion": 8000,
+    "LevelUpChest": "LevelUpChest_KL6",
+    "Name": "6",
+    "OriginalExpToNextLevel": 1000,
+    "SummonerLevel": 4,
+    "TowerLevel": 4,
+    "TroopLevel": 4
+   }
+  },
+  "7": {
+   "index": 6,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 400,
+    "BookToWcCommon": 100,
+    "BookToWcEpic": 10,
+    "BookToWcLegendary": 4,
+    "BookToWcRare": 20,
+    "DiamondReward": null,
+    "ExpToNextLevel": 125,
+    "GoldCoinConversion": 8000,
+    "LevelUpChest": "LevelUpChest_KL7",
+    "Name": "7",
+    "OriginalExpToNextLevel": 2000,
+    "SummonerLevel": 5,
+    "TowerLevel": 5,
+    "TroopLevel": 5
+   }
+  },
+  "8": {
+   "index": 7,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 400,
+    "BookToWcCommon": 100,
+    "BookToWcEpic": 10,
+    "BookToWcLegendary": 4,
+    "BookToWcRare": 20,
+    "DiamondReward": null,
+    "ExpToNextLevel": 130,
+    "GoldCoinConversion": 8000,
+    "LevelUpChest": "LevelUpChest_KL8",
+    "Name": "8",
+    "OriginalExpToNextLevel": 5000,
+    "SummonerLevel": 5,
+    "TowerLevel": 5,
+    "TroopLevel": 5
+   }
+  },
+  "9": {
+   "index": 8,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 400,
+    "BookToWcCommon": 100,
+    "BookToWcEpic": 10,
+    "BookToWcLegendary": 4,
+    "BookToWcRare": 20,
+    "DiamondReward": null,
+    "ExpToNextLevel": 145,
+    "GoldCoinConversion": 8000,
+    "LevelUpChest": "LevelUpChest_KL9",
+    "Name": "9",
+    "OriginalExpToNextLevel": 10000,
+    "SummonerLevel": 5,
+    "TowerLevel": 5,
+    "TroopLevel": 5
+   }
+  },
+  "10": {
+   "index": 9,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 400,
+    "BookToWcCommon": 100,
+    "BookToWcEpic": 10,
+    "BookToWcLegendary": 4,
+    "BookToWcRare": 20,
+    "DiamondReward": null,
+    "ExpToNextLevel": 200,
+    "GoldCoinConversion": 8000,
+    "LevelUpChest": "LevelUpChest_KL10",
+    "Name": "10",
+    "OriginalExpToNextLevel": 30000,
+    "SummonerLevel": 6,
+    "TowerLevel": 6,
+    "TroopLevel": 6
+   }
+  },
+  "11": {
+   "index": 10,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 400,
+    "BookToWcCommon": 100,
+    "BookToWcEpic": 10,
+    "BookToWcLegendary": 4,
+    "BookToWcRare": 20,
+    "DiamondReward": null,
+    "ExpToNextLevel": 220,
+    "GoldCoinConversion": 8000,
+    "LevelUpChest": "LevelUpChest_KL11",
+    "Name": "11",
+    "OriginalExpToNextLevel": 40000,
+    "SummonerLevel": 6,
+    "TowerLevel": 6,
+    "TroopLevel": 6
+   }
+  },
+  "12": {
+   "index": 11,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 400,
+    "BookToWcCommon": 100,
+    "BookToWcEpic": 10,
+    "BookToWcLegendary": 4,
+    "BookToWcRare": 20,
+    "DiamondReward": null,
+    "ExpToNextLevel": 280,
+    "GoldCoinConversion": 8000,
+    "LevelUpChest": "LevelUpChest_KL12",
+    "Name": "12",
+    "OriginalExpToNextLevel": 80000,
+    "SummonerLevel": 6,
+    "TowerLevel": 6,
+    "TroopLevel": 6
+   }
+  },
+  "13": {
+   "index": 12,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 400,
+    "BookToWcCommon": 100,
+    "BookToWcEpic": 10,
+    "BookToWcLegendary": 4,
+    "BookToWcRare": 20,
+    "DiamondReward": null,
+    "ExpToNextLevel": 300,
+    "GoldCoinConversion": 8000,
+    "LevelUpChest": "LevelUpChest_KL13",
+    "Name": "13",
+    "OriginalExpToNextLevel": 100000,
+    "SummonerLevel": 6,
+    "TowerLevel": 6,
+    "TroopLevel": 6
+   }
+  },
+  "14": {
+   "index": 13,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 400,
+    "BookToWcCommon": 200,
+    "BookToWcEpic": 10,
+    "BookToWcLegendary": 4,
+    "BookToWcRare": 50,
+    "DiamondReward": null,
+    "ExpToNextLevel": 350,
+    "GoldCoinConversion": 8000,
+    "LevelUpChest": "LevelUpChest_KL14",
+    "Name": "14",
+    "OriginalExpToNextLevel": 0,
+    "SummonerLevel": 7,
+    "TowerLevel": 7,
+    "TroopLevel": 7
+   }
+  },
+  "15": {
+   "index": 14,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 400,
+    "BookToWcCommon": 200,
+    "BookToWcEpic": 10,
+    "BookToWcLegendary": 4,
+    "BookToWcRare": 50,
+    "DiamondReward": null,
+    "ExpToNextLevel": 450,
+    "GoldCoinConversion": 8000,
+    "LevelUpChest": "LevelUpChest_KL15",
+    "Name": "15",
+    "OriginalExpToNextLevel": 0,
+    "SummonerLevel": 7,
+    "TowerLevel": 7,
+    "TroopLevel": 7
+   }
+  },
+  "16": {
+   "index": 15,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 400,
+    "BookToWcCommon": 200,
+    "BookToWcEpic": 10,
+    "BookToWcLegendary": 4,
+    "BookToWcRare": 50,
+    "DiamondReward": null,
+    "ExpToNextLevel": 550,
+    "GoldCoinConversion": 8000,
+    "LevelUpChest": "LevelUpChest_KL16",
+    "Name": "16",
+    "OriginalExpToNextLevel": 0,
+    "SummonerLevel": 7,
+    "TowerLevel": 7,
+    "TroopLevel": 7
+   }
+  },
+  "17": {
+   "index": 16,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 400,
+    "BookToWcCommon": 200,
+    "BookToWcEpic": 10,
+    "BookToWcLegendary": 4,
+    "BookToWcRare": 50,
+    "DiamondReward": null,
+    "ExpToNextLevel": 650,
+    "GoldCoinConversion": 8000,
+    "LevelUpChest": "LevelUpChest_KL17",
+    "Name": "17",
+    "OriginalExpToNextLevel": 0,
+    "SummonerLevel": 7,
+    "TowerLevel": 7,
+    "TroopLevel": 7
+   }
+  },
+  "18": {
+   "index": 17,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 400,
+    "BookToWcCommon": 400,
+    "BookToWcEpic": 10,
+    "BookToWcLegendary": 4,
+    "BookToWcRare": 100,
+    "DiamondReward": null,
+    "ExpToNextLevel": 800,
+    "GoldCoinConversion": 8000,
+    "LevelUpChest": "LevelUpChest_KL18",
+    "Name": "18",
+    "OriginalExpToNextLevel": 0,
+    "SummonerLevel": 8,
+    "TowerLevel": 8,
+    "TroopLevel": 8
+   }
+  },
+  "19": {
+   "index": 18,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 400,
+    "BookToWcCommon": 400,
+    "BookToWcEpic": 10,
+    "BookToWcLegendary": 4,
+    "BookToWcRare": 100,
+    "DiamondReward": null,
+    "ExpToNextLevel": 1200,
+    "GoldCoinConversion": 8000,
+    "LevelUpChest": "LevelUpChest_KL19",
+    "Name": "19",
+    "OriginalExpToNextLevel": 0,
+    "SummonerLevel": 8,
+    "TowerLevel": 8,
+    "TroopLevel": 8
+   }
+  },
+  "20": {
+   "index": 19,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 400,
+    "BookToWcCommon": 400,
+    "BookToWcEpic": 10,
+    "BookToWcLegendary": 4,
+    "BookToWcRare": 100,
+    "DiamondReward": null,
+    "ExpToNextLevel": 1400,
+    "GoldCoinConversion": 8000,
+    "LevelUpChest": "LevelUpChest_KL20",
+    "Name": "20",
+    "OriginalExpToNextLevel": 0,
+    "SummonerLevel": 8,
+    "TowerLevel": 8,
+    "TroopLevel": 8
+   }
+  },
+  "21": {
+   "index": 20,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 400,
+    "BookToWcCommon": 400,
+    "BookToWcEpic": 10,
+    "BookToWcLegendary": 4,
+    "BookToWcRare": 100,
+    "DiamondReward": null,
+    "ExpToNextLevel": 1600,
+    "GoldCoinConversion": 8000,
+    "LevelUpChest": "LevelUpChest_KL21",
+    "Name": "21",
+    "OriginalExpToNextLevel": 0,
+    "SummonerLevel": 8,
+    "TowerLevel": 8,
+    "TroopLevel": 8
+   }
+  },
+  "22": {
+   "index": 21,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 400,
+    "BookToWcCommon": 800,
+    "BookToWcEpic": 20,
+    "BookToWcLegendary": 4,
+    "BookToWcRare": 200,
+    "DiamondReward": null,
+    "ExpToNextLevel": 2000,
+    "GoldCoinConversion": 8000,
+    "LevelUpChest": "LevelUpChest_KL22",
+    "Name": "22",
+    "OriginalExpToNextLevel": 0,
+    "SummonerLevel": 9,
+    "TowerLevel": 9,
+    "TroopLevel": 9
+   }
+  },
+  "23": {
+   "index": 22,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 400,
+    "BookToWcCommon": 800,
+    "BookToWcEpic": 20,
+    "BookToWcLegendary": 4,
+    "BookToWcRare": 200,
+    "DiamondReward": null,
+    "ExpToNextLevel": 2300,
+    "GoldCoinConversion": 8000,
+    "LevelUpChest": "LevelUpChest_KL23",
+    "Name": "23",
+    "OriginalExpToNextLevel": 0,
+    "SummonerLevel": 9,
+    "TowerLevel": 9,
+    "TroopLevel": 9
+   }
+  },
+  "24": {
+   "index": 23,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 400,
+    "BookToWcCommon": 800,
+    "BookToWcEpic": 20,
+    "BookToWcLegendary": 4,
+    "BookToWcRare": 200,
+    "DiamondReward": null,
+    "ExpToNextLevel": 2700,
+    "GoldCoinConversion": 8000,
+    "LevelUpChest": "LevelUpChest_KL24",
+    "Name": "24",
+    "OriginalExpToNextLevel": 0,
+    "SummonerLevel": 9,
+    "TowerLevel": 9,
+    "TroopLevel": 9
+   }
+  },
+  "25": {
+   "index": 24,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 400,
+    "BookToWcCommon": 800,
+    "BookToWcEpic": 20,
+    "BookToWcLegendary": 4,
+    "BookToWcRare": 200,
+    "DiamondReward": null,
+    "ExpToNextLevel": 3000,
+    "GoldCoinConversion": 8000,
+    "LevelUpChest": "LevelUpChest_KL25",
+    "Name": "25",
+    "OriginalExpToNextLevel": 0,
+    "SummonerLevel": 9,
+    "TowerLevel": 9,
+    "TroopLevel": 9
+   }
+  },
+  "26": {
+   "index": 25,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 400,
+    "BookToWcCommon": 1000,
+    "BookToWcEpic": 30,
+    "BookToWcLegendary": 4,
+    "BookToWcRare": 300,
+    "DiamondReward": null,
+    "ExpToNextLevel": 4000,
+    "GoldCoinConversion": 15000,
+    "LevelUpChest": "LevelUpChest_KL26",
+    "Name": "26",
+    "OriginalExpToNextLevel": 0,
+    "SummonerLevel": 10,
+    "TowerLevel": 10,
+    "TroopLevel": 10
+   }
+  },
+  "27": {
+   "index": 26,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 400,
+    "BookToWcCommon": 1000,
+    "BookToWcEpic": 30,
+    "BookToWcLegendary": 4,
+    "BookToWcRare": 300,
+    "DiamondReward": null,
+    "ExpToNextLevel": 4600,
+    "GoldCoinConversion": 15000,
+    "LevelUpChest": "LevelUpChest_KL27",
+    "Name": "27",
+    "OriginalExpToNextLevel": 0,
+    "SummonerLevel": 10,
+    "TowerLevel": 10,
+    "TroopLevel": 10
+   }
+  },
+  "28": {
+   "index": 27,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 400,
+    "BookToWcCommon": 1000,
+    "BookToWcEpic": 30,
+    "BookToWcLegendary": 4,
+    "BookToWcRare": 300,
+    "DiamondReward": null,
+    "ExpToNextLevel": 5400,
+    "GoldCoinConversion": 15000,
+    "LevelUpChest": "LevelUpChest_KL28",
+    "Name": "28",
+    "OriginalExpToNextLevel": 0,
+    "SummonerLevel": 10,
+    "TowerLevel": 10,
+    "TroopLevel": 10
+   }
+  },
+  "29": {
+   "index": 28,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 400,
+    "BookToWcCommon": 1000,
+    "BookToWcEpic": 30,
+    "BookToWcLegendary": 4,
+    "BookToWcRare": 300,
+    "DiamondReward": null,
+    "ExpToNextLevel": 6000,
+    "GoldCoinConversion": 15000,
+    "LevelUpChest": "LevelUpChest_KL29",
+    "Name": "29",
+    "OriginalExpToNextLevel": 0,
+    "SummonerLevel": 10,
+    "TowerLevel": 10,
+    "TroopLevel": 10
+   }
+  },
+  "30": {
+   "index": 29,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 800,
+    "BookToWcCommon": 1500,
+    "BookToWcEpic": 50,
+    "BookToWcLegendary": 6,
+    "BookToWcRare": 400,
+    "DiamondReward": null,
+    "ExpToNextLevel": 7000,
+    "GoldCoinConversion": 25000,
+    "LevelUpChest": "LevelUpChest_KL30",
+    "Name": "30",
+    "OriginalExpToNextLevel": 0,
+    "SummonerLevel": 11,
+    "TowerLevel": 11,
+    "TroopLevel": 11
+   }
+  },
+  "31": {
+   "index": 30,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 800,
+    "BookToWcCommon": 1500,
+    "BookToWcEpic": 50,
+    "BookToWcLegendary": 6,
+    "BookToWcRare": 400,
+    "DiamondReward": null,
+    "ExpToNextLevel": 8000,
+    "GoldCoinConversion": 25000,
+    "LevelUpChest": "LevelUpChest_KL31",
+    "Name": "31",
+    "OriginalExpToNextLevel": 0,
+    "SummonerLevel": 11,
+    "TowerLevel": 11,
+    "TroopLevel": 11
+   }
+  },
+  "32": {
+   "index": 31,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 800,
+    "BookToWcCommon": 1500,
+    "BookToWcEpic": 50,
+    "BookToWcLegendary": 6,
+    "BookToWcRare": 400,
+    "DiamondReward": null,
+    "ExpToNextLevel": 9000,
+    "GoldCoinConversion": 25000,
+    "LevelUpChest": "LevelUpChest_KL32",
+    "Name": "32",
+    "OriginalExpToNextLevel": 0,
+    "SummonerLevel": 11,
+    "TowerLevel": 11,
+    "TroopLevel": 11
+   }
+  },
+  "33": {
+   "index": 32,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 800,
+    "BookToWcCommon": 1500,
+    "BookToWcEpic": 50,
+    "BookToWcLegendary": 6,
+    "BookToWcRare": 400,
+    "DiamondReward": null,
+    "ExpToNextLevel": 11000,
+    "GoldCoinConversion": 25000,
+    "LevelUpChest": "LevelUpChest_KL33",
+    "Name": "33",
+    "OriginalExpToNextLevel": 0,
+    "SummonerLevel": 11,
+    "TowerLevel": 11,
+    "TroopLevel": 11
+   }
+  },
+  "34": {
+   "index": 33,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 2000,
+    "BookToWcCommon": 2500,
+    "BookToWcEpic": 70,
+    "BookToWcLegendary": 9,
+    "BookToWcRare": 550,
+    "DiamondReward": null,
+    "ExpToNextLevel": 12500,
+    "GoldCoinConversion": 40000,
+    "LevelUpChest": "LevelUpChest_KL34",
+    "Name": "34",
+    "OriginalExpToNextLevel": 0,
+    "SummonerLevel": 12,
+    "TowerLevel": 12,
+    "TroopLevel": 12
+   }
+  },
+  "35": {
+   "index": 34,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 2000,
+    "BookToWcCommon": 2500,
+    "BookToWcEpic": 70,
+    "BookToWcLegendary": 9,
+    "BookToWcRare": 550,
+    "DiamondReward": null,
+    "ExpToNextLevel": 12500,
+    "GoldCoinConversion": 40000,
+    "LevelUpChest": "LevelUpChest_KL35",
+    "Name": "35",
+    "OriginalExpToNextLevel": 0,
+    "SummonerLevel": 12,
+    "TowerLevel": 12,
+    "TroopLevel": 12
+   }
+  },
+  "36": {
+   "index": 35,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 2000,
+    "BookToWcCommon": 2500,
+    "BookToWcEpic": 70,
+    "BookToWcLegendary": 9,
+    "BookToWcRare": 550,
+    "DiamondReward": null,
+    "ExpToNextLevel": 12500,
+    "GoldCoinConversion": 40000,
+    "LevelUpChest": "LevelUpChest_KL36",
+    "Name": "36",
+    "OriginalExpToNextLevel": 0,
+    "SummonerLevel": 12,
+    "TowerLevel": 12,
+    "TroopLevel": 12
+   }
+  },
+  "37": {
+   "index": 36,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 2000,
+    "BookToWcCommon": 2500,
+    "BookToWcEpic": 70,
+    "BookToWcLegendary": 9,
+    "BookToWcRare": 550,
+    "DiamondReward": null,
+    "ExpToNextLevel": 12500,
+    "GoldCoinConversion": 40000,
+    "LevelUpChest": "LevelUpChest_KL37",
+    "Name": "37",
+    "OriginalExpToNextLevel": 0,
+    "SummonerLevel": 12,
+    "TowerLevel": 12,
+    "TroopLevel": 12
+   }
+  },
+  "38": {
+   "index": 37,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 3200,
+    "BookToWcCommon": 3500,
+    "BookToWcEpic": 100,
+    "BookToWcLegendary": 12,
+    "BookToWcRare": 750,
+    "DiamondReward": null,
+    "ExpToNextLevel": 15000,
+    "GoldCoinConversion": 60000,
+    "LevelUpChest": "LevelUpChest_KL38",
+    "Name": "38",
+    "OriginalExpToNextLevel": 0,
+    "SummonerLevel": 13,
+    "TowerLevel": 13,
+    "TroopLevel": 13
+   }
+  },
+  "39": {
+   "index": 38,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 3200,
+    "BookToWcCommon": 3500,
+    "BookToWcEpic": 100,
+    "BookToWcLegendary": 12,
+    "BookToWcRare": 750,
+    "DiamondReward": null,
+    "ExpToNextLevel": 18000,
+    "GoldCoinConversion": 60000,
+    "LevelUpChest": "LevelUpChest_KL39",
+    "Name": "39",
+    "OriginalExpToNextLevel": 0,
+    "SummonerLevel": 13,
+    "TowerLevel": 13,
+    "TroopLevel": 13
+   }
+  },
+  "40": {
+   "index": 39,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 3200,
+    "BookToWcCommon": 3500,
+    "BookToWcEpic": 100,
+    "BookToWcLegendary": 12,
+    "BookToWcRare": 750,
+    "DiamondReward": null,
+    "ExpToNextLevel": 22000,
+    "GoldCoinConversion": 60000,
+    "LevelUpChest": "LevelUpChest_KL40",
+    "Name": "40",
+    "OriginalExpToNextLevel": 0,
+    "SummonerLevel": 13,
+    "TowerLevel": 13,
+    "TroopLevel": 13
+   }
+  },
+  "41": {
+   "index": 40,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 3200,
+    "BookToWcCommon": 3500,
+    "BookToWcEpic": 100,
+    "BookToWcLegendary": 12,
+    "BookToWcRare": 750,
+    "DiamondReward": null,
+    "ExpToNextLevel": 25000,
+    "GoldCoinConversion": 60000,
+    "LevelUpChest": "LevelUpChest_KL41",
+    "Name": "41",
+    "OriginalExpToNextLevel": 0,
+    "SummonerLevel": 13,
+    "TowerLevel": 13,
+    "TroopLevel": 13
+   }
+  },
+  "42": {
+   "index": 41,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 4400,
+    "BookToWcCommon": 5500,
+    "BookToWcEpic": 130,
+    "BookToWcLegendary": 14,
+    "BookToWcRare": 1000,
+    "DiamondReward": null,
+    "ExpToNextLevel": 25000,
+    "GoldCoinConversion": 90000,
+    "LevelUpChest": "LevelUpChest_KL42",
+    "Name": "42",
+    "OriginalExpToNextLevel": 0,
+    "SummonerLevel": 14,
+    "TowerLevel": 14,
+    "TroopLevel": 14
+   }
+  },
+  "43": {
+   "index": 42,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 4400,
+    "BookToWcCommon": 5500,
+    "BookToWcEpic": 130,
+    "BookToWcLegendary": 14,
+    "BookToWcRare": 1000,
+    "DiamondReward": null,
+    "ExpToNextLevel": 25000,
+    "GoldCoinConversion": 90000,
+    "LevelUpChest": "LevelUpChest_KL43",
+    "Name": "43",
+    "OriginalExpToNextLevel": 0,
+    "SummonerLevel": 14,
+    "TowerLevel": 14,
+    "TroopLevel": 14
+   }
+  },
+  "44": {
+   "index": 43,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 4400,
+    "BookToWcCommon": 5500,
+    "BookToWcEpic": 130,
+    "BookToWcLegendary": 14,
+    "BookToWcRare": 1000,
+    "DiamondReward": null,
+    "ExpToNextLevel": 25000,
+    "GoldCoinConversion": 90000,
+    "LevelUpChest": "LevelUpChest_KL44",
+    "Name": "44",
+    "OriginalExpToNextLevel": 0,
+    "SummonerLevel": 14,
+    "TowerLevel": 14,
+    "TroopLevel": 14
+   }
+  },
+  "45": {
+   "index": 44,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 4400,
+    "BookToWcCommon": 5500,
+    "BookToWcEpic": 130,
+    "BookToWcLegendary": 14,
+    "BookToWcRare": 1000,
+    "DiamondReward": null,
+    "ExpToNextLevel": 25000,
+    "GoldCoinConversion": 90000,
+    "LevelUpChest": "LevelUpChest_KL45",
+    "Name": "45",
+    "OriginalExpToNextLevel": 0,
+    "SummonerLevel": 14,
+    "TowerLevel": 14,
+    "TroopLevel": 14
+   }
+  },
+  "46": {
+   "index": 45,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 4400,
+    "BookToWcCommon": 5500,
+    "BookToWcEpic": 130,
+    "BookToWcLegendary": 14,
+    "BookToWcRare": 1000,
+    "DiamondReward": null,
+    "ExpToNextLevel": 25000,
+    "GoldCoinConversion": 90000,
+    "LevelUpChest": "LevelUpChest_KL46",
+    "Name": "46",
+    "OriginalExpToNextLevel": 0,
+    "SummonerLevel": 14,
+    "TowerLevel": 14,
+    "TroopLevel": 14
+   }
+  },
+  "47": {
+   "index": 46,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 4400,
+    "BookToWcCommon": 5500,
+    "BookToWcEpic": 130,
+    "BookToWcLegendary": 14,
+    "BookToWcRare": 1000,
+    "DiamondReward": null,
+    "ExpToNextLevel": 25000,
+    "GoldCoinConversion": 90000,
+    "LevelUpChest": "LevelUpChest_KL47",
+    "Name": "47",
+    "OriginalExpToNextLevel": 0,
+    "SummonerLevel": 14,
+    "TowerLevel": 14,
+    "TroopLevel": 14
+   }
+  },
+  "48": {
+   "index": 47,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 4400,
+    "BookToWcCommon": 5500,
+    "BookToWcEpic": 130,
+    "BookToWcLegendary": 14,
+    "BookToWcRare": 1000,
+    "DiamondReward": null,
+    "ExpToNextLevel": 25000,
+    "GoldCoinConversion": 90000,
+    "LevelUpChest": "LevelUpChest_KL48",
+    "Name": "48",
+    "OriginalExpToNextLevel": 0,
+    "SummonerLevel": 14,
+    "TowerLevel": 14,
+    "TroopLevel": 14
+   }
+  },
+  "49": {
+   "index": 48,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 4400,
+    "BookToWcCommon": 5500,
+    "BookToWcEpic": 130,
+    "BookToWcLegendary": 14,
+    "BookToWcRare": 1000,
+    "DiamondReward": null,
+    "ExpToNextLevel": 25000,
+    "GoldCoinConversion": 90000,
+    "LevelUpChest": "LevelUpChest_KL49",
+    "Name": "49",
+    "OriginalExpToNextLevel": 0,
+    "SummonerLevel": 14,
+    "TowerLevel": 14,
+    "TroopLevel": 14
+   }
+  },
+  "50": {
+   "index": 49,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 4400,
+    "BookToWcCommon": 5500,
+    "BookToWcEpic": 130,
+    "BookToWcLegendary": 14,
+    "BookToWcRare": 1000,
+    "DiamondReward": null,
+    "ExpToNextLevel": 25000,
+    "GoldCoinConversion": 90000,
+    "LevelUpChest": "LevelUpChest_KL50",
+    "Name": "50",
+    "OriginalExpToNextLevel": 25000,
+    "SummonerLevel": 14,
+    "TowerLevel": 14,
+    "TroopLevel": 14
+   }
+  },
+  "51": {
+   "index": 50,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 4400,
+    "BookToWcCommon": 5500,
+    "BookToWcEpic": 130,
+    "BookToWcLegendary": 14,
+    "BookToWcRare": 1000,
+    "DiamondReward": null,
+    "ExpToNextLevel": 40000,
+    "GoldCoinConversion": 90000,
+    "LevelUpChest": "LevelUpChest_KL51",
+    "Name": "51",
+    "OriginalExpToNextLevel": 50000,
+    "SummonerLevel": 14,
+    "TowerLevel": 14,
+    "TroopLevel": 14
+   }
+  },
+  "52": {
+   "index": 51,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 4400,
+    "BookToWcCommon": 5500,
+    "BookToWcEpic": 130,
+    "BookToWcLegendary": 14,
+    "BookToWcRare": 1000,
+    "DiamondReward": null,
+    "ExpToNextLevel": 55000,
+    "GoldCoinConversion": 90000,
+    "LevelUpChest": "LevelUpChest_KL52",
+    "Name": "52",
+    "OriginalExpToNextLevel": 75000,
+    "SummonerLevel": 14,
+    "TowerLevel": 14,
+    "TroopLevel": 14
+   }
+  },
+  "53": {
+   "index": 52,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 4400,
+    "BookToWcCommon": 5500,
+    "BookToWcEpic": 130,
+    "BookToWcLegendary": 14,
+    "BookToWcRare": 1000,
+    "DiamondReward": null,
+    "ExpToNextLevel": 70000,
+    "GoldCoinConversion": 90000,
+    "LevelUpChest": "LevelUpChest_KL53",
+    "Name": "53",
+    "OriginalExpToNextLevel": 100000,
+    "SummonerLevel": 14,
+    "TowerLevel": 14,
+    "TroopLevel": 14
+   }
+  },
+  "54": {
+   "index": 53,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 6000,
+    "BookToWcCommon": 7500,
+    "BookToWcEpic": 180,
+    "BookToWcLegendary": 20,
+    "BookToWcRare": 1400,
+    "DiamondReward": null,
+    "ExpToNextLevel": 85000,
+    "GoldCoinConversion": 120000,
+    "LevelUpChest": "LevelUpChest_KL54",
+    "Name": "54",
+    "OriginalExpToNextLevel": 125000,
+    "SummonerLevel": 15,
+    "TowerLevel": 15,
+    "TroopLevel": 15
+   }
+  },
+  "55": {
+   "index": 54,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 6000,
+    "BookToWcCommon": 7500,
+    "BookToWcEpic": 180,
+    "BookToWcLegendary": 20,
+    "BookToWcRare": 1400,
+    "DiamondReward": null,
+    "ExpToNextLevel": 100000,
+    "GoldCoinConversion": 120000,
+    "LevelUpChest": "LevelUpChest_KL55",
+    "Name": "55",
+    "OriginalExpToNextLevel": 150000,
+    "SummonerLevel": 15,
+    "TowerLevel": 15,
+    "TroopLevel": 15
+   }
+  },
+  "56": {
+   "index": 55,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 6000,
+    "BookToWcCommon": 7500,
+    "BookToWcEpic": 180,
+    "BookToWcLegendary": 20,
+    "BookToWcRare": 1400,
+    "DiamondReward": null,
+    "ExpToNextLevel": 115000,
+    "GoldCoinConversion": 120000,
+    "LevelUpChest": "LevelUpChest_KL56",
+    "Name": "56",
+    "OriginalExpToNextLevel": 175000,
+    "SummonerLevel": 15,
+    "TowerLevel": 15,
+    "TroopLevel": 15
+   }
+  },
+  "57": {
+   "index": 56,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 6000,
+    "BookToWcCommon": 7500,
+    "BookToWcEpic": 180,
+    "BookToWcLegendary": 20,
+    "BookToWcRare": 1400,
+    "DiamondReward": null,
+    "ExpToNextLevel": 130000,
+    "GoldCoinConversion": 120000,
+    "LevelUpChest": "LevelUpChest_KL57",
+    "Name": "57",
+    "OriginalExpToNextLevel": 200000,
+    "SummonerLevel": 15,
+    "TowerLevel": 15,
+    "TroopLevel": 15
+   }
+  },
+  "58": {
+   "index": 57,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 6000,
+    "BookToWcCommon": 7500,
+    "BookToWcEpic": 180,
+    "BookToWcLegendary": 20,
+    "BookToWcRare": 1400,
+    "DiamondReward": null,
+    "ExpToNextLevel": 145000,
+    "GoldCoinConversion": 120000,
+    "LevelUpChest": "LevelUpChest_KL58",
+    "Name": "58",
+    "OriginalExpToNextLevel": 225000,
+    "SummonerLevel": 15,
+    "TowerLevel": 15,
+    "TroopLevel": 15
+   }
+  },
+  "59": {
+   "index": 58,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 6000,
+    "BookToWcCommon": 7500,
+    "BookToWcEpic": 180,
+    "BookToWcLegendary": 20,
+    "BookToWcRare": 1400,
+    "DiamondReward": null,
+    "ExpToNextLevel": 160000,
+    "GoldCoinConversion": 120000,
+    "LevelUpChest": "LevelUpChest_KL59",
+    "Name": "59",
+    "OriginalExpToNextLevel": 250000,
+    "SummonerLevel": 15,
+    "TowerLevel": 15,
+    "TroopLevel": 15
+   }
+  },
+  "60": {
+   "index": 59,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 6000,
+    "BookToWcCommon": 7500,
+    "BookToWcEpic": 180,
+    "BookToWcLegendary": 20,
+    "BookToWcRare": 1400,
+    "DiamondReward": null,
+    "ExpToNextLevel": 180000,
+    "GoldCoinConversion": 120000,
+    "LevelUpChest": "LevelUpChest_KL60",
+    "Name": "60",
+    "OriginalExpToNextLevel": 275000,
+    "SummonerLevel": 15,
+    "TowerLevel": 15,
+    "TroopLevel": 15
+   }
+  },
+  "61": {
+   "index": 60,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 6000,
+    "BookToWcCommon": 7500,
+    "BookToWcEpic": 180,
+    "BookToWcLegendary": 20,
+    "BookToWcRare": 1400,
+    "DiamondReward": null,
+    "ExpToNextLevel": 200000,
+    "GoldCoinConversion": 120000,
+    "LevelUpChest": "LevelUpChest_KL61",
+    "Name": "61",
+    "OriginalExpToNextLevel": 300000,
+    "SummonerLevel": 15,
+    "TowerLevel": 15,
+    "TroopLevel": 15
+   }
+  },
+  "62": {
+   "index": 61,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 6000,
+    "BookToWcCommon": 7500,
+    "BookToWcEpic": 180,
+    "BookToWcLegendary": 20,
+    "BookToWcRare": 1400,
+    "DiamondReward": null,
+    "ExpToNextLevel": 220000,
+    "GoldCoinConversion": 120000,
+    "LevelUpChest": "LevelUpChest_KL62",
+    "Name": "62",
+    "OriginalExpToNextLevel": 325000,
+    "SummonerLevel": 15,
+    "TowerLevel": 15,
+    "TroopLevel": 15
+   }
+  },
+  "63": {
+   "index": 62,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 6000,
+    "BookToWcCommon": 7500,
+    "BookToWcEpic": 180,
+    "BookToWcLegendary": 20,
+    "BookToWcRare": 1400,
+    "DiamondReward": null,
+    "ExpToNextLevel": 240000,
+    "GoldCoinConversion": 120000,
+    "LevelUpChest": "LevelUpChest_KL63",
+    "Name": "63",
+    "OriginalExpToNextLevel": 350000,
+    "SummonerLevel": 15,
+    "TowerLevel": 15,
+    "TroopLevel": 15
+   }
+  },
+  "64": {
+   "index": 63,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 6000,
+    "BookToWcCommon": 7500,
+    "BookToWcEpic": 180,
+    "BookToWcLegendary": 20,
+    "BookToWcRare": 1400,
+    "DiamondReward": null,
+    "ExpToNextLevel": 260000,
+    "GoldCoinConversion": 120000,
+    "LevelUpChest": "LevelUpChest_KL64",
+    "Name": "64",
+    "OriginalExpToNextLevel": 375000,
+    "SummonerLevel": 15,
+    "TowerLevel": 15,
+    "TroopLevel": 15
+   }
+  },
+  "65": {
+   "index": 64,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 6000,
+    "BookToWcCommon": 7500,
+    "BookToWcEpic": 180,
+    "BookToWcLegendary": 20,
+    "BookToWcRare": 1400,
+    "DiamondReward": null,
+    "ExpToNextLevel": 280000,
+    "GoldCoinConversion": 120000,
+    "LevelUpChest": "LevelUpChest_KL65",
+    "Name": "65",
+    "OriginalExpToNextLevel": 400000,
+    "SummonerLevel": 15,
+    "TowerLevel": 15,
+    "TroopLevel": 15
+   }
+  },
+  "66": {
+   "index": 65,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 6000,
+    "BookToWcCommon": 7500,
+    "BookToWcEpic": 180,
+    "BookToWcLegendary": 20,
+    "BookToWcRare": 1400,
+    "DiamondReward": null,
+    "ExpToNextLevel": 300000,
+    "GoldCoinConversion": 120000,
+    "LevelUpChest": "LevelUpChest_KL66",
+    "Name": "66",
+    "OriginalExpToNextLevel": 425000,
+    "SummonerLevel": 15,
+    "TowerLevel": 15,
+    "TroopLevel": 15
+   }
+  },
+  "67": {
+   "index": 66,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 6000,
+    "BookToWcCommon": 7500,
+    "BookToWcEpic": 180,
+    "BookToWcLegendary": 20,
+    "BookToWcRare": 1400,
+    "DiamondReward": null,
+    "ExpToNextLevel": 320000,
+    "GoldCoinConversion": 120000,
+    "LevelUpChest": "LevelUpChest_KL67",
+    "Name": "67",
+    "OriginalExpToNextLevel": 450000,
+    "SummonerLevel": 15,
+    "TowerLevel": 15,
+    "TroopLevel": 15
+   }
+  },
+  "68": {
+   "index": 67,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 6000,
+    "BookToWcCommon": 7500,
+    "BookToWcEpic": 180,
+    "BookToWcLegendary": 20,
+    "BookToWcRare": 1400,
+    "DiamondReward": null,
+    "ExpToNextLevel": 340000,
+    "GoldCoinConversion": 120000,
+    "LevelUpChest": "LevelUpChest_KL68",
+    "Name": "68",
+    "OriginalExpToNextLevel": 475000,
+    "SummonerLevel": 15,
+    "TowerLevel": 15,
+    "TroopLevel": 15
+   }
+  },
+  "69": {
+   "index": 68,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 6000,
+    "BookToWcCommon": 7500,
+    "BookToWcEpic": 180,
+    "BookToWcLegendary": 20,
+    "BookToWcRare": 1400,
+    "DiamondReward": null,
+    "ExpToNextLevel": 360000,
+    "GoldCoinConversion": 120000,
+    "LevelUpChest": "LevelUpChest_KL69",
+    "Name": "69",
+    "OriginalExpToNextLevel": 500000,
+    "SummonerLevel": 15,
+    "TowerLevel": 15,
+    "TroopLevel": 15
+   }
+  },
+  "70": {
+   "index": 69,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 6000,
+    "BookToWcCommon": 7500,
+    "BookToWcEpic": 180,
+    "BookToWcLegendary": 20,
+    "BookToWcRare": 1400,
+    "DiamondReward": null,
+    "ExpToNextLevel": 390000,
+    "GoldCoinConversion": 120000,
+    "LevelUpChest": "LevelUpChest_KL70",
+    "Name": "70",
+    "OriginalExpToNextLevel": 0,
+    "SummonerLevel": 15,
+    "TowerLevel": 15,
+    "TroopLevel": 15
+   }
+  },
+  "71": {
+   "index": 70,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 6000,
+    "BookToWcCommon": 7500,
+    "BookToWcEpic": 180,
+    "BookToWcLegendary": 20,
+    "BookToWcRare": 1400,
+    "DiamondReward": null,
+    "ExpToNextLevel": 420000,
+    "GoldCoinConversion": 120000,
+    "LevelUpChest": "LevelUpChest_KL71",
+    "Name": "71",
+    "OriginalExpToNextLevel": 0,
+    "SummonerLevel": 15,
+    "TowerLevel": 15,
+    "TroopLevel": 15
+   }
+  },
+  "72": {
+   "index": 71,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 6000,
+    "BookToWcCommon": 7500,
+    "BookToWcEpic": 180,
+    "BookToWcLegendary": 20,
+    "BookToWcRare": 1400,
+    "DiamondReward": null,
+    "ExpToNextLevel": 450000,
+    "GoldCoinConversion": 120000,
+    "LevelUpChest": "LevelUpChest_KL72",
+    "Name": "72",
+    "OriginalExpToNextLevel": 0,
+    "SummonerLevel": 15,
+    "TowerLevel": 15,
+    "TroopLevel": 15
+   }
+  },
+  "73": {
+   "index": 72,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 6000,
+    "BookToWcCommon": 7500,
+    "BookToWcEpic": 180,
+    "BookToWcLegendary": 20,
+    "BookToWcRare": 1400,
+    "DiamondReward": null,
+    "ExpToNextLevel": 550000,
+    "GoldCoinConversion": 120000,
+    "LevelUpChest": "LevelUpChest_KL73",
+    "Name": "73",
+    "OriginalExpToNextLevel": 0,
+    "SummonerLevel": 15,
+    "TowerLevel": 15,
+    "TroopLevel": 15
+   }
+  },
+  "74": {
+   "index": 73,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 6000,
+    "BookToWcCommon": 7500,
+    "BookToWcEpic": 180,
+    "BookToWcLegendary": 20,
+    "BookToWcRare": 1400,
+    "DiamondReward": null,
+    "ExpToNextLevel": 600000,
+    "GoldCoinConversion": 120000,
+    "LevelUpChest": "LevelUpChest_KL74",
+    "Name": "74",
+    "OriginalExpToNextLevel": 0,
+    "SummonerLevel": 15,
+    "TowerLevel": 15,
+    "TroopLevel": 15
+   }
+  },
+  "75": {
+   "index": 74,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 6000,
+    "BookToWcCommon": 7500,
+    "BookToWcEpic": 180,
+    "BookToWcLegendary": 20,
+    "BookToWcRare": 1400,
+    "DiamondReward": null,
+    "ExpToNextLevel": 700000,
+    "GoldCoinConversion": 120000,
+    "LevelUpChest": "LevelUpChest_KL75",
+    "Name": "75",
+    "OriginalExpToNextLevel": 0,
+    "SummonerLevel": 16,
+    "TowerLevel": 16,
+    "TroopLevel": 16
+   }
+  },
+  "76": {
+   "index": 75,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 6000,
+    "BookToWcCommon": 7500,
+    "BookToWcEpic": 180,
+    "BookToWcLegendary": 20,
+    "BookToWcRare": 1400,
+    "DiamondReward": null,
+    "ExpToNextLevel": 800000,
+    "GoldCoinConversion": 120000,
+    "LevelUpChest": "LevelUpChest_KL76",
+    "Name": "76",
+    "OriginalExpToNextLevel": 0,
+    "SummonerLevel": 16,
+    "TowerLevel": 16,
+    "TroopLevel": 16
+   }
+  },
+  "77": {
+   "index": 76,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 6000,
+    "BookToWcCommon": 7500,
+    "BookToWcEpic": 180,
+    "BookToWcLegendary": 20,
+    "BookToWcRare": 1400,
+    "DiamondReward": null,
+    "ExpToNextLevel": 900000,
+    "GoldCoinConversion": 120000,
+    "LevelUpChest": "LevelUpChest_KL77",
+    "Name": "77",
+    "OriginalExpToNextLevel": 0,
+    "SummonerLevel": 16,
+    "TowerLevel": 16,
+    "TroopLevel": 16
+   }
+  },
+  "78": {
+   "index": 77,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 6000,
+    "BookToWcCommon": 7500,
+    "BookToWcEpic": 180,
+    "BookToWcLegendary": 20,
+    "BookToWcRare": 1400,
+    "DiamondReward": null,
+    "ExpToNextLevel": 1000000,
+    "GoldCoinConversion": 120000,
+    "LevelUpChest": "LevelUpChest_KL78",
+    "Name": "78",
+    "OriginalExpToNextLevel": 0,
+    "SummonerLevel": 16,
+    "TowerLevel": 16,
+    "TroopLevel": 16
+   }
+  },
+  "79": {
+   "index": 78,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 6000,
+    "BookToWcCommon": 7500,
+    "BookToWcEpic": 180,
+    "BookToWcLegendary": 20,
+    "BookToWcRare": 1400,
+    "DiamondReward": null,
+    "ExpToNextLevel": 1100000,
+    "GoldCoinConversion": 120000,
+    "LevelUpChest": "LevelUpChest_KL79",
+    "Name": "79",
+    "OriginalExpToNextLevel": 0,
+    "SummonerLevel": 16,
+    "TowerLevel": 16,
+    "TroopLevel": 16
+   }
+  },
+  "80": {
+   "index": 79,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 6000,
+    "BookToWcCommon": 7500,
+    "BookToWcEpic": 180,
+    "BookToWcLegendary": 20,
+    "BookToWcRare": 1400,
+    "DiamondReward": null,
+    "ExpToNextLevel": 1200000,
+    "GoldCoinConversion": 120000,
+    "LevelUpChest": "LevelUpChest_KL80",
+    "Name": "80",
+    "OriginalExpToNextLevel": 0,
+    "SummonerLevel": 16,
+    "TowerLevel": 16,
+    "TroopLevel": 16
+   }
+  },
+  "81": {
+   "index": 80,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 6000,
+    "BookToWcCommon": 7500,
+    "BookToWcEpic": 180,
+    "BookToWcLegendary": 20,
+    "BookToWcRare": 1400,
+    "DiamondReward": null,
+    "ExpToNextLevel": 1300000,
+    "GoldCoinConversion": 120000,
+    "LevelUpChest": "LevelUpChest_KL81",
+    "Name": "81",
+    "OriginalExpToNextLevel": 0,
+    "SummonerLevel": 16,
+    "TowerLevel": 16,
+    "TroopLevel": 16
+   }
+  },
+  "82": {
+   "index": 81,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 6000,
+    "BookToWcCommon": 7500,
+    "BookToWcEpic": 180,
+    "BookToWcLegendary": 20,
+    "BookToWcRare": 1400,
+    "DiamondReward": null,
+    "ExpToNextLevel": 1400000,
+    "GoldCoinConversion": 120000,
+    "LevelUpChest": "LevelUpChest_KL82",
+    "Name": "82",
+    "OriginalExpToNextLevel": 0,
+    "SummonerLevel": 16,
+    "TowerLevel": 16,
+    "TroopLevel": 16
+   }
+  },
+  "83": {
+   "index": 82,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 6000,
+    "BookToWcCommon": 7500,
+    "BookToWcEpic": 180,
+    "BookToWcLegendary": 20,
+    "BookToWcRare": 1400,
+    "DiamondReward": null,
+    "ExpToNextLevel": 1500000,
+    "GoldCoinConversion": 120000,
+    "LevelUpChest": "LevelUpChest_KL83",
+    "Name": "83",
+    "OriginalExpToNextLevel": 0,
+    "SummonerLevel": 16,
+    "TowerLevel": 16,
+    "TroopLevel": 16
+   }
+  },
+  "84": {
+   "index": 83,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 6000,
+    "BookToWcCommon": 7500,
+    "BookToWcEpic": 180,
+    "BookToWcLegendary": 20,
+    "BookToWcRare": 1400,
+    "DiamondReward": null,
+    "ExpToNextLevel": 1600000,
+    "GoldCoinConversion": 120000,
+    "LevelUpChest": "LevelUpChest_KL84",
+    "Name": "84",
+    "OriginalExpToNextLevel": 0,
+    "SummonerLevel": 16,
+    "TowerLevel": 16,
+    "TroopLevel": 16
+   }
+  },
+  "85": {
+   "index": 84,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 6000,
+    "BookToWcCommon": 7500,
+    "BookToWcEpic": 180,
+    "BookToWcLegendary": 20,
+    "BookToWcRare": 1400,
+    "DiamondReward": null,
+    "ExpToNextLevel": 1700000,
+    "GoldCoinConversion": 120000,
+    "LevelUpChest": "LevelUpChest_KL85",
+    "Name": "85",
+    "OriginalExpToNextLevel": 0,
+    "SummonerLevel": 16,
+    "TowerLevel": 16,
+    "TroopLevel": 16
+   }
+  },
+  "86": {
+   "index": 85,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 6000,
+    "BookToWcCommon": 7500,
+    "BookToWcEpic": 180,
+    "BookToWcLegendary": 20,
+    "BookToWcRare": 1400,
+    "DiamondReward": null,
+    "ExpToNextLevel": 1800000,
+    "GoldCoinConversion": 120000,
+    "LevelUpChest": "LevelUpChest_KL86",
+    "Name": "86",
+    "OriginalExpToNextLevel": 0,
+    "SummonerLevel": 16,
+    "TowerLevel": 16,
+    "TroopLevel": 16
+   }
+  },
+  "87": {
+   "index": 86,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 6000,
+    "BookToWcCommon": 7500,
+    "BookToWcEpic": 180,
+    "BookToWcLegendary": 20,
+    "BookToWcRare": 1400,
+    "DiamondReward": null,
+    "ExpToNextLevel": 1900000,
+    "GoldCoinConversion": 120000,
+    "LevelUpChest": "LevelUpChest_KL87",
+    "Name": "87",
+    "OriginalExpToNextLevel": 0,
+    "SummonerLevel": 16,
+    "TowerLevel": 16,
+    "TroopLevel": 16
+   }
+  },
+  "88": {
+   "index": 87,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 6000,
+    "BookToWcCommon": 7500,
+    "BookToWcEpic": 180,
+    "BookToWcLegendary": 20,
+    "BookToWcRare": 1400,
+    "DiamondReward": null,
+    "ExpToNextLevel": 2000000,
+    "GoldCoinConversion": 120000,
+    "LevelUpChest": "LevelUpChest_KL88",
+    "Name": "88",
+    "OriginalExpToNextLevel": 0,
+    "SummonerLevel": 16,
+    "TowerLevel": 16,
+    "TroopLevel": 16
+   }
+  },
+  "89": {
+   "index": 88,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 6000,
+    "BookToWcCommon": 7500,
+    "BookToWcEpic": 180,
+    "BookToWcLegendary": 20,
+    "BookToWcRare": 1400,
+    "DiamondReward": null,
+    "ExpToNextLevel": 2100000,
+    "GoldCoinConversion": 120000,
+    "LevelUpChest": "LevelUpChest_KL89",
+    "Name": "89",
+    "OriginalExpToNextLevel": 0,
+    "SummonerLevel": 16,
+    "TowerLevel": 16,
+    "TroopLevel": 16
+   }
+  },
+  "90": {
+   "index": 89,
+   "class": "LogicExpLevelData",
+   "columns": {
+    "BookToWcChampion": 6000,
+    "BookToWcCommon": 7500,
+    "BookToWcEpic": 180,
+    "BookToWcLegendary": 20,
+    "BookToWcRare": 1400,
+    "DiamondReward": null,
+    "ExpToNextLevel": 2200000,
+    "GoldCoinConversion": 120000,
+    "LevelUpChest": "LevelUpChest_KL90",
+    "Name": "90",
+    "OriginalExpToNextLevel": 0,
+    "SummonerLevel": 16,
+    "TowerLevel": 16,
+    "TroopLevel": 16
+   }
+  }
+ }
+}

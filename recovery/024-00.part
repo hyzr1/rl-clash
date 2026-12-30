@@ -1,0 +1,1172 @@
+[
+  {
+    "rank": 1,
+    "usage": 39,
+    "group": "Cycle",
+    "rank2400": 1,
+    "rank2000": 1,
+    "rows": [
+      "BarbLog",
+      "Bats",
+      "Cannon",
+      "IceWizard",
+      "Knight",
+      "Lightning",
+      "MinionGiant",
+      "Skeletons"
+    ],
+    "flags": [
+      0,
+      1,
+      1,
+      2,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "rank": 10,
+    "usage": 44,
+    "group": "Cycle",
+    "rank2400": 10,
+    "rows": [
+      "Archer",
+      "Bats",
+      "GoblinGang",
+      "Knight",
+      "Mortar",
+      "Rocket",
+      "SkeletonKing",
+      "Log"
+    ],
+    "flags": [
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "rank": 5,
+    "usage": 118,
+    "group": "Cycle",
+    "rank2400": 5,
+    "rank2000": 11,
+    "rows": [
+      "ArcherQueen",
+      "Cannon",
+      "Earthquake",
+      "IceSpirits",
+      "RoyalDelivery",
+      "RoyalHogs",
+      "Skeletons",
+      "Log"
+    ],
+    "flags": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "rank": 6,
+    "usage": 16,
+    "group": "Cycle",
+    "rank2400": 6,
+    "rank2000": 9,
+    "rows": [
+      "BombTower",
+      "Bomber",
+      "FireSpirits",
+      "Snowball",
+      "GoblinDrill",
+      "Knight",
+      "Skeletons",
+      "DarkMagic"
+    ],
+    "flags": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      2,
+      0,
+      0
+    ]
+  },
+  {
+    "rank": 106,
+    "group": "Cycle",
+    "rank2000": 6,
+    "rows": [
+      "Balloon",
+      "BarbLog",
+      "BombTower",
+      "Snowball",
+      "IceGolemite",
+      "Miner",
+      "Musketeer",
+      "Skeletons"
+    ],
+    "flags": [
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+    ]
+  },
+  {
+    "rank": 112,
+    "group": "Beatdown",
+    "rank2000": 12,
+    "rows": [
+      "Arrows",
+      "ElixirGolem",
+      "GoblinCurse",
+      "DarkWitch",
+      "SkeletonArmy",
+      "SkeletonKing",
+      "DarkMagic",
+      "Witch"
+    ],
+    "flags": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "rank": 27,
+    "usage": 19,
+    "group": "Beatdown",
+    "rank2400": 27,
+    "rank2000": 18,
+    "rows": [
+      "InfernoDragon",
+      "LavaHound",
+      "MinionGiant",
+      "SkeletonDragons",
+      "Tombstone",
+      "Valkyrie",
+      "DarkMagic",
+      "Zap"
+    ],
+    "flags": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      1
+    ]
+  },
+  {
+    "rank": 8,
+    "usage": 23,
+    "group": "Beatdown",
+    "rank2400": 8,
+    "rows": [
+      "BabyDragon",
+      "BarbLog",
+      "Bomber",
+      "DarkPrince",
+      "Golem",
+      "Lightning",
+      "MegaMinion",
+      "DarkWitch"
+    ],
+    "flags": [
+      1,
+      0,
+      1,
+      2,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "rank": 3,
+    "usage": 16,
+    "group": "Bridge spam",
+    "rank2400": 3,
+    "rank2000": 7,
+    "rows": [
+      "ArcherQueen",
+      "Assassin",
+      "Heal",
+      "MegaKnight",
+      "Rage",
+      "RamRider",
+      "Ghost",
+      "DarkMagic"
+    ],
+    "flags": [
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "rank": 122,
+    "group": "Bridge spam",
+    "rank2000": 22,
+    "rows": [
+      "Assassin",
+      "BattleRam",
+      "DarkPrince",
+      "WitchMother",
+      "Pekka",
+      "Ghost",
+      "DarkMagic",
+      "Zap"
+    ],
+    "flags": [
+      0,
+      1,
+      2,
+      0,
+      1,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "rank": 124,
+    "group": "Cycle",
+    "rank2000": 24,
+    "rows": [
+      "Arrows",
+      "BlowdartGoblin",
+      "GoblinGang",
+      "Goblins",
+      "MightyMiner",
+      "RoyalRecruits",
+      "SkeletonBalloon",
+      "Wallbreakers"
+    ],
+    "flags": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+    ]
+  },
+  {
+    "rank": 14,
+    "usage": 28,
+    "group": "Cycle",
+    "rank2400": 14,
+    "rows": [
+      "BombTower",
+      "GoblinBarrel",
+      "IceSpirits",
+      "Knight",
+      "Princess",
+      "Rocket",
+      "SkeletonArmy",
+      "Log"
+    ],
+    "flags": [
+      0,
+      1,
+      0,
+      2,
+      0,
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "rank": 123,
+    "group": "Cycle",
+    "rank2000": 23,
+    "rows": [
+      "Archer",
+      "ElectroSpirit",
+      "Fireball",
+      "Knight",
+      "Skeletons",
+      "Tesla",
+      "Log",
+      "Xbow"
+    ],
+    "flags": [
+      1,
+      0,
+      0,
+      2,
+      0,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "rank": 130,
+    "group": "Cycle",
+    "rank2000": 30,
+    "rows": [
+      "Cannon",
+      "Fireball",
+      "HogRider",
+      "IceGolemite",
+      "IceSpirits",
+      "Musketeer",
+      "Skeletons",
+      "Log"
+    ],
+    "flags": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      2,
+      1,
+      0
+    ]
+  },
+  {
+    "rank": 7,
+    "usage": 160,
+    "group": "Cycle",
+    "rank2400": 7,
+    "rank2000": 8,
+    "rows": [
+      "ArcherQueen",
+      "BarbLog",
+      "ElectroSpirit",
+      "Fireball",
+      "GoblinHut",
+      "Knight",
+      "RoyalHogs",
+      "Skeletons"
+    ],
+    "flags": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "rank": 19,
+    "usage": 72,
+    "group": "Cycle",
+    "rank2400": 19,
+    "rank2000": 17,
+    "rows": [
+      "BarbLog",
+      "FirespiritHut",
+      "GoblinHut",
+      "Graveyard",
+      "IceWizard",
+      "Knight",
+      "Poison",
+      "Skeletons"
+    ],
+    "flags": [
+      0,
+      1,
+      0,
+      0,
+      2,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "rank": 121,
+    "group": "Beatdown",
+    "rank2000": 21,
+    "rows": [
+      "Arrows",
+      "Bowler",
+      "Giant",
+      "Snowball",
+      "Graveyard",
+      "Musketeer",
+      "DarkWitch",
+      "MiniSparkys"
+    ],
+    "flags": [
+      0,
+      2,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "rank": 24,
+    "usage": 16,
+    "group": "Beatdown",
+    "rank2400": 24,
+    "rows": [
+      "BarbLog",
+      "ElectroSpirit",
+      "Fireball",
+      "Fisherman",
+      "Hunter",
+      "Monk",
+      "RoyalGiant",
+      "Skeletons"
+    ],
+    "flags": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "rank": 23,
+    "usage": 28,
+    "group": "Bridge spam",
+    "rank2400": 23,
+    "rank2000": 14,
+    "rows": [
+      "ArcherQueen",
+      "Arrows",
+      "Assassin",
+      "Barbarians",
+      "BattleRam",
+      "Elixir Collector",
+      "Heal",
+      "Ghost"
+    ],
+    "flags": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "rank": 21,
+    "usage": 27,
+    "group": "Bridge spam",
+    "rank2400": 21,
+    "rows": [
+      "Assassin",
+      "BarbLog",
+      "BarbarianKing",
+      "RamRider",
+      "Ghost",
+      "DarkMagic",
+      "Wizard",
+      "Zap"
+    ],
+    "flags": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+    ]
+  },
+  {
+    "rank": 9,
+    "usage": 46,
+    "group": "Cycle",
+    "rank2400": 9,
+    "rows": [
+      "ArcherQueen",
+      "BabyDragon",
+      "GoblinHut",
+      "IceSpirits",
+      "Lightning",
+      "MegaKnight",
+      "Skeletons",
+      "Log"
+    ],
+    "flags": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "rank": 20,
+    "usage": 21,
+    "group": "Cycle",
+    "rank2400": 20,
+    "rows": [
+      "ArcherQueen",
+      "BarbLog",
+      "FireSpirits",
+      "GoblinHut",
+      "Knight",
+      "MinionGiant",
+      "Skeletons",
+      "DarkMagic"
+    ],
+    "flags": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "rank": 22,
+    "usage": 30,
+    "group": "Cycle",
+    "rank2400": 22,
+    "rows": [
+      "BarbLog",
+      "Fireball",
+      "IceSpirits",
+      "IceWizard",
+      "Knight",
+      "MinionGiant",
+      "Skeletons",
+      "Tesla"
+    ],
+    "flags": [
+      0,
+      0,
+      0,
+      2,
+      1,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "rank": 25,
+    "usage": 24,
+    "group": "Cycle",
+    "rank2400": 25,
+    "rows": [
+      "ArcherQueen",
+      "BombTower",
+      "Earthquake",
+      "FireSpirits",
+      "HogRider",
+      "Monk",
+      "Skeletons",
+      "Log"
+    ],
+    "flags": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "rank": 2,
+    "usage": 27,
+    "group": "Cycle",
+    "rank2400": 2,
+    "rank2000": 4,
+    "rows": [
+      "ArcherQueen",
+      "BombTower",
+      "FireSpirits",
+      "Snowball",
+      "GoblinDrill",
+      "Knight",
+      "Skeletons",
+      "DarkMagic"
+    ],
+    "flags": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "rank": 125,
+    "group": "Cycle",
+    "rank2000": 25,
+    "rows": [
+      "GoblinBarrel",
+      "GoblinGang",
+      "IceSpirits",
+      "InfernoTower",
+      "Knight",
+      "Princess",
+      "Rocket",
+      "Log"
+    ],
+    "flags": [
+      1,
+      0,
+      0,
+      0,
+      2,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "rank": 127,
+    "group": "Cycle",
+    "rank2000": 27,
+    "rows": [
+      "ArcherQueen",
+      "Cannon",
+      "ElectroSpirit",
+      "Fireball",
+      "Knight",
+      "Skeletons",
+      "Log",
+      "Xbow"
+    ],
+    "flags": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "rank": 128,
+    "group": "Beatdown",
+    "rank2000": 28,
+    "rows": [
+      "Barbarians",
+      "ElixirGolem",
+      "GoblinCurse",
+      "Musketeer",
+      "DarkWitch",
+      "Rage",
+      "SkeletonKing",
+      "DarkMagic"
+    ],
+    "flags": [
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "rank": 103,
+    "group": "Bridge spam",
+    "rank2000": 3,
+    "rows": [
+      "Assassin",
+      "DarkPrince",
+      "WitchMother",
+      "Pekka",
+      "Rage",
+      "RamRider",
+      "Ghost",
+      "DarkMagic"
+    ],
+    "flags": [
+      0,
+      2,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "rank": 4,
+    "usage": 28,
+    "group": "Bridge spam",
+    "rank2400": 4,
+    "rank2000": 10,
+    "rows": [
+      "ArcherQueen",
+      "Assassin",
+      "ElectroSpirit",
+      "Snowball",
+      "MegaKnight",
+      "RamRider",
+      "Ghost",
+      "DarkMagic"
+    ],
+    "flags": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "rank": 129,
+    "group": "Cycle",
+    "rank2000": 29,
+    "rows": [
+      "ArcherQueen",
+      "BarbLog",
+      "BombTower",
+      "ElectroSpirit",
+      "Fireball",
+      "MinionGiant",
+      "Monk",
+      "Skeletons"
+    ],
+    "flags": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "rank": 12,
+    "usage": 21,
+    "group": "Cycle",
+    "rank2400": 12,
+    "rows": [
+      "ArcherQueen",
+      "Barbarians",
+      "Earthquake",
+      "FireSpirits",
+      "RoyalDelivery",
+      "RoyalHogs",
+      "Skeletons",
+      "Log"
+    ],
+    "flags": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "rank": 116,
+    "group": "Cycle",
+    "rank2000": 16,
+    "rows": [
+      "ArcherQueen",
+      "ElectroSpirit",
+      "Fireball",
+      "Knight",
+      "Skeletons",
+      "Tesla",
+      "Log",
+      "Xbow"
+    ],
+    "flags": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "rank": 18,
+    "usage": 82,
+    "group": "Cycle",
+    "rank2400": 18,
+    "rows": [
+      "ArcherQueen",
+      "BarbLog",
+      "Fireball",
+      "GoblinHut",
+      "IceSpirits",
+      "RoyalHogs",
+      "Skeletons",
+      "Valkyrie"
+    ],
+    "flags": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "rank": 28,
+    "usage": 16,
+    "group": "Cycle",
+    "rank2400": 28,
+    "rows": [
+      "ArcherQueen",
+      "Berserker",
+      "BombTower",
+      "FireSpirits",
+      "Snowball",
+      "GoblinDrill",
+      "Skeletons",
+      "DarkMagic"
+    ],
+    "flags": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "rank": 29,
+    "usage": 18,
+    "group": "Cycle",
+    "rank2400": 29,
+    "rows": [
+      "ArcherQueen",
+      "BarbLog",
+      "Cannon",
+      "Fireball",
+      "IceSpirits",
+      "Knight",
+      "RoyalHogs",
+      "Skeletons"
+    ],
+    "flags": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "rank": 16,
+    "usage": 35,
+    "group": "Cycle",
+    "rank2400": 16,
+    "rank2000": 2,
+    "rows": [
+      "ArcherQueen",
+      "BarbLog",
+      "Fireball",
+      "GoblinHut",
+      "IceSpirits",
+      "Knight",
+      "RoyalHogs",
+      "Skeletons"
+    ],
+    "flags": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "rank": 13,
+    "usage": 58,
+    "group": "Cycle",
+    "rank2400": 13,
+    "rank2000": 15,
+    "rows": [
+      "ArcherQueen",
+      "Earthquake",
+      "GoblinHut",
+      "IceSpirits",
+      "RoyalDelivery",
+      "RoyalHogs",
+      "Skeletons",
+      "Log"
+    ],
+    "flags": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "rank": 17,
+    "usage": 51,
+    "group": "Cycle",
+    "rank2400": 17,
+    "rank2000": 20,
+    "rows": [
+      "ArcherQueen",
+      "BombTower",
+      "Earthquake",
+      "FireSpirits",
+      "RoyalDelivery",
+      "RoyalHogs",
+      "Skeletons",
+      "Log"
+    ],
+    "flags": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "rank": 126,
+    "group": "Cycle",
+    "rank2000": 26,
+    "rows": [
+      "ArcherQueen",
+      "Cannon",
+      "Earthquake",
+      "FireSpirits",
+      "RoyalDelivery",
+      "RoyalHogs",
+      "Skeletons",
+      "Log"
+    ],
+    "flags": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "rank": 30,
+    "usage": 22,
+    "group": "Cycle",
+    "rank2400": 30,
+    "rows": [
+      "ArcherQueen",
+      "BarbLog",
+      "ElectroSpirit",
+      "GoblinHut",
+      "Knight",
+      "RoyalHogs",
+      "Skeletons",
+      "DarkMagic"
+    ],
+    "flags": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "rank": 26,
+    "usage": 43,
+    "group": "Beatdown",
+    "rank2400": 26,
+    "rank2000": 13,
+    "rows": [
+      "ElixirGolem",
+      "GoblinCurse",
+      "DarkWitch",
+      "Rage",
+      "SkeletonArmy",
+      "SkeletonKing",
+      "DarkMagic",
+      "Witch"
+    ],
+    "flags": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "rank": 15,
+    "usage": 45,
+    "group": "Beatdown",
+    "rank2400": 15,
+    "rows": [
+      "Arrows",
+      "ElixirGolem",
+      "GoblinCurse",
+      "DarkWitch",
+      "SkeletonArmy",
+      "SkeletonKing",
+      "DarkMagic",
+      "Wizard"
+    ],
+    "flags": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "rank": 119,
+    "group": "Bridge spam",
+    "rank2000": 19,
+    "rows": [
+      "ArcherQueen",
+      "Assassin",
+      "BarbLog",
+      "Pekka",
+      "RamRider",
+      "Ghost",
+      "DarkMagic",
+      "Zap"
+    ],
+    "flags": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "rank": 11,
+    "usage": 40,
+    "group": "Bridge spam",
+    "rank2400": 11,
+    "rank2000": 5,
+    "rows": [
+      "ArcherQueen",
+      "Assassin",
+      "ElectroSpirit",
+      "MegaKnight",
+      "Rage",
+      "RamRider",
+      "Ghost",
+      "DarkMagic"
+    ],
+    "flags": [
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+]

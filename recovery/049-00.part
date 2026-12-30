@@ -1,0 +1,4478 @@
+{
+ "table": "character_buffs",
+ "id": 9,
+ "version": "17.456.261210",
+ "content_sha": "68fd183ca597b6745fe238f12111055900b92717",
+ "rows": {
+  "LoveCharm": {
+   "index": 0,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "NoEffectToCrownTowers": true,
+    "Rarity": "Epic",
+    "SwitchTeam": true,
+    "SwitchTeamContinuosEffect": "SMArcher_Charming_Loop"
+   }
+  },
+  "ImmuneToWeakPushback": {
+   "index": 1,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "IgnorePushBack": true,
+    "Rarity": "Common"
+   }
+  },
+  "Stun": {
+   "index": 2,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "HitSpeedMultiplier": -100,
+    "Rarity": "Common",
+    "SpawnSpeedMultiplier": -100,
+    "SpeedMultiplier": -100
+   }
+  },
+  "RageModeRage": {
+   "index": 3,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AudioPitchModifier": 125,
+    "ContinuousEffect": "Spell_rage_mode_continuous",
+    "Effect": "Spell_rage_hit_effect",
+    "EnableStacking": true,
+    "FilterExportName": "filter_rage_mode",
+    "FilterFile": "sc/effects.sc",
+    "HitSpeedMultiplier": 130,
+    "MarkEffect": "Healing",
+    "Rarity": "Epic",
+    "SpawnSpeedMultiplier": 130,
+    "SpeedMultiplier": 130,
+    "TID": "TID_SPELL_RAGE"
+   }
+  },
+  "PoisonModePoison": {
+   "index": 4,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "Damage": {
+     "BaseDamage": 100,
+     "TowerDamage": 30
+    },
+    "Effect": "PoisonSteam",
+    "EnableStacking": true,
+    "FilterExportName": "filter_poison",
+    "FilterFile": "sc/effects.sc",
+    "HitFrequency": 2000,
+    "NoEffectToCrownTowers": true,
+    "Rarity": "Epic",
+    "TID": "TID_SPELL_POISON"
+   }
+  },
+  "InvisibilityRemoveOnAttack": {
+   "index": 5,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "ContinuousEffect": "ghost_aura",
+    "FilterExportName": "filter_invisible",
+    "FilterFile": "sc/effects.sc",
+    "Invisible": true,
+    "Rarity": "Epic",
+    "RemoveOnAttack": true
+   }
+  },
+  "LevelUp": {
+   "index": 6,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "LevelIncrease": 1,
+    "Rarity": "Epic"
+   }
+  },
+  "TripleDamage": {
+   "index": 7,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "DamageMultiplier": 300,
+    "Effect": "Spell_rage_hit_effect",
+    "FilterExportName": "filter_rage",
+    "FilterFile": "sc/effects.sc",
+    "MarkEffect": "Healing",
+    "Rarity": "Champion",
+    "RemoveOnAttack": true,
+    "TID": "TID_SPELL_RAGE"
+   }
+  },
+  "ContinueFreeze": {
+   "index": 8,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "FilterExportName": "filter_cold",
+    "FilterFile": "sc/effects.sc",
+    "HitSpeedMultiplier": -100,
+    "Rarity": "Epic",
+    "SpawnSpeedMultiplier": -100,
+    "SpeedMultiplier": -100,
+    "TID": "TID_SPELL_FREEZE"
+   }
+  },
+  "ElectroGiantZapFreeze": {
+   "index": 9,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "FilterExportName": "filter_cold",
+    "FilterFile": "sc/effects.sc",
+    "HitSpeedMultiplier": -100,
+    "Rarity": "Common",
+    "SpawnSpeedMultiplier": -100,
+    "SpeedMultiplier": -100,
+    "TID": "TID_SPELL_ZAP_FREEZE"
+   }
+  },
+  "GrowthBoost": {
+   "index": 10,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AudioPitchModifier": 85,
+    "DamageMultiplier": 120,
+    "Effect": "Spell_rage_hit_effect",
+    "FilterExportName": "filter_growth",
+    "FilterFile": "sc/effects.sc",
+    "HitpointMultiplier": 120,
+    "MarkEffect": "Healing",
+    "Rarity": "Epic",
+    "Scale": 130
+   }
+  },
+  "ShieldBoost": {
+   "index": 11,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "ContinuousEffect": "shield",
+    "FilterExportName": "filter_shield",
+    "FilterFile": "sc/effects.sc",
+    "Rarity": "Epic",
+    "Shield": 1
+   }
+  },
+  "FireballProjectile": {
+   "index": 12,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "HitSpeedMultiplier": -75,
+    "OverrideProjectile": "FireballSpell",
+    "Rarity": "Epic"
+   }
+  },
+  "DropBomb": {
+   "index": 13,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "HitFrequency": 1000,
+    "Rarity": "Common",
+    "SpawnInterval": 50,
+    "SpawnLimit": 1,
+    "SpawnNumber": 1,
+    "SpawnObject": "CommonBomb"
+   }
+  },
+  "Neutral_Rage": {
+   "index": 14,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AudioPitchModifier": 125,
+    "Effect": "Spell_rage_hit_effect",
+    "FilterExportName": "filter_rage",
+    "FilterFile": "sc/effects.sc",
+    "HitSpeedMultiplier": 170,
+    "MarkEffect": "Healing",
+    "Rarity": "Epic",
+    "SpawnSpeedMultiplier": 170,
+    "SpeedMultiplier": 170,
+    "TID": "TID_SPELL_RAGE"
+   }
+  },
+  "PancakesCurse": {
+   "index": 15,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "ContinuousEffect": "motherwitch_curse_cont_effect",
+    "DeathSpawn": "SuperMiniPekkaPancakes",
+    "DeathSpawnCount": 1,
+    "DeathSpawnDeployDelay": true,
+    "DeathSpawnIsEnemy": true,
+    "EnableStacking": true,
+    "FilterExportName": "filter_mw_curse",
+    "FilterFile": "sc/effects.sc",
+    "IgnoreBuildings": true,
+    "Rarity": "Rare"
+   }
+  },
+  "BattleHealerSelf": {
+   "index": 16,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "ContinuousEffect": "healer_heal_effect",
+    "FilterExportName": "filter_heal",
+    "FilterFile": "sc/effects.sc",
+    "Heal": {
+     "BaseHealing": 7
+    },
+    "HitFrequency": 500,
+    "Rarity": "Common"
+   }
+  },
+  "SuperRage": {
+   "index": 17,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AudioPitchModifier": 170,
+    "Effect": "Spell_rage_hit_effect",
+    "FilterExportName": "filter_rage",
+    "FilterFile": "sc/effects.sc",
+    "HitSpeedMultiplier": 170,
+    "MarkEffect": "Healing",
+    "Rarity": "Epic",
+    "SpawnSpeedMultiplier": 170,
+    "SpeedMultiplier": 170,
+    "TID": "TID_SPELL_RAGE"
+   }
+  },
+  "HealModeHeal": {
+   "index": 18,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "FilterExportName": "filter_heal",
+    "FilterFile": "sc/effects.sc",
+    "Heal": {
+     "BaseHealing": 20
+    },
+    "HitFrequency": 1000,
+    "Rarity": "Rare"
+   }
+  },
+  "Event_LoveBuff": {
+   "index": 19,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "Rarity": "Epic"
+   }
+  },
+  "IgnoreBarrel": {
+   "index": 20,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "HitSpeedMultiplier": 100,
+    "Rarity": "Epic",
+    "SpawnSpeedMultiplier": 100,
+    "SpeedMultiplier": 100,
+    "TID": "TID_SPELL_RAGE"
+   }
+  },
+  "NOTINUSEBUFF7": {
+   "index": 21,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AudioPitchModifier": 125,
+    "Effect": "Spell_rage_hit_effect",
+    "FilterExportName": "filter_rage",
+    "FilterFile": "sc/effects.sc",
+    "HitSpeedMultiplier": 135,
+    "MarkEffect": "Healing",
+    "Rarity": "Epic",
+    "SpawnSpeedMultiplier": 135,
+    "SpeedMultiplier": 135,
+    "TID": "TID_SPELL_RAGE"
+   }
+  },
+  "NOTINUSEBUFF8": {
+   "index": 22,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AudioPitchModifier": 125,
+    "Effect": "Spell_rage_hit_effect",
+    "FilterExportName": "filter_rage",
+    "FilterFile": "sc/effects.sc",
+    "HitSpeedMultiplier": 135,
+    "MarkEffect": "Healing",
+    "Rarity": "Epic",
+    "SpawnSpeedMultiplier": 135,
+    "SpeedMultiplier": 135,
+    "TID": "TID_SPELL_RAGE"
+   }
+  },
+  "NOTINUSEBUFF9": {
+   "index": 23,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AudioPitchModifier": 125,
+    "Effect": "Spell_rage_hit_effect",
+    "FilterExportName": "filter_rage",
+    "FilterFile": "sc/effects.sc",
+    "HitSpeedMultiplier": 135,
+    "MarkEffect": "Healing",
+    "Rarity": "Epic",
+    "SpawnSpeedMultiplier": 135,
+    "SpeedMultiplier": 135,
+    "TID": "TID_SPELL_RAGE"
+   }
+  },
+  "RegenT": {
+   "index": 24,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "EnableStacking": true,
+    "FilterExportName": "filter_heal",
+    "FilterFile": "sc/effects.sc",
+    "Heal": {
+     "BaseHealing": 750
+    },
+    "HitFrequency": 2500,
+    "Rarity": "Common"
+   }
+  },
+  "MysteryBuff_Spawn_Skeleton": {
+   "index": 25,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "Rarity": "Champion",
+    "SpawnInterval": 50,
+    "SpawnLimit": 5,
+    "SpawnNumber": 1,
+    "SpawnObject": "Skeleton"
+   }
+  },
+  "MysteryBuff_Projectile_Witch": {
+   "index": 26,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "OverrideProjectile": "MysteryBuff_WitchProjectile",
+    "Rarity": "Epic"
+   }
+  },
+  "MysteryBuff_Projectile_Bomber": {
+   "index": 27,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "OverrideProjectile": "MysteryBuff_BombSkeletonProjectile",
+    "Rarity": "Common"
+   }
+  },
+  "MysteryBuff_Projectile_BombTower": {
+   "index": 28,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "OverrideProjectile": "MysteryBuff_BombTowerProjectile",
+    "Rarity": "Epic"
+   }
+  },
+  "MysteryBuff_DeathSpawn_Skeleton": {
+   "index": 29,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "DeathSpawn": "Skeleton",
+    "DeathSpawnCount": 5,
+    "DeathSpawnDeployDelay": true,
+    "Rarity": "Champion"
+   }
+  },
+  "MysteryBuff_Projectile_SkeletonDragon": {
+   "index": 30,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "OverrideProjectile": "MysteryBuff_SkeletonDragonProjectile",
+    "Rarity": "Common"
+   }
+  },
+  "MysteryBuff_Spawn_Hog": {
+   "index": 31,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "Rarity": "Legendary",
+    "SpawnInterval": 50,
+    "SpawnLimit": 3,
+    "SpawnNumber": 1,
+    "SpawnObject": "VoodooHog"
+   }
+  },
+  "MysteryBuff_Projectile_Axeman": {
+   "index": 32,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "OverrideProjectile": "MysteryBuff_AxeManProjectile",
+    "Rarity": "Epic"
+   }
+  },
+  "MysteryBuff_Heal": {
+   "index": 33,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "FilterExportName": "filter_heal",
+    "FilterFile": "sc/effects.sc",
+    "Heal": {
+     "BaseHealing": 50
+    },
+    "HitFrequency": 500,
+    "Rarity": "Legendary"
+   }
+  },
+  "MysteryBuff_Invisibility": {
+   "index": 34,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "ContinuousEffect": "ghost_aura",
+    "FilterExportName": "filter_invisible",
+    "FilterFile": "sc/effects.sc",
+    "Invisible": true,
+    "Rarity": "Common",
+    "RemoveOnAttack": true,
+    "RemoveOnHit": true
+   }
+  },
+  "SkeletonCurseFriend": {
+   "index": 35,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "DeathSpawn": "Skeleton",
+    "DeathSpawnCount": 1,
+    "EnableStacking": true,
+    "IgnoreBuildings": true,
+    "Rarity": "Epic"
+   }
+  },
+  "SkeletonCurseFoe": {
+   "index": 36,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "DeathSpawn": "Skeleton",
+    "DeathSpawnCount": 1,
+    "DeathSpawnIsEnemy": true,
+    "EnableStacking": true,
+    "IgnoreBuildings": true,
+    "Rarity": "Epic"
+   }
+  },
+  "MysteryBuff_DeathSpawn_Bomb": {
+   "index": 37,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "DeathSpawn": "CommonBomb",
+    "DeathSpawnCount": 1,
+    "DeathSpawnDeployDelay": true,
+    "Rarity": "Champion"
+   }
+  },
+  "MysteryBuff_DeathSpawn_Wallbreaker": {
+   "index": 38,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "DeathSpawn": "Wallbreaker",
+    "DeathSpawnCount": 1,
+    "DeathSpawnDeployDelay": true,
+    "Rarity": "Champion"
+   }
+  },
+  "Event_FreezeTimer": {
+   "index": 39,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "FilterExportName": "filter_cold",
+    "FilterFile": "sc/effects.sc",
+    "NoEffectToCrownTowers": true,
+    "OnStartAction": "FreezeTimerAction",
+    "Rarity": "Epic",
+    "TID": "TID_SPELL_FREEZE"
+   }
+  },
+  "Event_Freeze": {
+   "index": 40,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "Effect": "Blizzard_freeze",
+    "FilterExportName": "filter_cold",
+    "FilterFile": "sc/effects.sc",
+    "HitSpeedMultiplier": -100,
+    "Rarity": "Epic",
+    "SpawnSpeedMultiplier": -100,
+    "SpeedMultiplier": -100,
+    "TID": "TID_SPELL_FREEZE"
+   }
+  },
+  "MysteryBuff_Projectile_SpearGoblin": {
+   "index": 41,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "OverrideProjectile": "MysteryBuff_SpearGoblinProjectile",
+    "Rarity": "Common"
+   }
+  },
+  "MysteryBuff_Projectile_BlowDartGoblin": {
+   "index": 42,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "OverrideProjectile": "MysteryBuff_BlowdartGoblinProjectile",
+    "Rarity": "Rare"
+   }
+  },
+  "MysteryBuff_Poison": {
+   "index": 43,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "ContinuousEffect": "Spell_poison_loop_small",
+    "Damage": {
+     "BaseDamage": 57,
+     "TowerDamage": 14
+    },
+    "FilterExportName": "filter_poison",
+    "FilterFile": "sc/effects.sc",
+    "HitFrequency": 1000,
+    "Rarity": "Rare",
+    "SpeedMultiplier": -15,
+    "TID": "TID_SPELL_POISON"
+   }
+  },
+  "MysteryBuff_DoubleBrawler": {
+   "index": 44,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "OnStartAction": "SpawnBrawler",
+    "Rarity": "Rare"
+   }
+  },
+  "MysteryBuff_ZapFreeze": {
+   "index": 45,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "Effect": "Spell_zap_effect_small",
+    "FilterExportName": "filter_cold",
+    "FilterFile": "sc/effects.sc",
+    "HitSpeedMultiplier": -100,
+    "Rarity": "Common",
+    "SpawnSpeedMultiplier": -100,
+    "SpeedMultiplier": -100,
+    "TID": "TID_SPELL_ZAP_FREEZE"
+   }
+  },
+  "ChefTower_increase_level_buff": {
+   "index": 46,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "EnableStacking": true,
+    "OnStartAction": {
+     "ClassType": "ActionGroup",
+     "SubActionsDelay": [
+      0,
+      0,
+      0
+     ],
+     "SubActions": [
+      "ChefTower_increase_level_action",
+      "ChefTower_levelup_effect",
+      "ChefTower_pancake_filter_mini_pekka"
+     ]
+    },
+    "Rarity": "Common"
+   }
+  },
+  "LittlePrinceLvl1": {
+   "index": 47,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AliveIfTrue": "LP_AttackCount >= 3 && LP_AttackCount <= 5",
+    "HitSpeedMultiplier": 200,
+    "Name": "LittlePrinceLvl1",
+    "Rarity": "Champion",
+    "TID": "TID_SPELL_RAGE"
+   }
+  },
+  "LittlePrinceLvlMax": {
+   "index": 48,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AliveIfTrue": "LP_AttackCount >= 6",
+    "HitSpeedMultiplier": 300,
+    "Name": "LittlePrinceLvlMax",
+    "Rarity": "Champion",
+    "StatsTags": {
+     "HitSpeedMultiplier": "max_hitspeed_multiplier"
+    },
+    "TID": "TID_SPELL_RAGE"
+   }
+  },
+  "BushInvisibility": {
+   "index": 49,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "FilterExportName": "filter_bush_invisible",
+    "FilterFile": "sc/chr_goblin_bush.sc",
+    "Invisible": true,
+    "Rarity": "Common"
+   }
+  },
+  "GoblinDemolisher_ResetTargetBuff": {
+   "index": 50,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "LockTarget": true,
+    "Rarity": "Common"
+   }
+  },
+  "GoblinCurse": {
+   "index": 51,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "DeathEffectOverride": "effect_goblin_curse_transform",
+    "DeathSpawn": "GoblinCurseGoblin",
+    "DeathSpawnCount": 1,
+    "DeathSpawnDeployDelay": true,
+    "DeathSpawnIsEnemy": true,
+    "DeathSpawnSameLocation": true,
+    "IgnoreBuildings": true,
+    "OtherBuffDeathSpawnAllowed": true,
+    "Rarity": "Common",
+    "TID": "TID_GOBLIN_CURSE"
+   }
+  },
+  "GoblinCurseDamage": {
+   "index": 52,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "Damage": {
+     "BaseDamage": 14,
+     "TowerDamage": 4
+    },
+    "Effect": "PoisonSteam",
+    "EnableStacking": true,
+    "FilterExportName": "filter_poison",
+    "FilterFile": "sc/effects.sc",
+    "HitFrequency": 1000,
+    "Rarity": "Common",
+    "SpeedMultiplier": -15,
+    "StatsTags": {
+     "SpeedMultiplierForStats": "speed_multiplier",
+     "Damage": "damage",
+     "CrownTowerDamage": "tower_damage",
+     "HitFrequency": "hit_frequency"
+    },
+    "TID": "TID_GOBLIN_CURSE"
+   }
+  },
+  "Clone": {
+   "index": 53,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "Clone": true,
+    "HitSpeedMultiplier": -100,
+    "Name": "Clone",
+    "Rarity": "Common",
+    "SpawnSpeedMultiplier": -100,
+    "SpeedMultiplier": -100,
+    "TID": "TID_SPELL_CLONE"
+   }
+  },
+  "buff_goblinstein_doctor": {
+   "index": 54,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "FilterExportName": "filter_cold",
+    "FilterFile": "sc/effects.sc",
+    "HitSpeedMultiplier": -100,
+    "Rarity": "Common",
+    "SpawnSpeedMultiplier": -100,
+    "SpeedMultiplier": -100,
+    "StatsTags": {
+     "TID": "stun_tid"
+    },
+    "TID": "TID_SPELL_ZAP_FREEZE"
+   }
+  },
+  "goblinstein_doctor_aura": {
+   "index": 55,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "ContinuousEffect": "goblinstein_doctor_ability_aura",
+    "Rarity": "Common"
+   }
+  },
+  "BossBandit_ability_buff": {
+   "index": 56,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "ContinuousEffect": "bossbandit_continuous",
+    "FilterExportName": "filter_invisible",
+    "FilterFile": "sc/effects.sc",
+    "Invisible": true,
+    "Rarity": "Common"
+   }
+  },
+  "BarbarianKing_Rage_Buff": {
+   "index": 57,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AudioPitchModifier": 125,
+    "Base": "BUFF.Rage",
+    "Effect": "Spell_rage_hit_effect",
+    "FilterExportName": "filter_rage",
+    "FilterFile": "sc/effects.sc",
+    "HitSpeedMultiplier": 130,
+    "MarkEffect": "Healing",
+    "Name": "Rage",
+    "Rarity": "Common",
+    "SpawnSpeedMultiplier": 130,
+    "SpeedMultiplier": 130,
+    "TID": "TID_SPELL_RAGE"
+   }
+  },
+  "BarbarianKing_Stun_special_no_reset": {
+   "index": 58,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "EnableStacking": true,
+    "GameTagsToSet": "NO_MOVE,NO_ATTACK,NO_SUMMON",
+    "Rarity": "Common",
+    "SpawnSpeedMultiplier": -100,
+    "SpeedMultiplier": -100
+   }
+  },
+  "BarbarianKing_Stun": {
+   "index": 59,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "EnableStacking": true,
+    "HitSpeedMultiplier": -100,
+    "Rarity": "Common",
+    "SpawnSpeedMultiplier": -100,
+    "SpeedMultiplier": -100
+   }
+  },
+  "BarbarianKing_Pull_Landing_Stun_Buff": {
+   "index": 60,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "EnableStacking": true,
+    "GameTagsToSet": "NO_MOVE_ALLOW_ATTRACT,NO_ATTACK,NO_SUMMON",
+    "Rarity": "Common"
+   }
+  },
+  "Invisibility": {
+   "index": 61,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "ContinuousEffect": "ghost_aura",
+    "FilterExportName": "filter_invisible",
+    "FilterFile": "sc/effects.sc",
+    "Invisible": true,
+    "Name": "Invisibility",
+    "Rarity": "Common",
+    "ShadowAlpha": 20
+   }
+  },
+  "GoldenKnightCharge": {
+   "index": 62,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AliveIfTrue": "UNIT_CUSTOM_TAG_1",
+    "ContinuousEffect": "golden_knight_run",
+    "Name": "GoldenKnightCharge",
+    "NotCloned": true,
+    "Rarity": "Common",
+    "SpeedMultiplier": 200
+   }
+  },
+  "BattleHealerSpawnBuff": {
+   "index": 63,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "EnableStacking": true,
+    "FilterExportName": "filter_heal",
+    "FilterFile": "sc/effects.sc",
+    "Heal": {
+     "BaseHealing": 20
+    },
+    "HitFrequency": 250,
+    "Rarity": "Common",
+    "StatsTags": {
+     "Heal": "spawnheal",
+     "HitFrequency": "spawnfrequency"
+    }
+   }
+  },
+  "BattleHealerAll": {
+   "index": 64,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "EnableStacking": true,
+    "FilterExportName": "filter_heal",
+    "FilterFile": "sc/effects.sc",
+    "Heal": {
+     "BaseHealing": 10
+    },
+    "HitFrequency": 250,
+    "Name": "BattleHealerAll",
+    "Rarity": "Common",
+    "StatsTags": {
+     "Heal": "attackheal",
+     "HitFrequency": "attackfrequency"
+    }
+   }
+  },
+  "Tornado": {
+   "index": 65,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AttractPercentage": 360,
+    "ControlledByParent": true,
+    "Damage": {
+     "BaseDamage": 33,
+     "TowerDamage": 9
+    },
+    "EnableStacking": true,
+    "FilterExportName": "filter_poison",
+    "FilterFile": "sc/effects.sc",
+    "HitFrequency": 550,
+    "MarkEffect": "Healing",
+    "Name": "Tornado",
+    "PushSpeedFactor": 100,
+    "Rarity": "Common",
+    "StatsTags": {
+     "Damage": "damageperhit",
+     "CrownTowerDamage": "tower_damage"
+    },
+    "TID": "TID_SPELL_TORNADO"
+   }
+  },
+  "IceWizardSlowDown": {
+   "index": 66,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AudioPitchModifier": 75,
+    "FilterExportName": "filter_cold",
+    "FilterFile": "sc/effects.sc",
+    "HitSpeedMultiplier": -30,
+    "MarkEffect": "Healing",
+    "Name": "IceWizardSlowDown",
+    "Rarity": "Common",
+    "SpawnSpeedMultiplier": -30,
+    "SpeedMultiplier": -30,
+    "TID": "TID_SPELL_ATTRIBUTE_SLOWDOWN"
+   }
+  },
+  "IceWizardCold": {
+   "index": 67,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AudioPitchModifier": 75,
+    "FilterExportName": "filter_cold",
+    "FilterFile": "sc/effects.sc",
+    "HitSpeedMultiplier": -30,
+    "MarkEffect": "Healing",
+    "Name": "IceWizardCold",
+    "Rarity": "Common",
+    "SpawnSpeedMultiplier": -30,
+    "SpeedMultiplier": -30,
+    "TID": "TID_SPELL_ICEWIZARD_SLOW"
+   }
+  },
+  "ronin_reflect_stun_buff": {
+   "index": 68,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "FilterExportName": "filter_cold",
+    "FilterFile": "sc/effects.sc",
+    "HitSpeedMultiplier": -100,
+    "Rarity": "Common",
+    "SpawnSpeedMultiplier": -100,
+    "SpeedMultiplier": -100
+   }
+  },
+  "ArcherQueenRapid": {
+   "index": 69,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "ContinuousEffect": "archer_queen_ghost_aura",
+    "FilterExportName": "filter_invisible",
+    "FilterFile": "sc/effects.sc",
+    "HitSpeedMultiplier": 280,
+    "Invisible": true,
+    "Name": "ArcherQueenRapid",
+    "NotCloned": true,
+    "Rarity": "Common",
+    "ShadowAlpha": 20,
+    "SpeedMultiplier": -25,
+    "StatsTags": {
+     "HitSpeedMultiplierForStats": "dps_boost",
+     "SpeedMultiplierForStats": "speed_slow"
+    }
+   }
+  },
+  "ShieldBoostMonk": {
+   "index": 70,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "DamageReduction": 65,
+    "FilterExportName": "filter_shield",
+    "FilterFile": "sc/effects.sc",
+    "IgnorePushBack": true,
+    "Name": "ShieldBoostMonk",
+    "Rarity": "Common",
+    "StatsTags": {
+     "DamageReduction": "damagereduction"
+    }
+   }
+  },
+  "GoblinCage_EV1_incapacitate_target": {
+   "index": 71,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "EnableStacking": true,
+    "HitSpeedMultiplier": -100,
+    "Rarity": "Common",
+    "SpawnSpeedMultiplier": -100,
+    "SpeedMultiplier": -100
+   }
+  },
+  "PekkaEV1_HealMin": {
+   "index": 72,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "Heal": {
+     "BaseHealing": 66,
+     "MaxHealPercent": 150
+    },
+    "HitFrequency": 50,
+    "OnStartAction": "PekkaHealing",
+    "Rarity": "Common",
+    "StatsTags": {
+     "Heal": "healing_min",
+     "HitFrequency": "healing_hit_frequency",
+     "MaxHealPercent": "max_overheal"
+    }
+   }
+  },
+  "PekkaEV1_HealMed": {
+   "index": 73,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "Heal": {
+     "BaseHealing": 125,
+     "MaxHealPercent": 150
+    },
+    "HitFrequency": 50,
+    "OnStartAction": "PekkaHealing",
+    "Rarity": "Common"
+   }
+  },
+  "PekkaEV1_HealMax": {
+   "index": 74,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "Heal": {
+     "BaseHealing": 237,
+     "MaxHealPercent": 150
+    },
+    "HitFrequency": 50,
+    "OnStartAction": "PekkaHealing",
+    "Rarity": "Common",
+    "StatsTags": {
+     "Heal": "healing_max"
+    }
+   }
+  },
+  "electro_dragon_hit_buff": {
+   "index": 75,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "Base": "BUFF.ZapFreeze",
+    "FilterExportName": "filter_cold",
+    "FilterFile": "sc/effects.sc",
+    "HitSpeedMultiplier": -100,
+    "Name": "ZapFreeze",
+    "Rarity": "Common",
+    "SpawnSpeedMultiplier": -100,
+    "SpeedMultiplier": -100,
+    "StatsTags": {
+     "TID": "stun_buff_tid"
+    },
+    "TID": "TID_SPELL_ZAP_FREEZE"
+   }
+  },
+  "Cannon_EV1_barrage_damage_buff": {
+   "index": 76,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "CastIdSpecificBuff": true,
+    "Damage": {
+     "BaseDamage": 102,
+     "TowerDamage": 21
+    },
+    "HitFrequency": -1,
+    "Rarity": "Common",
+    "StatsTags": {
+     "Damage": "barrage_damage"
+    }
+   }
+  },
+  "snowball_spell_ev1_hit": {
+   "index": 77,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AudioPitchModifier": 75,
+    "Damage": {
+     "BaseDamage": 70,
+     "TowerDamage": 18
+    },
+    "FilterExportName": "filter_cold",
+    "FilterFile": "sc/effects.sc",
+    "HitFrequency": -1,
+    "HitSpeedMultiplier": -35,
+    "MarkEffect": "Healing",
+    "PlayerSpecificBuff": true,
+    "Rarity": "Common",
+    "SpawnSpeedMultiplier": -35,
+    "SpeedMultiplier": -35,
+    "StatsTags": {
+     "TID": "freeze_buff_tid",
+     "Damage": "area_damage",
+     "CrownTowerDamage": "tower_damage"
+    },
+    "TID": "TID_SPELL_ATTRIBUTE_SLOWDOWN"
+   }
+  },
+  "snowball_spell_ev1_incapacitate_target": {
+   "index": 78,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "EnableStacking": true,
+    "HitSpeedMultiplier": -100,
+    "Rarity": "Common",
+    "SpawnSpeedMultiplier": -100,
+    "SpeedMultiplier": -100
+   }
+  },
+  "snowball_spell_ev1_after_release": {
+   "index": 79,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AudioPitchModifier": 75,
+    "FilterExportName": "filter_cold",
+    "FilterFile": "sc/effects.sc",
+    "HitSpeedMultiplier": -35,
+    "MarkEffect": "Healing",
+    "Rarity": "Common",
+    "SpawnSpeedMultiplier": -35,
+    "SpeedMultiplier": -35,
+    "TID": "TID_SPELL_ATTRIBUTE_SLOWDOWN"
+   }
+  },
+  "BlowdartPoisonBuff": {
+   "index": 80,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "Effect": "",
+    "EnableStacking": false,
+    "FilterExportName": "filter_poison",
+    "FilterFile": "sc/effects.sc",
+    "HitFrequency": 1000,
+    "Rarity": "Common",
+    "TID": "TID_SPELL_POISON"
+   }
+  },
+  "GhostInvisibility": {
+   "index": 81,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "FilterExportName": "filter_ghost_lumberjack_invisible",
+    "FilterFile": "sc/chr_lumberjack_evolution.sc",
+    "Invisible": true,
+    "Rarity": "Common"
+   }
+  },
+  "RageBarbarianEvoGhostForeverInvisibleBuff": {
+   "index": 82,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "Invisible": true,
+    "Rarity": "Common"
+   }
+  },
+  "RageBarbarianEvoGhostLifeControllerBuff": {
+   "index": 83,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "Invisible": true,
+    "Rarity": "Common"
+   }
+  },
+  "RageDummyBuff": {
+   "index": 84,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "Rarity": "Common"
+   }
+  },
+  "Hunter_EV1_bear_trap_snare_small": {
+   "index": 85,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AttachedInheritAs": "Hunter_EV1_bear_trap_snare_no_effect",
+    "Effect": "Hunter_snare_net",
+    "EffectScale": 40,
+    "EnableStacking": true,
+    "HideEffectWhenUnderground": true,
+    "HitSpeedMultiplier": -100,
+    "Rarity": "Common",
+    "SpawnSpeedMultiplier": -100,
+    "SpeedMultiplier": -100
+   }
+  },
+  "Hunter_EV1_bear_trap_snare_medium": {
+   "index": 86,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AttachedInheritAs": "Hunter_EV1_bear_trap_snare_no_effect",
+    "Effect": "Hunter_snare_net",
+    "EffectScale": 55,
+    "EnableStacking": true,
+    "HideEffectWhenUnderground": true,
+    "HitSpeedMultiplier": -100,
+    "Rarity": "Common",
+    "SpawnSpeedMultiplier": -100,
+    "SpeedMultiplier": -100
+   }
+  },
+  "Hunter_EV1_bear_trap_snare_large": {
+   "index": 87,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AttachedInheritAs": "Hunter_EV1_bear_trap_snare_no_effect",
+    "Effect": "Hunter_snare_net",
+    "EffectScale": 65,
+    "EnableStacking": true,
+    "HideEffectWhenUnderground": true,
+    "HitSpeedMultiplier": -100,
+    "Rarity": "Common",
+    "SpawnSpeedMultiplier": -100,
+    "SpeedMultiplier": -100
+   }
+  },
+  "Hunter_EV1_bear_trap_snare_no_effect": {
+   "index": 88,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "HitSpeedMultiplier": -100,
+    "Rarity": "Common",
+    "SpawnSpeedMultiplier": -100,
+    "SpeedMultiplier": -100
+   }
+  },
+  "Witch_EV1_Healing_Skeleton_Tint": {
+   "index": 89,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "FilterExportName": "filter_witch_evo_heal_skeleton",
+    "FilterFile": "sc/chr_witch_evolution.sc",
+    "Rarity": "Common"
+   }
+  },
+  "Witch_EV1_Heal_Buff": {
+   "index": 90,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AddAsIndividualBuff": true,
+    "Heal": {
+     "BaseHealing": 60,
+     "MaxHealPercent": 173
+    },
+    "HitFrequency": 50,
+    "OnStartAction": "Witch_EV1_Glowing",
+    "Rarity": "Common",
+    "StatsTags": {
+     "Heal": "healing",
+     "HitFrequency": "healing_hit_frequency",
+     "MaxHealPercent": "max_overheal"
+    }
+   }
+  },
+  "KingTower_CrazyArena": {
+   "index": 91,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "HitpointMultiplier": 200,
+    "Rarity": "Common"
+   }
+  },
+  "PrincessTower_CrazyArena": {
+   "index": 92,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "HitpointMultiplier": 200,
+    "Rarity": "Common"
+   }
+  },
+  "PuzzlePreviewTowerShield": {
+   "index": 93,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "ContinuousEffect": "evo_knight_shield",
+    "ContinuousEffectScale": 250,
+    "FilterExportName": "filter_shield",
+    "FilterFile": "sc/effects.sc",
+    "GameTagsToSet": "NO_DAMAGE",
+    "LoopContinuousEffect": true,
+    "Rarity": "Common"
+   }
+  },
+  "PuzzlePreviewProtection": {
+   "index": 94,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "GameTagsToSet": "NO_DAMAGE",
+    "Rarity": "Common"
+   }
+  },
+  "SuperKnight_ShieldBuff": {
+   "index": 95,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "ContinuousEffect": "SuperKnightAreaEffect",
+    "GameTagsToSet": "SUPERKNIGHT_SHIELD_ON",
+    "OnStartAction": "SuperKnight_Spawn_ShieldInterval",
+    "Rarity": "Common"
+   }
+  },
+  "SuperKnight_ShieldBuff_other": {
+   "index": 96,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "DamageReduction": 100,
+    "EnableStacking": false,
+    "FilterExportName": "filter_shield",
+    "FilterFile": "sc/effects.sc",
+    "OnDamageReductionAction": "SuperKnight_ProtectionVFX",
+    "Rarity": "Common"
+   }
+  },
+  "Event_Berserk_OnStartBuff": {
+   "index": 97,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "OnStartAction": "Event_BerserkAtHealth",
+    "Rarity": "Common"
+   }
+  },
+  "Berserk_Rage": {
+   "index": 98,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AudioPitchModifier": 170,
+    "Effect": "Spell_rage_hit_effect",
+    "FilterExportName": "filter_rage",
+    "FilterFile": "sc/effects.sc",
+    "HitSpeedMultiplier": 170,
+    "MarkEffect": "Healing",
+    "NoEffectToCrownTowers": true,
+    "Rarity": "Common",
+    "SpawnSpeedMultiplier": 170,
+    "SpeedMultiplier": 170
+   }
+  },
+  "Event_increase_level_buff": {
+   "index": 99,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "EnableStacking": true,
+    "NoEffectToCrownTowers": true,
+    "OnStartAction": "Event_increase_level_action",
+    "Rarity": "Common"
+   }
+  },
+  "Vines_Trap_Snare_Base": {
+   "index": 100,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AttachedInheritAs": "Vines_Trap_Snare_No_Effect",
+    "Damage": {
+     "BaseDamage": 60,
+     "TowerDamage": 14,
+     "Effect": "vine_spell_hit_01"
+    },
+    "EnableStacking": true,
+    "HideEffectWhenUnderground": true,
+    "HitFrequency": 1000,
+    "HitSpeedMultiplier": -100,
+    "LoopContinuousEffect": true,
+    "PreContinuousEffectExclusiveTime": 750,
+    "Rarity": "Common",
+    "SpawnSpeedMultiplier": -100,
+    "SpeedMultiplier": -100,
+    "StatsTags": {
+     "HitFrequency": "hit_frequency",
+     "Damage": "buff_damage",
+     "CrownTowerDamage": "buff_tower_damage"
+    }
+   }
+  },
+  "Vines_Trap_Snare_No_Effect": {
+   "index": 101,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "HitSpeedMultiplier": -100,
+    "Rarity": "Common",
+    "SpawnSpeedMultiplier": -100,
+    "SpeedMultiplier": -100
+   }
+  },
+  "Vines_Trap_Snare_Small": {
+   "index": 102,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AttachedInheritAs": "Vines_Trap_Snare_No_Effect",
+    "Base": "BUFF.Vines_Trap_Snare_Base",
+    "ContinuousEffect": "vine_spell_S_trap_loop",
+    "Damage": {
+     "BaseDamage": 60,
+     "TowerDamage": 14,
+     "Effect": "vine_spell_hit_01"
+    },
+    "EffectScale": 70,
+    "EnableStacking": true,
+    "HideEffectWhenUnderground": true,
+    "HitFrequency": 1000,
+    "HitSpeedMultiplier": -100,
+    "LoopContinuousEffect": true,
+    "PreContinuousEffect": "vine_spell_S_trap_start",
+    "PreContinuousEffectExclusiveTime": 750,
+    "Rarity": "Common",
+    "RemoveEffect": "vine_spell_S_trap_end",
+    "SpawnSpeedMultiplier": -100,
+    "SpeedMultiplier": -100,
+    "StatsTags": {
+     "HitFrequency": "hit_frequency",
+     "Damage": "buff_damage",
+     "CrownTowerDamage": "buff_tower_damage"
+    }
+   }
+  },
+  "Vines_Trap_Snare_Medium": {
+   "index": 103,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AttachedInheritAs": "Vines_Trap_Snare_No_Effect",
+    "Base": "BUFF.Vines_Trap_Snare_Base",
+    "ContinuousEffect": "vine_spell_M_trap_loop",
+    "Damage": {
+     "BaseDamage": 60,
+     "TowerDamage": 14,
+     "Effect": "vine_spell_hit_01"
+    },
+    "EffectScale": 70,
+    "EnableStacking": true,
+    "HideEffectWhenUnderground": true,
+    "HitFrequency": 1000,
+    "HitSpeedMultiplier": -100,
+    "LoopContinuousEffect": true,
+    "PreContinuousEffect": "vine_spell_M_trap_start",
+    "PreContinuousEffectExclusiveTime": 750,
+    "Rarity": "Common",
+    "RemoveEffect": "vine_spell_M_trap_end",
+    "SpawnSpeedMultiplier": -100,
+    "SpeedMultiplier": -100,
+    "StatsTags": {
+     "HitFrequency": "hit_frequency",
+     "Damage": "buff_damage",
+     "CrownTowerDamage": "buff_tower_damage"
+    }
+   }
+  },
+  "Vines_Trap_Snare_Large": {
+   "index": 104,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AttachedInheritAs": "Vines_Trap_Snare_No_Effect",
+    "Base": "BUFF.Vines_Trap_Snare_Base",
+    "ContinuousEffect": "vine_spell_L_trap_loop",
+    "Damage": {
+     "BaseDamage": 60,
+     "TowerDamage": 14,
+     "Effect": "vine_spell_hit_01"
+    },
+    "EffectScale": 70,
+    "EnableStacking": true,
+    "HideEffectWhenUnderground": true,
+    "HitFrequency": 1000,
+    "HitSpeedMultiplier": -100,
+    "LoopContinuousEffect": true,
+    "PreContinuousEffect": "vine_spell_L_trap_start",
+    "PreContinuousEffectExclusiveTime": 750,
+    "Rarity": "Common",
+    "RemoveEffect": "vine_spell_L_trap_end",
+    "SpawnSpeedMultiplier": -100,
+    "SpeedMultiplier": -100,
+    "StatsTags": {
+     "HitFrequency": "hit_frequency",
+     "Damage": "buff_damage",
+     "CrownTowerDamage": "buff_tower_damage"
+    }
+   }
+  },
+  "Vines_Trap_Snare_XLarge": {
+   "index": 105,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AttachedInheritAs": "Vines_Trap_Snare_No_Effect",
+    "Base": "BUFF.Vines_Trap_Snare_Base",
+    "ContinuousEffect": "vine_spell_XL_trap_loop",
+    "Damage": {
+     "BaseDamage": 60,
+     "TowerDamage": 14,
+     "Effect": "vine_spell_hit_01"
+    },
+    "DeathEffectOverride": "Vine_Ending",
+    "EffectScale": 70,
+    "EnableStacking": true,
+    "HideEffectWhenUnderground": true,
+    "HitFrequency": 1000,
+    "HitSpeedMultiplier": -100,
+    "LoopContinuousEffect": true,
+    "PreContinuousEffect": "vine_spell_XL_trap_start",
+    "PreContinuousEffectExclusiveTime": 750,
+    "Rarity": "Common",
+    "RemoveEffect": "vine_spell_XL_trap_end",
+    "SpawnSpeedMultiplier": -100,
+    "SpeedMultiplier": -100,
+    "StatsTags": {
+     "HitFrequency": "hit_frequency",
+     "Damage": "buff_damage",
+     "CrownTowerDamage": "buff_tower_damage"
+    }
+   }
+  },
+  "Vines_Trap_Snare_XXLarge": {
+   "index": 106,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AttachedInheritAs": "Vines_Trap_Snare_No_Effect",
+    "Base": "BUFF.Vines_Trap_Snare_Base",
+    "ContinuousEffect": "vine_spell_XXL_trap_loop",
+    "Damage": {
+     "BaseDamage": 60,
+     "TowerDamage": 14,
+     "Effect": "vine_spell_hit_01"
+    },
+    "DeathEffectOverride": "Vine_Ending",
+    "EffectScale": 70,
+    "EnableStacking": true,
+    "HideEffectWhenUnderground": true,
+    "HitFrequency": 1000,
+    "HitSpeedMultiplier": -100,
+    "LoopContinuousEffect": true,
+    "PreContinuousEffect": "vine_spell_XXL_trap_start",
+    "PreContinuousEffectExclusiveTime": 750,
+    "Rarity": "Common",
+    "RemoveEffect": "vine_spell_XXL_trap_end",
+    "SpawnSpeedMultiplier": -100,
+    "SpeedMultiplier": -100,
+    "StatsTags": {
+     "HitFrequency": "hit_frequency",
+     "Damage": "buff_damage",
+     "CrownTowerDamage": "buff_tower_damage"
+    }
+   }
+  },
+  "BabyDragon_EV1_wind_buff_negative": {
+   "index": 107,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "Rarity": "Common",
+    "SpeedMultiplier": -30,
+    "StatsTags": {
+     "SpeedMultiplierForStats": "SpeedMulitplierNegative"
+    }
+   }
+  },
+  "BabyDragon_EV1_wind_buff_positive": {
+   "index": 108,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "Rarity": "Common",
+    "SpeedMultiplier": 130,
+    "StatsTags": {
+     "SpeedMultiplierForStats": "SpeedMulitplier"
+    }
+   }
+  },
+  "SkeletonArmy_EV1_Spectral_Invisibility_Buff": {
+   "index": 109,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "FilterExportName": "filter_invisible",
+    "FilterFile": "sc/effects.sc",
+    "Invisible": true,
+    "Rarity": "Common"
+   }
+  },
+  "Ghost_EV1_Invisibility": {
+   "index": 110,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "Invisible": true,
+    "NotCloned": true,
+    "OnRemoveAction": "Ghost_EV1_Visible_Group",
+    "OnStartAction": "Ghost_EV1_Invisible_Group",
+    "Rarity": "Common"
+   }
+  },
+  "Ghost_EV1_Summon_Invisibility": {
+   "index": 111,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "Invisible": true,
+    "OnRemoveAction": "Ghost_EV1_Summon_Visible_Group",
+    "OnStartAction": "Ghost_EV1_Summon_Invisible_Group",
+    "Rarity": "Common"
+   }
+  },
+  "Knight_hero_AbilitySelfBuff": {
+   "index": 112,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "ContinuousEffect": "shield",
+    "GameTagsToSet": "UNIT_CUSTOM_TAG_1",
+    "Rarity": "Common"
+   }
+  },
+  "Knight_hero_IsTauntedBuff": {
+   "index": 113,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "ContinuousEffect": "vfx_knight_hero_taunt_buff",
+    "FilterExportName": "vmc_knight_hero_buff_filter_rect",
+    "FilterFile": "sc/chr_knight_hero.sc",
+    "LockTarget": false,
+    "Rarity": "Common"
+   }
+  },
+  "MiniPekkaHero_buff_for_tag": {
+   "index": 114,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "GameTagsToSet": "UNIT_CUSTOM_TAG_1",
+    "Rarity": "Common"
+   }
+  },
+  "GiantHero_Slap_Stun": {
+   "index": 115,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "HitFrequency": 0,
+    "HitSpeedMultiplier": -100,
+    "Rarity": "Common",
+    "SpawnSpeedMultiplier": -100,
+    "SpeedMultiplier": -100
+   }
+  },
+  "IceGolemiteHero_Slow_Buff_Small": {
+   "index": 116,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "Base": "BUFF.IceGolemiteHero_Slow_Buff_Base",
+    "ContinuousEffect": "vfx_icegolem_hero_slow_buff_s",
+    "FilterExportName": "filter_cold",
+    "FilterFile": "sc/effects.sc",
+    "HitFrequency": 0,
+    "HitSpeedMultiplier": -30,
+    "LoopContinuousEffect": true,
+    "Rarity": "Common",
+    "SpawnSpeedMultiplier": -30,
+    "SpeedMultiplier": -30
+   }
+  },
+  "IceGolemiteHero_Slow_Buff_Medium": {
+   "index": 117,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "Base": "BUFF.IceGolemiteHero_Slow_Buff_Base",
+    "ContinuousEffect": "vfx_icegolem_hero_slow_buff_m",
+    "FilterExportName": "filter_cold",
+    "FilterFile": "sc/effects.sc",
+    "HitFrequency": 0,
+    "HitSpeedMultiplier": -30,
+    "LoopContinuousEffect": true,
+    "Rarity": "Common",
+    "SpawnSpeedMultiplier": -30,
+    "SpeedMultiplier": -30
+   }
+  },
+  "IceGolemiteHero_Slow_Buff_Large": {
+   "index": 118,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "Base": "BUFF.IceGolemiteHero_Slow_Buff_Base",
+    "ContinuousEffect": "vfx_icegolem_hero_slow_buff_l",
+    "FilterExportName": "filter_cold",
+    "FilterFile": "sc/effects.sc",
+    "HitFrequency": 0,
+    "HitSpeedMultiplier": -30,
+    "LoopContinuousEffect": true,
+    "Rarity": "Common",
+    "SpawnSpeedMultiplier": -30,
+    "SpeedMultiplier": -30
+   }
+  },
+  "IceGolemiteHero_Slow_Buff_Tower": {
+   "index": 119,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "Base": "BUFF.IceGolemiteHero_Slow_Buff_Base",
+    "ContinuousEffect": "vfx_icegolem_hero_slow_buff_tower",
+    "FilterExportName": "filter_cold",
+    "FilterFile": "sc/effects.sc",
+    "HitFrequency": 0,
+    "HitSpeedMultiplier": -30,
+    "LoopContinuousEffect": true,
+    "Rarity": "Common",
+    "SpawnSpeedMultiplier": -30,
+    "SpeedMultiplier": -30
+   }
+  },
+  "IceGolemiteHero_Slow_Buff_Base": {
+   "index": 120,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "FilterExportName": "filter_cold",
+    "FilterFile": "sc/effects.sc",
+    "HitFrequency": 0,
+    "HitSpeedMultiplier": -30,
+    "LoopContinuousEffect": true,
+    "Rarity": "Common",
+    "SpawnSpeedMultiplier": -30,
+    "SpeedMultiplier": -30
+   }
+  },
+  "WizardHeroAbilityBuff": {
+   "index": 121,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "ContinuousEffect": "vfx_wizard_hero_ability_fly",
+    "NotCloned": true,
+    "Rarity": "Common",
+    "SpeedMultiplier": 150,
+    "StatsTags": {
+     "SpeedMultiplierForStats": "speed_bonus"
+    }
+   }
+  },
+  "WizardHero_MiniTornadoBuff": {
+   "index": 122,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AttractPercentage": 250,
+    "ControlledByParent": true,
+    "EnableStacking": true,
+    "FilterExportName": "filter_poison",
+    "FilterFile": "sc/effects.sc",
+    "HitFrequency": 200,
+    "MarkEffect": "Healing",
+    "PushSpeedFactor": 100,
+    "Rarity": "Common"
+   }
+  },
+  "HeroWizardNoMove": {
+   "index": 123,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "GameTagsToSet": "NO_PUSHED_BY_ALLY",
+    "Rarity": "Common"
+   }
+  },
+  "MegaMinion_hero_Damage_Buff": {
+   "index": 124,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "ContinuousEffect": "vfx_megaminion_hero_continuous",
+    "FilterExportName": "filter_invisible",
+    "FilterFile": "sc/effects.sc",
+    "Invisible": true,
+    "NotCloned": true,
+    "OverrideProjectile": "MegaMinionSpit_DoubleDamage",
+    "Rarity": "Common",
+    "RemoveOnAttack": true
+   }
+  },
+  "MegaMinionHeroBuffForBots": {
+   "index": 125,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "ControlledByParent": true,
+    "EnableStacking": true,
+    "Rarity": "Common"
+   }
+  },
+  "GoblinHero_Last_To_Fall_Override_Effect_Buff": {
+   "index": 126,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AliveIfTrue": "!UNIT_CUSTOM_TAG_1",
+    "Rarity": "Common"
+   }
+  },
+  "EliteArcherHero_Ability_Buff": {
+   "index": 127,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "ContinuousEffect": "",
+    "FilterExportName": "filter_invisible",
+    "FilterFile": "sc/effects.sc",
+    "Invisible": true,
+    "Rarity": "Common"
+   }
+  },
+  "BerserkerHero_buff": {
+   "index": 128,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AudioPitchModifier": 125,
+    "CharacterCrownTowerDamagePercent": 25,
+    "DamageMultiplier": 164,
+    "GameTagsToSet": "UNKILLABLE",
+    "HitSpeedMultiplier": 300,
+    "MarkEffect": "Healing",
+    "NotCloned": true,
+    "Rarity": "Common",
+    "SpawnSpeedMultiplier": 200,
+    "SpeedMultiplier": 150,
+    "StatsTags": {
+     "HitSpeedMultiplier": "hit_speed_multiplier",
+     "DamageMultiplier": "damage_multiplier",
+     "SpeedMultiplier": "speed_multiplier",
+     "CharacterCrownTowerDamagePercent": "tower_damage"
+    }
+   }
+  },
+  "MinionHorde_EV1_GhostBuff": {
+   "index": 129,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "GameTagsToSet": "NO_DAMAGE,UNIT_CUSTOM_TAG_1",
+    "HitSpeedMultiplier": -33,
+    "Invisible": true,
+    "NotCloned": true,
+    "OnRemoveAction": "MinionHorde_EV1_OnGhostBuffRemove",
+    "Rarity": "Common",
+    "ShadowAlpha": 40,
+    "SpeedMultiplier": -33,
+    "StatsTags": {
+     "SpeedMultiplier": "speed_multiplier",
+     "HitSpeedMultiplier": "hit_speed_multiplier"
+    }
+   }
+  },
+  "MinionHorde_EV1_Reapply_Shadow_Buff": {
+   "index": 130,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "Rarity": "Common",
+    "ShadowAlpha": 75
+   }
+  },
+  "BowlerHero_ability_buff": {
+   "index": 131,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AliveIfTrue": "BowlerHero_is_playing_ability > 0",
+    "GameTagsToSet": "IGNORE_RANGE_EXTENSION_TO_KEEP_TARGET",
+    "OnRemoveAction": "BowlerHero_deactivate_ability",
+    "Rarity": "Common",
+    "SpeedMultiplier": -100
+   }
+  },
+  "Tombstone_hero_Monster_NoAttacksBuff": {
+   "index": 132,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AliveIfTrue": "!UNIT_CUSTOM_TAG_1",
+    "DamageMultiplier": -100,
+    "Rarity": "Common",
+    "SpawnSpeedMultiplier": -100,
+    "SpeedMultiplier": -100
+   }
+  },
+  "Tombstone_hero_Monster_StandStillBuff": {
+   "index": 133,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "DamageMultiplier": -100,
+    "Rarity": "Common",
+    "SpeedMultiplier": -100
+   }
+  },
+  "ValkyrieHero_Charge": {
+   "index": 134,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AliveIfTrue": "ValkyrieHero_SpinDuration < ValkyrieHero_Max_SpinDuration",
+    "ContinuousEffect": "vfx_valkyrie_hero_ability_step",
+    "GameTagsToSet": "ABILITY_PENDING",
+    "NotCloned": true,
+    "Rarity": "Common",
+    "SpeedMultiplier": 200
+   }
+  },
+  "ValkyrieHero_Damage_Reduction_Buff": {
+   "index": 135,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AliveIfTrue": "ValkyrieHero_SpinDuration < ValkyrieHero_Max_SpinDuration",
+    "DamageReduction": 10,
+    "Rarity": "Common",
+    "StatsTags": {
+     "DamageReduction": "damage_reduction"
+    }
+   }
+  },
+  "ValkyrieHero_Forbid_Attack_After_Whirlwind_Buff": {
+   "index": 136,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "HitSpeedMultiplier": -100,
+    "NotCloned": true,
+    "Rarity": "Common"
+   }
+  },
+  "ValkyrieHero_AttackChain": {
+   "index": 137,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "NotCloned": true,
+    "Rarity": "Common",
+    "SpeedMultiplier": 250
+   }
+  },
+  "ElectroWizardHero_Ability_Buff": {
+   "index": 138,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "CharacterCrownTowerDamagePercent": 50,
+    "ContinuousEffect": "vfx_electrowizard_hero_charging_start",
+    "GameTagsToSet": "UNIT_CUSTOM_TAG_1",
+    "LoopContinuousEffect": false,
+    "OnRemoveAction": "ElectroWizardHero_Set_Attack_Sequence_0",
+    "Rarity": "Common",
+    "SpeedMultiplier": 100
+   }
+  },
+  "ElectroGiant_EV1_Pulse_Debuff": {
+   "index": 139,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "EnableStacking": true,
+    "OnRemoveAction": "ElectroGiant_EV1_Increase_Level_Action",
+    "OnStackedAction": "ElectroGiant_EV1_Reduce_Level_Action",
+    "OnStartAction": "ElectroGiant_EV1_Reduce_Level_Action",
+    "Rarity": "Common",
+    "ScaleExpression": "max(70, 100 - ElectroGiant_EV1_Delevel_Counter * 10)"
+   }
+  },
+  "ArcherQueen_EV1_Rapid_Buff": {
+   "index": 140,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "Base": "BUFF.ArcherQueenRapid",
+    "ContinuousEffect": "vfx_archerqueen_evo_ability_loop",
+    "FilterExportName": "filter_invisible",
+    "FilterFile": "sc/effects.sc",
+    "GameTagsToSet": "UNIT_CUSTOM_TAG_1",
+    "HitSpeedMultiplier": 280,
+    "Invisible": true,
+    "LoopContinuousEffect": true,
+    "Name": "ArcherQueenRapid",
+    "NotCloned": true,
+    "PreContinuousEffect": "vfx_archerqueen_evo_ability_start",
+    "PreContinuousEffectExclusiveTime": 220,
+    "Rarity": "Common",
+    "ShadowAlpha": 20,
+    "SpeedMultiplier": -25,
+    "StatsTags": {
+     "HitSpeedMultiplierForStats": "dps_boost",
+     "SpeedMultiplierForStats": "speed_slow"
+    }
+   }
+  },
+  "ArcherQueen_EV1_Ranger_Rapid": {
+   "index": 141,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "Base": "BUFF.ArcherQueen_EV1_Rapid_Buff",
+    "ContinuousEffect": "vfx_archerqueen_evo_sneaky_ability_loop",
+    "FilterExportName": "filter_invisible",
+    "FilterFile": "sc/effects.sc",
+    "GameTagsToSet": "UNIT_CUSTOM_TAG_1",
+    "HitSpeedMultiplier": 100,
+    "Invisible": true,
+    "LoopContinuousEffect": true,
+    "Name": "ArcherQueenRapid",
+    "NotCloned": true,
+    "PreContinuousEffect": "vfx_archerqueen_evo_sneaky_ability_start",
+    "PreContinuousEffectExclusiveTime": 220,
+    "Rarity": "Common",
+    "ShadowAlpha": 20,
+    "SpeedMultiplier": -25,
+    "StatsTags": {
+     "HitSpeedMultiplierForStats": "sneaky_archer_dps_boost"
+    }
+   }
+  },
+  "PrinceRageBuff1": {
+   "index": 142,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AudioPitchModifier": 135,
+    "Effect": "Spell_rage_hit_effect",
+    "FilterExportName": "filter_rage_mode",
+    "FilterFile": "sc/effects.sc",
+    "HitSpeedMultiplier": 135,
+    "MarkEffect": "Healing",
+    "Name": "PrinceRageBuff1",
+    "Rarity": "Epic",
+    "SpawnSpeedMultiplier": 135,
+    "SpeedMultiplier": 135,
+    "TID": "TID_SPELL_RAGE"
+   }
+  },
+  "PrinceRageBuff2": {
+   "index": 143,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AudioPitchModifier": 170,
+    "Effect": "Spell_rage_hit_effect",
+    "FilterExportName": "filter_rage",
+    "FilterFile": "sc/effects.sc",
+    "HitSpeedMultiplier": 170,
+    "MarkEffect": "Healing",
+    "Name": "PrinceRageBuff2",
+    "Rarity": "Epic",
+    "Scale": 110,
+    "SpawnSpeedMultiplier": 170,
+    "SpeedMultiplier": 170,
+    "TID": "TID_SPELL_RAGE"
+   }
+  },
+  "PrinceRageBuff3": {
+   "index": 144,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AudioPitchModifier": 230,
+    "Effect": "Spell_rage_hit_effect",
+    "FilterExportName": "filter_rage",
+    "FilterFile": "sc/effects.sc",
+    "HitSpeedMultiplier": 230,
+    "MarkEffect": "Healing",
+    "Name": "PrinceRageBuff3",
+    "Rarity": "Epic",
+    "Scale": 110,
+    "SpawnSpeedMultiplier": 230,
+    "SpeedMultiplier": 230,
+    "TID": "TID_SPELL_RAGE"
+   }
+  },
+  "SuperMiniPekkaPancakesHeal": {
+   "index": 145,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "EnableStacking": true,
+    "FilterExportName": "filter_heal",
+    "FilterFile": "sc/effects.sc",
+    "Heal": {
+     "BaseHealing": 25
+    },
+    "HitFrequency": 250,
+    "Name": "SuperMiniPekkaPancakesHeal",
+    "Rarity": "Rare"
+   }
+  },
+  "BolaSnare": {
+   "index": 146,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "FilterExportName": "filter_trap_hit",
+    "FilterFile": "sc/effects.sc",
+    "MarkEffect": "Healing",
+    "Name": "BolaSnare",
+    "Rarity": "Common",
+    "SpeedMultiplier": -70,
+    "TID": "TID_SPELL_ATTRIBUTE_SNARE"
+   }
+  },
+  "VoodooCurse": {
+   "index": 147,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "ContinuousEffect": "motherwitch_curse_cont_effect",
+    "DeathSpawn": "VoodooHog",
+    "DeathSpawnCount": 1,
+    "DeathSpawnIsEnemy": true,
+    "FilterExportName": "filter_mw_curse",
+    "FilterFile": "sc/effects.sc",
+    "IgnoreBuildings": true,
+    "Name": "VoodooCurse",
+    "OtherBuffDeathSpawnAllowed": true,
+    "Rarity": "Common"
+   }
+  },
+  "DarkElixirBuff": {
+   "index": 148,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "DamageReduction": -100,
+    "Effect": "Spell_rage_hit_effect",
+    "FilterExportName": "filter_rage_mode",
+    "FilterFile": "sc/effects.sc",
+    "HitSpeedMultiplier": 200,
+    "Name": "DarkElixirBuff",
+    "NoEffectToCrownTowers": true,
+    "Rarity": "Champion",
+    "SpawnSpeedMultiplier": 200,
+    "SpeedMultiplier": 200,
+    "TID": "TID_SPELL_RAGE"
+   }
+  },
+  "Rage": {
+   "index": 149,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AudioPitchModifier": 125,
+    "Effect": "Spell_rage_hit_effect",
+    "FilterExportName": "filter_rage",
+    "FilterFile": "sc/effects.sc",
+    "HitSpeedMultiplier": 130,
+    "MarkEffect": "Healing",
+    "Name": "Rage",
+    "Rarity": "Common",
+    "SpawnSpeedMultiplier": 130,
+    "SpeedMultiplier": 130,
+    "TID": "TID_SPELL_RAGE"
+   }
+  },
+  "Freeze": {
+   "index": 150,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "FilterExportName": "filter_cold",
+    "FilterFile": "sc/effects.sc",
+    "HitSpeedMultiplier": -100,
+    "Name": "Freeze",
+    "Rarity": "Common",
+    "SpawnSpeedMultiplier": -100,
+    "SpeedMultiplier": -100,
+    "TID": "TID_SPELL_FREEZE"
+   }
+  },
+  "ZapFreeze": {
+   "index": 151,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "FilterExportName": "filter_cold",
+    "FilterFile": "sc/effects.sc",
+    "HitSpeedMultiplier": -100,
+    "Name": "ZapFreeze",
+    "Rarity": "Common",
+    "SpawnSpeedMultiplier": -100,
+    "SpeedMultiplier": -100,
+    "TID": "TID_SPELL_ZAP_FREEZE"
+   }
+  },
+  "Poison": {
+   "index": 152,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "Damage": {
+     "BaseDamage": 36,
+     "TowerDamage": 8
+    },
+    "Effect": "PoisonSteam",
+    "EnableStacking": true,
+    "FilterExportName": "filter_poison",
+    "FilterFile": "sc/effects.sc",
+    "HitFrequency": 1000,
+    "Name": "Poison",
+    "Rarity": "Common",
+    "SpeedMultiplier": -15,
+    "StatsTags": {
+     "HitFrequency": "hit_frequency",
+     "Damage": "buff_damage",
+     "CrownTowerDamage": "buff_tower_damage",
+     "SpeedMultiplierForStats": "speed_multiplier"
+    },
+    "TID": "TID_SPELL_POISON"
+   }
+  },
+  "Earthquake": {
+   "index": 153,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AudioPitchModifier": -33,
+    "BuildingDamagePercent": 350,
+    "Damage": {
+     "BaseDamage": 32,
+     "BuildingDamage": 112,
+     "TowerDamage": 19,
+     "Flags": [
+      "DamagesHidden"
+     ]
+    },
+    "Effect": "PoisonSteam",
+    "EnableStacking": true,
+    "FilterExportName": "filter_earthquake",
+    "FilterFile": "sc/effects.sc",
+    "HitFrequency": 1000,
+    "HitTickFromSource": true,
+    "Name": "Earthquake",
+    "Rarity": "Common",
+    "SpeedMultiplier": -50,
+    "StatsTags": {
+     "HitFrequency": "hit_frequency",
+     "SpeedMultiplierForStats": "speed_multiplier",
+     "Damage": "damage",
+     "BuildingDamage": "building_damage",
+     "CrownTowerDamage": "tower_damage"
+    }
+   }
+  },
+  "HealSpiritBuff": {
+   "index": 154,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "EnableStacking": true,
+    "FilterExportName": "filter_heal",
+    "FilterFile": "sc/effects.sc",
+    "Heal": {
+     "BaseHealing": 39
+    },
+    "HitFrequency": 250,
+    "Name": "HealSpiritBuff",
+    "Rarity": "Common",
+    "StatsTags": {
+     "Heal": "heal_amount",
+     "HitFrequency": "heal_frequency"
+    }
+   }
+  },
+  "GoblinCurseFriend": {
+   "index": 155,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "DeathSpawn": "GoblinParty",
+    "DeathSpawnCount": 1,
+    "EnableStacking": true,
+    "IgnoreBuildings": true,
+    "Name": "GoblinCurseFriend",
+    "Rarity": "Legendary"
+   }
+  },
+  "GoblinCurseFoe": {
+   "index": 156,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "DeathSpawn": "GoblinParty",
+    "DeathSpawnCount": 1,
+    "DeathSpawnIsEnemy": true,
+    "EnableStacking": true,
+    "IgnoreBuildings": true,
+    "Name": "GoblinCurseFoe",
+    "Rarity": "Legendary"
+   }
+  },
+  "WarmUp": {
+   "index": 157,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "EnableStacking": true,
+    "FilterExportName": "filter_heal",
+    "FilterFile": "sc/effects.sc",
+    "Heal": {
+     "BaseHealing": 5,
+     "TowerHealing": 0
+    },
+    "HitFrequency": 550,
+    "Name": "WarmUp",
+    "OnStartAction": "WarmUpAction",
+    "Rarity": "Common"
+   }
+  },
+  "Knight_Fortify_EV1": {
+   "index": 158,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "DamageReduction": 60,
+    "OnDamageReductionAction": "Knight_EV1_ProtectionVFX",
+    "Rarity": "Common"
+   }
+  },
+  "IceWizardHeroCold": {
+   "index": 159,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AudioPitchModifier": 75,
+    "Base": "BUFF.IceWizardCold",
+    "FilterExportName": "filter_cold",
+    "FilterFile": "sc/effects.sc",
+    "HitSpeedMultiplier": -30,
+    "MarkEffect": "Healing",
+    "Name": "IceWizardCold",
+    "Rarity": "Common",
+    "SpawnSpeedMultiplier": -30,
+    "SpeedMultiplier": -30,
+    "TID": "TID_SPELL_ICEWIZARD_SLOW"
+   }
+  },
+  "IceWizardHeroSlow": {
+   "index": 160,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AudioPitchModifier": 75,
+    "Base": "BUFF.IceWizardSlowDown",
+    "EnableStacking": true,
+    "FilterExportName": "filter_cold",
+    "FilterFile": "sc/effects.sc",
+    "HitSpeedMultiplier": -30,
+    "MarkEffect": "Healing",
+    "Name": "IceWizardSlowDown",
+    "Rarity": "Common",
+    "SpawnSpeedMultiplier": -30,
+    "SpeedMultiplier": -30,
+    "StatsTags": {
+     "TID": "slowdown_buff_tid"
+    },
+    "TID": "TID_SPELL_ATTRIBUTE_SLOWDOWN"
+   }
+  },
+  "IceWizardHero_FreezeBuff_dummy": {
+   "index": 161,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "Base": "BUFF.IceWizardHero_FreezeBuff",
+    "ControlledByParent": false,
+    "EnableStacking": false,
+    "FilterExportName": "filter_cold",
+    "FilterFile": "sc/effects.sc",
+    "HitSpeedMultiplier": -100,
+    "Name": "IceWizardHero_FreezeBuff",
+    "OnRemoveAction": "",
+    "Rarity": "Common",
+    "SpawnSpeedMultiplier": -100,
+    "SpeedMultiplier": -100,
+    "TID": "TID_SPELL_FREEZE"
+   }
+  },
+  "IceWizardHero_FreezeBuff": {
+   "index": 162,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "ControlledByParent": true,
+    "EnableStacking": true,
+    "FilterExportName": "filter_cold",
+    "FilterFile": "sc/effects.sc",
+    "HitSpeedMultiplier": -100,
+    "Name": "IceWizardHero_FreezeBuff",
+    "Rarity": "Common",
+    "SpawnSpeedMultiplier": -100,
+    "SpeedMultiplier": -100,
+    "TID": "TID_SPELL_FREEZE"
+   }
+  },
+  "IceWizardHero_SlowBuff": {
+   "index": 163,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "FilterExportName": "filter_cold",
+    "FilterFile": "sc/effects.sc",
+    "HitSpeedMultiplier": -30,
+    "Name": "IceWizardHero_SlowBuff",
+    "Rarity": "Common",
+    "SpawnSpeedMultiplier": -30,
+    "SpeedMultiplier": -30
+   }
+  },
+  "SuperEliteArcherCharm": {
+   "index": 164,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "FilterFile": "sc/effects.sc",
+    "Name": "SuperEliteArcherCharm",
+    "Rarity": "Legendary",
+    "SwitchTeam": true,
+    "SwitchTeamContinuosEffect": "SMArcher_Charming_Loop",
+    "TID": "TID_SPELL_RAGE"
+   }
+  },
+  "DummyCollisionBoostEpic": {
+   "index": 165,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "Name": "DummyCollisionBoostEpic",
+    "Rarity": "Epic"
+   }
+  },
+  "InvisibilityTemp": {
+   "index": 166,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "ContinuousEffect": "ghost_aura",
+    "FilterExportName": "filter_invisible",
+    "FilterFile": "sc/effects.sc",
+    "Invisible": true,
+    "Name": "InvisibilityTemp",
+    "Rarity": "Epic",
+    "ShadowAlpha": 20
+   }
+  },
+  "Heal": {
+   "index": 167,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "EnableStacking": true,
+    "FilterExportName": "filter_heal",
+    "FilterFile": "sc/effects.sc",
+    "Heal": {
+     "BaseHealing": 18
+    },
+    "HitFrequency": 500,
+    "Name": "Heal",
+    "Rarity": "Rare"
+   }
+  },
+  "SuperArcherTornado": {
+   "index": 168,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AttractMaxAngle": 90,
+    "AttractMinAngle": 0,
+    "AttractPercentage": 450,
+    "ControlledByParent": true,
+    "Damage": {
+     "BaseDamage": 100,
+     "TowerDamage": 50
+    },
+    "EnableStacking": true,
+    "HitFrequency": 500,
+    "Name": "SuperArcherTornado",
+    "PushSpeedFactor": 120,
+    "Rarity": "Legendary"
+   }
+  },
+  "SuperHogJumpCharge": {
+   "index": 169,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "ContinuousEffect": "SuperHogJump_run",
+    "Name": "SuperHogJumpCharge",
+    "NotCloned": true,
+    "Rarity": "Champion",
+    "SpeedMultiplier": 200
+   }
+  },
+  "Event_Global_VoodooCurse": {
+   "index": 170,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "DeathSpawn": "Event_VoodooHog",
+    "DeathSpawnCount": 1,
+    "DeathSpawnDeployDelay": true,
+    "DeathSpawnIsEnemy": true,
+    "FilterExportName": "filter_mw_curse",
+    "FilterFile": "sc/effects.sc",
+    "IgnoreBuildings": true,
+    "Name": "Event_Global_VoodooCurse",
+    "Rarity": "Champion"
+   }
+  },
+  "Tesla_EV1_WithDamage": {
+   "index": 171,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "Damage": {
+     "BaseDamage": 58,
+     "TowerDamage": 21
+    },
+    "FilterExportName": "filter_cold",
+    "FilterFile": "sc/effects.sc",
+    "HitFrequency": -1,
+    "HitSpeedMultiplier": -100,
+    "Rarity": "Common",
+    "SpawnSpeedMultiplier": -100,
+    "SpeedMultiplier": -100,
+    "TID": "TID_TESLABUFF_PULSE"
+   }
+  },
+  "FirecrackerFireworks_EV1": {
+   "index": 172,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "CastIdSpecificBuff": true,
+    "Damage": {
+     "BaseDamage": 5,
+     "TowerDamage": 1
+    },
+    "Effect": "PoisonSteam",
+    "FilterExportName": "filter_damage",
+    "HitFrequency": 250,
+    "Rarity": "Common",
+    "SpeedMultiplier": -15
+   }
+  },
+  "IceSpirits_Target_EV1": {
+   "index": 173,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "FilterExportName": "filter_cold",
+    "FilterFile": "sc/effects.sc",
+    "Name": "IceSpirits_Target_EV1",
+    "NotCloned": true,
+    "Rarity": "Common",
+    "TID": "TID_SPELL_RAGE",
+    "TopEffect": "Evolution_Ice_Spirit_Crystal",
+    "TopEffectDisabledForAttachedCharacters": true,
+    "TopEffectVerticalOffset": 28
+   }
+  },
+  "Valkyrie_MiniTornado_EV1_BUFF": {
+   "index": 174,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AttractPercentage": 300,
+    "Base": "BUFF.Tornado",
+    "ControlledByParent": true,
+    "Damage": {
+     "BaseDamage": 16,
+     "TowerDamage": 4
+    },
+    "EnableStacking": true,
+    "FilterExportName": "filter_poison",
+    "FilterFile": "sc/effects.sc",
+    "HitFrequency": 400,
+    "MarkEffect": "Healing",
+    "Name": "Tornado",
+    "PushSpeedFactor": 100,
+    "Rarity": "Common",
+    "StatsTags": {
+     "Damage": "damageperhit",
+     "CrownTowerDamage": "tower_damage"
+    },
+    "TID": "TID_SPELL_TORNADO"
+   }
+  },
+  "Valkyrie_NotPushed_BUF": {
+   "index": 175,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "GameTagsToSet": "NO_PUSHED_BY_ENEMY",
+    "Rarity": "Common"
+   }
+  },
+  "RecruitsCharge_EV1": {
+   "index": 176,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "OverrideChargeRange": 250,
+    "Rarity": "Common"
+   }
+  },
+  "Barbarian_EVO_Rage": {
+   "index": 177,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AudioPitchModifier": 80,
+    "Effect": "Spell_rage_hit_effect",
+    "FilterExportName": "filter_rage",
+    "FilterFile": "sc/effects.sc",
+    "HitSpeedMultiplier": 130,
+    "MarkEffect": "Healing",
+    "Rarity": "Common",
+    "Scale": 105,
+    "SpeedMultiplier": 130
+   }
+  },
+  "SkeletonDuplication_EV1": {
+   "index": 178,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "MarkEffect": "Healing",
+    "NotCloned": true,
+    "Rarity": "Common",
+    "SpawnInterval": 50,
+    "SpawnLimit": 1,
+    "SpawnNumber": 1,
+    "SpawnObject": "Skeleton_EV1",
+    "SpawnerAliveRequired": true
+   }
+  },
+  "Wizard_EV1_ShieldVFX": {
+   "index": 179,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AliveIfTrue": "HAS_SHIELD()",
+    "Rarity": "Common"
+   }
+  },
+  "BatsEV1_Heal": {
+   "index": 180,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "ContinuousEffect": "healer_heal_effect",
+    "FilterExportName": "filter_heal",
+    "FilterFile": "sc/effects.sc",
+    "Heal": {
+     "BaseHealing": 15,
+     "MaxHealPercent": 200
+    },
+    "HitFrequency": 500,
+    "OnStartAction": "Bats_EV1_HelingVFX",
+    "Rarity": "Common"
+   }
+  },
+  "AxeMan_crazy_1_tornado": {
+   "index": 181,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AttractMaxAngle": 90,
+    "AttractMinAngle": 0,
+    "AttractPercentage": 1000,
+    "ControlledByParent": true,
+    "Damage": {
+     "BaseDamage": 50,
+     "TowerDamage": 25
+    },
+    "EnableStacking": true,
+    "HitFrequency": 500,
+    "PushSpeedFactor": 100,
+    "Rarity": "Common"
+   }
+  },
+  "Berserker_crazy_1_Heal": {
+   "index": 182,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "ContinuousEffect": "healer_heal_effect",
+    "EnableStacking": true,
+    "FilterExportName": "filter_heal",
+    "FilterFile": "sc/effects.sc",
+    "Heal": {
+     "BaseHealing": 80,
+     "MaxHealPercent": 150
+    },
+    "HitFrequency": 500,
+    "Rarity": "Common"
+   }
+  },
+  "GoblinDemolisher_ResetTargetBuff_1": {
+   "index": 183,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "LockTarget": true,
+    "Rarity": "Common"
+   }
+  },
+  "GoblinDemolisher_ResetTargetBuff_2": {
+   "index": 184,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "LockTarget": true,
+    "Rarity": "Common"
+   }
+  },
+  "Golem_crazy_1_shield_buff": {
+   "index": 185,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "Base": "BUFF.ShieldBoostMonk",
+    "DamageReduction": 50,
+    "FilterExportName": "filter_shield",
+    "FilterFile": "sc/effects.sc",
+    "IgnorePushBack": true,
+    "Name": "ShieldBoostMonk",
+    "Rarity": "Common",
+    "StatsTags": {
+     "DamageReduction": "damagereduction"
+    }
+   }
+  },
+  "Hunter_crazy_2_Invisibility": {
+   "index": 186,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "Base": "BUFF.Invisibility",
+    "ContinuousEffect": "BushStatic_idle_crazy",
+    "FilterAffectsTransformation": true,
+    "FilterExportName": "filter_invisible",
+    "FilterFile": "sc/effects.sc",
+    "Invisible": true,
+    "LoopContinuousEffect": true,
+    "Name": "Invisibility",
+    "OnStartAction": "Hunter_2026_ambush_attack",
+    "PreContinuousEffect": "Deploy_Suspicious_Bush",
+    "PreContinuousEffectExclusiveTime": 100,
+    "Rarity": "Common",
+    "RemoveEffect": "Goblin_Bush_Die_Spell",
+    "RemoveOnAttack": true,
+    "ShadowAlpha": 20
+   }
+  },
+  "IceWizard_2026_cold1": {
+   "index": 187,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AliveIfTrue": "IceWizard_2026_cold_count == 1",
+    "HitSpeedMultiplier": -25,
+    "Rarity": "Common",
+    "SpeedMultiplier": -25
+   }
+  },
+  "IceWizard_2026_cold2": {
+   "index": 188,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AliveIfTrue": "IceWizard_2026_cold_count == 2",
+    "HitSpeedMultiplier": -50,
+    "Rarity": "Common",
+    "SpeedMultiplier": -50
+   }
+  },
+  "IceWizard_2026_cold3": {
+   "index": 189,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AliveIfTrue": "IceWizard_2026_cold_count == 3",
+    "HitSpeedMultiplier": -75,
+    "Rarity": "Common",
+    "SpeedMultiplier": -75
+   }
+  },
+  "IceWizard_2026_freeze": {
+   "index": 190,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AliveIfTrue": "IceWizard_2026_cold_count == 4",
+    "HitSpeedMultiplier": -100,
+    "Rarity": "Common",
+    "SpeedMultiplier": -100
+   }
+  },
+  "Knight_crazy_2_stun": {
+   "index": 191,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "FilterExportName": "filter_cold",
+    "FilterFile": "sc/effects.sc",
+    "HitSpeedMultiplier": -100,
+    "Rarity": "Common",
+    "SpawnSpeedMultiplier": -100,
+    "SpeedMultiplier": -100,
+    "TID": "TID_SPELL_ZAP_FREEZE"
+   }
+  },
+  "Knight_crazy_3_curse": {
+   "index": 192,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "ContinuousEffect": "motherwitch_curse_cont_effect",
+    "DeathSpawn": "Knight",
+    "DeathSpawnCount": 1,
+    "DeathSpawnDeployDelay": true,
+    "DeathSpawnIsEnemy": true,
+    "FilterExportName": "filter_mw_curse",
+    "FilterFile": "sc/effects.sc",
+    "IgnoreBuildings": true,
+    "Rarity": "Common"
+   }
+  },
+  "VoodooCurse_crazy_1": {
+   "index": 193,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "Base": "BUFF.VoodooCurse",
+    "ContinuousEffect": "motherwitch_curse_cont_effect",
+    "DeathSpawn": "WitchMother",
+    "DeathSpawnCount": 1,
+    "DeathSpawnIsEnemy": true,
+    "FilterExportName": "filter_mw_curse",
+    "FilterFile": "sc/effects.sc",
+    "IgnoreBuildings": true,
+    "Name": "VoodooCurse",
+    "OtherBuffDeathSpawnAllowed": true,
+    "Rarity": "Common"
+   }
+  },
+  "VoodooCurse_crazy_2": {
+   "index": 194,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "Base": "BUFF.VoodooCurse",
+    "ContinuousEffect": "motherwitch_curse_cont_effect",
+    "DeathSpawn": "VoodooHog_crazy_2",
+    "DeathSpawnCount": 1,
+    "DeathSpawnIsEnemy": true,
+    "FilterExportName": "filter_mw_curse",
+    "FilterFile": "sc/effects.sc",
+    "IgnoreBuildings": true,
+    "Name": "VoodooCurse",
+    "OtherBuffDeathSpawnAllowed": true,
+    "Rarity": "Common"
+   }
+  },
+  "VoodooCurse_crazy_3": {
+   "index": 195,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "Base": "BUFF.VoodooCurse",
+    "ContinuousEffect": "motherwitch_curse_cont_effect",
+    "DeathSpawn": "VoodooHog",
+    "DeathSpawnCount": 2,
+    "DeathSpawnIsEnemy": true,
+    "DeathSpawnRadius": 500,
+    "FilterExportName": "filter_mw_curse",
+    "FilterFile": "sc/effects.sc",
+    "IgnoreBuildings": true,
+    "Name": "VoodooCurse",
+    "OtherBuffDeathSpawnAllowed": true,
+    "Rarity": "Common"
+   }
+  },
+  "Poison_buff_crazy2_2": {
+   "index": 196,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "Base": "BUFF.Poison",
+    "Damage": {
+     "BaseDamage": 37,
+     "TowerDamage": 9
+    },
+    "Effect": "PoisonSteam",
+    "EnableStacking": true,
+    "FilterExportName": "filter_poison",
+    "FilterFile": "sc/effects.sc",
+    "HitFrequency": 1000,
+    "Name": "Poison",
+    "Rarity": "Common",
+    "SpeedMultiplier": -15,
+    "StatsTags": {
+     "HitFrequency": "hit_frequency",
+     "Damage": "buff_damage",
+     "CrownTowerDamage": "buff_tower_damage",
+     "SpeedMultiplierForStats": "speed_multiplier"
+    },
+    "TID": "TID_SPELL_POISON"
+   }
+  },
+  "Poison_buff_crazy2_3": {
+   "index": 197,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "Base": "BUFF.Poison",
+    "Damage": {
+     "BaseDamage": 44,
+     "TowerDamage": 11
+    },
+    "Effect": "PoisonSteam",
+    "EnableStacking": true,
+    "FilterExportName": "filter_poison",
+    "FilterFile": "sc/effects.sc",
+    "HitFrequency": 1000,
+    "Name": "Poison",
+    "Rarity": "Common",
+    "SpeedMultiplier": -15,
+    "StatsTags": {
+     "HitFrequency": "hit_frequency",
+     "Damage": "buff_damage",
+     "CrownTowerDamage": "buff_tower_damage",
+     "SpeedMultiplierForStats": "speed_multiplier"
+    },
+    "TID": "TID_SPELL_POISON"
+   }
+  },
+  "Poison_buff_crazy2_4": {
+   "index": 198,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "Base": "BUFF.Poison",
+    "Damage": {
+     "BaseDamage": 51,
+     "TowerDamage": 13
+    },
+    "Effect": "PoisonSteam",
+    "EnableStacking": true,
+    "FilterExportName": "filter_poison",
+    "FilterFile": "sc/effects.sc",
+    "HitFrequency": 1000,
+    "Name": "Poison",
+    "Rarity": "Common",
+    "SpeedMultiplier": -15,
+    "StatsTags": {
+     "HitFrequency": "hit_frequency",
+     "Damage": "buff_damage",
+     "CrownTowerDamage": "buff_tower_damage",
+     "SpeedMultiplierForStats": "speed_multiplier"
+    },
+    "TID": "TID_SPELL_POISON"
+   }
+  },
+  "Poison_buff_crazy2_5": {
+   "index": 199,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "Base": "BUFF.Poison",
+    "Damage": {
+     "BaseDamage": 58,
+     "TowerDamage": 15
+    },
+    "Effect": "PoisonSteam",
+    "EnableStacking": true,
+    "FilterExportName": "filter_poison",
+    "FilterFile": "sc/effects.sc",
+    "HitFrequency": 1000,
+    "Name": "Poison",
+    "Rarity": "Common",
+    "SpeedMultiplier": -15,
+    "StatsTags": {
+     "HitFrequency": "hit_frequency",
+     "Damage": "buff_damage",
+     "CrownTowerDamage": "buff_tower_damage",
+     "SpeedMultiplierForStats": "speed_multiplier"
+    },
+    "TID": "TID_SPELL_POISON"
+   }
+  },
+  "Poison_buff_crazy2_6": {
+   "index": 200,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "Base": "BUFF.Poison",
+    "Damage": {
+     "BaseDamage": 65,
+     "TowerDamage": 17
+    },
+    "Effect": "PoisonSteam",
+    "EnableStacking": true,
+    "FilterExportName": "filter_poison",
+    "FilterFile": "sc/effects.sc",
+    "HitFrequency": 1000,
+    "Name": "Poison",
+    "Rarity": "Common",
+    "SpeedMultiplier": -15,
+    "StatsTags": {
+     "HitFrequency": "hit_frequency",
+     "Damage": "buff_damage",
+     "CrownTowerDamage": "buff_tower_damage",
+     "SpeedMultiplierForStats": "speed_multiplier"
+    },
+    "TID": "TID_SPELL_POISON"
+   }
+  },
+  "Poison_buff_crazy2_7": {
+   "index": 201,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "Base": "BUFF.Poison",
+    "Damage": {
+     "BaseDamage": 72,
+     "TowerDamage": 19
+    },
+    "Effect": "PoisonSteam",
+    "EnableStacking": true,
+    "FilterExportName": "filter_poison",
+    "FilterFile": "sc/effects.sc",
+    "HitFrequency": 1000,
+    "Name": "Poison",
+    "Rarity": "Common",
+    "SpeedMultiplier": -15,
+    "StatsTags": {
+     "HitFrequency": "hit_frequency",
+     "Damage": "buff_damage",
+     "CrownTowerDamage": "buff_tower_damage",
+     "SpeedMultiplierForStats": "speed_multiplier"
+    },
+    "TID": "TID_SPELL_POISON"
+   }
+  },
+  "Poison_buff_crazy2_8": {
+   "index": 202,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "Base": "BUFF.Poison",
+    "Damage": {
+     "BaseDamage": 79,
+     "TowerDamage": 21
+    },
+    "Effect": "PoisonSteam",
+    "EnableStacking": true,
+    "FilterExportName": "filter_poison",
+    "FilterFile": "sc/effects.sc",
+    "HitFrequency": 1000,
+    "Name": "Poison",
+    "Rarity": "Common",
+    "SpeedMultiplier": -15,
+    "StatsTags": {
+     "HitFrequency": "hit_frequency",
+     "Damage": "buff_damage",
+     "CrownTowerDamage": "buff_tower_damage",
+     "SpeedMultiplierForStats": "speed_multiplier"
+    },
+    "TID": "TID_SPELL_POISON"
+   }
+  },
+  "Poison_buff_crazy3": {
+   "index": 203,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "Base": "BUFF.Poison",
+    "Damage": {
+     "BaseDamage": 36,
+     "TowerDamage": 8
+    },
+    "Effect": "PoisonSteam",
+    "EnableStacking": true,
+    "FilterExportName": "filter_poison",
+    "FilterFile": "sc/effects.sc",
+    "HitFrequency": 1000,
+    "HitSpeedMultiplier": -50,
+    "Name": "Poison",
+    "Rarity": "Common",
+    "SpawnSpeedMultiplier": -50,
+    "SpeedMultiplier": -50,
+    "StatsTags": {
+     "HitFrequency": "hit_frequency",
+     "Damage": "buff_damage",
+     "CrownTowerDamage": "buff_tower_damage",
+     "SpeedMultiplierForStats": "speed_multiplier"
+    },
+    "TID": "TID_SPELL_POISON"
+   }
+  },
+  "Ram_2026_rider_damage": {
+   "index": 204,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AliveIfTrue": "true",
+    "DamageMultiplier": 300,
+    "OverrideProjectile": "buffed_bola",
+    "Rarity": "Common"
+   }
+  },
+  "BolaSnare_crazy_2": {
+   "index": 205,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "Rarity": "Common"
+   }
+  },
+  "RamRider_crazy_2_snare_small": {
+   "index": 206,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AttachedInheritAs": "RamRider_crazy_2_snare_no_effect",
+    "Effect": "Hunter_snare_net",
+    "EffectScale": 40,
+    "EnableStacking": true,
+    "HideEffectWhenUnderground": true,
+    "HitSpeedMultiplier": -100,
+    "Rarity": "Common",
+    "SpawnSpeedMultiplier": -100,
+    "SpeedMultiplier": -100
+   }
+  },
+  "RamRider_crazy_2_snare_medium": {
+   "index": 207,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AttachedInheritAs": "RamRider_crazy_2_snare_no_effect",
+    "Effect": "Hunter_snare_net",
+    "EffectScale": 55,
+    "EnableStacking": true,
+    "HideEffectWhenUnderground": true,
+    "HitSpeedMultiplier": -100,
+    "Rarity": "Common",
+    "SpawnSpeedMultiplier": -100,
+    "SpeedMultiplier": -100
+   }
+  },
+  "RamRider_crazy_2_snare_large": {
+   "index": 208,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AttachedInheritAs": "RamRider_crazy_2_snare_no_effect",
+    "Effect": "Hunter_snare_net",
+    "EffectScale": 65,
+    "EnableStacking": true,
+    "HideEffectWhenUnderground": true,
+    "HitSpeedMultiplier": -100,
+    "Rarity": "Common",
+    "SpawnSpeedMultiplier": -100,
+    "SpeedMultiplier": -100
+   }
+  },
+  "RamRider_crazy_2_snare_no_effect": {
+   "index": 209,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "HitSpeedMultiplier": -100,
+    "Rarity": "Common",
+    "SpawnSpeedMultiplier": -100,
+    "SpeedMultiplier": -100
+   }
+  },
+  "BolaSnare_crazy_1": {
+   "index": 210,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "Rarity": "Common"
+   }
+  },
+  "RamRider_crazy_1_snare_small": {
+   "index": 211,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AttachedInheritAs": "RamRider_crazy_1_snare_no_effect",
+    "Effect": "Hunter_snare_net",
+    "EffectScale": 40,
+    "EnableStacking": true,
+    "HideEffectWhenUnderground": true,
+    "HitSpeedMultiplier": -100,
+    "Rarity": "Common",
+    "SpawnSpeedMultiplier": -100,
+    "SpeedMultiplier": -100
+   }
+  },
+  "RamRider_crazy_1_snare_medium": {
+   "index": 212,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AttachedInheritAs": "RamRider_crazy_1_snare_no_effect",
+    "Effect": "Hunter_snare_net",
+    "EffectScale": 55,
+    "EnableStacking": true,
+    "HideEffectWhenUnderground": true,
+    "HitSpeedMultiplier": -100,
+    "Rarity": "Common",
+    "SpawnSpeedMultiplier": -100,
+    "SpeedMultiplier": -100
+   }
+  },
+  "RamRider_crazy_1_snare_large": {
+   "index": 213,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AttachedInheritAs": "RamRider_crazy_1_snare_no_effect",
+    "Effect": "Hunter_snare_net",
+    "EffectScale": 65,
+    "EnableStacking": true,
+    "HideEffectWhenUnderground": true,
+    "HitSpeedMultiplier": -100,
+    "Rarity": "Common",
+    "SpawnSpeedMultiplier": -100,
+    "SpeedMultiplier": -100
+   }
+  },
+  "RamRider_crazy_1_snare_no_effect": {
+   "index": 214,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "HitSpeedMultiplier": -100,
+    "Rarity": "Common",
+    "SpawnSpeedMultiplier": -100,
+    "SpeedMultiplier": -100
+   }
+  },
+  "Snowball_2026_slow": {
+   "index": 215,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AudioPitchModifier": 75,
+    "Base": "BUFF.IceWizardSlowDown",
+    "FilterExportName": "filter_cold",
+    "FilterFile": "sc/effects.sc",
+    "HitSpeedMultiplier": -70,
+    "MarkEffect": "Healing",
+    "Name": "IceWizardSlowDown",
+    "Rarity": "Common",
+    "SpawnSpeedMultiplier": -30,
+    "SpeedMultiplier": -70,
+    "TID": "TID_SPELL_ATTRIBUTE_SLOWDOWN"
+   }
+  },
+  "Vines_Trap_Snare_Base_1": {
+   "index": 216,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AttachedInheritAs": "Vines_Trap_Snare_No_Effect_1",
+    "Damage": {
+     "BaseDamage": 60,
+     "TowerDamage": 15,
+     "Effect": "vine_spell_hit_01"
+    },
+    "EnableStacking": true,
+    "HideEffectWhenUnderground": true,
+    "HitFrequency": 1000,
+    "HitSpeedMultiplier": -100,
+    "LoopContinuousEffect": true,
+    "PreContinuousEffectExclusiveTime": 750,
+    "Rarity": "Common",
+    "SpawnSpeedMultiplier": -100,
+    "SpeedMultiplier": -100,
+    "StatsTags": {
+     "Damage": "damagepersec",
+     "CrownTowerDamage": "tower_dps",
+     "HitFrequency": "hit_frequency"
+    }
+   }
+  },
+  "Vines_Trap_Snare_No_Effect_1": {
+   "index": 217,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "HitSpeedMultiplier": -100,
+    "Rarity": "Common",
+    "SpawnSpeedMultiplier": -100,
+    "SpeedMultiplier": -100
+   }
+  },
+  "Vines_Trap_Snare_Small_1": {
+   "index": 218,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AttachedInheritAs": "Vines_Trap_Snare_No_Effect_1",
+    "Base": "BUFF.Vines_Trap_Snare_Base_1",
+    "ContinuousEffect": "vine_spell_S_trap_loop",
+    "Damage": {
+     "BaseDamage": 60,
+     "TowerDamage": 15,
+     "Effect": "vine_spell_hit_01"
+    },
+    "EffectScale": 70,
+    "EnableStacking": true,
+    "HideEffectWhenUnderground": true,
+    "HitFrequency": 1000,
+    "HitSpeedMultiplier": -100,
+    "LoopContinuousEffect": true,
+    "PreContinuousEffect": "vine_spell_S_trap_start",
+    "PreContinuousEffectExclusiveTime": 750,
+    "Rarity": "Common",
+    "RemoveEffect": "vine_spell_S_trap_end",
+    "SpawnSpeedMultiplier": -100,
+    "SpeedMultiplier": -100,
+    "StatsTags": {
+     "Damage": "damagepersec",
+     "CrownTowerDamage": "tower_dps",
+     "HitFrequency": "hit_frequency"
+    }
+   }
+  },
+  "Vines_Trap_Snare_Medium_1": {
+   "index": 219,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AttachedInheritAs": "Vines_Trap_Snare_No_Effect_1",
+    "Base": "BUFF.Vines_Trap_Snare_Base_1",
+    "ContinuousEffect": "vine_spell_M_trap_loop",
+    "Damage": {
+     "BaseDamage": 60,
+     "TowerDamage": 15,
+     "Effect": "vine_spell_hit_01"
+    },
+    "EffectScale": 70,
+    "EnableStacking": true,
+    "HideEffectWhenUnderground": true,
+    "HitFrequency": 1000,
+    "HitSpeedMultiplier": -100,
+    "LoopContinuousEffect": true,
+    "PreContinuousEffect": "vine_spell_M_trap_start",
+    "PreContinuousEffectExclusiveTime": 750,
+    "Rarity": "Common",
+    "RemoveEffect": "vine_spell_M_trap_end",
+    "SpawnSpeedMultiplier": -100,
+    "SpeedMultiplier": -100,
+    "StatsTags": {
+     "Damage": "damagepersec",
+     "CrownTowerDamage": "tower_dps",
+     "HitFrequency": "hit_frequency"
+    }
+   }
+  },
+  "Vines_Trap_Snare_Large_1": {
+   "index": 220,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AttachedInheritAs": "Vines_Trap_Snare_No_Effect_1",
+    "Base": "BUFF.Vines_Trap_Snare_Base_1",
+    "ContinuousEffect": "vine_spell_L_trap_loop",
+    "Damage": {
+     "BaseDamage": 60,
+     "TowerDamage": 15,
+     "Effect": "vine_spell_hit_01"
+    },
+    "EffectScale": 70,
+    "EnableStacking": true,
+    "HideEffectWhenUnderground": true,
+    "HitFrequency": 1000,
+    "HitSpeedMultiplier": -100,
+    "LoopContinuousEffect": true,
+    "PreContinuousEffect": "vine_spell_L_trap_start",
+    "PreContinuousEffectExclusiveTime": 750,
+    "Rarity": "Common",
+    "RemoveEffect": "vine_spell_L_trap_end",
+    "SpawnSpeedMultiplier": -100,
+    "SpeedMultiplier": -100,
+    "StatsTags": {
+     "Damage": "damagepersec",
+     "CrownTowerDamage": "tower_dps",
+     "HitFrequency": "hit_frequency"
+    }
+   }
+  },
+  "Vines_Trap_Snare_XLarge_1": {
+   "index": 221,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AttachedInheritAs": "Vines_Trap_Snare_No_Effect_1",
+    "Base": "BUFF.Vines_Trap_Snare_Base_1",
+    "ContinuousEffect": "vine_spell_XL_trap_loop",
+    "Damage": {
+     "BaseDamage": 60,
+     "TowerDamage": 15,
+     "Effect": "vine_spell_hit_01"
+    },
+    "DeathEffectOverride": "Vine_Ending",
+    "EffectScale": 70,
+    "EnableStacking": true,
+    "HideEffectWhenUnderground": true,
+    "HitFrequency": 1000,
+    "HitSpeedMultiplier": -100,
+    "LoopContinuousEffect": true,
+    "PreContinuousEffect": "vine_spell_XL_trap_start",
+    "PreContinuousEffectExclusiveTime": 750,
+    "Rarity": "Common",
+    "RemoveEffect": "vine_spell_XL_trap_end",
+    "SpawnSpeedMultiplier": -100,
+    "SpeedMultiplier": -100,
+    "StatsTags": {
+     "Damage": "damagepersec",
+     "CrownTowerDamage": "tower_dps",
+     "HitFrequency": "hit_frequency"
+    }
+   }
+  },
+  "Vines_Trap_Snare_XXLarge_1": {
+   "index": 222,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AttachedInheritAs": "Vines_Trap_Snare_No_Effect_1",
+    "Base": "BUFF.Vines_Trap_Snare_Base_1",
+    "ContinuousEffect": "vine_spell_XXL_trap_loop",
+    "Damage": {
+     "BaseDamage": 60,
+     "TowerDamage": 15,
+     "Effect": "vine_spell_hit_01"
+    },
+    "DeathEffectOverride": "Vine_Ending",
+    "EffectScale": 70,
+    "EnableStacking": true,
+    "HideEffectWhenUnderground": true,
+    "HitFrequency": 1000,
+    "HitSpeedMultiplier": -100,
+    "LoopContinuousEffect": true,
+    "PreContinuousEffect": "vine_spell_XXL_trap_start",
+    "PreContinuousEffectExclusiveTime": 750,
+    "Rarity": "Common",
+    "RemoveEffect": "vine_spell_XXL_trap_end",
+    "SpawnSpeedMultiplier": -100,
+    "SpeedMultiplier": -100,
+    "StatsTags": {
+     "Damage": "damagepersec",
+     "CrownTowerDamage": "tower_dps",
+     "HitFrequency": "hit_frequency"
+    }
+   }
+  },
+  "Vines_Trap_Snare_Base_2": {
+   "index": 223,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AttachedInheritAs": "Vines_Trap_Snare_No_Effect_2",
+    "Damage": {
+     "BaseDamage": 60,
+     "TowerDamage": 15,
+     "Effect": "vine_spell_hit_01"
+    },
+    "EnableStacking": true,
+    "HideEffectWhenUnderground": true,
+    "HitFrequency": 1000,
+    "HitSpeedMultiplier": -100,
+    "LoopContinuousEffect": true,
+    "PreContinuousEffectExclusiveTime": 750,
+    "Rarity": "Common",
+    "SpawnSpeedMultiplier": -100,
+    "SpeedMultiplier": -100,
+    "StatsTags": {
+     "Damage": "damagepersec",
+     "CrownTowerDamage": "tower_dps",
+     "HitFrequency": "hit_frequency"
+    }
+   }
+  },
+  "Vines_Trap_Snare_No_Effect_2": {
+   "index": 224,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "HitSpeedMultiplier": -100,
+    "Rarity": "Common",
+    "SpawnSpeedMultiplier": -100,
+    "SpeedMultiplier": -100
+   }
+  },
+  "Vines_Trap_Snare_Small_2": {
+   "index": 225,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AttachedInheritAs": "Vines_Trap_Snare_No_Effect_2",
+    "Base": "BUFF.Vines_Trap_Snare_Base_2",
+    "ContinuousEffect": "vine_spell_S_trap_loop",
+    "Damage": {
+     "BaseDamage": 60,
+     "TowerDamage": 15,
+     "Effect": "vine_spell_hit_01"
+    },
+    "EffectScale": 70,
+    "EnableStacking": true,
+    "HideEffectWhenUnderground": true,
+    "HitFrequency": 1000,
+    "HitSpeedMultiplier": -100,
+    "LoopContinuousEffect": true,
+    "PreContinuousEffect": "vine_spell_S_trap_start",
+    "PreContinuousEffectExclusiveTime": 750,
+    "Rarity": "Common",
+    "RemoveEffect": "vine_spell_S_trap_end",
+    "SpawnSpeedMultiplier": -100,
+    "SpeedMultiplier": -100,
+    "StatsTags": {
+     "Damage": "damagepersec",
+     "CrownTowerDamage": "tower_dps",
+     "HitFrequency": "hit_frequency"
+    }
+   }
+  },
+  "Vines_Trap_Snare_Medium_2": {
+   "index": 226,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AttachedInheritAs": "Vines_Trap_Snare_No_Effect_2",
+    "Base": "BUFF.Vines_Trap_Snare_Base_2",
+    "ContinuousEffect": "vine_spell_M_trap_loop",
+    "Damage": {
+     "BaseDamage": 60,
+     "TowerDamage": 15,
+     "Effect": "vine_spell_hit_01"
+    },
+    "EffectScale": 70,
+    "EnableStacking": true,
+    "HideEffectWhenUnderground": true,
+    "HitFrequency": 1000,
+    "HitSpeedMultiplier": -100,
+    "LoopContinuousEffect": true,
+    "PreContinuousEffect": "vine_spell_M_trap_start",
+    "PreContinuousEffectExclusiveTime": 750,
+    "Rarity": "Common",
+    "RemoveEffect": "vine_spell_M_trap_end",
+    "SpawnSpeedMultiplier": -100,
+    "SpeedMultiplier": -100,
+    "StatsTags": {
+     "Damage": "damagepersec",
+     "CrownTowerDamage": "tower_dps",
+     "HitFrequency": "hit_frequency"
+    }
+   }
+  },
+  "Vines_Trap_Snare_Large_2": {
+   "index": 227,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AttachedInheritAs": "Vines_Trap_Snare_No_Effect_2",
+    "Base": "BUFF.Vines_Trap_Snare_Base_2",
+    "ContinuousEffect": "vine_spell_L_trap_loop",
+    "Damage": {
+     "BaseDamage": 60,
+     "TowerDamage": 15,
+     "Effect": "vine_spell_hit_01"
+    },
+    "EffectScale": 70,
+    "EnableStacking": true,
+    "HideEffectWhenUnderground": true,
+    "HitFrequency": 1000,
+    "HitSpeedMultiplier": -100,
+    "LoopContinuousEffect": true,
+    "PreContinuousEffect": "vine_spell_L_trap_start",
+    "PreContinuousEffectExclusiveTime": 750,
+    "Rarity": "Common",
+    "RemoveEffect": "vine_spell_L_trap_end",
+    "SpawnSpeedMultiplier": -100,
+    "SpeedMultiplier": -100,
+    "StatsTags": {
+     "Damage": "damagepersec",
+     "CrownTowerDamage": "tower_dps",
+     "HitFrequency": "hit_frequency"
+    }
+   }
+  },
+  "Vines_Trap_Snare_XLarge_2": {
+   "index": 228,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AttachedInheritAs": "Vines_Trap_Snare_No_Effect_2",
+    "Base": "BUFF.Vines_Trap_Snare_Base_2",
+    "ContinuousEffect": "vine_spell_XL_trap_loop",
+    "Damage": {
+     "BaseDamage": 60,
+     "TowerDamage": 15,
+     "Effect": "vine_spell_hit_01"
+    },
+    "DeathEffectOverride": "Vine_Ending",
+    "EffectScale": 70,
+    "EnableStacking": true,
+    "HideEffectWhenUnderground": true,
+    "HitFrequency": 1000,
+    "HitSpeedMultiplier": -100,
+    "LoopContinuousEffect": true,
+    "PreContinuousEffect": "vine_spell_XL_trap_start",
+    "PreContinuousEffectExclusiveTime": 750,
+    "Rarity": "Common",
+    "RemoveEffect": "vine_spell_XL_trap_end",
+    "SpawnSpeedMultiplier": -100,
+    "SpeedMultiplier": -100,
+    "StatsTags": {
+     "Damage": "damagepersec",
+     "CrownTowerDamage": "tower_dps",
+     "HitFrequency": "hit_frequency"
+    }
+   }
+  },
+  "Vines_Trap_Snare_XXLarge_2": {
+   "index": 229,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AttachedInheritAs": "Vines_Trap_Snare_No_Effect_2",
+    "Base": "BUFF.Vines_Trap_Snare_Base_2",
+    "ContinuousEffect": "vine_spell_XXL_trap_loop",
+    "Damage": {
+     "BaseDamage": 60,
+     "TowerDamage": 15,
+     "Effect": "vine_spell_hit_01"
+    },
+    "DeathEffectOverride": "Vine_Ending",
+    "EffectScale": 70,
+    "EnableStacking": true,
+    "HideEffectWhenUnderground": true,
+    "HitFrequency": 1000,
+    "HitSpeedMultiplier": -100,
+    "LoopContinuousEffect": true,
+    "PreContinuousEffect": "vine_spell_XXL_trap_start",
+    "PreContinuousEffectExclusiveTime": 750,
+    "Rarity": "Common",
+    "RemoveEffect": "vine_spell_XXL_trap_end",
+    "SpawnSpeedMultiplier": -100,
+    "SpeedMultiplier": -100,
+    "StatsTags": {
+     "Damage": "damagepersec",
+     "CrownTowerDamage": "tower_dps",
+     "HitFrequency": "hit_frequency"
+    }
+   }
+  },
+  "Vines_Trap_Snare_Base_3": {
+   "index": 230,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AttachedInheritAs": "Vines_Trap_Snare_No_Effect_3",
+    "Damage": {
+     "BaseDamage": 60,
+     "TowerDamage": 15,
+     "Effect": "vine_spell_hit_01"
+    },
+    "EnableStacking": true,
+    "HideEffectWhenUnderground": true,
+    "HitFrequency": 1000,
+    "HitSpeedMultiplier": -100,
+    "LoopContinuousEffect": true,
+    "PreContinuousEffectExclusiveTime": 750,
+    "Rarity": "Common",
+    "SpawnSpeedMultiplier": -100,
+    "SpeedMultiplier": -100,
+    "StatsTags": {
+     "Damage": "damagepersec",
+     "CrownTowerDamage": "tower_dps",
+     "HitFrequency": "hit_frequency"
+    }
+   }
+  },
+  "Vines_Trap_Snare_No_Effect_3": {
+   "index": 231,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "HitSpeedMultiplier": -100,
+    "Rarity": "Common",
+    "SpawnSpeedMultiplier": -100,
+    "SpeedMultiplier": -100
+   }
+  },
+  "Vines_Trap_Snare_Small_3": {
+   "index": 232,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AttachedInheritAs": "Vines_Trap_Snare_No_Effect_3",
+    "Base": "BUFF.Vines_Trap_Snare_Base_3",
+    "ContinuousEffect": "vine_spell_S_trap_loop",
+    "Damage": {
+     "BaseDamage": 60,
+     "TowerDamage": 15,
+     "Effect": "vine_spell_hit_01"
+    },
+    "EffectScale": 70,
+    "EnableStacking": true,
+    "HideEffectWhenUnderground": true,
+    "HitFrequency": 1000,
+    "HitSpeedMultiplier": -100,
+    "LoopContinuousEffect": true,
+    "PreContinuousEffect": "vine_spell_S_trap_start",
+    "PreContinuousEffectExclusiveTime": 750,
+    "Rarity": "Common",
+    "RemoveEffect": "vine_spell_S_trap_end",
+    "SpawnSpeedMultiplier": -100,
+    "SpeedMultiplier": -100,
+    "StatsTags": {
+     "Damage": "damagepersec",
+     "CrownTowerDamage": "tower_dps",
+     "HitFrequency": "hit_frequency"
+    }
+   }
+  },
+  "Vines_Trap_Snare_Medium_3": {
+   "index": 233,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AttachedInheritAs": "Vines_Trap_Snare_No_Effect_3",
+    "Base": "BUFF.Vines_Trap_Snare_Base_3",
+    "ContinuousEffect": "vine_spell_M_trap_loop",
+    "Damage": {
+     "BaseDamage": 60,
+     "TowerDamage": 15,
+     "Effect": "vine_spell_hit_01"
+    },
+    "EffectScale": 70,
+    "EnableStacking": true,
+    "HideEffectWhenUnderground": true,
+    "HitFrequency": 1000,
+    "HitSpeedMultiplier": -100,
+    "LoopContinuousEffect": true,
+    "PreContinuousEffect": "vine_spell_M_trap_start",
+    "PreContinuousEffectExclusiveTime": 750,
+    "Rarity": "Common",
+    "RemoveEffect": "vine_spell_M_trap_end",
+    "SpawnSpeedMultiplier": -100,
+    "SpeedMultiplier": -100,
+    "StatsTags": {
+     "Damage": "damagepersec",
+     "CrownTowerDamage": "tower_dps",
+     "HitFrequency": "hit_frequency"
+    }
+   }
+  },
+  "Vines_Trap_Snare_Large_3": {
+   "index": 234,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AttachedInheritAs": "Vines_Trap_Snare_No_Effect_3",
+    "Base": "BUFF.Vines_Trap_Snare_Base_3",
+    "ContinuousEffect": "vine_spell_L_trap_loop",
+    "Damage": {
+     "BaseDamage": 60,
+     "TowerDamage": 15,
+     "Effect": "vine_spell_hit_01"
+    },
+    "EffectScale": 70,
+    "EnableStacking": true,
+    "HideEffectWhenUnderground": true,
+    "HitFrequency": 1000,
+    "HitSpeedMultiplier": -100,
+    "LoopContinuousEffect": true,
+    "PreContinuousEffect": "vine_spell_L_trap_start",
+    "PreContinuousEffectExclusiveTime": 750,
+    "Rarity": "Common",
+    "RemoveEffect": "vine_spell_L_trap_end",
+    "SpawnSpeedMultiplier": -100,
+    "SpeedMultiplier": -100,
+    "StatsTags": {
+     "Damage": "damagepersec",
+     "CrownTowerDamage": "tower_dps",
+     "HitFrequency": "hit_frequency"
+    }
+   }
+  },
+  "Vines_Trap_Snare_XLarge_3": {
+   "index": 235,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AttachedInheritAs": "Vines_Trap_Snare_No_Effect_3",
+    "Base": "BUFF.Vines_Trap_Snare_Base_3",
+    "ContinuousEffect": "vine_spell_XL_trap_loop",
+    "Damage": {
+     "BaseDamage": 60,
+     "TowerDamage": 15,
+     "Effect": "vine_spell_hit_01"
+    },
+    "DeathEffectOverride": "Vine_Ending",
+    "EffectScale": 70,
+    "EnableStacking": true,
+    "HideEffectWhenUnderground": true,
+    "HitFrequency": 1000,
+    "HitSpeedMultiplier": -100,
+    "LoopContinuousEffect": true,
+    "PreContinuousEffect": "vine_spell_XL_trap_start",
+    "PreContinuousEffectExclusiveTime": 750,
+    "Rarity": "Common",
+    "RemoveEffect": "vine_spell_XL_trap_end",
+    "SpawnSpeedMultiplier": -100,
+    "SpeedMultiplier": -100,
+    "StatsTags": {
+     "Damage": "damagepersec",
+     "CrownTowerDamage": "tower_dps",
+     "HitFrequency": "hit_frequency"
+    }
+   }
+  },
+  "Vines_Trap_Snare_XXLarge_3": {
+   "index": 236,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AttachedInheritAs": "Vines_Trap_Snare_No_Effect_3",
+    "Base": "BUFF.Vines_Trap_Snare_Base_3",
+    "ContinuousEffect": "vine_spell_XXL_trap_loop",
+    "Damage": {
+     "BaseDamage": 60,
+     "TowerDamage": 15,
+     "Effect": "vine_spell_hit_01"
+    },
+    "DeathEffectOverride": "Vine_Ending",
+    "EffectScale": 70,
+    "EnableStacking": true,
+    "HideEffectWhenUnderground": true,
+    "HitFrequency": 1000,
+    "HitSpeedMultiplier": -100,
+    "LoopContinuousEffect": true,
+    "PreContinuousEffect": "vine_spell_XXL_trap_start",
+    "PreContinuousEffectExclusiveTime": 750,
+    "Rarity": "Common",
+    "RemoveEffect": "vine_spell_XXL_trap_end",
+    "SpawnSpeedMultiplier": -100,
+    "SpeedMultiplier": -100,
+    "StatsTags": {
+     "Damage": "damagepersec",
+     "CrownTowerDamage": "tower_dps",
+     "HitFrequency": "hit_frequency"
+    }
+   }
+  },
+  "Witch_2026_duplication": {
+   "index": 237,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "Base": "BUFF.SkeletonDuplication_EV1",
+    "MarkEffect": "Healing",
+    "NotCloned": true,
+    "Rarity": "Common",
+    "SpawnInterval": 50,
+    "SpawnLimit": 1,
+    "SpawnNumber": 1,
+    "SpawnObject": "Witch_2026_skeleton",
+    "SpawnerAliveRequired": true
+   }
+  },
+  "ronin_crazy_1_rage_buff": {
+   "index": 238,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AudioPitchModifier": 125,
+    "Base": "BUFF.Rage",
+    "DamageMultiplier": 165,
+    "Effect": "Spell_rage_hit_effect",
+    "FilterExportName": "filter_rage",
+    "FilterFile": "sc/effects.sc",
+    "HitSpeedMultiplier": 165,
+    "MarkEffect": "Healing",
+    "Name": "Rage",
+    "Rarity": "Common",
+    "SpawnSpeedMultiplier": 165,
+    "SpeedMultiplier": 130,
+    "TID": "TID_SPELL_RAGE"
+   }
+  },
+  "ronin_crazy_2_shield_buff": {
+   "index": 239,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AliveIfTrue": "true",
+    "Base": "BUFF.ShieldBoostMonk",
+    "DamageReduction": 50,
+    "FilterExportName": "filter_shield",
+    "FilterFile": "sc/effects.sc",
+    "IgnorePushBack": true,
+    "Name": "ShieldBoostMonk",
+    "Rarity": "Common",
+    "StatsTags": {
+     "DamageReduction": "damagereduction"
+    }
+   }
+  },
+  "ThreeMusketeers_crazy_1_target_buff": {
+   "index": 240,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "ContinuousEffect": "motherwitch_curse_cont_effect",
+    "DeathSpawn": "ThreeMusketeers_crazy_1_death_spawn_troop",
+    "DeathSpawnCount": 1,
+    "DeathSpawnDeployDelay": true,
+    "DeathSpawnIsEnemy": true,
+    "IgnoreBuildings": true,
+    "OtherBuffDeathSpawnAllowed": true,
+    "Rarity": "Common"
+   }
+  },
+  "Valkyrie_crazy_3_Momentum_33": {
+   "index": 241,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AliveIfTrue": "Valkyrie_crazy_3_AttackCount == 1",
+    "HitSpeedMultiplier": 133,
+    "NotCloned": true,
+    "Rarity": "Common"
+   }
+  },
+  "Valkyrie_crazy_3_Momentum_66": {
+   "index": 242,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AliveIfTrue": "Valkyrie_crazy_3_AttackCount == 2",
+    "HitSpeedMultiplier": 166,
+    "NotCloned": true,
+    "Rarity": "Common"
+   }
+  },
+  "Valkyrie_crazy_3_Momentum_100": {
+   "index": 243,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AliveIfTrue": "Valkyrie_crazy_3_AttackCount >= 3",
+    "HitSpeedMultiplier": 200,
+    "NotCloned": true,
+    "Rarity": "Common"
+   }
+  },
+  "BattleHealer_crazy_2_BUFF": {
+   "index": 244,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "HitSpeedMultiplier": 150,
+    "Rarity": "Common",
+    "SpeedMultiplier": 150
+   }
+  },
+  "BattleHealerSpawnBuff_2026": {
+   "index": 245,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "Base": "BUFF.BattleHealerSpawnBuff",
+    "EnableStacking": true,
+    "FilterExportName": "filter_heal",
+    "FilterFile": "sc/effects.sc",
+    "Heal": {
+     "BaseHealing": 40
+    },
+    "HitFrequency": 250,
+    "Rarity": "Common",
+    "StatsTags": {
+     "Heal": "spawnheal",
+     "HitFrequency": "spawnfrequency"
+    }
+   }
+  },
+  "BattleHealerAll_2026": {
+   "index": 246,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "Base": "BUFF.BattleHealerAll",
+    "EnableStacking": true,
+    "FilterExportName": "filter_heal",
+    "FilterFile": "sc/effects.sc",
+    "Heal": {
+     "BaseHealing": 20
+    },
+    "HitFrequency": 250,
+    "Name": "BattleHealerAll",
+    "Rarity": "Common",
+    "StatsTags": {
+     "Heal": "attackheal",
+     "HitFrequency": "attackfrequency"
+    }
+   }
+  },
+  "Earthquake_crazy2_Earthquake_buff": {
+   "index": 247,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AudioPitchModifier": -33,
+    "Base": "BUFF.Earthquake",
+    "BuildingDamagePercent": 350,
+    "Damage": {
+     "BaseDamage": 66,
+     "BuildingDamage": 217,
+     "TowerDamage": 45,
+     "Flags": [
+      "DamagesHidden"
+     ]
+    },
+    "Effect": "PoisonSteam",
+    "EnableStacking": true,
+    "FilterExportName": "filter_earthquake",
+    "FilterFile": "sc/effects.sc",
+    "HitFrequency": 1000,
+    "HitTickFromSource": true,
+    "Name": "Earthquake",
+    "Rarity": "Common",
+    "SpeedMultiplier": -50,
+    "StatsTags": {
+     "HitFrequency": "hit_frequency",
+     "SpeedMultiplierForStats": "speed_multiplier",
+     "Damage": "damage",
+     "BuildingDamage": "building_damage",
+     "CrownTowerDamage": "tower_damage"
+    }
+   }
+  },
+  "Earthquake_crazy3_buff": {
+   "index": 248,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AudioPitchModifier": -33,
+    "Base": "BUFF.Earthquake",
+    "BuildingDamagePercent": 350,
+    "Damage": {
+     "BaseDamage": 48,
+     "BuildingDamage": 168,
+     "TowerDamage": 28,
+     "Flags": [
+      "DamagesHidden"
+     ]
+    },
+    "Effect": "PoisonSteam",
+    "EnableStacking": true,
+    "FilterExportName": "filter_earthquake",
+    "FilterFile": "sc/effects.sc",
+    "HitFrequency": 1000,
+    "HitTickFromSource": true,
+    "Name": "Earthquake",
+    "Rarity": "Common",
+    "SpeedMultiplier": -50,
+    "StatsTags": {
+     "HitFrequency": "hit_frequency",
+     "SpeedMultiplierForStats": "speed_multiplier",
+     "Damage": "damage",
+     "BuildingDamage": "building_damage",
+     "CrownTowerDamage": "tower_damage"
+    }
+   }
+  },
+  "Earthquake_crazy3_tornado_buff": {
+   "index": 249,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AttractPercentage": 360,
+    "Base": "BUFF.Tornado",
+    "ControlledByParent": true,
+    "Damage": {
+     "BaseDamage": 0,
+     "TowerDamage": 0
+    },
+    "EnableStacking": true,
+    "FilterExportName": "filter_poison",
+    "FilterFile": "sc/effects.sc",
+    "HitFrequency": 550,
+    "MarkEffect": "Healing",
+    "Name": "Tornado",
+    "PushSpeedFactor": 100,
+    "Rarity": "Common",
+    "StatsTags": {
+     "Damage": "damageperhit",
+     "CrownTowerDamage": "tower_damage"
+    },
+    "TID": "TID_SPELL_TORNADO"
+   }
+  },
+  "ElectroGiant_crazy_1_tornado_buff": {
+   "index": 250,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AttractPercentage": 360,
+    "Base": "BUFF.Tornado",
+    "ControlledByParent": true,
+    "Damage": {
+     "BaseDamage": 0
+    },
+    "EnableStacking": true,
+    "FilterExportName": "filter_poison",
+    "FilterFile": "sc/effects.sc",
+    "HitFrequency": 550,
+    "MarkEffect": "Healing",
+    "Name": "Tornado",
+    "PushSpeedFactor": 100,
+    "Rarity": "Common",
+    "StatsTags": {
+     "Damage": "damageperhit",
+     "CrownTowerDamage": "tower_damage"
+    },
+    "TID": "TID_SPELL_TORNADO"
+   }
+  },
+  "Lightning_crazy2_slow_buff": {
+   "index": 251,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "FilterExportName": "filter_cold",
+    "FilterFile": "sc/effects.sc",
+    "Rarity": "Common",
+    "SpeedMultiplier": -75
+   }
+  },
+  "Lightning_crazy3_register_buff": {
+   "index": 252,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "Rarity": "Common"
+   }
+  },
+  "MegaMinion_crazy_2_buff": {
+   "index": 253,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "FilterExportName": "filter_cold",
+    "FilterFile": "sc/effects.sc",
+    "HitSpeedMultiplier": -85,
+    "Rarity": "Common",
+    "SpeedMultiplier": -85
+   }
+  },
+  "MegaMinion_crazy_3_invisible": {
+   "index": 254,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "FilterExportName": "filter_invisible",
+    "FilterFile": "sc/effects.sc",
+    "Invisible": true,
+    "Name": "Invisibility",
+    "Rarity": "Common",
+    "RemoveOnAttack": true,
+    "ShadowAlpha": 20
+   }
+  },
+  "Tornado_crazy2_buff": {
+   "index": 255,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AttractPercentage": 1080,
+    "Base": "BUFF.Tornado",
+    "ControlledByParent": true,
+    "Damage": {
+     "BaseDamage": 99,
+     "TowerDamage": 27
+    },
+    "EnableStacking": true,
+    "FilterExportName": "filter_poison",
+    "FilterFile": "sc/effects.sc",
+    "HitFrequency": 550,
+    "MarkEffect": "Healing",
+    "Name": "Tornado",
+    "PushSpeedFactor": 100,
+    "Rarity": "Common",
+    "StatsTags": {
+     "Damage": "damageperhit",
+     "CrownTowerDamage": "tower_damage"
+    },
+    "TID": "TID_SPELL_TORNADO"
+   }
+  },
+  "KingTower_CrazyArena_Buff": {
+   "index": 256,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "HitpointMultiplier": 200,
+    "Rarity": "Common"
+   }
+  },
+  "PrincessTower_CrazyArena_Buff": {
+   "index": 257,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "HitpointMultiplier": 200,
+    "Rarity": "Common"
+   }
+  },
+  "Archer_crazy_L_tornado": {
+   "index": 258,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AttractMaxAngle": 90,
+    "AttractMinAngle": 0,
+    "AttractPercentage": 450,
+    "Base": "BUFF.SuperArcherTornado",
+    "ControlledByParent": true,
+    "Damage": {
+     "BaseDamage": 0,
+     "TowerDamage": 0
+    },
+    "EnableStacking": true,
+    "HitFrequency": 500,
+    "Name": "SuperArcherTornado",
+    "PushSpeedFactor": 120,
+    "Rarity": "Legendary"
+   }
+  },
+  "Archer_crazy_L_delevelled": {
+   "index": 259,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "EnableStacking": true,
+    "OnStartAction": "Archer_crazy_L_delevel",
+    "Rarity": "Legendary"
+   }
+  },
+  "BattleHealer_crazy_L_BUFF": {
+   "index": 260,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "HitSpeedMultiplier": 120,
+    "Rarity": "Common",
+    "SpeedMultiplier": 120
+   }
+  },
+  "Berserker_crazy_L_Heal": {
+   "index": 261,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "ContinuousEffect": "healer_heal_effect",
+    "EnableStacking": true,
+    "FilterExportName": "filter_heal",
+    "FilterFile": "sc/effects.sc",
+    "Heal": {
+     "BaseHealing": 30
+    },
+    "HitFrequency": 50,
+    "Rarity": "Common"
+   }
+  },
+  "Earthquake_crazy_L_buff": {
+   "index": 262,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AudioPitchModifier": -33,
+    "Base": "BUFF.Earthquake",
+    "BuildingDamagePercent": 350,
+    "Damage": {
+     "BaseDamage": 48,
+     "BuildingDamage": 168,
+     "TowerDamage": 28
+    },
+    "Effect": "PoisonSteam",
+    "EnableStacking": true,
+    "FilterExportName": "filter_earthquake",
+    "FilterFile": "sc/effects.sc",
+    "HitFrequency": 1000,
+    "HitTickFromSource": true,
+    "Name": "Earthquake",
+    "Rarity": "Common",
+    "SpeedMultiplier": -100,
+    "StatsTags": {
+     "HitFrequency": "hit_frequency",
+     "SpeedMultiplierForStats": "speed_multiplier",
+     "Damage": "damage",
+     "BuildingDamage": "building_damage",
+     "CrownTowerDamage": "tower_damage"
+    }
+   }
+  },
+  "IceWizard_crazy_L_freeze": {
+   "index": 263,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "Base": "BUFF.Freeze",
+    "FilterExportName": "filter_cold",
+    "FilterFile": "sc/effects.sc",
+    "HitSpeedMultiplier": -100,
+    "Name": "Freeze",
+    "NoEffectToCrownTowers": true,
+    "Rarity": "Common",
+    "SpawnSpeedMultiplier": -100,
+    "SpeedMultiplier": -100,
+    "TID": "TID_SPELL_FREEZE"
+   }
+  },
+  "Lightning_crazy_L_slow_buff": {
+   "index": 264,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "FilterExportName": "filter_cold",
+    "FilterFile": "sc/effects.sc",
+    "Rarity": "Common",
+    "SpeedMultiplier": -75
+   }
+  },
+  "LogProjectileRolling_crazy_L_clamp_noop": {
+   "index": 265,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "Damage": {
+     "BaseDamage": 0
+    },
+    "HitFrequency": -1,
+    "Rarity": "Common"
+   }
+  },
+  "MegaMinion_crazy_L_buff": {
+   "index": 266,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "FilterExportName": "filter_cold",
+    "FilterFile": "sc/effects.sc",
+    "HitSpeedMultiplier": -75,
+    "Rarity": "Common",
+    "SpeedMultiplier": -75
+   }
+  },
+  "MegaMinion_crazy_L_invisible": {
+   "index": 267,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "FilterExportName": "filter_invisible",
+    "FilterFile": "sc/effects.sc",
+    "Invisible": true,
+    "Name": "Invisibility",
+    "Rarity": "Common",
+    "RemoveOnAttack": true,
+    "ShadowAlpha": 20
+   }
+  },
+  "Poison_buff_crazy_L": {
+   "index": 268,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "Base": "BUFF.Poison",
+    "Damage": {
+     "BaseDamage": 36,
+     "TowerDamage": 8
+    },
+    "Effect": "PoisonSteam",
+    "EnableStacking": true,
+    "FilterExportName": "filter_poison",
+    "FilterFile": "sc/effects.sc",
+    "HitFrequency": 1000,
+    "HitSpeedMultiplier": -50,
+    "Name": "Poison",
+    "Rarity": "Common",
+    "SpawnSpeedMultiplier": -50,
+    "SpeedMultiplier": -50,
+    "StatsTags": {
+     "HitFrequency": "hit_frequency",
+     "Damage": "buff_damage",
+     "CrownTowerDamage": "buff_tower_damage",
+     "SpeedMultiplierForStats": "speed_multiplier"
+    },
+    "TID": "TID_SPELL_POISON"
+   }
+  },
+  "Poison_buff_crazy_L_2": {
+   "index": 269,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "Base": "BUFF.Poison",
+    "Damage": {
+     "BaseDamage": 45,
+     "TowerDamage": 10
+    },
+    "Effect": "PoisonSteam",
+    "EnableStacking": true,
+    "FilterExportName": "filter_poison",
+    "FilterFile": "sc/effects.sc",
+    "HitFrequency": 1000,
+    "HitSpeedMultiplier": -50,
+    "Name": "Poison",
+    "Rarity": "Common",
+    "SpawnSpeedMultiplier": -50,
+    "SpeedMultiplier": -50,
+    "StatsTags": {
+     "HitFrequency": "hit_frequency",
+     "Damage": "buff_damage",
+     "CrownTowerDamage": "buff_tower_damage",
+     "SpeedMultiplierForStats": "speed_multiplier"
+    },
+    "TID": "TID_SPELL_POISON"
+   }
+  },
+  "Poison_buff_crazy_L_3": {
+   "index": 270,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "Base": "BUFF.Poison",
+    "Damage": {
+     "BaseDamage": 60,
+     "TowerDamage": 13
+    },
+    "Effect": "PoisonSteam",
+    "EnableStacking": true,
+    "FilterExportName": "filter_poison",
+    "FilterFile": "sc/effects.sc",
+    "HitFrequency": 1000,
+    "HitSpeedMultiplier": -50,
+    "Name": "Poison",
+    "Rarity": "Common",
+    "SpawnSpeedMultiplier": -50,
+    "SpeedMultiplier": -50,
+    "StatsTags": {
+     "HitFrequency": "hit_frequency",
+     "Damage": "buff_damage",
+     "CrownTowerDamage": "buff_tower_damage",
+     "SpeedMultiplierForStats": "speed_multiplier"
+    },
+    "TID": "TID_SPELL_POISON"
+   }
+  },
+  "Poison_buff_crazy_L_4": {
+   "index": 271,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "Base": "BUFF.Poison",
+    "Damage": {
+     "BaseDamage": 75,
+     "TowerDamage": 17
+    },
+    "Effect": "PoisonSteam",
+    "EnableStacking": true,
+    "FilterExportName": "filter_poison",
+    "FilterFile": "sc/effects.sc",
+    "HitFrequency": 1000,
+    "HitSpeedMultiplier": -50,
+    "Name": "Poison",
+    "Rarity": "Common",
+    "SpawnSpeedMultiplier": -50,
+    "SpeedMultiplier": -50,
+    "StatsTags": {
+     "HitFrequency": "hit_frequency",
+     "Damage": "buff_damage",
+     "CrownTowerDamage": "buff_tower_damage",
+     "SpeedMultiplierForStats": "speed_multiplier"
+    },
+    "TID": "TID_SPELL_POISON"
+   }
+  },
+  "Poison_buff_crazy_L_5": {
+   "index": 272,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "Base": "BUFF.Poison",
+    "Damage": {
+     "BaseDamage": 90,
+     "TowerDamage": 20
+    },
+    "Effect": "PoisonSteam",
+    "EnableStacking": true,
+    "FilterExportName": "filter_poison",
+    "FilterFile": "sc/effects.sc",
+    "HitFrequency": 1000,
+    "HitSpeedMultiplier": -50,
+    "Name": "Poison",
+    "Rarity": "Common",
+    "SpawnSpeedMultiplier": -50,
+    "SpeedMultiplier": -50,
+    "StatsTags": {
+     "HitFrequency": "hit_frequency",
+     "Damage": "buff_damage",
+     "CrownTowerDamage": "buff_tower_damage",
+     "SpeedMultiplierForStats": "speed_multiplier"
+    },
+    "TID": "TID_SPELL_POISON"
+   }
+  },
+  "Poison_buff_crazy_L_6": {
+   "index": 273,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "Base": "BUFF.Poison",
+    "Damage": {
+     "BaseDamage": 105,
+     "TowerDamage": 24
+    },
+    "Effect": "PoisonSteam",
+    "EnableStacking": true,
+    "FilterExportName": "filter_poison",
+    "FilterFile": "sc/effects.sc",
+    "HitFrequency": 1000,
+    "HitSpeedMultiplier": -50,
+    "Name": "Poison",
+    "Rarity": "Common",
+    "SpawnSpeedMultiplier": -50,
+    "SpeedMultiplier": -50,
+    "StatsTags": {
+     "HitFrequency": "hit_frequency",
+     "Damage": "buff_damage",
+     "CrownTowerDamage": "buff_tower_damage",
+     "SpeedMultiplierForStats": "speed_multiplier"
+    },
+    "TID": "TID_SPELL_POISON"
+   }
+  },
+  "Poison_buff_crazy_L_7": {
+   "index": 274,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "Base": "BUFF.Poison",
+    "Damage": {
+     "BaseDamage": 120,
+     "TowerDamage": 27
+    },
+    "Effect": "PoisonSteam",
+    "EnableStacking": true,
+    "FilterExportName": "filter_poison",
+    "FilterFile": "sc/effects.sc",
+    "HitFrequency": 1000,
+    "HitSpeedMultiplier": -50,
+    "Name": "Poison",
+    "Rarity": "Common",
+    "SpawnSpeedMultiplier": -50,
+    "SpeedMultiplier": -50,
+    "StatsTags": {
+     "HitFrequency": "hit_frequency",
+     "Damage": "buff_damage",
+     "CrownTowerDamage": "buff_tower_damage",
+     "SpeedMultiplierForStats": "speed_multiplier"
+    },
+    "TID": "TID_SPELL_POISON"
+   }
+  },
+  "Poison_buff_crazy_L_8": {
+   "index": 275,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "Base": "BUFF.Poison",
+    "Damage": {
+     "BaseDamage": 135,
+     "TowerDamage": 31
+    },
+    "Effect": "PoisonSteam",
+    "EnableStacking": true,
+    "FilterExportName": "filter_poison",
+    "FilterFile": "sc/effects.sc",
+    "HitFrequency": 1000,
+    "HitSpeedMultiplier": -50,
+    "Name": "Poison",
+    "Rarity": "Common",
+    "SpawnSpeedMultiplier": -50,
+    "SpeedMultiplier": -50,
+    "StatsTags": {
+     "HitFrequency": "hit_frequency",
+     "Damage": "buff_damage",
+     "CrownTowerDamage": "buff_tower_damage",
+     "SpeedMultiplierForStats": "speed_multiplier"
+    },
+    "TID": "TID_SPELL_POISON"
+   }
+  },
+  "ronin_crazy_L_rage_buff": {
+   "index": 276,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AudioPitchModifier": 125,
+    "Base": "BUFF.Rage",
+    "DamageMultiplier": 165,
+    "Effect": "Spell_rage_hit_effect",
+    "FilterExportName": "filter_rage",
+    "FilterFile": "sc/effects.sc",
+    "HitSpeedMultiplier": 165,
+    "MarkEffect": "Healing",
+    "Name": "Rage",
+    "Rarity": "Common",
+    "SpawnSpeedMultiplier": 165,
+    "SpeedMultiplier": 130,
+    "TID": "TID_SPELL_RAGE"
+   }
+  },
+  "ronin_crazy_L_shield_buff": {
+   "index": 277,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AliveIfTrue": "!UNIT_CUSTOM_TAG_1",
+    "Base": "BUFF.ShieldBoostMonk",
+    "DamageReduction": 50,
+    "FilterExportName": "filter_shield",
+    "FilterFile": "sc/effects.sc",
+    "IgnorePushBack": true,
+    "Name": "ShieldBoostMonk",
+    "Rarity": "Common",
+    "StatsTags": {
+     "DamageReduction": "damagereduction"
+    }
+   }
+  },
+  "ThreeMusketeers_crazy_L_target_buff": {
+   "index": 278,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "ContinuousEffect": "motherwitch_curse_cont_effect",
+    "DeathSpawn": "ThreeMusketeers_crazy_L_death_spawn_troop",
+    "DeathSpawnCount": 1,
+    "DeathSpawnDeployDelay": true,
+    "DeathSpawnIsEnemy": true,
+    "IgnoreBuildings": true,
+    "OtherBuffDeathSpawnAllowed": true,
+    "Rarity": "Common"
+   }
+  },
+  "Tornado_crazy_L_buff": {
+   "index": 279,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "AttractPercentage": 720,
+    "Base": "BUFF.Tornado",
+    "ControlledByParent": true,
+    "Damage": {
+     "BaseDamage": 33,
+     "TowerDamage": 9
+    },
+    "EnableStacking": true,
+    "FilterExportName": "filter_poison",
+    "FilterFile": "sc/effects.sc",
+    "HitFrequency": 550,
+    "MarkEffect": "Healing",
+    "Name": "Tornado",
+    "PushSpeedFactor": 100,
+    "Rarity": "Common",
+    "StatsTags": {
+     "Damage": "damageperhit",
+     "CrownTowerDamage": "tower_damage"
+    },
+    "TID": "TID_SPELL_TORNADO"
+   }
+  },
+  "Fisherman_crazy_4_incapacitate_target": {
+   "index": 280,
+   "class": "LogicCharacterBuffData",
+   "columns": {
+    "EnableStacking": true,
+    "HitSpeedMultiplier": -100,
+    "Rarity": "Common",
+    "SpawnSpeedMultiplier": -100,
+    "SpeedMultiplier": -100
+   }
+  }
+ }
+}
